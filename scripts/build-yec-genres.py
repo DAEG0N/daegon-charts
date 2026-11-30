@@ -21,12 +21,8 @@ def date(s):
         try: return dt.datetime.strptime(s.strip(),fmt).date()
         except ValueError: pass
     return None
-def end(y):
-    explicit={2022:"2022-11-12",2023:"2023-10-21",2024:"2024-10-19",2025:"2025-10-18",2026:"2026-10-17"}
-    if y in explicit: return dt.date.fromisoformat(explicit[y])
-    d=dt.date(y,11 if y<=2021 else 10,1)
-    return d+dt.timedelta(days=(5-d.weekday())%7+(7 if y<=2021 else 14))
-def yec(d): return d.year+(d>end(d.year))
+def end(y): return dt.date(y,12,31)
+def yec(d): return d.year
 def number(s):
     s=re.sub(r"[^\d-]","",str(s or ""))
     return int(s) if s and s!="-" else 0
@@ -52,7 +48,7 @@ def main():
         for row in csv.DictReader(io.StringIO(get(BASE+gid).decode("utf-8-sig"))):
             row={k.strip().lower():v or "" for k,v in row.items() if k}
             d=date(pick(row,["date","chart date"]))
-            if not d or d<dt.date(2017,6,24) or end(yec(d))>today: continue
+            if not d or d<dt.date(2017,6,24) or end(yec(d))>=today: continue
             name=pick(row,{"artist":["artist","artists"],"song":["song","title","track"],"album":["album"]}[kind]).strip()
             artist=pick(row,["artist","artists"]).strip()
             if not name: continue

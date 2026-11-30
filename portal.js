@@ -1196,25 +1196,16 @@ async function renderDetail(kind,slug){
 }
 
 
-// Billboard-style chart-date years; contiguous periods, no duplicated weeks.
-// Modern cutoff is the third Saturday in October; historical transition dates are explicit.
-function yecEnd(year){
-  const historical={2022:'2022-11-12',2023:'2023-10-21',2024:'2024-10-19',2025:'2025-10-18',2026:'2026-10-17'};
-  if(historical[year])return historical[year];
-  const month=year<=2021?10:9;
-  const d=new Date(Date.UTC(year,month,1));
-  d.setUTCDate(1+(6-d.getUTCDay()+7)%7+(year<=2021?7:14));
-  return d.toISOString().slice(0,10);
+// Calendar-year YEC; release completed editions only after the local year ends.
+function yecEnd(year){return String(year)+'-12-31'}
+function yecYear(date){return date.slice(0,4)}
+function completedYecYear(year){
+  const localDate=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Maceio',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  const currentYear=Number(localDate.find(p=>p.type==='year').value);
+  return Number(year)<currentYear;
 }
-function yecYear(date){
-  const y=Number(date.slice(0,4));
-  return String(date<=yecEnd(y)?y:y+1);
-}
-function completedYecYear(year){return yecEnd(Number(year))<=new Date().toISOString().slice(0,10)}
 function yecPeriodLabel(year){
-  const start=new Date(yecEnd(Number(year)-1)+'T00:00:00Z');
-  start.setUTCDate(start.getUTCDate()+7);
-  const first=start.toISOString().slice(0,10);
+  const first=String(year)+'-01-01';
   return 'Tracking period: '+(first<'2017-06-24'?'2017-06-24':first)+' — '+yecEnd(Number(year));
 }
 const generatedYecCache=new Map();
@@ -1761,11 +1752,11 @@ async function renderYearEndIndex(){
   ];
   let genreSelected='';
   const draw=()=>{
-    const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual tracking-period rankings from June 24, 2017 onward')+
+    const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual calendar-year rankings from June 24, 2017 onward')+
       editorialBlock(
         'How the Year-End Charts work',
         [
-          'Year-End Charts are calculated from the weekly Daegon archive for the selected chart tracking period (October to October in the modern schedule, with historical November cutoffs). They reward sustained chart performance across the year rather than simply reproducing one week or importing a separate year-end list.',
+          'Year-End Charts are calculated from the weekly Daegon archive for the selected calendar year (January 1 through December 31). They reward sustained chart performance across the year rather than simply reproducing one week or importing a separate year-end list.',
           'Songs, albums and artists use the performance metric attached to their weekly chart. Additional artist views — including Female, Male, Duo/Group and New Artists — are filtered from the same underlying history using the project’s artist metadata and curated eligibility rules.'
         ],
         [['/methodology','See the full methodology'],['/stats','Explore chart records']]
