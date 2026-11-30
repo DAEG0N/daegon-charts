@@ -92,10 +92,21 @@ const officialGoat={
   goatSongs:{kind:'song',title:'Greatest Daegon 100 Songs',weeklyId:'songs'},
   goatArtists:{kind:'artist',title:'Greatest Artist 50',weeklyId:'artists'},
   goatAlbums:{kind:'album',title:'Greatest Top 100 Albums',weeklyId:'albums'},
-  goatRadio:{kind:'song',title:'Greatest of All Time Radio',weeklyId:'radioSongs'}
+  goatRadio:{kind:'song',title:'Greatest of All Time Radio',weeklyId:'radioSongs'},
+  goatDigitalSongsSales:{"kind":"song","title":"Digital Songs Sales","weeklyId":"digitalSongsSales","metric":"sales","metricLabel":"Total Sales"},
+  goatStreamingSongs:{"kind":"song","title":"Streaming Songs","weeklyId":"streamingSongs","metric":"streams","metricLabel":"Total Streams"},
+  goatTopAlbumSales:{"kind":"album","title":"Top Album Sales","weeklyId":"topAlbumSales","metric":"sales","metricLabel":"Total Sales"},
+  goatTopStreamingAlbums:{"kind":"album","title":"Top Streaming Albums","weeklyId":"topStreamingAlbums","metric":"streams","metricLabel":"Total Streams"},
+  goatHot100Artists:{"kind":"artist","title":"Daegon 100 — Artists","weeklyId":"songs","metric":"points","metricLabel":"Total Points"},
+  goatArtistFemale:{"kind":"artist","title":"Top Artists — Female","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"FEMALE"},
+  goatArtistMale:{"kind":"artist","title":"Top Artists — Male","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"MALE"},
+  goatArtistDuoGroup:{"kind":"artist","title":"Top Artists — Duo/Group","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"GROUP"},
+  goatNewArtists:{"kind":"artist","title":"Top New Artists","weeklyId":"artists","metric":"units","metricLabel":"Total Units","newArtists":true},
+  goatAlbumsArtists:{"kind":"artist","title":"Top 100 Albums — Artists","weeklyId":"albums","metric":"units","metricLabel":"Total Units"},
+  goatRadioArtists:{"kind":"artist","title":"Radio Songs — Artists","weeklyId":"radioSongs","metric":"audience","metricLabel":"Total Audience"}
 };
 const exactYearEndIds=['yearEndSongs','yearEndArtists','yearEndAlbums','yearEndRadio','yearEndDigitalSongsSales','yearEndStreamingSongs','yearEndTopAlbumSales','yearEndTopStreamingAlbums','yecHot100Artists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists','yecTop100AlbumsArtists','yecRadioSongsArtists'];
-const exactGoatIds=['goatSongs','goatArtists','goatAlbums','goatRadio'];
+const exactGoatIds=Object.keys(officialGoat);
 let portalEl=null,weeklyEl=null,navEl=null;
 const portalState={catalog:null,catalogKind:null,battleKind:'song'};
 
@@ -1332,13 +1343,20 @@ async function computeGoatExact(chartId){
   const job=(async()=>{
     const cfg=officialGoat[chartId]||officialGoat.goatSongs;
     const data=await loadOfficialPeriodWeekly(cfg.weeklyId);
-    const aggregated={};
+    const aggregated=Object.create(null);
+    const meta=cfg.category?await loadExactArtistMetadata():null;
+    const eligibleNew=new Set(Object.values(CURATED_NEW_ARTISTS_EXACT).flat().map(n=>n.toLowerCase()));
     for(const date of data.dates){
       if(date<GOAT_SHEET_START)continue;
       for(const e of data.entriesByDate[date]||[]){
-        const key=(e.name+'||'+e.artist).toLowerCase();
+        const name=cfg.kind==='artist'?(cfg.weeklyId==='artists'?e.name:e.artist):e.name;
+        if(!name)continue;
+        if(cfg.category&&(slugify(name)==='potyguara-bardo'||!meta?.[slugify(name)]?.categoryConfirmed||meta[slugify(name)].category!==cfg.category))continue;
+        if(cfg.newArtists&&!eligibleNew.has(name.toLowerCase()))continue;
+        const artist=cfg.kind==='artist'?name:e.artist;
+        const key=(name+'||'+artist).toLowerCase();
         if(!aggregated[key])aggregated[key]={
-          position:0,name:e.name,artist:e.artist,peak:e.position,weeks:0,weeksAt1:0,
+          position:0,name,artist,peak:e.position,weeks:0,weeksAt1:0,
           chartPerformance:0,totalUnits:0,totalStreams:0,totalSales:0,totalAudience:0,totalPoints:0,kind:cfg.kind
         };
         const x=aggregated[key];
@@ -1348,7 +1366,7 @@ async function computeGoatExact(chartId){
         if(pos===1)x.weeksAt1++;
         const isDaegon100=chartId==='goatSongs';
         const weeklyPoints=isDaegon100?daegonSongWeeklyPoints(e):metricNumber(e.points);
-        x.chartPerformance+=isDaegon100?weeklyPoints:goatHistoricalPerformance(pos,cfg.kind);
+        x.chartPerformance+=cfg.metric?metricNumber(e[cfg.metric]):isDaegon100?weeklyPoints:goatHistoricalPerformance(pos,cfg.kind);
         // GOAT Songs is ranked by accumulated Daegon 100 Points; other GOAT charts are unchanged.
         x.totalUnits+=metricNumber(e.units);
         x.totalStreams+=metricNumber(e.streams);
@@ -1554,7 +1572,7 @@ async function renderGoatIndex(){
       [
         'All GOAT rankings use only the weekly spreadsheet records from June 24, 2017 onward. Earlier charts and Supabase historical data are not counted.',
         'GOAT Songs is ranked by Total Points: the sum of the original Points column from each weekly Daegon 100 appearance since June 24, 2017.',
-        'GOAT Albums, Artists and Radio retain their existing chart-performance methodology, but use the same June 2017 starting date. Weeks on Chart remains available as a separate longevity view.'
+        'GOAT Albums, Artists and Radio retain their existing chart-performance methodology. Additional sales, streaming and artist rankings use accumulated weekly metrics from the corresponding charts; artist category and new-artist eligibility follow the Year-End metadata and curated lists. Weeks on Chart remains available as a separate longevity view.'
       ],
       [['/methodology','How chart metrics are calculated'],['/number-ones','Browse every No. 1']]
     )+
@@ -2137,7 +2155,7 @@ async function renderGoat(chartSeg){
   const PAGE_SIZE=50;
 
   const sortOptions=[
-    ['performance',chartSeg==='goatSongs'?'Total Points':'Chart Performance'],
+    ['performance',cfg.metricLabel||(chartSeg==='goatSongs'?'Total Points':'Chart Performance')],
     ['weeks','Weeks on Chart'],
     ...(['goatSongs','goatAlbums','goatArtists'].includes(chartSeg)?[['units','Total Units']]:[])
   ];
@@ -2190,7 +2208,7 @@ async function renderGoat(chartSeg){
       const key='goat-'+chartSeg+'-'+e.position+'-'+slugify(e.name);
       const isFirst=e.position===1;
       const expanded=openDetails.has(key);
-      const mainMetric=sort==='units'?'TOTAL UNITS':(sort==='weeks'?'WEEKS ON CHART':(chartSeg==='goatSongs'?'TOTAL POINTS':'CHART PERFORMANCE'));
+      const mainMetric=sort==='units'?'TOTAL UNITS':(sort==='weeks'?'WEEKS ON CHART':(cfg.metricLabel?cfg.metricLabel.toUpperCase():chartSeg==='goatSongs'?'TOTAL POINTS':'CHART PERFORMANCE'));
       const mainNumber=sort==='units'?fmtNum(e.totalUnits):(sort==='weeks'?fmtNum(e.weeks):(chartSeg==='goatSongs'?fmtNum(e.totalPoints):Number(e.chartPerformance||0).toLocaleString('en-US',{maximumFractionDigits:1})));
       const metricItems=[
         ['PEAK','#'+(e.peak||e.position)],
