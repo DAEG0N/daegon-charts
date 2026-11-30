@@ -1697,8 +1697,8 @@ async function genreYearEntries(year,kind){
       if(yecYear(date)!==year)continue;
       for(const e of data.entriesByDate[date]||[]){
         const key=genreIdentity(kind,e);
-        if(!map.has(key))map.set(key,{name:e.name,artist:e.artist,peak:e.position,weeks:0,totalUnits:0,kind,key});
-        const x=map.get(key);x.weeks++;x.peak=Math.min(x.peak,e.position);
+        if(!map.has(key))map.set(key,{name:e.name,artist:e.artist,peak:e.position,weeks:0,totalUnits:0,kind,key,releaseKeys:new Set()});
+        const x=map.get(key);if(kind==='song'&&e.album)x.releaseKeys.add(genreIdentity('album',{name:e.album,artist:e.artist}));x.weeks++;x.peak=Math.min(x.peak,e.position);
         x.totalUnits+=metricNumber(kind==='song'?e.points:e.units);
       }
     }
@@ -1720,9 +1720,20 @@ async function drawYecGenres(root,year,genre){
     if(!root.isConnected)return;
     const kinds=['song','album','artist'];
     root.innerHTML=kinds.map((kind,i)=>{
-      const list=lists[i],pending=list.filter(e=>!Object.prototype.hasOwnProperty.call(meta.entries||{},e.key)||!meta.entries[e.key]?.genre).length;
-      const matches=list.filter(e=>genreCategories(meta.entries?.[e.key]?.genre).includes(genre));
-      return '<div style="margin-block:16px"><p class="orig-period-label">'+(pending?'Provisional · '+pending+' entries without verified genre':'Verified genre coverage')+'</p>'+genreCards('Top '+genre+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),matches,kind)+'</div>';
+      const list=lists[i];
+      const resolveGenre=e=>{
+        const direct=meta.entries?.[e.key]?.genre;
+        if(direct)return direct;
+        if(kind!=='song')return '';
+        const releases=[...e.releaseKeys];
+        if(!releases.length)return '';
+        const classified=releases.map(key=>meta.entries?.[key]?.genre);
+        // Only use the release genre if all associated releases agree.
+        return classified.every(g=>g&&g===classified[0])?classified[0]:'';
+      };
+      const pending=list.filter(e=>!resolveGenre(e)).length;
+      const matches=list.filter(e=>genreCategories(resolveGenre(e)).includes(genre));
+      return '<div style="margin-block:16px"><p class="orig-period-label">'+(pending?'Provisional · '+pending+' entries without verified genre':'Catalog or release genre coverage')+'</p>'+genreCards('Top '+genre+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),matches,kind)+'</div>';
     }).join('');
     root.querySelectorAll('[data-genre-detail]').forEach(b=>b.onclick=()=>{const p=b.closest('article').querySelector('.details-panel');const open=p.classList.toggle('open');b.closest('article').querySelectorAll('[data-genre-detail]').forEach(x=>{x.textContent=open?'−':'+';x.setAttribute('aria-expanded',String(open))})});
     bindLinks();hydratePortalImages();
