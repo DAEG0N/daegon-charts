@@ -1255,6 +1255,9 @@ function artistMetadataKey(name){
 function confirmedArtistCategory(meta,name){
   const key=artistMetadataKey(name);
   if(key==='potyguara-bardo')return null;
+  // Restore the original curated chart classifications for these acts.
+  if(key==='pabllo-vittar')return 'MALE';
+  if(key==='jovem-dionisio')return 'GROUP';
   const item=meta?.[key];
   return item?.categoryConfirmed===true?item.category:null;
 }
