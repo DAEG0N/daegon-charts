@@ -1640,9 +1640,10 @@ async function renderStats(){
       const name=String(kind==='artist'?entry.name:entry.artist||'').trim();
       if(!name)continue;
       const normalized=name.toLocaleLowerCase();
-      if(!artistWeeksMap.has(normalized))artistWeeksMap.set(normalized,{name,artist:name,weeksTotal:0,itemCount:0,firstDate:entry.firstDate});
+      if(!artistWeeksMap.has(normalized))artistWeeksMap.set(normalized,{name,artist:name,weeksTotal:0,at1:0,top5:0,top10:0,top50:0,itemCount:0,firstDate:entry.firstDate});
       const group=artistWeeksMap.get(normalized);
       group.weeksTotal+=entry.weeks;
+      for(const field of ['at1','top5','top10','top50'])group[field]+=entry[field]||0;
       group.itemCount++;
       if(entry.firstDate&&(!group.firstDate||entry.firstDate<group.firstDate))group.firstDate=entry.firstDate;
     }
@@ -1664,6 +1665,10 @@ async function renderStats(){
       weeks('top50','Most Weeks in Top 50','fa-list-ol'),
       weeks('weeks','Most Weeks on Chart','fa-calendar-check'),
       artistWeeks,
+      number([...artistWeeksMap.values()],x=>x.at1,v=>v+' weeks','fa-crown','Artists with Most Weeks at #1'),
+      number([...artistWeeksMap.values()],x=>x.top5,v=>v+' weeks','fa-star','Artists with Most Weeks in Top 5'),
+      number([...artistWeeksMap.values()],x=>x.top10,v=>v+' weeks','fa-chart-line','Artists with Most Weeks in Top 10'),
+      number([...artistWeeksMap.values()],x=>x.top50,v=>v+' weeks','fa-list-ol','Artists with Most Weeks in Top 50'),
       number([...simul.values()],x=>x.value,v=>v+' entries','fa-layer-group','Most Simultaneous Entries'),
       entries,
       change(changesDown,'Biggest Drops','fa-arrow-down','▼'),
