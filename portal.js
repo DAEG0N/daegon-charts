@@ -1155,22 +1155,21 @@ function metricNumber(v){return toInt(String(v??'0'))}
 async function computeYearEndExact(weeklyId){
   if(generatedYecCache.has(weeklyId))return generatedYecCache.get(weeklyId);
   const job=(async()=>{
-    const chartData=await loadWeekly(weeklyId);
+    const chartData=await loadOfficialPeriodWeekly(weeklyId);
     const years={};
     const metricKey=weeklyId==='songs'?'points':(weeklyId==='streamingSongs'||weeklyId==='topStreamingAlbums')?'streams':weeklyId==='radioSongs'?'audience':(weeklyId==='topAlbumSales'||weeklyId==='digitalSongsSales')?'sales':'units';
-    const seenGlobal=new Set();
+    
     for(const date of chartData.dates){
       const year=date.slice(0,4); if(!years[year])years[year]={};
       for(const e of chartData.entriesByDate[date]||[]){
         const key=(e.name+'||'+e.artist).toLowerCase();
-        if(!years[year][key])years[year][key]={position:0,name:e.name,artist:e.artist,peak:e.peak||e.position,weeks:0,weeksAt1:0,totalUnits:0,kind:chartData.kind};
+        if(!years[year][key])years[year][key]={position:0,name:e.name,artist:e.artist,peak:e.position,weeks:0,weeksAt1:0,totalUnits:0,kind:chartData.kind};
         const x=years[year][key];
         x.weeks++;
-        x.peak=Math.min(x.peak||999,e.peak||e.position||999);
-        x.weeksAt1+=(e.weeksAt1||0);
-        const first=!seenGlobal.has(key);seenGlobal.add(key);
-        if(first&&weeklyId==='topStreamingAlbums'&&e.totalStreams)x.totalUnits+=metricNumber(e.totalStreams);
-        else x.totalUnits+=metricNumber(e[metricKey]??e.units??0);
+        x.peak=Math.min(x.peak||999,e.position||999);
+        x.weeksAt1+=(Number(e.position)===1?1:0);
+        
+        x.totalUnits+=metricNumber(e[metricKey]??e.units??0);
       }
     }
     const entriesByYear={};
@@ -1186,14 +1185,14 @@ async function computeYearEndExact(weeklyId){
   try{return await job}catch(err){generatedYecCache.delete(weeklyId);throw err}
 }
 async function computeArtistAggregateExact(weeklyId,title,metricField){
-  const chartData=await loadWeekly(weeklyId),years={};
+  const chartData=await loadOfficialPeriodWeekly(weeklyId),years={};
   for(const date of chartData.dates){
     const year=date.slice(0,4);if(!years[year])years[year]={};
     for(const e of chartData.entriesByDate[date]||[]){
       const artist=weeklyId==='artists'?e.name:e.artist;if(!artist)continue;
       const key=artist.toLowerCase();
       if(!years[year][key])years[year][key]={position:0,name:artist,artist,peak:100,weeks:0,weeksAt1:0,totalUnits:0,entriesSet:new Set(),kind:'artist'};
-      const x=years[year][key];x.weeks++;x.entriesSet.add(e.name.toLowerCase());x.peak=Math.min(x.peak,e.peak||e.position||100);x.weeksAt1+=(e.weeksAt1||0);x.totalUnits+=metricNumber(e[metricField]??e.units??0);
+      const x=years[year][key];x.weeks++;x.entriesSet.add(e.name.toLowerCase());x.peak=Math.min(x.peak,e.position||100);x.weeksAt1+=(Number(e.position)===1?1:0);x.totalUnits+=metricNumber(e[metricField]??e.units??0);
     }
   }
   const entriesByYear={};
@@ -1236,7 +1235,7 @@ const CURATED_NEW_ARTISTS_EXACT={
   "2025":["lola young","pinkpantheress","guitarricadelafuente","katseye","jade","reneé rapp","lucas pretti","sombr","ravyn lenae","cynthia erivo","huntr/x","mariah the scientist","olivia dean","amaarae","laufey","os garotin","rose gray","destin conrad"]
 };
 async function computeNewArtistsExact(){
-  const chartData=await loadWeekly('artists');
+  const chartData=await loadOfficialPeriodWeekly('artists');
   const years={};
 
   for(const date of chartData.dates){
@@ -1259,7 +1258,7 @@ async function computeNewArtistsExact(){
           position:0,
           name,
           artist,
-          peak:e.peak||e.position||999,
+          peak:e.position||999,
           weeks:0,
           weeksAt1:0,
           totalUnits:0,
@@ -1269,8 +1268,8 @@ async function computeNewArtistsExact(){
 
       const entry=years[year][key];
       entry.weeks+=1;
-      if((e.peak||e.position||999)<entry.peak)entry.peak=e.peak||e.position;
-      entry.weeksAt1+=(e.weeksAt1||0);
+      if((e.position||999)<entry.peak)entry.peak=e.position;
+      entry.weeksAt1+=(Number(e.position)===1?1:0);
       entry.totalUnits+=metricNumber(e.units??0);
     }
   }
@@ -1314,25 +1313,38 @@ function daegonSongWeeklyPoints(entry){
   return value===''?0:metricNumber(value);
 }
 // All GOAT charts are based solely on published weekly spreadsheet rows from 24 June 2017 onward.
-const GOAT_SHEET_START='2017-06-24';
+const PERIOD_FIRST_WEEK='2017-06-24';
+const GOAT_SHEET_START=PERIOD_FIRST_WEEK;
+const officialPeriodCache=new Map();
+async function loadOfficialPeriodWeekly(id){
+  if(officialPeriodCache.has(id))return officialPeriodCache.get(id);
+  const job=(async()=>{
+    const cfg=charts[id];
+    const entries=parseSheet(await fetchRows(cfg.url),cfg);
+    const dates=Object.keys(entries).filter(d=>d>=PERIOD_FIRST_WEEK).sort();
+    return {kind:cfg.kind,dates,entriesByDate:Object.fromEntries(dates.map(d=>[d,entries[d]]))};
+  })();
+  officialPeriodCache.set(id,job);
+  try{return await job}catch(err){officialPeriodCache.delete(id);throw err}
+}
 async function computeGoatExact(chartId){
   if(generatedGoatCache.has(chartId))return generatedGoatCache.get(chartId);
   const job=(async()=>{
     const cfg=officialGoat[chartId]||officialGoat.goatSongs;
-    const data=await loadWeekly(cfg.weeklyId);
+    const data=await loadOfficialPeriodWeekly(cfg.weeklyId);
     const aggregated={};
     for(const date of data.dates){
       if(date<GOAT_SHEET_START)continue;
       for(const e of data.entriesByDate[date]||[]){
         const key=(e.name+'||'+e.artist).toLowerCase();
         if(!aggregated[key])aggregated[key]={
-          position:0,name:e.name,artist:e.artist,peak:e.peak||e.position,weeks:0,weeksAt1:0,
+          position:0,name:e.name,artist:e.artist,peak:e.position,weeks:0,weeksAt1:0,
           chartPerformance:0,totalUnits:0,totalStreams:0,totalSales:0,totalAudience:0,totalPoints:0,kind:cfg.kind
         };
         const x=aggregated[key];
         const pos=Number(e.position)||999;
         x.weeks++;
-        x.peak=Math.min(x.peak||999,e.peak||pos||999);
+        x.peak=Math.min(x.peak||999,pos||999);
         if(pos===1)x.weeksAt1++;
         const isDaegon100=chartId==='goatSongs';
         const weeklyPoints=isDaegon100?daegonSongWeeklyPoints(e):metricNumber(e.points);
@@ -1442,7 +1454,7 @@ async function renderYearEndIndex(){
     loadYecExact('yearEndArtists')
   ]);
   const allYears=songs.years||[];
-  const years=allYears.filter(y=>y!=='2026');
+  const years=allYears.filter(y=>y>='2017'&&y!=='2026');
   let selected=new URLSearchParams(location.search).get('year')||(years.includes('2025')?'2025':years[0]||'');
   if(!years.includes(selected))selected=years[0]||selected;
   const SONG_CHARTS=[
@@ -1455,7 +1467,7 @@ async function renderYearEndIndex(){
     {id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs — Artists'}
   ];
   const draw=()=>{
-    const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual rankings generated from the weekly Daegon chart history')+
+    const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual rankings from June 24, 2017 onward')+
       editorialBlock(
         'How the Year-End Charts work',
         [
@@ -1487,10 +1499,11 @@ async function renderYearEndIndex(){
 
 async function renderDecadeIndex(){
   loading('Decade-End Charts');
-  const ids=['songs','albums','artists'],data=await Promise.all(ids.map(loadWeekly));
+  const ids=['songs','albums','artists'],data=await Promise.all(ids.map(loadOfficialPeriodWeekly));
   const years=[...new Set(data.flatMap(d=>d.dates.map(x=>Number(x.slice(0,4)))))].sort((a,b)=>b-a);
   const decades=[...new Set(years.map(y=>Math.floor(y/10)*10))].sort((a,b)=>b-a).map(x=>String(x));
-  let selected=new URLSearchParams(location.search).get('decade')||decades[0]||'2000';
+  let selected=new URLSearchParams(location.search).get('decade')||decades[0]||'2010';
+  if(!decades.includes(selected))selected=decades[0]||'2010';
   const aggregate=(d,id)=>aggregateDecadePeriod(d,id,x=>Number(x.slice(0,4))>=Number(selected)&&Number(x.slice(0,4))<Number(selected)+10).slice(0,5).map((x,i)=>({...x,position:i+1}));
   const draw=()=>{
     const main='<div class="orig-page">'+originalHero('DECADE-END CHARTS','Decade-End Charts','The definitive decade-end rankings across every chart')+
@@ -1799,7 +1812,7 @@ async function renderPeriod(type,chartSeg){
   loading('Year-End');
 
   const data=await loadYecExact(chartSeg);
-  const years=(data.years||[]).filter(y=>y!=='2026');
+  const years=(data.years||[]).filter(y=>y>='2017'&&y!=='2026');
   let selected=new URLSearchParams(location.search).get('year')||(years.includes('2025')?'2025':years[0]||'');
   if(!years.includes(selected))selected=years[0]||selected;
 
@@ -1813,7 +1826,7 @@ async function renderPeriod(type,chartSeg){
 
   const draw=()=>{
     const arr=data.entriesByYear[selected]||[];
-    const visibleIds=(selected&&selected<'2017')?pre2017:exactYearEndIds;
+    const visibleIds=exactYearEndIds;
 
     const desktopCards=arr.map((entry,i)=>{
       const e={...entry,position:entry.position||i+1};
@@ -1946,7 +1959,7 @@ const decadeArtistViews={
   albumsArtists:{title:'Top 100 Albums — Artists',source:'albums',metric:'units'}
 };
 async function aggregateDecadeArtists(sourceId,metricField,predicate,category){
-  const data=await loadWeekly(sourceId);
+  const data=await loadOfficialPeriodWeekly(sourceId);
   const meta=category?await loadExactArtistMetadata():null;
   const m=new Map();
   for(const d of data.dates){
@@ -1981,10 +1994,10 @@ async function renderDecadeDetailExact(chartSeg){
   const baseMap={songs:'songs',albums:'albums',radio:'radioSongs','streaming-songs':'streamingSongs','digital-songs-sales':'digitalSongsSales','top-streaming-albums':'topStreamingAlbums','top-album-sales':'topAlbumSales'};
   const artistView=decadeArtistViews[chartSeg]||null;
   const weeklyId=artistView?.source||baseMap[chartSeg]||'songs';
-  const data=await loadWeekly(weeklyId);
+  const data=await loadOfficialPeriodWeekly(weeklyId);
   const years=[...new Set(data.dates.map(d=>Number(d.slice(0,4))))].sort((a,b)=>b-a);
   const decades=[...new Set(years.map(y=>Math.floor(y/10)*10))].sort((a,b)=>b-a).map(String);
-  let selected=String(new URLSearchParams(location.search).get('decade')||decades[0]||'2000');
+  let selected=String(new URLSearchParams(location.search).get('decade')||decades[0]||'2010');
   if(!decades.includes(selected))selected=decades[0]||selected;
 
   const path='/decade-end/'+chartSeg;
