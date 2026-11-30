@@ -1248,24 +1248,34 @@ async function computeArtistAggregateExact(weeklyId,title,metricField){
   }
   return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:'artist',title};
 }
+// Match the original classification database keys, not the URL slug convention.
+function artistMetadataKey(name){
+  return String(name||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+}
+function confirmedArtistCategory(meta,name){
+  const key=artistMetadataKey(name);
+  if(key==='potyguara-bardo')return null;
+  const item=meta?.[key];
+  return item?.categoryConfirmed===true?item.category:null;
+}
 let exactArtistMetaPromise=null;
 async function loadExactArtistMetadata(){
   if(exactArtistMetaPromise)return exactArtistMetaPromise;
   exactArtistMetaPromise=(async()=>{try{
-    const r=await fetch('https://raw.githubusercontent.com/dantaswt/daegoncharts/main/src/lib/artist-metadata.json',{cache:'force-cache'});
+    const r=await fetch('https://raw.githubusercontent.com/DAEG0N/daegoncharts/main/src/lib/artist-metadata.json',{cache:'no-cache'});
     if(!r.ok)throw new Error('artist metadata '+r.status);return await r.json();
-  }catch{return {}}})();
+  }catch(err){exactArtistMetaPromise=null;throw new Error('Artist classification database unavailable: '+err.message)}})();
   return exactArtistMetaPromise;
 }
 async function computeGenderYecExact(category){
-  const [base,meta]=await Promise.all([category==='FEMALE'||category==='MALE'?computeTopArtistsYec(false):computeYearEndExact('artists'),loadExactArtistMetadata()]);
+  const [base,meta]=await Promise.all([computeTopArtistsYec(false),loadExactArtistMetadata()]);
   const entriesByYear={};
   for(const y of base.years){
     entriesByYear[y]=(base.entriesByYear[y]||[]).filter(e=>{
       // Potyguara Bardo is a non-binary solo artist, not a duo/group or gendered category.
       // Keep the artist in general YEC and New Artists rankings unchanged.
       if(slugify(e.name)==='potyguara-bardo')return false;
-      const m=meta[slugify(e.name)];return m?.categoryConfirmed&&m.category===category;
+      return confirmedArtistCategory(meta,e.name)===category;
     }).slice(0,10).map((e,i)=>({...e,position:i+1}));
   }
   return {years:base.years,entriesByYear,kind:'artist',title:category==='FEMALE'?'Top Artists — Female':category==='MALE'?'Top Artists — Male':'Top Artists — Duo/Group'};
@@ -1453,7 +1463,7 @@ async function computeGoatExact(chartId){
       for(const e of data.entriesByDate[date]||[]){
         const name=cfg.kind==='artist'?(cfg.weeklyId==='artists'?e.name:e.artist):e.name;
         if(!name)continue;
-        if(cfg.category&&(slugify(name)==='potyguara-bardo'||!meta?.[slugify(name)]?.categoryConfirmed||meta[slugify(name)].category!==cfg.category))continue;
+        if(cfg.category&&confirmedArtistCategory(meta,name)!==cfg.category)continue;
         const artist=cfg.kind==='artist'?name:e.artist;
         const key=(name+'||'+artist).toLowerCase();
         if(!aggregated[key])aggregated[key]={
@@ -1993,7 +2003,7 @@ async function renderPeriod(type,chartSeg){
   let mobileExpanded=false;
   const openDetails=new Set();
 
-  const metricLabel=['yearEndArtists','yecArtist50Female','yecArtist50Male','yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
+  const metricLabel=['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
 
   const draw=()=>{
     const arr=data.entriesByYear[selected]||[];
@@ -2024,7 +2034,7 @@ async function renderPeriod(type,chartSeg){
         '</div>'+
         '<div class="details-panel goat-weekly-details '+(expanded?'open':'')+'">'+
           '<div class="details-grid">'+
-            (['yearEndArtists','yecArtist50Female','yecArtist50Male'].includes(chartSeg)?'':'<div class="detail-box"><span>Peak</span><strong>#'+(e.peak||e.position)+'</strong></div><div class="detail-box"><span>Weeks on Chart</span><strong>'+fmtNum(e.weeks)+'</strong></div>')+
+            (['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup'].includes(chartSeg)?'':'<div class="detail-box"><span>Peak</span><strong>#'+(e.peak||e.position)+'</strong></div><div class="detail-box"><span>Weeks on Chart</span><strong>'+fmtNum(e.weeks)+'</strong></div>')+
             (e.entries!=null?'<div class="detail-box"><span>Entries</span><strong>'+fmtNum(e.entries)+'</strong></div>':'')+
             '<div class="detail-box"><span>'+esc(mainMetric)+'</span><strong>'+esc(mainNumber)+'</strong></div>'+
           '</div>'+
@@ -2134,8 +2144,7 @@ async function aggregateDecadeArtists(sourceId,metricField,predicate,category){
       const artist=sourceId==='artists'?e.name:e.artist;
       if(!artist)continue;
       if(category){
-        const md=meta?.[slugify(artist)];
-        if(!(md?.categoryConfirmed&&md.category===category))continue;
+        if(confirmedArtistCategory(meta,artist)!==category)continue;
       }
       const key=String(artist).trim().toLowerCase();
       let x=m.get(key);
