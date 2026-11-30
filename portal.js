@@ -1314,7 +1314,7 @@ const CURATED_NEW_ARTISTS_EXACT={
   "2023":["newjeans","bizarrap","gracie abrams","raye","melanie fiona","maria becerra","eslabon armando","la cruz","käärijä","doechii","emilia","clarissa","coi leray","coco jones","jung kook","ice spice"],
   "2024":["chappell roan","beabadoobee","sevdaliza","tyla","addison rae","dasha","benson boone","rosé","caroline polachek","wicked movie cast","flo","magdalena bay","ayra starr","ice spice"],
   "2025":["lola young","pinkpantheress","guitarricadelafuente","katseye","jade","reneé rapp","lucas pretti","sombr","ravyn lenae","cynthia erivo","huntr/x","mariah the scientist","olivia dean","amaarae","laufey","os garotin","rose gray","destin conrad"],
-  "2026":["slayyyter","olivia dean","adéla","sienna spiro","michael medrano","jovuk","leigh-anne","jae stephens","ella langley","fred de palma"]
+  "2026":["olivia dean","adéla","sienna spiro","michael medrano","jovuk","leigh-anne","jae stephens","ella langley","fred de palma","jessie murph"]
 };
 async function computeNewArtistsExact(){
   const chartData=await loadOfficialPeriodWeekly('artists');
@@ -1362,6 +1362,14 @@ async function computeNewArtistsExact(){
       .sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak)
       .slice(0,10)
       .map((e,i)=>({...e,position:i+1}));
+    if(year==='2026'){
+      const rows=entriesByYear[year];
+      const jessie=rows.find(e=>artistMetadataKey(e.name)==='jessie-murph');
+      if(jessie){
+        entriesByYear[year]=rows.filter(e=>e!==jessie).map((e,i)=>({...e,position:i+1}));
+        entriesByYear[year].push({...jessie,position:10});
+      }
+    }
   }
 
   return {
