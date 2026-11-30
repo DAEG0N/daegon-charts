@@ -474,7 +474,8 @@ async function hydratePortalImages(){
       const node=nodes[i++],kind=node.dataset.kind,name=node.dataset.name,artist=node.dataset.artist||name;
       const cfg={kind};
       try{
-        const url=await resolveImage({name,artist},cfg);
+        const squareArtist=kind==='artist'&&node.closest('.exact-goat-page .goat-weekly-card');
+        const url=squareArtist?await window.DaegonDeezerArtist(name):await resolveImage({name,artist},cfg);
         if(url&&node.isConnected)node.innerHTML='<img src="'+escAttr(url)+'" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">';
       }catch{}
     }
@@ -1550,6 +1551,18 @@ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry{
  body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry::before,
  body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry::after{display:none!important;content:none!important}
 }
+
+/* Period artist rankings use square Deezer portraits, never circular masks. */
+body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover):has([data-kind="artist"]){
+ border-radius:0!important;overflow:hidden!important;background:transparent!important
+}
+body.portal-mode .exact-goat-page .goat-weekly-card [data-portal-image][data-kind="artist"]{
+ border-radius:0!important;width:100%!important;height:100%!important;overflow:hidden!important;border:0!important;margin:0!important;padding:0!important
+}
+body.portal-mode .exact-goat-page .goat-weekly-card [data-portal-image][data-kind="artist"]>img{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:100%!important;max-height:100%!important;transform:none!important;object-fit:cover!important;object-position:center!important;border-radius:0!important
+}
+body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover):has([data-kind="artist"])::after{display:none!important;content:none!important}
 `;
   document.head.appendChild(style);
 }
