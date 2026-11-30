@@ -1196,6 +1196,27 @@ async function renderDetail(kind,slug){
 }
 
 
+// Billboard-style chart-date years; contiguous periods, no duplicated weeks.
+// Modern cutoff is the third Saturday in October; historical transition dates are explicit.
+function yecEnd(year){
+  const historical={2022:'2022-11-12',2023:'2023-10-21',2024:'2024-10-19',2025:'2025-10-18',2026:'2026-10-17'};
+  if(historical[year])return historical[year];
+  const month=year<=2021?10:9;
+  const d=new Date(Date.UTC(year,month,1));
+  d.setUTCDate(1+(6-d.getUTCDay()+7)%7+(year<=2021?7:14));
+  return d.toISOString().slice(0,10);
+}
+function yecYear(date){
+  const y=Number(date.slice(0,4));
+  return String(date<=yecEnd(y)?y:y+1);
+}
+function completedYecYear(year){return yecEnd(Number(year))<=new Date().toISOString().slice(0,10)}
+function yecPeriodLabel(year){
+  const start=new Date(yecEnd(Number(year)-1)+'T00:00:00Z');
+  start.setUTCDate(start.getUTCDate()+7);
+  const first=start.toISOString().slice(0,10);
+  return 'Tracking period: '+(first<'2017-06-24'?'2017-06-24':first)+' — '+yecEnd(Number(year));
+}
 const generatedYecCache=new Map();
 const generatedGoatCache=new Map();
 function metricNumber(v){return toInt(String(v??'0'))}
@@ -1207,7 +1228,7 @@ async function computeYearEndExact(weeklyId){
     const metricKey=weeklyId==='songs'?'points':(weeklyId==='streamingSongs'||weeklyId==='topStreamingAlbums')?'streams':weeklyId==='radioSongs'?'audience':(weeklyId==='topAlbumSales'||weeklyId==='digitalSongsSales')?'sales':'units';
     
     for(const date of chartData.dates){
-      const year=date.slice(0,4); if(!years[year])years[year]={};
+      const year=yecYear(date); if(!years[year])years[year]={};
       for(const e of chartData.entriesByDate[date]||[]){
         const key=(e.name+'||'+e.artist).toLowerCase();
         if(!years[year][key])years[year][key]={position:0,name:e.name,artist:e.artist,peak:e.position,weeks:0,weeksAt1:0,totalUnits:0,kind:chartData.kind};
@@ -1234,7 +1255,7 @@ async function computeYearEndExact(weeklyId){
 async function computeArtistAggregateExact(weeklyId,title,metricField){
   const chartData=await loadOfficialPeriodWeekly(weeklyId),years={};
   for(const date of chartData.dates){
-    const year=date.slice(0,4);if(!years[year])years[year]={};
+    const year=yecYear(date);if(!years[year])years[year]={};
     for(const e of chartData.entriesByDate[date]||[]){
       const artist=weeklyId==='artists'?e.name:e.artist;if(!artist)continue;
       const key=artist.toLowerCase();
@@ -1299,7 +1320,7 @@ async function computeNewArtistsExact(){
   const years={};
 
   for(const date of chartData.dates){
-    const year=date.slice(0,4);
+    const year=yecYear(date);
     const entries=chartData.entriesByDate[date]||[];
     if(!years[year])years[year]={};
 
@@ -1371,7 +1392,7 @@ async function combinedArtistPeriods(metric,period='all'){
   }
   const periods=new Map();
   for(const [date,group] of [...weekly].sort((a,b)=>a[0].localeCompare(b[0]))){
-    const bucket=period==='year'?date.slice(0,4):period==='decade'?String(Math.floor(Number(date.slice(0,4))/10)*10):'all';
+    const bucket=period==='year'?yecYear(date):period==='decade'?String(Math.floor(Number(date.slice(0,4))/10)*10):'all';
     if(!periods.has(bucket))periods.set(bucket,new Map());
     const aggregate=periods.get(bucket);
     const ranked=[...group.values()].sort((a,b)=>b.value-a.value||a.name.localeCompare(b.name));
@@ -1390,7 +1411,7 @@ async function computeTopArtistsYec(limit=true){
   const datasets=await Promise.all(ids.map(loadOfficialPeriodWeekly));
   const years=new Map();
   for(const [i,data] of datasets.entries())for(const date of data.dates){
-    const year=date.slice(0,4);
+    const year=yecYear(date);
     if(!years.has(year))years.set(year,new Map());
     const group=years.get(year);
     for(const e of data.entriesByDate[date]||[]){
@@ -1638,8 +1659,8 @@ async function renderYearEndIndex(){
     loadYecExact('yearEndArtists')
   ]);
   const allYears=songs.years||[];
-  const years=allYears.filter(y=>y>='2017'&&y!=='2026');
-  let selected=new URLSearchParams(location.search).get('year')||(years.includes('2025')?'2025':years[0]||'');
+  const years=allYears.filter(y=>y>='2017'&&completedYecYear(y));
+  let selected=new URLSearchParams(location.search).get('year')||(years[0]||'');
   if(!years.includes(selected))selected=years[0]||selected;
   const SONG_CHARTS=[
     {id:'yearEndSongs',title:'Daegon 100'},{id:'yearEndRadio',title:'Radio Songs'},{id:'yearEndDigitalSongsSales',title:'Digital Songs Sales'},{id:'yearEndStreamingSongs',title:'Streaming Songs'}
@@ -1651,11 +1672,11 @@ async function renderYearEndIndex(){
     {id:'yearEndArtists',title:'Top Artists'},{id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecSalesArtists',title:'Top Sales Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs - Artists'}
   ];
   const draw=()=>{
-    const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual rankings from June 24, 2017 onward')+
+    const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual tracking-period rankings from June 24, 2017 onward')+
       editorialBlock(
         'How the Year-End Charts work',
         [
-          'Year-End Charts are calculated from the weekly Daegon archive for the selected calendar year. They reward sustained chart performance across the year rather than simply reproducing one week or importing a separate year-end list.',
+          'Year-End Charts are calculated from the weekly Daegon archive for the selected chart tracking period (October to October in the modern schedule, with historical November cutoffs). They reward sustained chart performance across the year rather than simply reproducing one week or importing a separate year-end list.',
           'Songs, albums and artists use the performance metric attached to their weekly chart. Additional artist views — including Female, Male, Duo/Group and New Artists — are filtered from the same underlying history using the project’s artist metadata and curated eligibility rules.'
         ],
         [['/methodology','See the full methodology'],['/stats','Explore chart records']]
@@ -1996,8 +2017,8 @@ async function renderPeriod(type,chartSeg){
   loading('Year-End');
 
   const data=await loadYecExact(chartSeg);
-  const years=(data.years||[]).filter(y=>y>='2017'&&y!=='2026');
-  let selected=new URLSearchParams(location.search).get('year')||(years.includes('2025')?'2025':years[0]||'');
+  const years=(data.years||[]).filter(y=>y>='2017'&&completedYecYear(y));
+  let selected=new URLSearchParams(location.search).get('year')||(years[0]||'');
   if(!years.includes(selected))selected=years[0]||selected;
 
   const kind=data.kind||cfg.kind;
