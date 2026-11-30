@@ -474,7 +474,7 @@ async function hydratePortalImages(){
       const node=nodes[i++],kind=node.dataset.kind,name=node.dataset.name,artist=node.dataset.artist||name;
       const cfg={kind};
       try{
-        const squareArtist=kind==='artist'&&node.closest('.exact-goat-page .goat-weekly-card');
+        const squareArtist=kind==='artist'&&node.classList.contains('period-deezer-square');
         const url=squareArtist?await window.DaegonDeezerArtist(name):await resolveImage({name,artist},cfg);
         if(url&&node.isConnected)node.innerHTML='<img src="'+escAttr(url)+'" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">';
       }catch{}
@@ -563,8 +563,8 @@ function artistLink(name,text){
   const p='/artist/'+slugify(artist);
   return '<a class="portal-link portal-artist-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(text??portalArtist(artist))+'</a>';
 }
-function refThumb(e,kind){
-  const round=kind==='artist'?' ref-thumb-round':'';
+function refThumb(e,kind,period=false){
+  const round=kind==='artist'?(period?' period-deezer-square':' ref-thumb-round'):'';
   return '<div class="ref-thumb'+round+'" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist||e.name)+'"><i class="fas '+iconFor(kind)+'"></i></div>';
 }
 function refHero(word,title,sub){
@@ -1552,6 +1552,18 @@ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry{
  body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry::after{display:none!important;content:none!important}
 }
 
+/* Explicitly isolate period rows from inherited weekly card offsets. */
+@media(max-width:767px){
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row{display:grid!important;grid-template-columns:max-content max-content minmax(0,1fr) max-content!important;grid-template-rows:auto!important;align-items:center!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-rank,
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-cover,
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry,
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-actions{grid-row:1!important;align-self:center!important;position:static!important;inset:auto!important;transform:none!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-rank{grid-column:1!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-cover{grid-column:2!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry{grid-column:3!important;width:100%!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-actions{grid-column:4!important}
+}
 /* Period artist rankings use square Deezer portraits, never circular masks. */
 body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover):has([data-kind="artist"]){
  border-radius:0!important;overflow:hidden!important;background:transparent!important
@@ -1967,14 +1979,14 @@ async function renderPeriod(type,chartSeg){
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
           '<div class="rank-wrap"><div class="rank-num '+(isFirst?'one':'')+'">'+e.position+'</div></div>'+
-          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind)+'</div>'+
+          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
           '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
-          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind)+'</div>'+
+          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
             '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
@@ -2164,14 +2176,14 @@ async function renderDecadeDetailExact(chartSeg){
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
           '<div class="rank-wrap"><div class="rank-num '+(isFirst?'one':'')+'">'+e.position+'</div></div>'+
-          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind)+'</div>'+
+          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
           '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
-          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind)+'</div>'+
+          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
             '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
@@ -2314,14 +2326,14 @@ async function renderGoat(chartSeg){
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
           '<div class="rank-wrap"><div class="rank-num '+(isFirst?'one':'')+'">'+e.position+'</div></div>'+
-          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,data.kind)+'</div>'+
+          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,data.kind,true)+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,data.kind)+'</div>'+(data.kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
           '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
-          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,data.kind)+'</div>'+
+          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,data.kind,true)+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,data.kind)+'</div>'+(data.kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
             '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
