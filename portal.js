@@ -1405,6 +1405,21 @@ function ensurePeriodDesktopStyle(){
  body.portal-mode .exact-goat-page .goat-weekly-card.goat-weekly-first .cover.one{width:96px!important;height:96px!important}
  body.portal-mode .exact-goat-page .goat-weekly-card .right{gap:6px!important}
 }
+
+/* Reserve the full cover track; never let the title overlap the artwork. */
+@media(min-width:768px){
+ body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row{grid-template-columns:64px max-content minmax(0,1fr) auto!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card.goat-weekly-first:has(.rank-num.one) .desktop-row{grid-template-columns:64px max-content minmax(0,1fr) auto!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row>.cover{grid-column:2!important;position:relative!important;transform:none!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row>.entry{grid-column:3!important;position:relative!important;transform:none!important;margin-left:0!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row>.right{grid-column:4!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .metrics{align-items:flex-end!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .metrics>.metric-row{grid-template-columns:max-content max-content!important;justify-content:end!important;column-gap:6px!important}
+}
+@media(min-width:768px) and (max-width:1100px){
+ body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row,
+ body.portal-mode .exact-goat-page .goat-weekly-card.goat-weekly-first:has(.rank-num.one) .desktop-row{grid-template-columns:44px max-content minmax(0,1fr) auto!important}
+}
 `;
   document.head.appendChild(style);
 }
