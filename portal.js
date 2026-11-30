@@ -1364,14 +1364,7 @@ async function computeNewArtistsExact(){
       .sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak)
       .slice(0,10)
       .map((e,i)=>({...e,position:i+1}));
-    if(year==='2026'){
-      const rows=entriesByYear[year];
-      const jessie=rows.find(e=>artistMetadataKey(e.name)==='jessie-murph');
-      if(jessie){
-        entriesByYear[year]=rows.filter(e=>e!==jessie).map((e,i)=>({...e,position:i+1}));
-        entriesByYear[year].push({...jessie,position:10});
-      }
-    }
+
   }
 
   return {
