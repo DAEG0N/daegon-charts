@@ -1522,6 +1522,16 @@ function ensurePeriodDesktopStyle(){
  body.portal-mode .exact-goat-page .goat-weekly-card .metrics>.metric-row>.metric-v{display:inline!important;position:static!important;width:auto!important;min-width:0!important;margin:0!important;padding:0!important;transform:none!important;white-space:nowrap!important}
  body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row .actions{flex:0 0 auto!important;width:auto!important;margin:0!important}
 }
+
+/* Center titles vertically against the chart position and artwork. */
+body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row>.entry,
+body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry{
+ align-self:center!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:flex-start!important;text-align:left!important;height:auto!important;min-height:0!important;margin-block:0!important;padding-block:0!important
+}
+@media(max-width:767px){
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row{align-items:center!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-actions{align-self:center!important;position:static!important;margin-block:0!important}
+}
 `;
   document.head.appendChild(style);
 }
