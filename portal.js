@@ -101,7 +101,6 @@ const officialGoat={
   goatArtistFemale:{"kind":"artist","title":"Top Artists — Female","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"FEMALE"},
   goatArtistMale:{"kind":"artist","title":"Top Artists — Male","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"MALE"},
   goatArtistDuoGroup:{"kind":"artist","title":"Top Artists — Duo/Group","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"GROUP"},
-  goatNewArtists:{"kind":"artist","title":"Top New Artists","weeklyId":"artists","metric":"units","metricLabel":"Total Units","newArtists":true},
   goatAlbumsArtists:{"kind":"artist","title":"Top 100 Albums — Artists","weeklyId":"albums","metric":"units","metricLabel":"Total Units"},
   goatRadioArtists:{"kind":"artist","title":"Radio Songs — Artists","weeklyId":"radioSongs","metric":"audience","metricLabel":"Total Audience"}
 };
@@ -1345,14 +1344,12 @@ async function computeGoatExact(chartId){
     const data=await loadOfficialPeriodWeekly(cfg.weeklyId);
     const aggregated=Object.create(null);
     const meta=cfg.category?await loadExactArtistMetadata():null;
-    const eligibleNew=new Set(Object.values(CURATED_NEW_ARTISTS_EXACT).flat().map(n=>n.toLowerCase()));
     for(const date of data.dates){
       if(date<GOAT_SHEET_START)continue;
       for(const e of data.entriesByDate[date]||[]){
         const name=cfg.kind==='artist'?(cfg.weeklyId==='artists'?e.name:e.artist):e.name;
         if(!name)continue;
         if(cfg.category&&(slugify(name)==='potyguara-bardo'||!meta?.[slugify(name)]?.categoryConfirmed||meta[slugify(name)].category!==cfg.category))continue;
-        if(cfg.newArtists&&!eligibleNew.has(name.toLowerCase()))continue;
         const artist=cfg.kind==='artist'?name:e.artist;
         const key=(name+'||'+artist).toLowerCase();
         if(!aggregated[key])aggregated[key]={
@@ -1572,7 +1569,7 @@ async function renderGoatIndex(){
       [
         'All GOAT rankings use only the weekly spreadsheet records from June 24, 2017 onward. Earlier charts and Supabase historical data are not counted.',
         'GOAT Songs is ranked by Total Points: the sum of the original Points column from each weekly Daegon 100 appearance since June 24, 2017.',
-        'GOAT Albums, Artists and Radio retain their existing chart-performance methodology. Additional sales, streaming and artist rankings use accumulated weekly metrics from the corresponding charts; artist category and new-artist eligibility follow the Year-End metadata and curated lists. Weeks on Chart remains available as a separate longevity view.'
+        'GOAT Albums, Artists and Radio retain their existing chart-performance methodology. Additional sales, streaming and artist rankings use accumulated weekly metrics from the corresponding charts; artist categories follow the Year-End metadata. Weeks on Chart remains available as a separate longevity view.'
       ],
       [['/methodology','How chart metrics are calculated'],['/number-ones','Browse every No. 1']]
     )+
