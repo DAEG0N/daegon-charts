@@ -36,6 +36,37 @@ window.DaegonDeezerArtist=function(artistName){
   deezerArtistRequests.set(key,promise);
   return promise;
 };
+// Shared artist artwork policy for every portal and weekly route.
+const artistSquareStyle=document.createElement('style');
+artistSquareStyle.id='global-deezer-artist-square-v1';
+artistSquareStyle.textContent=`
+html body [data-portal-image][data-kind="artist"],
+html body .ref-thumb.ref-thumb-round[data-kind="artist"],
+html body .weekly-artist-art,
+html body .weekly-artist-art .artwork-slot,
+html body .beat-deezer-image{
+ border-radius:0!important;overflow:hidden!important;clip-path:none!important;mask-image:none!important
+}
+html body [data-portal-image][data-kind="artist"]{background:transparent!important;border:0!important;position:relative!important}
+html body [data-portal-image][data-kind="artist"]>img,
+html body .weekly-artist-art .artwork-slot img,
+html body .beat-deezer-image>img{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:100%!important;max-height:100%!important;transform:none!important;object-fit:cover!important;object-position:center!important;border-radius:0!important;clip-path:none!important
+}
+html body .weekly-artist-art .artwork-slot,html body .beat-deezer-image{position:relative!important}
+html body .weekly-artist-art::after,html body .weekly-artist-art::before{display:none!important;content:none!important}
+html body :is(.cover,.m-cover,.orig-top5-art,.ref-first-art,.exact-art,.exact-mobile-art,.ref-beat-art):has(>[data-portal-image][data-kind="artist"]){border-radius:0!important;overflow:hidden!important}
+html body :is(.cover,.m-cover):has(>[data-portal-image][data-kind="artist"])::after{display:none!important;content:none!important}
+`;
+document.head.appendChild(artistSquareStyle);
+// Weekly charts and image exports share the classic-script resolver.
+if(typeof resolveImage==='function'){
+  const releaseResolver=resolveImage;
+  resolveImage=async function(e,cfg){
+    if(cfg?.kind==='artist')return window.DaegonDeezerArtist(e?.name||e?.artist);
+    return releaseResolver(e,cfg);
+  };
+}
 // Verify an actual release artwork before resorting to a Deezer artist portrait.
 const appleReleaseRequests=new Map();
 window.DaegonAppleReleaseArtwork=function(entry,kind){
@@ -474,7 +505,7 @@ async function hydratePortalImages(){
       const node=nodes[i++],kind=node.dataset.kind,name=node.dataset.name,artist=node.dataset.artist||name;
       const cfg={kind};
       try{
-        const squareArtist=kind==='artist'&&node.classList.contains('period-deezer-square');
+        const squareArtist=kind==='artist';
         const url=squareArtist?await window.DaegonDeezerArtist(name):await resolveImage({name,artist},cfg);
         if(url&&node.isConnected)node.innerHTML='<img src="'+escAttr(url)+'" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">';
       }catch{}
@@ -564,7 +595,7 @@ function artistLink(name,text){
   return '<a class="portal-link portal-artist-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(text??portalArtist(artist))+'</a>';
 }
 function refThumb(e,kind,period=false){
-  const round=kind==='artist'?(period?' period-deezer-square':' ref-thumb-round'):'';
+  const round=kind==='artist'?' period-deezer-square':'';
   return '<div class="ref-thumb'+round+'" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist||e.name)+'"><i class="fas '+iconFor(kind)+'"></i></div>';
 }
 function refHero(word,title,sub){
@@ -2723,7 +2754,7 @@ function awardHydrateImages(){
     while(active<4&&queue.length){
       const node=queue.shift();if(!node.isConnected)continue;
       active++;
-      resolveImage({name:node.dataset.name,artist:node.dataset.artist},{kind:'artist'})
+      window.DaegonDeezerArtist(node.dataset.name||node.dataset.artist)
         .then(url=>{if(url&&node.isConnected)node.innerHTML='<img src="'+escAttr(url)+'" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">'})
         .catch(()=>{}).finally(()=>{active--;drain()});
     }
