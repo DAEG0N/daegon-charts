@@ -86,9 +86,9 @@ const officialYearEnd={
   yecArtist50Female:{kind:'artist',title:'Top Artists — Female',weeklyId:'artists'},
   yecArtist50Male:{kind:'artist',title:'Top Artists — Male',weeklyId:'artists'},
   yecArtist50DuoGroup:{kind:'artist',title:'Top Artists — Duo/Group',weeklyId:'artists'},
-  yecRadioSongsArtists:{kind:'artist',title:'Radio Songs — Artists',weeklyId:'radioSongs'},
-  yecStreamingArtists:{kind:'artist',title:'Top Streaming Artist',weeklyId:'streamingSongs'},
-  yecSalesArtists:{kind:'artist',title:'Top Sales Artist',weeklyId:'digitalSongsSales'}
+  yecRadioSongsArtists:{kind:'artist',title:'Radio Songs - Artists',weeklyId:'radioSongs'},
+  yecStreamingArtists:{kind:'artist',title:'Top Streaming Artists',weeklyId:'streamingSongs'},
+  yecSalesArtists:{kind:'artist',title:'Top Sales Artists',weeklyId:'digitalSongsSales'}
 };
 const officialGoat={
   goatSongs:{kind:'song',title:'Greatest Daegon 100 Songs',weeklyId:'songs'},
@@ -104,12 +104,13 @@ const officialGoat={
   goatArtistMale:{"kind":"artist","title":"Top Artists — Male","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"MALE"},
   goatArtistDuoGroup:{"kind":"artist","title":"Top Artists — Duo/Group","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"GROUP"},
   goatAlbumsArtists:{"kind":"artist","title":"Top 100 Albums — Artists","weeklyId":"albums","metric":"units","metricLabel":"Total Units"},
-  goatRadioArtists:{"kind":"artist","title":"Radio Songs — Artists","weeklyId":"radioSongs","metric":"audience","metricLabel":"Total Audience"},
-  goatStreamingArtists:{kind:'artist',title:'Top Streaming Artist',weeklyId:'streamingSongs',combined:'streams',metricLabel:'Total Streams'},
-  goatSalesArtists:{kind:'artist',title:'Top Sales Artist',weeklyId:'digitalSongsSales',combined:'sales',metricLabel:'Total Sales'}
+  goatRadioArtists:{"kind":"artist","title":"Radio Songs - Artists","weeklyId":"radioSongs","metric":"audience","metricLabel":"Total Audience"},
+  goatStreamingArtists:{kind:'artist',title:'Top Streaming Artists',weeklyId:'streamingSongs',combined:'streams',metricLabel:'Total Streams'},
+  goatSalesArtists:{kind:'artist',title:'Top Sales Artists',weeklyId:'digitalSongsSales',combined:'sales',metricLabel:'Total Sales'}
 };
-const exactYearEndIds=['yecStreamingArtists','yecSalesArtists','yearEndSongs','yearEndArtists','yearEndAlbums','yearEndRadio','yearEndDigitalSongsSales','yearEndStreamingSongs','yearEndTopAlbumSales','yearEndTopStreamingAlbums','yecHot100Artists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists','yecTop100AlbumsArtists','yecRadioSongsArtists'];
-const exactGoatIds=Object.keys(officialGoat);
+const exactYearEndIds=['yearEndSongs','yearEndArtists','yearEndAlbums','yearEndRadio','yearEndDigitalSongsSales','yearEndStreamingSongs','yearEndTopAlbumSales','yearEndTopStreamingAlbums','yecHot100Artists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists','yecTop100AlbumsArtists','yecSalesArtists','yecStreamingArtists','yecRadioSongsArtists'];
+const goatLastIds=['goatSalesArtists','goatStreamingArtists','goatRadioArtists'];
+const exactGoatIds=[...Object.keys(officialGoat).filter(id=>!goatLastIds.includes(id)),...goatLastIds];
 let portalEl=null,weeklyEl=null,navEl=null;
 const portalState={catalog:null,catalogKind:null,battleKind:'song'};
 
@@ -1342,11 +1343,11 @@ async function combinedArtistPeriods(metric,period='all'){
 async function loadYecExact(chartId){
   if(chartId==='yecStreamingArtists'||chartId==='yecSalesArtists'){
     const entriesByYear=await combinedArtistPeriods(chartId==='yecStreamingArtists'?'streams':'sales','year');
-    return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear:Object.fromEntries(Object.entries(entriesByYear).map(([y,rows])=>[y,rows.slice(0,100)])),kind:'artist',title:officialYearEnd[chartId].title};
+    return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear:Object.fromEntries(Object.entries(entriesByYear).map(([y,rows])=>[y,rows.slice(0,20)])),kind:'artist',title:officialYearEnd[chartId].title};
   }
   if(chartId==='yecHot100Artists')return computeArtistAggregateExact('songs','Daegon 100 — Artists','points');
   if(chartId==='yecTop100AlbumsArtists')return computeArtistAggregateExact('albums','Top 100 Albums — Artists','units');
-  if(chartId==='yecRadioSongsArtists')return computeArtistAggregateExact('radioSongs','Radio Songs — Artists','audience');
+  if(chartId==='yecRadioSongsArtists')return computeArtistAggregateExact('radioSongs','Radio Songs - Artists','audience');
   if(chartId==='yecArtist50Female')return computeGenderYecExact('FEMALE');
   if(chartId==='yecArtist50Male')return computeGenderYecExact('MALE');
   if(chartId==='yecArtist50DuoGroup')return computeGenderYecExact('GROUP');
@@ -1387,7 +1388,7 @@ async function computeGoatExact(chartId){
     const cfg=officialGoat[chartId]||officialGoat.goatSongs;
     if(cfg.combined){
       const periods=await combinedArtistPeriods(cfg.combined);
-      return {entries:(periods.all||[]).slice(0,500),kind:'artist',title:cfg.title};
+      return {entries:(periods.all||[]).slice(0,20),kind:'artist',title:cfg.title};
     }
     const data=await loadOfficialPeriodWeekly(cfg.weeklyId);
     const aggregated=Object.create(null);
@@ -1422,7 +1423,7 @@ async function computeGoatExact(chartId){
     }
     const entries=Object.values(aggregated)
       .sort((a,b)=>b.chartPerformance-a.chartPerformance||b.weeks-a.weeks||b.weeksAt1-a.weeksAt1||a.peak-b.peak)
-      .slice(0,500)
+      .slice(0,chartId==='goatRadioArtists'?20:500)
       .map((e,i)=>({...e,position:i+1}));
     return {entries,kind:cfg.kind,title:cfg.title};
   })();
@@ -1527,7 +1528,7 @@ async function renderYearEndIndex(){
     {id:'yearEndAlbums',title:'Top 100 Albums'},{id:'yearEndTopAlbumSales',title:'Top Album Sales'},{id:'yearEndTopStreamingAlbums',title:'Top Streaming Albums'}
   ];
   const ARTIST_CHARTS=[
-    {id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs — Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artist'},{id:'yecSalesArtists',title:'Top Sales Artist'}
+    {id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecSalesArtists',title:'Top Sales Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs - Artists'}
   ];
   const draw=()=>{
     const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual rankings from June 24, 2017 onward')+
@@ -1590,7 +1591,7 @@ async function renderDecadeIndex(){
         {id:'artistFemale',title:'Top Artists — Female'},
         {id:'artistMale',title:'Top Artists — Male'},
         {id:'artistDuoGroup',title:'Top Artists — Duo/Group'},
-        {id:'albumsArtists',title:'Top 100 Albums — Artists'},{id:'streamingArtists',title:'Top Streaming Artist'},{id:'salesArtists',title:'Top Sales Artist'}
+        {id:'albumsArtists',title:'Top 100 Albums — Artists'},{id:'salesArtists',title:'Top Sales Artists'},{id:'streamingArtists',title:'Top Streaming Artists'},{id:'radioArtists',title:'Radio Songs - Artists'}
       ],'/decade-end/')+
     '</div>';
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Decade-End Charts','The definitive decade-end rankings across every chart.','/decade-end');
@@ -2013,8 +2014,9 @@ const decadeArtistViews={
   artistMale:{title:'Top Artists — Male',source:'artists',metric:'units',category:'MALE'},
   artistDuoGroup:{title:'Top Artists — Duo/Group',source:'artists',metric:'units',category:'GROUP'},
   albumsArtists:{title:'Top 100 Albums — Artists',source:'albums',metric:'units'},
-  streamingArtists:{title:'Top Streaming Artist',source:'streamingSongs',metric:'streams',combined:true},
-  salesArtists:{title:'Top Sales Artist',source:'digitalSongsSales',metric:'sales',combined:true}
+  streamingArtists:{title:'Top Streaming Artists',source:'streamingSongs',metric:'streams',combined:true},
+  salesArtists:{title:'Top Sales Artists',source:'digitalSongsSales',metric:'sales',combined:true},
+  radioArtists:{title:'Radio Songs - Artists',source:'radioSongs',metric:'audience'}
 };
 async function aggregateDecadeArtists(sourceId,metricField,predicate,category){
   const data=await loadOfficialPeriodWeekly(sourceId);
@@ -2076,7 +2078,7 @@ async function renderDecadeDetailExact(chartSeg){
     ['artistMale','Top Artists — Male'],
     ['artistDuoGroup','Top Artists — Duo/Group'],
     ['albumsArtists','Top 100 Albums — Artists'],
-    ['streamingArtists','Top Streaming Artist'],['salesArtists','Top Sales Artist']
+    ['salesArtists','Top Sales Artists'],['streamingArtists','Top Streaming Artists'],['radioArtists','Radio Songs - Artists']
   ];
 
   const draw=async()=>{
@@ -2084,7 +2086,7 @@ async function renderDecadeDetailExact(chartSeg){
     const arr=(combined?(combined[selected]||[]):artistView
       ? await aggregateDecadeArtists(artistView.source,artistView.metric,pred,artistView.category)
       : aggregateDecadePeriod(data,weeklyId,pred)
-    ).slice(0,100);
+    ).slice(0,['salesArtists','streamingArtists','radioArtists'].includes(chartSeg)?20:100);
     const values=decades.map(x=>x+'s');
     const selectedLabel=selected+'s';
 
