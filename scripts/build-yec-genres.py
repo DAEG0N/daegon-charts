@@ -70,7 +70,13 @@ def main():
         if e.get("checked") and e["checked"]>(today-dt.timedelta(days=30)).isoformat(): continue
         due.append(key)
     due.sort(key=lambda k:(-recent[k],-scores[k],k))
-    for key in due[:LIMIT]:
+    # Allocate lookups fairly across all three charts: scores use different units.
+    queues={kind:[k for k in due if labels[k][0]==kind] for kind in SHEETS}
+    batch=[]
+    while len(batch)<LIMIT and any(queues.values()):
+        for kind in ("artist","album","song"):
+            if queues[kind] and len(batch)<LIMIT: batch.append(queues[kind].pop(0))
+    for key in batch:
         kind,name,artist=labels[key]
         try:
             genre=catalog_match(kind,name,artist,"br")
