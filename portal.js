@@ -1662,6 +1662,72 @@ function originalYearControls(label,values,selected,onKey){
     '<button class="ref-gold" data-'+onKey+'-next '+(!next?'disabled':'')+'>Next <i class="fas fa-chevron-right"></i></button>'+
   '</div></div>';
 }
+const YEC_GENRES=['Pop','Latin','R&B','Hip-Hop/Rap','Rock','Dance/Electronic','Brazilian','K-Pop','Country','Alternative'];
+const genreWeekly={song:'songs',album:'albums',artist:'artists'};
+function genreIdentity(kind,e){
+  const norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  return kind+'|'+norm(e.name)+(kind==='artist'?'':'|'+norm(e.artist));
+}
+function genreCategories(value){
+  const g=String(value||'').toLowerCase(),out=[];
+  if(/k-pop|korean pop/.test(g))out.push('K-Pop');
+  else if(/\bpop\b/.test(g)&&!/latin|brazil/.test(g))out.push('Pop');
+  if(/latin|reggaeton|urbano latino|música mexicana|regional mexicano|salsa|tropical/.test(g))out.push('Latin');
+  if(/r&b|soul/.test(g))out.push('R&B');
+  if(/hip.hop|\brap\b/.test(g))out.push('Hip-Hop/Rap');
+  if(/\brock\b|metal|punk/.test(g))out.push('Rock');
+  if(/dance|electronic|house|techno|trance/.test(g))out.push('Dance/Electronic');
+  if(/brazil|brasil|mpb|sertanejo|samba|pagode|forr[oó]|bossa nova|funk carioca|ax[eé]/.test(g))out.push('Brazilian');
+  if(/country|americana|bluegrass/.test(g))out.push('Country');
+  if(/alternative|indie/.test(g))out.push('Alternative');
+  return out;
+}
+let genreMetadataPromise;
+function loadGenreMetadata(){
+  if(!genreMetadataPromise)genreMetadataPromise=fetch('/data/yec-genre-metadata.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Genre metadata unavailable');return r.json()}).catch(e=>{genreMetadataPromise=null;throw e});
+  return genreMetadataPromise;
+}
+const genreYearCache=new Map();
+async function genreYearEntries(year,kind){
+  const cacheKey=year+'|'+kind;
+  if(genreYearCache.has(cacheKey))return genreYearCache.get(cacheKey);
+  const job=(async()=>{
+    const data=await loadOfficialPeriodWeekly(genreWeekly[kind]),map=new Map();
+    for(const date of data.dates){
+      if(yecYear(date)!==year)continue;
+      for(const e of data.entriesByDate[date]||[]){
+        const key=genreIdentity(kind,e);
+        if(!map.has(key))map.set(key,{name:e.name,artist:e.artist,peak:e.position,weeks:0,totalUnits:0,kind,key});
+        const x=map.get(key);x.weeks++;x.peak=Math.min(x.peak,e.position);
+        x.totalUnits+=metricNumber(kind==='song'?e.points:e.units);
+      }
+    }
+    return [...map.values()].sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak||a.name.localeCompare(b.name));
+  })();
+  genreYearCache.set(cacheKey,job);return job;
+}
+function genreCards(title,rows,kind){
+  const limit=rows.length>=10?10:Math.min(5,rows.length);
+  return '<section class="orig-top5"><h2>'+esc(title)+' — Top '+limit+'</h2><div class="exact-goat-page"><div class="exact-chart-list">'+rows.slice(0,limit).map((e,i)=>{
+    const rank=i+1, metric=kind==='song'?'TOTAL POINTS':'TOTAL UNITS';
+    return '<article class="chart-card goat-weekly-card"><div class="desktop-row"><div class="rank-wrap"><div class="rank-num">'+rank+'</div></div><div class="cover">'+refThumb(e,kind,true)+'</div><div class="entry"><div class="entry-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="artist">'+artistLink(e.artist)+'</div>')+'</div><div class="right"><div class="actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div></div><div class="mobile-row"><div class="m-rank"><div class="m-rank-num">'+rank+'</div></div><div class="m-cover">'+refThumb(e,kind,true)+'</div><div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="m-artist">'+artistLink(e.artist)+'</div>')+'</div><div class="m-actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div><div class="details-panel goat-weekly-details"><div class="details-grid"><div class="detail-box"><span>'+metric+'</span><strong>'+fmtNum(e.totalUnits)+'</strong></div></div></div></article>';
+  }).join('')+'</div></div>'+(!limit?'<p>No classified eligible entries yet.</p>':'')+'</section>';
+}
+async function drawYecGenres(root,year,genre){
+  root.innerHTML='<p>Loading genre rankings…</p>';
+  try{
+    const [meta,...lists]=await Promise.all([loadGenreMetadata(),...['song','album','artist'].map(k=>genreYearEntries(year,k))]);
+    if(!root.isConnected)return;
+    const kinds=['song','album','artist'];
+    root.innerHTML=kinds.map((kind,i)=>{
+      const list=lists[i],pending=list.filter(e=>!Object.prototype.hasOwnProperty.call(meta.entries||{},e.key)||!meta.entries[e.key]?.genre).length;
+      const matches=list.filter(e=>genreCategories(meta.entries?.[e.key]?.genre).includes(genre));
+      return '<div style="margin-block:16px"><p class="orig-period-label">'+(pending?'Provisional · '+pending+' entries without verified genre':'Verified genre coverage')+'</p>'+genreCards('Top '+genre+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),matches,kind)+'</div>';
+    }).join('');
+    root.querySelectorAll('[data-genre-detail]').forEach(b=>b.onclick=()=>{const p=b.closest('article').querySelector('.details-panel');const open=p.classList.toggle('open');b.closest('article').querySelectorAll('[data-genre-detail]').forEach(x=>{x.textContent=open?'−':'+';x.setAttribute('aria-expanded',String(open))})});
+    bindLinks();hydratePortalImages();
+  }catch(e){if(root.isConnected)root.textContent='Genre rankings unavailable: '+e.message}
+}
 async function renderYearEndIndex(){
   loading('Year-End Charts');
   const [songs,albums,artists]=await Promise.all([
@@ -1682,6 +1748,7 @@ async function renderYearEndIndex(){
   const ARTIST_CHARTS=[
     {id:'yearEndArtists',title:'Top Artists'},{id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecSalesArtists',title:'Top Sales Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs - Artists'}
   ];
+  let genreSelected='';
   const draw=()=>{
     const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual tracking-period rankings from June 24, 2017 onward')+
       editorialBlock(
@@ -1699,6 +1766,7 @@ async function renderYearEndIndex(){
       originalChartGrid('Songs',SONG_CHARTS,'/year-end/')+
       originalChartGrid('Albums',ALBUM_CHARTS,'/year-end/')+
       originalChartGrid('Artists',ARTIST_CHARTS,'/year-end/')+
+      '<section class="orig-chart-grid-section"><h2>Genre Charts</h2><label for="yec-genre-select">Select genre</label><select id="yec-genre-select" style="width:100%;padding:12px;margin:12px 0;background:var(--card);color:var(--foreground);border:1px solid var(--border);font:inherit"><option value="">Choose a genre</option>'+YEC_GENRES.map(g=>'<option '+(g===genreSelected?'selected ':'')+'value="'+escAttr(g)+'">'+esc(g)+'</option>').join('')+'</select><div id="yec-genre-results"></div></section>'+
       '<div class="orig-bottom-control">'+originalYearControls('Year',years,selected,'yearbottom')+'</div></div>';
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Year-End Charts','The definitive year-end rankings across every chart.','/year-end');
     const change=v=>{selected=v;history.replaceState({},'',appHref('/year-end')+'?year='+encodeURIComponent(v));draw()};
@@ -1708,6 +1776,10 @@ async function renderYearEndIndex(){
       const idx=years.indexOf(selected),prev=idx<years.length-1?years[idx+1]:null,next=idx>0?years[idx-1]:null;
       const pb=portalEl.querySelector('[data-'+key+'-prev]'),nb=portalEl.querySelector('[data-'+key+'-next]');if(pb)pb.onclick=()=>prev&&change(prev);if(nb)nb.onclick=()=>next&&change(next);
     }
+    ensurePeriodDesktopStyle();
+    const genreSelect=portalEl.querySelector('#yec-genre-select'),genreRoot=portalEl.querySelector('#yec-genre-results');
+    genreSelect.onchange=()=>{genreSelected=genreSelect.value;if(genreSelected)drawYecGenres(genreRoot,selected,genreSelected);else genreRoot.innerHTML=''};
+    if(genreSelected)drawYecGenres(genreRoot,selected,genreSelected);
     bindLinks();hydratePortalImages();
   };
   draw();
