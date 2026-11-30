@@ -86,7 +86,9 @@ const officialYearEnd={
   yecArtist50Female:{kind:'artist',title:'Top Artists — Female',weeklyId:'artists'},
   yecArtist50Male:{kind:'artist',title:'Top Artists — Male',weeklyId:'artists'},
   yecArtist50DuoGroup:{kind:'artist',title:'Top Artists — Duo/Group',weeklyId:'artists'},
-  yecRadioSongsArtists:{kind:'artist',title:'Radio Songs — Artists',weeklyId:'radioSongs'}
+  yecRadioSongsArtists:{kind:'artist',title:'Radio Songs — Artists',weeklyId:'radioSongs'},
+  yecStreamingArtists:{kind:'artist',title:'Top Streaming Artist',weeklyId:'streamingSongs'},
+  yecSalesArtists:{kind:'artist',title:'Top Sales Artist',weeklyId:'digitalSongsSales'}
 };
 const officialGoat={
   goatSongs:{kind:'song',title:'Greatest Daegon 100 Songs',weeklyId:'songs'},
@@ -102,9 +104,11 @@ const officialGoat={
   goatArtistMale:{"kind":"artist","title":"Top Artists — Male","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"MALE"},
   goatArtistDuoGroup:{"kind":"artist","title":"Top Artists — Duo/Group","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"GROUP"},
   goatAlbumsArtists:{"kind":"artist","title":"Top 100 Albums — Artists","weeklyId":"albums","metric":"units","metricLabel":"Total Units"},
-  goatRadioArtists:{"kind":"artist","title":"Radio Songs — Artists","weeklyId":"radioSongs","metric":"audience","metricLabel":"Total Audience"}
+  goatRadioArtists:{"kind":"artist","title":"Radio Songs — Artists","weeklyId":"radioSongs","metric":"audience","metricLabel":"Total Audience"},
+  goatStreamingArtists:{kind:'artist',title:'Top Streaming Artist',weeklyId:'streamingSongs',combined:'streams',metricLabel:'Total Streams'},
+  goatSalesArtists:{kind:'artist',title:'Top Sales Artist',weeklyId:'digitalSongsSales',combined:'sales',metricLabel:'Total Sales'}
 };
-const exactYearEndIds=['yearEndSongs','yearEndArtists','yearEndAlbums','yearEndRadio','yearEndDigitalSongsSales','yearEndStreamingSongs','yearEndTopAlbumSales','yearEndTopStreamingAlbums','yecHot100Artists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists','yecTop100AlbumsArtists','yecRadioSongsArtists'];
+const exactYearEndIds=['yecStreamingArtists','yecSalesArtists','yearEndSongs','yearEndArtists','yearEndAlbums','yearEndRadio','yearEndDigitalSongsSales','yearEndStreamingSongs','yearEndTopAlbumSales','yearEndTopStreamingAlbums','yecHot100Artists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists','yecTop100AlbumsArtists','yecRadioSongsArtists'];
 const exactGoatIds=Object.keys(officialGoat);
 let portalEl=null,weeklyEl=null,navEl=null;
 const portalState={catalog:null,catalogKind:null,battleKind:'song'};
@@ -1299,7 +1303,47 @@ async function computeNewArtistsExact(){
     title:'Year-End New Artists'
   };
 }
+// Combined artist charts: sum the published weekly song and album metrics.
+const combinedArtistSources={streams:['streamingSongs','topStreamingAlbums'],sales:['digitalSongsSales','topAlbumSales']};
+async function combinedArtistPeriods(metric,period='all'){
+  const sources=combinedArtistSources[metric];
+  const datasets=await Promise.all(sources.map(loadOfficialPeriodWeekly));
+  const weekly=new Map();
+  for(const data of datasets)for(const date of data.dates){
+    if(date<PERIOD_FIRST_WEEK)continue;
+    if(!weekly.has(date))weekly.set(date,new Map());
+    const group=weekly.get(date);
+    for(const e of data.entriesByDate[date]||[]){
+      const name=String(e.artist||'').trim();
+      if(!name)continue;
+      const value=metricNumber(e[metric]);
+      if(!(value>0))continue;
+      const key=name.toLowerCase();
+      if(!group.has(key))group.set(key,{name,artist:name,value:0});
+      group.get(key).value+=value;
+    }
+  }
+  const periods=new Map();
+  for(const [date,group] of [...weekly].sort((a,b)=>a[0].localeCompare(b[0]))){
+    const bucket=period==='year'?date.slice(0,4):period==='decade'?String(Math.floor(Number(date.slice(0,4))/10)*10):'all';
+    if(!periods.has(bucket))periods.set(bucket,new Map());
+    const aggregate=periods.get(bucket);
+    const ranked=[...group.values()].sort((a,b)=>b.value-a.value||a.name.localeCompare(b.name));
+    for(const [i,e] of ranked.entries()){
+      const key=e.name.toLowerCase(),pos=i+1;
+      if(!aggregate.has(key))aggregate.set(key,{name:e.name,artist:e.name,kind:'artist',peak:pos,weeks:0,weeksAt1:0,totalMetric:0,totalUnits:0,chartPerformance:0});
+      const x=aggregate.get(key);
+      x.peak=Math.min(x.peak,pos);x.weeks++;if(pos===1)x.weeksAt1++;
+      x.totalMetric+=e.value;x.totalUnits+=e.value;x.chartPerformance+=e.value;
+    }
+  }
+  return Object.fromEntries([...periods].map(([key,group])=>[key,[...group.values()].sort((a,b)=>b.totalMetric-a.totalMetric||b.weeks-a.weeks||a.peak-b.peak).map((e,i)=>({...e,position:i+1}))]));
+}
 async function loadYecExact(chartId){
+  if(chartId==='yecStreamingArtists'||chartId==='yecSalesArtists'){
+    const entriesByYear=await combinedArtistPeriods(chartId==='yecStreamingArtists'?'streams':'sales','year');
+    return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear:Object.fromEntries(Object.entries(entriesByYear).map(([y,rows])=>[y,rows.slice(0,100)])),kind:'artist',title:officialYearEnd[chartId].title};
+  }
   if(chartId==='yecHot100Artists')return computeArtistAggregateExact('songs','Daegon 100 — Artists','points');
   if(chartId==='yecTop100AlbumsArtists')return computeArtistAggregateExact('albums','Top 100 Albums — Artists','units');
   if(chartId==='yecRadioSongsArtists')return computeArtistAggregateExact('radioSongs','Radio Songs — Artists','audience');
@@ -1341,6 +1385,10 @@ async function computeGoatExact(chartId){
   if(generatedGoatCache.has(chartId))return generatedGoatCache.get(chartId);
   const job=(async()=>{
     const cfg=officialGoat[chartId]||officialGoat.goatSongs;
+    if(cfg.combined){
+      const periods=await combinedArtistPeriods(cfg.combined);
+      return {entries:(periods.all||[]).slice(0,500),kind:'artist',title:cfg.title};
+    }
     const data=await loadOfficialPeriodWeekly(cfg.weeklyId);
     const aggregated=Object.create(null);
     const meta=cfg.category?await loadExactArtistMetadata():null;
@@ -1479,7 +1527,7 @@ async function renderYearEndIndex(){
     {id:'yearEndAlbums',title:'Top 100 Albums'},{id:'yearEndTopAlbumSales',title:'Top Album Sales'},{id:'yearEndTopStreamingAlbums',title:'Top Streaming Albums'}
   ];
   const ARTIST_CHARTS=[
-    {id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs — Artists'}
+    {id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs — Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artist'},{id:'yecSalesArtists',title:'Top Sales Artist'}
   ];
   const draw=()=>{
     const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual rankings from June 24, 2017 onward')+
@@ -1542,7 +1590,7 @@ async function renderDecadeIndex(){
         {id:'artistFemale',title:'Top Artists — Female'},
         {id:'artistMale',title:'Top Artists — Male'},
         {id:'artistDuoGroup',title:'Top Artists — Duo/Group'},
-        {id:'albumsArtists',title:'Top 100 Albums — Artists'}
+        {id:'albumsArtists',title:'Top 100 Albums — Artists'},{id:'streamingArtists',title:'Top Streaming Artist'},{id:'salesArtists',title:'Top Sales Artist'}
       ],'/decade-end/')+
     '</div>';
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Decade-End Charts','The definitive decade-end rankings across every chart.','/decade-end');
@@ -1837,7 +1885,7 @@ async function renderPeriod(type,chartSeg){
   let mobileExpanded=false;
   const openDetails=new Set();
 
-  const metricLabel=['yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
+  const metricLabel=['yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
 
   const draw=()=>{
     const arr=data.entriesByYear[selected]||[];
@@ -1850,13 +1898,6 @@ async function renderPeriod(type,chartSeg){
       const expanded=openDetails.has(key);
       const mainMetric=metricLabel;
       const mainNumber=fmtNum(e.totalUnits||0);
-      const metricItems=[
-        ['PEAK','#'+(e.peak||e.position)],
-        ['WEEKS',fmtNum(e.weeks)],
-        [mainMetric,mainNumber]
-      ];
-      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-row"><span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong></span>').join('');
-      const metricMobile='<div class="m-metrics"><span>Peak <strong>#'+(e.peak||e.position)+'</strong></span><span>Weeks <strong>'+fmtNum(e.weeks)+'</strong></span></div>';
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle Year-End details" aria-expanded="'+expanded+'" data-yec-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
@@ -1864,13 +1905,13 @@ async function renderPeriod(type,chartSeg){
           '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind)+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
-          '<div class="right"><div class="metrics">'+metricGrid+'</div><div class="actions">'+toggler+'</div></div>'+
+          '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
           '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind)+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
-            metricMobile+'<div class="goat-mobile-points">'+esc(mainMetric)+': <strong>'+esc(mainNumber)+'</strong></div></div>'+
+            '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
         '</div>'+
         '<div class="details-panel goat-weekly-details '+(expanded?'open':'')+'">'+
@@ -1971,7 +2012,9 @@ const decadeArtistViews={
   artistFemale:{title:'Top Artists — Female',source:'artists',metric:'units',category:'FEMALE'},
   artistMale:{title:'Top Artists — Male',source:'artists',metric:'units',category:'MALE'},
   artistDuoGroup:{title:'Top Artists — Duo/Group',source:'artists',metric:'units',category:'GROUP'},
-  albumsArtists:{title:'Top 100 Albums — Artists',source:'albums',metric:'units'}
+  albumsArtists:{title:'Top 100 Albums — Artists',source:'albums',metric:'units'},
+  streamingArtists:{title:'Top Streaming Artist',source:'streamingSongs',metric:'streams',combined:true},
+  salesArtists:{title:'Top Sales Artist',source:'digitalSongsSales',metric:'sales',combined:true}
 };
 async function aggregateDecadeArtists(sourceId,metricField,predicate,category){
   const data=await loadOfficialPeriodWeekly(sourceId);
@@ -2010,7 +2053,8 @@ async function renderDecadeDetailExact(chartSeg){
   const artistView=decadeArtistViews[chartSeg]||null;
   const weeklyId=artistView?.source||baseMap[chartSeg]||'songs';
   const data=await loadOfficialPeriodWeekly(weeklyId);
-  const years=[...new Set(data.dates.map(d=>Number(d.slice(0,4))))].sort((a,b)=>b-a);
+  const combined=artistView?.combined?await combinedArtistPeriods(artistView.metric,'decade'):null;
+  const years=combined?Object.keys(combined).map(Number):[...new Set(data.dates.map(d=>Number(d.slice(0,4))))].sort((a,b)=>b-a);
   const decades=[...new Set(years.map(y=>Math.floor(y/10)*10))].sort((a,b)=>b-a).map(String);
   let selected=String(new URLSearchParams(location.search).get('decade')||decades[0]||'2010');
   if(!decades.includes(selected))selected=decades[0]||selected;
@@ -2031,12 +2075,13 @@ async function renderDecadeDetailExact(chartSeg){
     ['artistFemale','Top Artists — Female'],
     ['artistMale','Top Artists — Male'],
     ['artistDuoGroup','Top Artists — Duo/Group'],
-    ['albumsArtists','Top 100 Albums — Artists']
+    ['albumsArtists','Top 100 Albums — Artists'],
+    ['streamingArtists','Top Streaming Artist'],['salesArtists','Top Sales Artist']
   ];
 
   const draw=async()=>{
     const pred=d=>Number(d.slice(0,4))>=Number(selected)&&Number(d.slice(0,4))<Number(selected)+10;
-    const arr=(artistView
+    const arr=(combined?(combined[selected]||[]):artistView
       ? await aggregateDecadeArtists(artistView.source,artistView.metric,pred,artistView.category)
       : aggregateDecadePeriod(data,weeklyId,pred)
     ).slice(0,100);
@@ -2048,15 +2093,8 @@ async function renderDecadeDetailExact(chartSeg){
       const key='decade-'+chartSeg+'-'+selected+'-'+e.position+'-'+slugify(e.name);
       const isFirst=e.position===1;
       const expanded=false;
-      const mainMetric=(artistView?.metric|| (weeklyId==='songs'?'points':'units'))==='points'?'TOTAL POINTS':'TOTAL UNITS';
+      const mainMetric='TOTAL '+(artistView?.metric|| (weeklyId==='songs'?'points':'units')).toUpperCase();
       const mainNumber=fmtNum(e.totalMetric);
-      const metricItems=[
-        ['PEAK','#'+(e.peak||e.position)],
-        ['WEEKS',fmtNum(e.weeks)],
-        [mainMetric,mainNumber]
-      ];
-      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-row"><span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong></span>').join('');
-      const metricMobile='<div class="m-metrics"><span>Peak <strong>#'+(e.peak||e.position)+'</strong></span><span>Weeks <strong>'+fmtNum(e.weeks)+'</strong></span></div>';
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle decade-end details" aria-expanded="'+expanded+'" data-decade-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
@@ -2064,13 +2102,13 @@ async function renderDecadeDetailExact(chartSeg){
           '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind)+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
-          '<div class="right"><div class="metrics">'+metricGrid+'</div><div class="actions">'+toggler+'</div></div>'+
+          '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
           '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind)+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
-            metricMobile+'<div class="goat-mobile-points">'+esc(mainMetric)+': <strong>'+esc(mainNumber)+'</strong></div></div>'+
+            '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
         '</div>'+
         '<div class="details-panel goat-weekly-details '+(expanded?'open':'')+'">'+
@@ -2207,13 +2245,6 @@ async function renderGoat(chartSeg){
       const expanded=openDetails.has(key);
       const mainMetric=sort==='units'?'TOTAL UNITS':(sort==='weeks'?'WEEKS ON CHART':(cfg.metricLabel?cfg.metricLabel.toUpperCase():chartSeg==='goatSongs'?'TOTAL POINTS':'CHART PERFORMANCE'));
       const mainNumber=sort==='units'?fmtNum(e.totalUnits):(sort==='weeks'?fmtNum(e.weeks):(chartSeg==='goatSongs'?fmtNum(e.totalPoints):Number(e.chartPerformance||0).toLocaleString('en-US',{maximumFractionDigits:1})));
-      const metricItems=[
-        ['PEAK','#'+(e.peak||e.position)],
-        ['WEEKS',fmtNum(e.weeks)],
-        [mainMetric,mainNumber]
-      ];
-      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-row"><span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong></span>').join('');
-      const metricMobile='<div class="m-metrics"><span>Peak <strong>#'+(e.peak||e.position)+'</strong></span><span>Weeks <strong>'+fmtNum(e.weeks)+'</strong></span></div>';
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle GOAT details" aria-expanded="'+expanded+'" data-goat-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
@@ -2221,13 +2252,13 @@ async function renderGoat(chartSeg){
           '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,data.kind)+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,data.kind)+'</div>'+(data.kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
-          '<div class="right"><div class="metrics">'+metricGrid+'</div><div class="actions">'+toggler+'</div></div>'+
+          '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
           '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,data.kind)+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,data.kind)+'</div>'+(data.kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
-            metricMobile+'<div class="goat-mobile-points">'+esc(mainMetric)+': <strong>'+esc(mainNumber)+'</strong></div></div>'+
+            '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
         '</div>'+
         '<div class="details-panel goat-weekly-details '+(expanded?'open':'')+'">'+
