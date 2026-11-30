@@ -1279,6 +1279,8 @@ function confirmedArtistCategory(meta,name){
   // Restore the original curated chart classifications for these acts.
   if(key==='pabllo-vittar')return 'NON_BINARY';
   if(key==='jovem-dionisio')return 'GROUP';
+  if(key==='jovuk')return 'MALE';
+  if(key==='sandy-junior'||key==='sandy-e-junior'||key==='sandy-and-junior')return 'GROUP';
   const item=meta?.[key];
   return item?.categoryConfirmed===true?item.category:null;
 }
