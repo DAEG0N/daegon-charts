@@ -1411,22 +1411,19 @@ async function combinedArtistPeriods(metric,period='all'){
   return Object.fromEntries([...periods].map(([key,group])=>[key,[...group.values()].sort((a,b)=>b.totalMetric-a.totalMetric||b.weeks-a.weeks||a.peak-b.peak).map((e,i)=>({...e,position:i+1}))]));
 }
 async function computeTopArtistsYec(limit=true){
-  const ids=['songs','albums','artists','radioSongs','streamingSongs','digitalSongsSales','topStreamingAlbums','topAlbumSales'];
-  const datasets=await Promise.all(ids.map(loadOfficialPeriodWeekly));
+  const data=await loadOfficialPeriodWeekly('artists');
   const years=new Map();
-  for(const [i,data] of datasets.entries())for(const date of data.dates){
+  for(const date of data.dates){
     const year=yecYear(date);
     if(!years.has(year))years.set(year,new Map());
     const group=years.get(year);
     for(const e of data.entriesByDate[date]||[]){
-      const name=String(ids[i]==='artists'?e.name:e.artist||'').trim();
+      const name=String(e.name||e.artist||'').trim();
       if(!name)continue;
-      // Use each chart's actual Points column; never convert ranks or consumption into points.
-      const points=metricNumber(e.points);
-      if(!(points>0))continue;
+      const units=metricNumber(e.units);
       const key=name.toLowerCase();
       if(!group.has(key))group.set(key,{name,artist:name,totalUnits:0,kind:'artist'});
-      group.get(key).totalUnits+=points;
+      group.get(key).totalUnits+=units;
     }
   }
   const entriesByYear=Object.fromEntries([...years].map(([year,group])=>[year,[...group.values()].sort((a,b)=>b.totalUnits-a.totalUnits||a.name.localeCompare(b.name)).slice(0,limit?100:undefined).map((e,i)=>({...e,position:i+1}))]));
@@ -2041,7 +2038,7 @@ async function renderPeriod(type,chartSeg){
   let mobileExpanded=false;
   const openDetails=new Set();
 
-  const metricLabel=['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
+  const metricLabel=['yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
 
   const draw=()=>{
     const arr=data.entriesByYear[selected]||[];
