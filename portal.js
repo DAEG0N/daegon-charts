@@ -73,7 +73,7 @@ const periodLimits={songs:100,albums:100,artists:50};
 const PORTAL_SHEET='https://docs.google.com/spreadsheets/d/1t6_7SOlspmNYrXq8PSfJ74frIdrWwQBFITQ3bQmRzeg/gviz/tq?tq=select%20*&tqx=out:csv&gid=';
 const officialYearEnd={
   yearEndSongs:{kind:'song',title:'Daegon 100',weeklyId:'songs'},
-  yearEndArtists:{kind:'artist',title:'Artist 50',weeklyId:'artists'},
+  yearEndArtists:{kind:'artist',title:'Top Artists',weeklyId:'artists'},
   yearEndAlbums:{kind:'album',title:'Top 100 Albums',weeklyId:'albums'},
   yearEndRadio:{kind:'song',title:'Radio Songs',weeklyId:'radioSongs'},
   yearEndStreamingSongs:{kind:'song',title:'Streaming Songs',weeklyId:'streamingSongs'},
@@ -413,7 +413,7 @@ function sideHtml(){
       '<a href="'+appHref('/goat/songs')+'" data-portal-link="/goat/songs">Songs</a><a href="'+appHref('/goat/artists')+'" data-portal-link="/goat/artists">Artists</a><a href="'+appHref('/goat/albums')+'" data-portal-link="/goat/albums">Albums</a>'+
     '</div></div>'+
     '<div class="ref-side-section"><button class="ref-side-toggle" data-side-toggle="yec"><span>Year-End Charts</span><i class="fas fa-chevron-down"></i></button><div class="ref-side-links ref-side-collapsible" data-side-panel="yec">'+
-      '<a href="'+appHref('/year-end/songs')+'" data-portal-link="/year-end/songs">Daegon 100</a><a href="'+appHref('/year-end/artists')+'" data-portal-link="/year-end/artists">Artist 50</a><a href="'+appHref('/year-end/albums')+'" data-portal-link="/year-end/albums">Top 100 Albums</a>'+
+      '<a href="'+appHref('/year-end/songs')+'" data-portal-link="/year-end/songs">Daegon 100</a><a href="'+appHref('/year-end/artists')+'" data-portal-link="/year-end/artists">Top Artists</a><a href="'+appHref('/year-end/albums')+'" data-portal-link="/year-end/albums">Top 100 Albums</a>'+
     '</div></div>'+
     '<a href="'+appHref('/stats')+'" data-portal-link="/stats" class="ref-side-section ref-side-stat"><div class="ref-side-title">Stats</div></a>'+
     '<div id="refOnThisWeek"></div>'+
@@ -1340,7 +1340,30 @@ async function combinedArtistPeriods(metric,period='all'){
   }
   return Object.fromEntries([...periods].map(([key,group])=>[key,[...group.values()].sort((a,b)=>b.totalMetric-a.totalMetric||b.weeks-a.weeks||a.peak-b.peak).map((e,i)=>({...e,position:i+1}))]));
 }
+async function computeTopArtistsYec(){
+  const ids=['songs','albums','artists','radioSongs','streamingSongs','digitalSongsSales','topStreamingAlbums','topAlbumSales'];
+  const datasets=await Promise.all(ids.map(loadOfficialPeriodWeekly));
+  const years=new Map();
+  for(const [i,data] of datasets.entries())for(const date of data.dates){
+    const year=date.slice(0,4);
+    if(!years.has(year))years.set(year,new Map());
+    const group=years.get(year);
+    for(const e of data.entriesByDate[date]||[]){
+      const name=String(ids[i]==='artists'?e.name:e.artist||'').trim();
+      if(!name)continue;
+      // Use each chart's actual Points column; never convert ranks or consumption into points.
+      const points=metricNumber(e.points);
+      if(!(points>0))continue;
+      const key=name.toLowerCase();
+      if(!group.has(key))group.set(key,{name,artist:name,totalUnits:0,kind:'artist'});
+      group.get(key).totalUnits+=points;
+    }
+  }
+  const entriesByYear=Object.fromEntries([...years].map(([year,group])=>[year,[...group.values()].sort((a,b)=>b.totalUnits-a.totalUnits||a.name.localeCompare(b.name)).slice(0,100).map((e,i)=>({...e,position:i+1}))]));
+  return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:'artist',title:'Top Artists'};
+}
 async function loadYecExact(chartId){
+  if(chartId==='yearEndArtists')return computeTopArtistsYec();
   if(chartId==='yecStreamingArtists'||chartId==='yecSalesArtists'){
     const entriesByYear=await combinedArtistPeriods(chartId==='yecStreamingArtists'?'streams':'sales','year');
     return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear:Object.fromEntries(Object.entries(entriesByYear).map(([y,rows])=>[y,rows.slice(0,20)])),kind:'artist',title:officialYearEnd[chartId].title};
@@ -1528,7 +1551,7 @@ async function renderYearEndIndex(){
     {id:'yearEndAlbums',title:'Top 100 Albums'},{id:'yearEndTopAlbumSales',title:'Top Album Sales'},{id:'yearEndTopStreamingAlbums',title:'Top Streaming Albums'}
   ];
   const ARTIST_CHARTS=[
-    {id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecSalesArtists',title:'Top Sales Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs - Artists'}
+    {id:'yearEndArtists',title:'Top Artists'},{id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecSalesArtists',title:'Top Sales Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs - Artists'}
   ];
   const draw=()=>{
     const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual rankings from June 24, 2017 onward')+
@@ -1543,7 +1566,7 @@ async function renderYearEndIndex(){
       originalYearControls('Year',years,selected,'year')+
       originalTop5('Daegon 100',(songs.entriesByYear[selected]||[]).slice(0,5),'song','/year-end/yearEndSongs')+
       originalTop5('Top 100 Albums',(albums.entriesByYear[selected]||[]).slice(0,5),'album','/year-end/yearEndAlbums')+
-      originalTop5('Artist 50',(artists.entriesByYear[selected]||[]).slice(0,5),'artist','/year-end/yearEndArtists')+
+      originalTop5('Top Artists',(artists.entriesByYear[selected]||[]).slice(0,5),'artist','/year-end/yearEndArtists')+
       originalChartGrid('Songs',SONG_CHARTS,'/year-end/')+
       originalChartGrid('Albums',ALBUM_CHARTS,'/year-end/')+
       originalChartGrid('Artists',ARTIST_CHARTS,'/year-end/')+
@@ -1886,7 +1909,7 @@ async function renderPeriod(type,chartSeg){
   let mobileExpanded=false;
   const openDetails=new Set();
 
-  const metricLabel=['yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
+  const metricLabel=['yearEndArtists','yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
 
   const draw=()=>{
     const arr=data.entriesByYear[selected]||[];
@@ -1917,8 +1940,7 @@ async function renderPeriod(type,chartSeg){
         '</div>'+
         '<div class="details-panel goat-weekly-details '+(expanded?'open':'')+'">'+
           '<div class="details-grid">'+
-            '<div class="detail-box"><span>Peak</span><strong>#'+(e.peak||e.position)+'</strong></div>'+
-            '<div class="detail-box"><span>Weeks on Chart</span><strong>'+fmtNum(e.weeks)+'</strong></div>'+
+            (chartSeg==='yearEndArtists'?'':'<div class="detail-box"><span>Peak</span><strong>#'+(e.peak||e.position)+'</strong></div><div class="detail-box"><span>Weeks on Chart</span><strong>'+fmtNum(e.weeks)+'</strong></div>')+
             (e.entries!=null?'<div class="detail-box"><span>Entries</span><strong>'+fmtNum(e.entries)+'</strong></div>':'')+
             '<div class="detail-box"><span>'+esc(mainMetric)+'</span><strong>'+esc(mainNumber)+'</strong></div>'+
           '</div>'+
