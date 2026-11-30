@@ -1367,6 +1367,47 @@ function originalTop5(title,entries,kind,path){
 function originalChartGrid(title,items,base){
   return '<section class="orig-chart-grid-section"><h2>'+esc(title)+'</h2><div class="orig-chart-grid">'+items.map(x=>'<a class="orig-chart-link" href="'+appHref(base+x.id)+'">'+esc(x.title)+'</a>').join('')+'</div></section>';
 }
+// Desktop period cards share the Weekly chart hierarchy, without a movement column.
+function ensurePeriodDesktopStyle(){
+  if(document.getElementById('period-desktop-parity'))return;
+  const style=document.createElement('style');
+  style.id='period-desktop-parity';
+  style.textContent=`
+@media(min-width:768px){
+ body.portal-mode .exact-goat-page .exact-chart-list{width:100%;max-width:896px;margin:0 auto}
+ body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row,
+ body.portal-mode .exact-goat-page .goat-weekly-card:has(.rank-num.one) .desktop-row{
+  display:grid!important;grid-template-columns:64px 96px minmax(0,1fr) auto!important;gap:12px!important;align-items:center!important
+ }
+ body.portal-mode .exact-goat-page .goat-weekly-card.goat-weekly-first .desktop-row{grid-template-columns:64px 180px minmax(0,1fr) auto!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .goat-weekly-spacer{display:none!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .cover{width:96px!important;height:96px!important;margin:0!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card.goat-weekly-first .cover.one{width:180px!important;height:180px!important;margin:0!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .entry{min-width:0!important;overflow-wrap:anywhere}
+ body.portal-mode .exact-goat-page .goat-weekly-card .entry-title a,
+ body.portal-mode .exact-goat-page .goat-weekly-card .artist a{white-space:normal!important;overflow-wrap:anywhere}
+ body.portal-mode .exact-goat-page .goat-weekly-card .right{display:flex!important;align-items:center!important;gap:12px!important;min-width:0!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .metrics{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:4px!important;min-width:0!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .metrics>.metric-row{display:grid!important;grid-template-columns:max-content minmax(36px,1fr)!important;gap:8px!important;align-items:center!important;text-align:right!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .metric-label{white-space:nowrap!important;font-size:10px!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .metric-v{white-space:nowrap!important;text-align:right!important;font-size:13px!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row{display:none!important}
+}
+@media(min-width:768px) and (max-width:1100px){
+ body.portal-mode .exact-goat-page .exact-goat-flex{gap:16px!important}
+ body.portal-mode .exact-goat-page .exact-goat-sidebar{width:200px!important;flex-basis:200px!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .desktop-row,
+ body.portal-mode .exact-goat-page .goat-weekly-card:has(.rank-num.one) .desktop-row{grid-template-columns:44px 72px minmax(0,1fr) auto!important;gap:8px!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card.goat-weekly-first .desktop-row{grid-template-columns:44px 96px minmax(0,1fr) auto!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .rank-wrap,
+ body.portal-mode .exact-goat-page .goat-weekly-card .rank-num{width:44px!important;min-width:44px!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .cover{width:72px!important;height:72px!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card.goat-weekly-first .cover.one{width:96px!important;height:96px!important}
+ body.portal-mode .exact-goat-page .goat-weekly-card .right{gap:6px!important}
+}
+`;
+  document.head.appendChild(style);
+}
 function originalYearControls(label,values,selected,onKey){
   const idx=values.indexOf(selected),prev=idx<values.length-1?values[idx+1]:null,next=idx>0?values[idx-1]:null;
   return '<div class="orig-period-control"><div class="orig-period-label">'+esc(label)+'</div><div class="orig-period-row">'+
@@ -1733,6 +1774,7 @@ async function renderStats(){
 }
 
 async function renderPeriod(type,chartSeg){
+  ensurePeriodDesktopStyle();
   if(type!=='year')return renderDecadeDetailExact(chartSeg);
 
   const cfg=officialYearEnd[chartSeg]||officialYearEnd.yearEndSongs;
@@ -1767,7 +1809,7 @@ async function renderPeriod(type,chartSeg){
         ['WEEKS',fmtNum(e.weeks)],
         [mainMetric,mainNumber]
       ];
-      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong>').join('');
+      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-row"><span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong></span>').join('');
       const metricMobile='<div class="m-metrics"><span>Peak <strong>#'+(e.peak||e.position)+'</strong></span><span>Weeks <strong>'+fmtNum(e.weeks)+'</strong></span></div>';
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle Year-End details" aria-expanded="'+expanded+'" data-yec-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
@@ -1917,6 +1959,7 @@ async function aggregateDecadeArtists(sourceId,metricField,predicate,category){
 }
 
 async function renderDecadeDetailExact(chartSeg){
+  ensurePeriodDesktopStyle();
   const baseMap={songs:'songs',albums:'albums',radio:'radioSongs','streaming-songs':'streamingSongs','digital-songs-sales':'digitalSongsSales','top-streaming-albums':'topStreamingAlbums','top-album-sales':'topAlbumSales'};
   const artistView=decadeArtistViews[chartSeg]||null;
   const weeklyId=artistView?.source||baseMap[chartSeg]||'songs';
@@ -1966,7 +2009,7 @@ async function renderDecadeDetailExact(chartSeg){
         ['WEEKS',fmtNum(e.weeks)],
         [mainMetric,mainNumber]
       ];
-      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong>').join('');
+      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-row"><span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong></span>').join('');
       const metricMobile='<div class="m-metrics"><span>Peak <strong>#'+(e.peak||e.position)+'</strong></span><span>Weeks <strong>'+fmtNum(e.weeks)+'</strong></span></div>';
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle decade-end details" aria-expanded="'+expanded+'" data-decade-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
@@ -2049,6 +2092,7 @@ async function renderDecadeDetailExact(chartSeg){
 }
 
 async function renderGoat(chartSeg){
+  ensurePeriodDesktopStyle();
   const cfg=officialGoat[chartSeg]||officialGoat.goatSongs;
   loading('Greatest of All Time');
 
@@ -2122,7 +2166,7 @@ async function renderGoat(chartSeg){
         ['WEEKS',fmtNum(e.weeks)],
         [mainMetric,mainNumber]
       ];
-      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong>').join('');
+      const metricGrid=metricItems.map(([label,value])=>'<span class="metric-row"><span class="metric-label">'+esc(label)+'</span><strong class="metric-v">'+esc(value)+'</strong></span>').join('');
       const metricMobile='<div class="m-metrics"><span>Peak <strong>#'+(e.peak||e.position)+'</strong></span><span>Weeks <strong>'+fmtNum(e.weeks)+'</strong></span></div>';
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle GOAT details" aria-expanded="'+expanded+'" data-goat-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
