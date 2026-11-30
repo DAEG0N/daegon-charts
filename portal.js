@@ -1629,6 +1629,16 @@ body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry{
  body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-entry{grid-column:3!important;width:100%!important}
  body.portal-mode .exact-goat-page .goat-weekly-card .mobile-row>.m-actions{grid-column:4!important}
 }
+/* Number-one artwork occupies the entire square, without the D #1 strip. */
+body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover).one{
+ display:block!important;padding:0!important;border:0!important;overflow:hidden!important;background:transparent!important;position:relative!important
+}
+body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover).one::before,
+body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover).one::after{display:none!important;content:none!important}
+body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover).one>.ref-thumb{
+ width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;position:absolute!important;inset:0!important;flex:none!important
+}
+body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover).one>.ref-thumb>img{width:100%!important;height:100%!important;object-fit:cover!important}
 /* Period artist rankings use square Deezer portraits, never circular masks. */
 body.portal-mode .exact-goat-page .goat-weekly-card :is(.cover,.m-cover):has([data-kind="artist"]){
  border-radius:0!important;overflow:hidden!important;background:transparent!important
