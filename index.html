@@ -3420,6 +3420,12 @@ html.dark .sk{
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.min.js"></script>
+<style id="weekly-deezer-square-final">
+html body .cover.weekly-artist-art,html body .m-cover.weekly-artist-art,html body .weekly-artist-art .artwork-slot{border-radius:0!important;overflow:hidden!important;border:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+html body .weekly-artist-art .artwork-slot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
+html body .weekly-artist-art .artwork-slot img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;transform:none!important;border-radius:0!important;object-fit:cover!important}
+html body .weekly-artist-art::before,html body .weekly-artist-art::after{display:none!important;content:none!important}
+</style>
 </head>
 <body>
 <div class="shell">
@@ -4082,6 +4088,10 @@ async function spotifyArtwork(name,artist,kind){
 }
 
 async function resolveImage(e,cfg){
+  if(cfg.kind==='artist'){
+    if(typeof window.DaegonDeezerArtist!=='function')await new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})});
+    return (await window.DaegonDeezerArtist?.(e.name||e.artist))||'';
+  }
   const key=(cfg.kind==='song'?'apple-song-v2|':'')+cfg.kind+'|'+artworkIdentityTitle(cfg.kind,e.name)+'|'+comparable(e.artist||e.name);
 
   // Exact Apple Music override for releases where generic search can pick the wrong edition.
@@ -5176,6 +5186,6 @@ if(/\/chart\//.test(location.pathname)){
   loadChart(initialRoute.id,initialRoute.date,{routeMode:'replace',scroll:false});
 }
 </script>
-<script src="/portal.js?v=20261130-calendar-yec-v8"></script>
+<script src="/portal.js?v=20261130-weekly-square-v9"></script>
 </body>
 </html>
