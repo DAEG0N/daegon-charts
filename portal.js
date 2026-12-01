@@ -1662,24 +1662,20 @@ function originalYearControls(label,values,selected,onKey){
     '<button class="ref-gold" data-'+onKey+'-next '+(!next?'disabled':'')+'>Next <i class="fas fa-chevron-right"></i></button>'+
   '</div></div>';
 }
-const YEC_GENRES=['Pop','Latin','R&B','Hip-Hop/Rap','Rock','Dance/Electronic','Brazilian','K-Pop','Country','Alternative'];
+const YEC_GENRES=['Hip-Hop/R&B','Latin','Alternative/Rock','Country','K-Pop','Dance/Eletronic'];
 const genreWeekly={song:'songs',album:'albums',artist:'artists'};
 function genreIdentity(kind,e){
   const norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   return kind+'|'+norm(e.name)+(kind==='artist'?'':'|'+norm(e.artist));
 }
 function genreCategories(value){
-  const g=String(value||'').toLowerCase(),out=[];
-  if(/k-pop|korean pop/.test(g))out.push('K-Pop');
-  else if(/\bpop\b/.test(g)&&!/latin|brazil/.test(g))out.push('Pop');
-  if(/latin|reggaeton|urbano latino|música mexicana|regional mexicano|salsa|tropical/.test(g))out.push('Latin');
-  if(/r&b|soul/.test(g))out.push('R&B');
-  if(/hip.hop|\brap\b/.test(g))out.push('Hip-Hop/Rap');
-  if(/\brock\b|metal|punk/.test(g))out.push('Rock');
-  if(/dance|electronic|house|techno|trance/.test(g))out.push('Dance/Electronic');
-  if(/brazil|brasil|mpb|sertanejo|samba|pagode|forr[oó]|bossa nova|funk carioca|ax[eé]/.test(g))out.push('Brazilian');
+  const g=String(value||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''),out=[];
+  if(/r\s*&\s*b|rnb|rhythm and blues|soul|hip.hop|\brap\b/.test(g))out.push('Hip-Hop/R&B');
+  if(/latin|reggaeton|urbano latino|musica mexicana|regional mexicano|salsa|tropical/.test(g))out.push('Latin');
+  if(/\brock\b|metal|punk|alternative|indie/.test(g))out.push('Alternative/Rock');
   if(/country|americana|bluegrass/.test(g))out.push('Country');
-  if(/alternative|indie/.test(g))out.push('Alternative');
+  if(/k[\s-]?pop|korean pop/.test(g))out.push('K-Pop');
+  if(/dance|electronic|eletronic|electronica|house|techno|trance/.test(g))out.push('Dance/Eletronic');
   return out;
 }
 let genreMetadataPromise;
