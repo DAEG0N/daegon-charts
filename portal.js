@@ -1702,21 +1702,36 @@ async function genreYearEntries(year,kind){
   })();
   genreYearCache.set(cacheKey,job);return job;
 }
+const CURATED_YEC_GENRES={'2017':{"Hip-Hop/R&B":{"artist":["ZAYN","mgk","Beyoncé","DJ Khaled","Rihanna","TLC","Bruno Mars","Mapei","Iggy Azalea","The Weeknd"],"album":[["Mind of Mine","ZAYN"],["Bloom","mgk"],["Grateful","DJ Khaled"],["BEYONCÉ","Beyoncé"],["4","Beyoncé"]],"song":[["Bad Things (with Camila Cabello)","mgk"],["It's You","ZAYN"],["Wild Thoughts (feat. Rihanna & Bryson Tiller)","DJ Khaled","Wild Thoughts"],["Like I Would","ZAYN"],["Still Got Time (feat. PARTYNEXTDOOR)","ZAYN"]]},"Latin":{"artist":["Anitta","Rouge","Clarice Falcão","Pabllo Vittar","Manu Gavassi","Luan Santana","RBD","Becky G","Claudia Leitte","Sophia Abrahão"],"album":[["Vai Passar Mal","Pabllo Vittar"],["Blá Blá Blá","Rouge"],["Manu","Manu Gavassi"],["Checkmate","Anitta"],["Monomania","Clarice Falcão"],["Anitta","Anitta"],["C' est La Vie","Rouge"],["Rebelde","RBD"],["Rouge","Rouge"],["Problema Meu","Clarice Falcão"]],"song":[["Reggaetón Lento (Remix)","Little Mix"],["Vai Malandra (feat. Tropkillaz & DJ Yuri Martins)","Anitta"],["Blá Blá Blá","Rouge"],["Nêga","Pabllo Vittar"],["Mayores","Becky G"],["Paradinha","Anitta"],["Corpo Sensual (feat. Mateus Carrilho)","Pabllo Vittar"],["Oitavo Andar","Clarice Falcão"],["Por Favor - Spanglish Version","Fifth Harmony"],["Downtown","Anitta"]]},"Alternative/Rock":{"artist":["Halsey","Marian Hill","Lorde","Harry Styles","Avril Lavigne","The All-American Rejects","fun.","Paramore","Melanie Martinez","Sky Ferreira"],"album":[["hopeless fountain kingdom","Halsey"],["BADLANDS","Halsey"],["Act One (The Complete Collection)","Marian Hill"],["Melodrama","Lorde"],["Harry Styles","Harry Styles"]],"song":[["Heaven in Hiding","Halsey"],["New Americana","Halsey"],["Drive","Halsey"],["Strangers (feat. Lauren Jauregui)","Halsey","Strangers"],["Walls Could Talk","Halsey"]]},"K-Pop":{"artist":["Red Velvet","TWICE","Girls' Generation","GFRIEND","SUNMI","EXID","BTS","TAEYEON","gugudan","f(x)"],"album":[["The Red - The 1st Album","Red Velvet"],["Ice Cream Cake - The 1st Mini Album","Red Velvet"],["The Red Summer - Summer Mini Album","Red Velvet"],["PAGE TWO","TWICE"],["twicetagram","TWICE"],["Russian Roulette - The 3rd Mini Album","Red Velvet"],["THE STORY BEGINS","TWICE"],["Rookie - The 4th Mini Album","Red Velvet"],["TWICEcoaster: LANE 1","TWICE"],["The Velvet - The 2nd Mini Album","Red Velvet"]],"song":[["Ice Cream Cake","Red Velvet"],["CHEER UP","TWICE"],["Red Flavor","Red Velvet"],["Dumb Dumb","Red Velvet"],["LIKEY","TWICE"],["Gashina","SUNMI"],["SIGNAL","TWICE"],["TT","TWICE"],["Zoo","Red Velvet"],["러시안 룰렛 Russian Roulette","Red Velvet"]]},"Dance/Eletronic":{"artist":["Calvin Harris","Lady Gaga","Zara Larsson","Major Lazer","Cashmere Cat","NEIKED","Steve Aoki","Terror Jr","Sigrid","Zedd"],"album":[["Funk Wav Bounces Vol.1","Calvin Harris"],["So Good","Zara Larsson"],["Know No Better","Major Lazer"],["9","Cashmere Cat"],["Bionic","Christina Aguilera"]],"song":[["Feels (feat. Pharrell Williams, Katy Perry & Big Sean)","Calvin Harris"],["Wolves","Selena Gomez"],["Gashina","SUNMI"],["Scared to Be Lonely","Dua Lipa"],["Sexual","NEIKED"]]},"Country":{"artist":[],"album":[],"song":[]}}};
+function curatedGenreRows(list,kind,selection){
+  return selection.map((item,i)=>{
+    const [name,artist,...aliases]=Array.isArray(item)?item:[item,item];
+    const keys=new Set([name,...aliases].map(n=>genreIdentity(kind,{name:n,artist})));
+    const hits=list.filter(e=>keys.has(e.key));
+    if(!hits.length)return {name,artist,kind,position:i+1,totalUnits:null};
+    return {...hits[0],position:i+1,totalUnits:hits.reduce((sum,e)=>sum+e.totalUnits,0)};
+  });
+}
 function genreCards(title,rows,kind){
   const limit=rows.length>=10?10:Math.min(5,rows.length);
   return '<section class="orig-top5"><h2>'+esc(title)+' — Top '+limit+'</h2><div class="exact-goat-page"><div class="exact-chart-list">'+rows.slice(0,limit).map((e,i)=>{
     const rank=i+1, metric=kind==='song'?'TOTAL POINTS':'TOTAL UNITS';
-    return '<article class="chart-card goat-weekly-card"><div class="desktop-row"><div class="rank-wrap"><div class="rank-num">'+rank+'</div></div><div class="cover">'+refThumb(e,kind,true)+'</div><div class="entry"><div class="entry-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="artist">'+artistLink(e.artist)+'</div>')+'</div><div class="right"><div class="actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div></div><div class="mobile-row"><div class="m-rank"><div class="m-rank-num">'+rank+'</div></div><div class="m-cover">'+refThumb(e,kind,true)+'</div><div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="m-artist">'+artistLink(e.artist)+'</div>')+'</div><div class="m-actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div><div class="details-panel goat-weekly-details"><div class="details-grid"><div class="detail-box"><span>'+metric+'</span><strong>'+fmtNum(e.totalUnits)+'</strong></div></div></div></article>';
+    return '<article class="chart-card goat-weekly-card"><div class="desktop-row"><div class="rank-wrap"><div class="rank-num">'+rank+'</div></div><div class="cover">'+refThumb(e,kind,true)+'</div><div class="entry"><div class="entry-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="artist">'+artistLink(e.artist)+'</div>')+'</div><div class="right"><div class="actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div></div><div class="mobile-row"><div class="m-rank"><div class="m-rank-num">'+rank+'</div></div><div class="m-cover">'+refThumb(e,kind,true)+'</div><div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="m-artist">'+artistLink(e.artist)+'</div>')+'</div><div class="m-actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div><div class="details-panel goat-weekly-details"><div class="details-grid"><div class="detail-box"><span>'+metric+'</span><strong>'+(e.totalUnits==null?'—':fmtNum(e.totalUnits))+'</strong></div></div></div></article>';
   }).join('')+'</div></div>'+(!limit?'<p>No classified eligible entries yet.</p>':'')+'</section>';
 }
 async function drawYecGenres(root,year,genre){
   root.innerHTML='<p>Loading genre rankings…</p>';
   try{
-    const [meta,...lists]=await Promise.all([loadGenreMetadata(),...['song','album','artist'].map(k=>genreYearEntries(year,k))]);
+    const curated=CURATED_YEC_GENRES[year]?.[genre];
+    const [meta,...lists]=await Promise.all([curated?Promise.resolve({entries:{}}):loadGenreMetadata(),...['song','album','artist'].map(k=>genreYearEntries(year,k))]);
     if(!root.isConnected)return;
     const kinds=['song','album','artist'];
     root.innerHTML=kinds.map((kind,i)=>{
       const list=lists[i];
+      if(curated){
+        const rows=curatedGenreRows(list,kind,curated[kind]);
+        return '<div style="margin-block:16px">'+genreCards('Top '+genre+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),rows,kind)+'</div>';
+      }
       const resolveGenre=e=>{
         const direct=meta.entries?.[e.key]?.genre;
         if(direct)return direct;
