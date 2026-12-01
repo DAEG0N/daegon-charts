@@ -1236,7 +1236,7 @@ async function computeYearEndExact(weeklyId){
     for(const [year,obj] of Object.entries(years)){
       entriesByYear[year]=Object.values(obj)
         .sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak)
-        .slice(0,100)
+        .slice(0,['topStreamingAlbums','streamingSongs','topAlbumSales','digitalSongsSales'].includes(weeklyId)?50:100)
         .map((e,i)=>({...e,position:i+1}));
     }
     return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:chartData.kind,title:charts[weeklyId]?.title||weeklyId};
