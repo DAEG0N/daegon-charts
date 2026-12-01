@@ -228,6 +228,13 @@ function rankPoints(pos,chartId){
   return Math.round(1000*Math.pow(Math.max(0,(n-pos+1))/n,1.5));
 }
 function fmtNum(n){return Number(n||0).toLocaleString('en-US')}
+// Streaming sheet values represent thousands of streams; format only for display.
+function fmtYecStreams(n){
+  const v=Number(n||0);
+  const scale=v>=1000000?1000000:v>=1000?1000:1;
+  const suffix=scale===1000000?'B':scale===1000?'M':'K';
+  return (v/scale).toLocaleString('en-US',{maximumFractionDigits:3})+suffix;
+}
 function escAttr(v){return esc(String(v??''))}
 function iconFor(kind){return kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music'}
 function labelFor(kind){return kind==='artist'?'Artist':kind==='album'?'Album':'Song'}
@@ -2126,7 +2133,7 @@ async function renderPeriod(type,chartSeg){
       const isFirst=e.position===1;
       const expanded=openDetails.has(key);
       const mainMetric=metricLabel;
-      const mainNumber=fmtNum(e.totalUnits||0);
+      const mainNumber=metricLabel==='TOTAL STREAMS'?fmtYecStreams(e.totalUnits):fmtNum(e.totalUnits||0);
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle Year-End details" aria-expanded="'+expanded+'" data-yec-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
