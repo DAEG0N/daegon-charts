@@ -1270,6 +1270,7 @@ function confirmedArtistCategory(meta,name){
   if(key==='potyguara-bardo')return null;
   // Restore the original curated chart classifications for these acts.
   if(key==='pabllo-vittar')return 'NON_BINARY';
+  if(key==='gloria-groove')return null; // Drag artist; exclude from gendered filters pending editorial classification.
   if(key==='jovem-dionisio')return 'GROUP';
   if(key==='jovuk')return 'MALE';
   if(key==='sandy-junior'||key==='sandy-e-junior'||key==='sandy-and-junior')return 'GROUP';
