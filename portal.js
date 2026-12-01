@@ -42,19 +42,20 @@ artistSquareStyle.id='global-deezer-artist-square-v1';
 artistSquareStyle.textContent=`
 html body [data-portal-image][data-kind="artist"],
 html body .ref-thumb.ref-thumb-round[data-kind="artist"],
-html body .weekly-artist-art,
-html body .weekly-artist-art .artwork-slot,
+html body .weekly-square-art,
+html body .weekly-square-art .artwork-slot,
 html body .beat-deezer-image{
  border-radius:0!important;overflow:hidden!important;clip-path:none!important;mask-image:none!important
 }
 html body [data-portal-image][data-kind="artist"]{background:transparent!important;border:0!important;position:relative!important}
 html body [data-portal-image][data-kind="artist"]>img,
-html body .weekly-artist-art .artwork-slot img,
+html body .weekly-square-art .artwork-slot img,
 html body .beat-deezer-image>img{
  position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:100%!important;max-height:100%!important;transform:none!important;object-fit:cover!important;object-position:center!important;border-radius:0!important;clip-path:none!important
 }
-html body .weekly-artist-art .artwork-slot,html body .beat-deezer-image{position:relative!important}
-html body .weekly-artist-art::after,html body .weekly-artist-art::before{display:none!important;content:none!important}
+html body .weekly-square-art .artwork-slot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
+html body .beat-deezer-image{position:relative!important}
+html body .weekly-square-art::after,html body .weekly-square-art::before{display:none!important;content:none!important}
 html body :is(.cover,.m-cover,.orig-top5-art,.ref-first-art,.exact-art,.exact-mobile-art,.ref-beat-art):has(>[data-portal-image][data-kind="artist"]){border-radius:0!important;overflow:hidden!important}
 html body :is(.cover,.m-cover):has(>[data-portal-image][data-kind="artist"])::after{display:none!important;content:none!important}
 `;

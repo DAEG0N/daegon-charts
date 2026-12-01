@@ -2347,8 +2347,8 @@
     font-weight:300!important;
     padding:0 0 3px!important;
   }
-  .cover.weekly-artist-art,
-  .m-cover.weekly-artist-art{
+  .cover.weekly-square-art,
+  .m-cover.weekly-square-art{
     width:96px!important;
     height:96px!important;
     flex:0 0 96px!important;
@@ -2366,7 +2366,7 @@
   .m-diff .diff-arrow{width:21px!important;height:21px!important}
   .m-diff .diff-badge{min-width:34px!important;min-height:20px!important;font-size:10px!important;padding:3px 4px!important}
   .m-cover,.m-cover.one,
-  .cover.weekly-artist-art,.m-cover.weekly-artist-art{
+  .cover.weekly-square-art,.m-cover.weekly-square-art{
     width:82px!important;height:82px!important;flex-basis:82px!important;
   }
   .m-title{font-size:16px!important}
@@ -3307,70 +3307,69 @@ html.dark .sk{
 
 <!-- WEEKLY_ARTIST_FINAL_PARITY_V31 -->
 <style id="weekly-artist-final-parity-v31">
-.cover.weekly-artist-art,
-.m-cover.weekly-artist-art{
+.cover.weekly-square-art,
+.m-cover.weekly-square-art{
   background:transparent!important;
   border-left:0!important;
-  border-radius:50%!important;
+  border-radius:0!important;
   overflow:hidden!important;
   display:flex!important;
   align-items:center!important;
   justify-content:center!important;
   position:relative!important;
 }
-.cover.weekly-artist-art .artwork-slot,
-.m-cover.weekly-artist-art .artwork-slot{
+.cover.weekly-square-art .artwork-slot,
+.m-cover.weekly-square-art .artwork-slot{
   position:absolute!important;
   inset:0!important;
   width:100%!important;
   height:100%!important;
-  border-radius:50%!important;
+  border-radius:0!important;
   overflow:hidden!important;
   background:transparent!important;
 }
-.cover.weekly-artist-art .artwork-slot img,
-.m-cover.weekly-artist-art .artwork-slot img{
+.cover.weekly-square-art .artwork-slot img,
+.m-cover.weekly-square-art .artwork-slot img{
   position:absolute!important;
-  left:50%!important;
-  top:50%!important;
-  width:134%!important;
-  height:134%!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
   max-width:none!important;
   max-height:none!important;
-  transform:translate(-50%,-50%)!important;
+  transform:none!important;
   object-fit:cover!important;
   object-position:center center!important;
   border-radius:0!important;
 }
-.cover.weekly-artist-art::after,
-.m-cover.weekly-artist-art::after{
+.cover.weekly-square-art::after,
+.m-cover.weekly-square-art::after{
   content:none!important;
   display:none!important;
 }
 @media(min-width:768px){
-  .cover.weekly-artist-art{
+  .cover.weekly-square-art{
     width:88px!important;
     height:88px!important;
     flex:0 0 88px!important;
   }
-  .cover.weekly-artist-art.artist-one{
+  .cover.weekly-square-art.artist-one{
     width:104px!important;
     height:104px!important;
     flex:0 0 104px!important;
-    box-shadow:0 0 0 4px var(--accent)!important;
+    box-shadow:none!important;
   }
 }
 @media(max-width:767px){
-  .m-cover.weekly-artist-art{
+  .m-cover.weekly-square-art{
     width:72px!important;
     height:72px!important;
     flex:0 0 72px!important;
   }
-  .m-cover.weekly-artist-art.artist-one{
+  .m-cover.weekly-square-art.artist-one{
     width:72px!important;
     height:72px!important;
     flex:0 0 72px!important;
-    box-shadow:0 0 0 3px var(--accent)!important;
+    box-shadow:none!important;
   }
 }
 </style>
@@ -3421,10 +3420,10 @@ html.dark .sk{
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.min.js"></script>
 <style id="weekly-deezer-square-final">
-html body .cover.weekly-artist-art,html body .m-cover.weekly-artist-art,html body .weekly-artist-art .artwork-slot{border-radius:0!important;overflow:hidden!important;border:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
-html body .weekly-artist-art .artwork-slot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
-html body .weekly-artist-art .artwork-slot img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;transform:none!important;border-radius:0!important;object-fit:cover!important}
-html body .weekly-artist-art::before,html body .weekly-artist-art::after{display:none!important;content:none!important}
+html body .cover.weekly-square-art,html body .m-cover.weekly-square-art,html body .weekly-square-art .artwork-slot{border-radius:0!important;overflow:hidden!important;border:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+html body .weekly-square-art .artwork-slot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
+html body .weekly-square-art .artwork-slot img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;transform:none!important;border-radius:0!important;object-fit:cover!important}
+html body .weekly-square-art::before,html body .weekly-square-art::after{display:none!important;content:none!important}
 </style>
 </head>
 <body>
@@ -4305,8 +4304,8 @@ function coverHtml(e,one,mobile=false){
   const kind=charts[state.active].kind;
   const isArtist=kind==='artist';
   const cls=mobile
-    ? 'm-cover'+((!isArtist&&one)?' one':'')+(isArtist?' weekly-artist-art':'')+((isArtist&&one)?' artist-one':'')
-    : 'cover'+((!isArtist&&one)?' one':'')+(isArtist?' weekly-artist-art':'')+((isArtist&&one)?' artist-one':'');
+    ? 'm-cover'+((!isArtist&&one)?' one':'')+(isArtist?' weekly-square-art':'')+((isArtist&&one)?' artist-one':'')
+    : 'cover'+((!isArtist&&one)?' one':'')+(isArtist?' weekly-square-art':'')+((isArtist&&one)?' artist-one':'');
   const icon=kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music';
   const play=(!mobile&&kind==='song')
     ? '<button class="cover-play play" data-entry="'+esc(itemKey(e))+'" aria-label="Play preview"><i class="fas fa-play"></i></button>'
@@ -4491,14 +4490,14 @@ function weeklySkeleton(kind='song'){
     return '<article class="chart-card skeleton-card">'+
       '<div class="desktop-row">'+
         '<div class="rank-wrap"><div class="sk sk-rank"></div></div>'+
-        '<div class="sk sk-cover '+(artist?'sk-circle ':'')+(one?'sk-cover-one':'')+'"></div>'+
+        '<div class="sk sk-cover '+''+(one?'sk-cover-one':'')+'"></div>'+
         '<div class="diff-wrap"><div class="sk sk-diff"></div></div>'+
         '<div class="entry"><div class="sk sk-title"></div>'+(artist?'':'<div class="sk sk-sub"></div>')+'</div>'+
         '<div class="right"><div class="sk sk-metric"></div><div class="sk sk-action"></div></div>'+
       '</div>'+
       '<div class="mobile-row">'+
         '<div class="m-rank"><div class="sk sk-rank-mobile"></div><div class="sk sk-diff-mobile"></div></div>'+
-        '<div class="sk sk-cover-mobile '+(artist?'sk-circle ':'')+(one?'sk-cover-mobile-one':'')+'"></div>'+
+        '<div class="sk sk-cover-mobile '+''+(one?'sk-cover-mobile-one':'')+'"></div>'+
         '<div class="m-entry"><div class="sk sk-title-mobile"></div>'+(artist?'':'<div class="sk sk-sub-mobile"></div>')+'<div class="sk sk-meta-mobile"></div></div>'+
         '<div class="m-actions"><div class="sk sk-action-mobile"></div></div>'+
       '</div>'+
@@ -5186,6 +5185,6 @@ if(/\/chart\//.test(location.pathname)){
   loadChart(initialRoute.id,initialRoute.date,{routeMode:'replace',scroll:false});
 }
 </script>
-<script src="/portal.js?v=20261130-weekly-square-v9"></script>
+<script src="/portal.js?v=20261130-square-art-v10"></script>
 </body>
 </html>
