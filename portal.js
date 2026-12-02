@@ -1730,39 +1730,45 @@ function genreCards(title,rows,kind,curated=false){
     return '<article class="chart-card goat-weekly-card"><div class="desktop-row"><div class="rank-wrap"><div class="rank-num">'+rank+'</div></div><div class="cover">'+refThumb(e,kind,true)+'</div><div class="entry"><div class="entry-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="artist">'+artistLink(e.artist)+'</div>')+'</div><div class="right"><div class="actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div></div><div class="mobile-row"><div class="m-rank"><div class="m-rank-num">'+rank+'</div></div><div class="m-cover">'+refThumb(e,kind,true)+'</div><div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="m-artist">'+artistLink(e.artist)+'</div>')+'</div><div class="m-actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div><div class="details-panel goat-weekly-details"><div class="details-grid"><div class="detail-box"><span>'+metric+'</span><strong>'+(e.totalUnits==null?'—':fmtNum(e.totalUnits))+'</strong></div></div></div></article>';
   }).join('')+'</div></div>'+(!limit?'<p>No classified eligible entries yet.</p>':'')+'</section>';
 }
-async function drawYecGenres(root,year,genre){
-  root.innerHTML='<p>Loading genre rankings…</p>';
-  try{
-    const curated=CURATED_YEC_GENRES[year]?.[genre];
-    const [meta,...lists]=await Promise.all([curated?Promise.resolve({entries:{}}):loadGenreMetadata(),...['song','album','artist'].map(k=>genreYearEntries(year,k))]);
-    if(!root.isConnected)return;
-    const kinds=['song','album','artist'];
-    root.innerHTML=kinds.map((kind,i)=>{
-      const list=lists[i];
-      if(curated){
-        let rows=curatedGenreRows(list,kind,curated[kind]);
-        if(String(year)==='2024'&&genre==='Dance/Eletronic'&&kind==='album'){
-          rows=rows.sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position).slice(0,10).map((e,i)=>({...e,position:i+1}));
-        }
-        return '<div style="margin-block:16px">'+genreCards('Top '+genre+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),rows,kind,true)+'</div>';
-      }
-      const resolveGenre=e=>{
-        const direct=meta.entries?.[e.key]?.genre;
-        if(direct)return direct;
-        if(kind!=='song')return '';
-        const releases=[...e.releaseKeys];
-        if(!releases.length)return '';
-        const classified=releases.map(key=>meta.entries?.[key]?.genre);
-        // Only use the release genre if all associated releases agree.
-        return classified.every(g=>g&&g===classified[0])?classified[0]:'';
-      };
-      const pending=list.filter(e=>!resolveGenre(e)).length;
-      const matches=list.filter(e=>genreCategories(resolveGenre(e)).includes(genre));
-      return '<div style="margin-block:16px"><p class="orig-period-label">'+(pending?'Provisional · '+pending+' entries without verified genre':'Catalog or release genre coverage')+'</p>'+genreCards('Top '+genre+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),matches,kind)+'</div>';
-    }).join('');
-    root.querySelectorAll('[data-genre-detail]').forEach(b=>b.onclick=()=>{const p=b.closest('article').querySelector('.details-panel');const open=p.classList.toggle('open');b.closest('article').querySelectorAll('[data-genre-detail]').forEach(x=>{x.textContent=open?'−':'+';x.setAttribute('aria-expanded',String(open))})});
-    bindLinks();hydratePortalImages();
-  }catch(e){if(root.isConnected)root.textContent='Genre rankings unavailable: '+e.message}
+async function yecGenreBrowserRows(year,genre,kind){
+  const curated=CURATED_YEC_GENRES[year]?.[genre];
+  const [list,meta]=await Promise.all([genreYearEntries(year,kind),curated?Promise.resolve(null):loadGenreMetadata()]);
+  if(curated){
+    let rows=curatedGenreRows(list,kind,curated[kind]);
+    if(String(year)==='2024'&&genre==='Dance/Eletronic'&&kind==='album')rows=rows.sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position).slice(0,10).map((e,i)=>({...e,position:i+1}));
+    return rows;
+  }
+  const resolve=e=>{
+    const direct=meta.entries?.[e.key]?.genre;if(direct)return direct;
+    if(kind!=='song')return '';
+    const releases=[...e.releaseKeys],values=releases.map(k=>meta.entries?.[k]?.genre);
+    return values.length&&values.every(g=>g&&g===values[0])?values[0]:'';
+  };
+  const matches=list.filter(e=>genreCategories(resolve(e)).includes(genre));
+  return matches.slice(0,matches.length>=10?10:Math.min(5,matches.length));
+}
+function ensureYecBrowserStyle(){
+  if(document.getElementById('yec-browser-style'))return;
+  const style=document.createElement('style');style.id='yec-browser-style';
+  style.textContent=`
+  .yec-browser{margin:36px 0;color:var(--foreground)}
+  .yec-browser>h2{margin:0 0 20px;padding:15px 20px;background:var(--accent,#00ef9c);color:#111;font-size:clamp(20px,3vw,32px);font-weight:800;line-height:1.2}
+  .yec-browser-select{display:block;max-width:100%;width:min(100%,320px);padding:12px;margin:0 0 22px;background:var(--card);color:var(--foreground);border:1px solid var(--border);font:inherit;border-radius:6px}
+  .yec-browser-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;align-items:start}
+  .yec-browser-card{display:block;width:100%;min-width:0;text-align:left;border:0;background:none;color:inherit;padding:0;cursor:pointer;font:inherit;text-decoration:none}
+  .yec-browser-card:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:12px}
+  .yec-browser-art{position:relative;aspect-ratio:1;margin-bottom:18px;border-radius:16px;background:var(--muted);isolation:isolate}
+  .yec-browser-art .ref-thumb{width:100%!important;height:100%!important;border-radius:16px!important;overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .yec-browser-arrow{position:absolute;bottom:-9px;left:0;background:var(--accent,#00ef9c);color:#111;width:30px;height:30px;display:grid;place-items:center;font-size:23px;font-weight:600}
+  .yec-browser-rank{position:absolute;top:8px;left:8px;background:#111;color:#fff;padding:4px 8px;border-radius:4px;font-weight:800;font-size:13px}
+  .yec-browser-title{display:block;font-weight:750;line-height:1.25;font-size:clamp(14px,1.8vw,20px);overflow-wrap:anywhere}
+  .yec-browser-leader{display:block;font-size:13px;opacity:.75;margin-top:5px;overflow-wrap:anywhere}
+  .yec-browser-detail{margin-top:24px;scroll-margin-top:100px}
+  .yec-browser-detail[hidden]{display:none}
+  .yec-browser-back{background:var(--card);color:inherit;border:1px solid var(--border);border-radius:5px;padding:9px 14px;cursor:pointer;font:inherit}
+  @media(max-width:900px){.yec-browser-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}}
+  @media(max-width:600px){.yec-browser-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.yec-browser-art,.yec-browser-art .ref-thumb{border-radius:12px!important}}
+  `;document.head.appendChild(style);
 }
 async function renderYearEndIndex(){
   loading('Year-End Charts');
@@ -1784,7 +1790,49 @@ async function renderYearEndIndex(){
   const ARTIST_CHARTS=[
     {id:'yearEndArtists',title:'Top Artists'},{id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecSalesArtists',title:'Top Sales Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs - Artists'}
   ];
-  let genreSelected='';
+  const allCharts=[...SONG_CHARTS,...ALBUM_CHARTS,...ARTIST_CHARTS];
+  const groups={
+    Overall:['yearEndArtists','yecArtist50DuoGroup','yecArtist50Female','yecArtist50Male','yearEndNewArtists','yearEndSongs','yearEndAlbums'],
+    'Daegon 100':['yearEndSongs','yecHot100Artists'],
+    'Top 100 Albums':['yearEndAlbums','yecTop100AlbumsArtists'],
+    'Artist 50':['yearEndArtists','yecArtist50DuoGroup','yecArtist50Female','yecArtist50Male','yearEndNewArtists'],
+    Streaming:['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'],
+    Sales:['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'],
+    Radio:['yearEndRadio','yecRadioSongsArtists']
+  };
+  let browserSelected='Overall';
+  const browserOptions=[...Object.keys(groups),...YEC_GENRES];
+  const chartCache=new Map([['yearEndSongs',Promise.resolve(songs)],['yearEndAlbums',Promise.resolve(albums)],['yearEndArtists',Promise.resolve(artists)]]);
+  function chartData(id){if(!chartCache.has(id))chartCache.set(id,loadYecExact(id).catch(e=>{chartCache.delete(id);throw e}));return chartCache.get(id)}
+  async function drawBrowser(root,detail,year,category){
+    detail.hidden=true;detail.innerHTML='';
+    root.innerHTML='<p role="status">Loading chart leaders…</p>';
+    const genre=YEC_GENRES.includes(category);
+    const kinds=['song','album','artist'];
+    const cards=await Promise.allSettled(genre?kinds.map(async kind=>({kind,title:'Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),rows:await yecGenreBrowserRows(year,category,kind)})):(groups[category]||groups.Overall).map(async id=>{
+      const data=await chartData(id);
+      return {id,kind:data.kind||officialYearEnd[id].kind,title:allCharts.find(x=>x.id===id)?.title||data.title,rows:data.entriesByYear[year]||[]};
+    }));
+    if(!root.isConnected||year!==selected||category!==browserSelected)return;
+    const entries=cards.filter(x=>x.status==='fulfilled').map(x=>x.value).filter(x=>x.rows.length);
+    root.innerHTML=entries.length?'<div class="yec-browser-grid">'+entries.map((c,i)=>{
+      const e=c.rows[0],art='<div class="yec-browser-art">'+refThumb(e,c.kind,true)+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
+      const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(e.artist):'')+'</span>';
+      if(c.id){const path='/year-end/'+c.id+'?year='+encodeURIComponent(year);return '<a class="yec-browser-card" href="'+escAttr(appHref(path))+'" data-portal-link="'+escAttr(path)+'">'+art+copy+'</a>'}
+      return '<button type="button" class="yec-browser-card" data-yec-browser-card="'+i+'" aria-expanded="false">'+art+copy+'</button>';
+    }).join('')+'</div>':'<p>No rankings available for this year and category.</p>';
+    if(cards.some(x=>x.status==='rejected'))root.insertAdjacentHTML('beforeend','<p role="status">Some charts could not be loaded. Change the category to retry.</p>');
+    root.querySelectorAll('[data-yec-browser-card]').forEach(btn=>btn.onclick=()=>{
+      const c=entries[Number(btn.dataset.yecBrowserCard)];
+      root.querySelectorAll('[data-yec-browser-card]').forEach(b=>b.setAttribute('aria-expanded',String(b===btn)));
+      detail.hidden=false;
+      detail.innerHTML='<button type="button" class="yec-browser-back">← Back to chart leaders</button>'+genreCards(c.title,c.rows,c.kind,true);
+      detail.querySelector('.yec-browser-back').onclick=()=>{detail.hidden=true;detail.innerHTML='';btn.setAttribute('aria-expanded','false');btn.focus();btn.scrollIntoView({block:'nearest'})};
+      detail.querySelectorAll('[data-genre-detail]').forEach(b=>b.onclick=()=>{const article=b.closest('article'),open=article.querySelector('.details-panel').classList.toggle('open');article.querySelectorAll('[data-genre-detail]').forEach(x=>{x.textContent=open?'−':'+';x.setAttribute('aria-expanded',String(open))})});
+      bindLinks();hydratePortalImages();detail.scrollIntoView({block:'start',behavior:'smooth'});
+    });
+    bindLinks();hydratePortalImages();
+  }
   const draw=()=>{
     const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual calendar-year rankings from June 24, 2017 onward')+
       editorialBlock(
@@ -1796,13 +1844,10 @@ async function renderYearEndIndex(){
         [['/methodology','See the full methodology'],['/stats','Explore chart records']]
       )+
       originalYearControls('Year',years,selected,'year')+
-      originalTop5('Daegon 100',(songs.entriesByYear[selected]||[]).slice(0,5),'song','/year-end/yearEndSongs')+
-      originalTop5('Top 100 Albums',(albums.entriesByYear[selected]||[]).slice(0,5),'album','/year-end/yearEndAlbums')+
-      originalTop5('Top Artists',(artists.entriesByYear[selected]||[]).slice(0,5),'artist','/year-end/yearEndArtists')+
-      originalChartGrid('Songs',SONG_CHARTS,'/year-end/')+
-      originalChartGrid('Albums',ALBUM_CHARTS,'/year-end/')+
-      originalChartGrid('Artists',ARTIST_CHARTS,'/year-end/')+
-      '<section class="orig-chart-grid-section"><h2>Genre Charts</h2><label for="yec-genre-select">Select genre</label><select id="yec-genre-select" style="width:100%;padding:12px;margin:12px 0;background:var(--card);color:var(--foreground);border:1px solid var(--border);font:inherit"><option value="">Choose a genre</option>'+YEC_GENRES.map(g=>'<option '+(g===genreSelected?'selected ':'')+'value="'+escAttr(g)+'">'+esc(g)+'</option>').join('')+'</select><div id="yec-genre-results"></div></section>'+
+      originalTop5('Daegon 100',(songs.entriesByYear[selected]||[]).slice(0,5),'song','/year-end/yearEndSongs?year='+encodeURIComponent(selected))+
+      originalTop5('Top 100 Albums',(albums.entriesByYear[selected]||[]).slice(0,5),'album','/year-end/yearEndAlbums?year='+encodeURIComponent(selected))+
+      originalTop5('Top Artists',(artists.entriesByYear[selected]||[]).slice(0,5),'artist','/year-end/yearEndArtists?year='+encodeURIComponent(selected))+
+      '<section class="yec-browser"><h2>Browse All Year-End Charts</h2><select class="yec-browser-select" id="yec-browser-select" aria-label="Select chart category">'+browserOptions.map(g=>'<option '+(g===browserSelected?'selected ':'')+'value="'+escAttr(g)+'">'+esc(g==='Dance/Eletronic'?'Dance/Electronic':g)+'</option>').join('')+'</select><div id="yec-browser-grid"></div><div id="yec-browser-detail" class="yec-browser-detail" hidden></div></section>'+
       '<div class="orig-bottom-control">'+originalYearControls('Year',years,selected,'yearbottom')+'</div></div>';
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Year-End Charts','The definitive year-end rankings across every chart.','/year-end');
     const change=v=>{selected=v;history.replaceState({},'',appHref('/year-end')+'?year='+encodeURIComponent(v));draw()};
@@ -1813,9 +1858,10 @@ async function renderYearEndIndex(){
       const pb=portalEl.querySelector('[data-'+key+'-prev]'),nb=portalEl.querySelector('[data-'+key+'-next]');if(pb)pb.onclick=()=>prev&&change(prev);if(nb)nb.onclick=()=>next&&change(next);
     }
     ensurePeriodDesktopStyle();
-    const genreSelect=portalEl.querySelector('#yec-genre-select'),genreRoot=portalEl.querySelector('#yec-genre-results');
-    genreSelect.onchange=()=>{genreSelected=genreSelect.value;if(genreSelected)drawYecGenres(genreRoot,selected,genreSelected);else genreRoot.innerHTML=''};
-    if(genreSelected)drawYecGenres(genreRoot,selected,genreSelected);
+    ensureYecBrowserStyle();
+    const picker=portalEl.querySelector('#yec-browser-select'),grid=portalEl.querySelector('#yec-browser-grid'),detail=portalEl.querySelector('#yec-browser-detail');
+    picker.onchange=()=>{browserSelected=picker.value;drawBrowser(grid,detail,selected,browserSelected)};
+    drawBrowser(grid,detail,selected,browserSelected);
     bindLinks();hydratePortalImages();
   };
   draw();
