@@ -1759,6 +1759,7 @@ function ensureYecBrowserStyle(){
   .yec-browser-card:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:12px}
   .yec-browser-art{position:relative;aspect-ratio:1;margin-bottom:18px;border-radius:16px;background:var(--muted);isolation:isolate}
   .yec-browser-art .ref-thumb{width:100%!important;height:100%!important;border-radius:16px!important;overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .yec-browser-art .ref-thumb img{object-fit:contain!important;object-position:center!important;transform:none!important;scale:none!important}
   .yec-browser-arrow{position:absolute;bottom:-9px;left:0;background:var(--accent,#00ef9c);color:#111;width:30px;height:30px;display:grid;place-items:center;font-size:23px;font-weight:600}
   .yec-browser-rank{position:absolute;top:8px;left:8px;background:#111;color:#fff;padding:4px 8px;border-radius:4px;font-weight:800;font-size:13px}
   .yec-browser-title{display:block;font-weight:750;line-height:1.25;font-size:clamp(14px,1.8vw,20px);overflow-wrap:anywhere}
