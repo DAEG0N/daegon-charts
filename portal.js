@@ -1756,19 +1756,19 @@ function ensureYecBrowserStyle(){
   .yec-browser-select{display:block;max-width:100%;width:min(100%,320px);padding:12px;margin:0 0 22px;background:var(--card);color:var(--foreground);border:1px solid var(--border);font:inherit;border-radius:6px}
   .yec-browser-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;align-items:start}
   .yec-browser-card{display:block;width:100%;min-width:0;text-align:left;border:0;background:none;color:inherit;padding:0;cursor:pointer;font:inherit;text-decoration:none}
-  .yec-browser-card:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:12px}
-  .yec-browser-art{position:relative;aspect-ratio:1;margin-bottom:18px;border-radius:16px;background:var(--muted);isolation:isolate}
-  .yec-browser-art .ref-thumb{width:100%!important;height:100%!important;border-radius:16px!important;overflow:hidden;display:flex;align-items:center;justify-content:center}
-  .yec-browser-art .ref-thumb img{object-fit:contain!important;object-position:center!important;transform:none!important;scale:none!important}
+  .yec-browser-card:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:0!important}
+  .yec-browser-art{position:relative;aspect-ratio:1;margin-bottom:18px;border-radius:0!important;background:var(--muted);isolation:isolate}
+  .yec-browser-art .ref-thumb{width:100%!important;height:100%!important;border-radius:0!important;overflow:hidden;display:flex;align-items:center;justify-content:center}
+  .yec-browser-art .ref-thumb img{border-radius:0!important;object-fit:contain!important;object-position:center!important;transform:none!important;scale:none!important}
   .yec-browser-arrow{position:absolute;bottom:-9px;left:0;background:var(--accent,#00ef9c);color:#111;width:30px;height:30px;display:grid;place-items:center;font-size:23px;font-weight:600}
-  .yec-browser-rank{position:absolute;top:8px;left:8px;background:#111;color:#fff;padding:4px 8px;border-radius:4px;font-weight:800;font-size:13px}
+  .yec-browser-rank{position:absolute;top:8px;left:8px;background:#111;color:#fff;padding:4px 8px;border-radius:0!important;font-weight:800;font-size:13px}
   .yec-browser-title{display:block;font-weight:750;line-height:1.25;font-size:clamp(14px,1.8vw,20px);overflow-wrap:anywhere}
   .yec-browser-leader{display:block;font-size:13px;opacity:.75;margin-top:5px;overflow-wrap:anywhere}
   .yec-browser-detail{margin-top:24px;scroll-margin-top:100px}
   .yec-browser-detail[hidden]{display:none}
   .yec-browser-back{background:var(--card);color:inherit;border:1px solid var(--border);border-radius:5px;padding:9px 14px;cursor:pointer;font:inherit}
   @media(max-width:900px){.yec-browser-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}}
-  @media(max-width:600px){.yec-browser-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.yec-browser-art,.yec-browser-art .ref-thumb{border-radius:12px!important}}
+  @media(max-width:600px){.yec-browser-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.yec-browser-art,.yec-browser-art .ref-thumb{border-radius:0!important}}
   `;document.head.appendChild(style);
 }
 async function renderYearEndIndex(){
