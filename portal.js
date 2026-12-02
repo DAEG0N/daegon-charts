@@ -1789,7 +1789,7 @@ async function renderYearEndIndex(){
     {id:'yearEndAlbums',title:'Top 100 Albums'},{id:'yearEndTopAlbumSales',title:'Top Album Sales'},{id:'yearEndTopStreamingAlbums',title:'Top Streaming Albums'}
   ];
   const ARTIST_CHARTS=[
-    {id:'yearEndArtists',title:'Top Artists'},{id:'yecHot100Artists',title:'Daegon 100 — Artists'},{id:'yecArtist50Female',title:'Top Artists — Female'},{id:'yecArtist50Male',title:'Top Artists — Male'},{id:'yecArtist50DuoGroup',title:'Top Artists — Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums — Artists'},{id:'yecSalesArtists',title:'Top Sales Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs - Artists'}
+    {id:'yearEndArtists',title:'Top Artists'},{id:'yecHot100Artists',title:'Daegon 100 - Artists'},{id:'yecArtist50Female',title:'Top Artists - Female'},{id:'yecArtist50Male',title:'Top Artists - Male'},{id:'yecArtist50DuoGroup',title:'Top Artists - Duo/Group'},{id:'yearEndNewArtists',title:'Top New Artists'},{id:'yecTop100AlbumsArtists',title:'Top 100 Albums - Artists'},{id:'yecSalesArtists',title:'Top Sales Artists'},{id:'yecStreamingArtists',title:'Top Streaming Artists'},{id:'yecRadioSongsArtists',title:'Radio Songs - Artists'}
   ];
   const allCharts=[...SONG_CHARTS,...ALBUM_CHARTS,...ARTIST_CHARTS];
   const groups={
@@ -1840,7 +1840,7 @@ async function renderYearEndIndex(){
         'How the Year-End Charts work',
         [
           'Year-End Charts are calculated from the weekly Daegon archive for the selected calendar year (January 1 through December 31). They reward sustained chart performance across the year rather than simply reproducing one week or importing a separate year-end list.',
-          'Songs, albums and artists use the performance metric attached to their weekly chart. Additional artist views — including Female, Male, Duo/Group and New Artists — are filtered from the same underlying history using the project’s artist metadata and curated eligibility rules.'
+          'Songs, albums and artists use the performance metric attached to their weekly chart. Additional artist views - including Female, Male, Duo/Group and New Artists - are filtered from the same underlying history using the project’s artist metadata and curated eligibility rules.'
         ],
         [['/methodology','See the full methodology'],['/stats','Explore chart records']]
       )+
