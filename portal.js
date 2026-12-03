@@ -1833,7 +1833,12 @@ async function renderYearEndIndex(){
       return {id,kind:data.kind||officialYearEnd[id].kind,title:allCharts.find(x=>x.id===id)?.title||data.title,rows:data.entriesByYear[year]||[]};
     }));
     if(!root.isConnected||year!==selected||category!==browserSelected)return;
-    const entries=cards.filter(x=>x.status==='fulfilled').map(x=>x.value).filter(x=>x.rows.length);
+    let entries=cards.filter(x=>x.status==='fulfilled').map(x=>x.value).filter(x=>x.rows.length);
+    if(genre){
+      const maleTitle='Top '+category+' Artists - Male',femaleTitle='Top '+category+' Artists - Female';
+      const hasMale=entries.some(c=>c.title===maleTitle),hasFemale=entries.some(c=>c.title===femaleTitle);
+      if(!hasMale||!hasFemale)entries=entries.filter(c=>c.title!==maleTitle&&c.title!==femaleTitle);
+    }
     root.innerHTML=entries.length?'<div class="yec-browser-grid">'+entries.map((c,i)=>{
       const e=c.rows[0],art='<div class="yec-browser-art">'+refThumb(e,c.kind,true)+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
       const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(e.artist):'')+'</span>';
