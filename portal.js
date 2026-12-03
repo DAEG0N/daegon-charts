@@ -1812,7 +1812,20 @@ async function renderYearEndIndex(){
     const genre=YEC_GENRES.includes(category);
     const kinds=['song','album','artist'];
     const curatedGender=CURATED_YEC_GENRES[year]?.[category];
-    const genderCards=[['artistMale','Male'],['artistFemale','Female']].filter(([key])=>curatedGender?.[key]?.length).map(async ([key,label])=>({kind:'artist',title:'Top '+category+' Artists - '+label,rows:curatedGenreRows(await genreYearEntries(year,'artist'),'artist',curatedGender[key])}));
+    const genderCards=genre?['Male','Female'].map(async label=>{
+      const key='artist'+label;
+      let rows=[];
+      if(curatedGender&&Object.prototype.hasOwnProperty.call(curatedGender,key)){
+        rows=curatedGenreRows(await genreYearEntries(year,'artist'),'artist',curatedGender[key]);
+      }else if(Number(year)>=2017&&Number(year)<=2025&&curatedGender?.artist?.length){
+        const [list,meta]=await Promise.all([genreYearEntries(year,'artist'),loadExactArtistMetadata()]);
+        rows=curatedGenreRows(list,'artist',curatedGender.artist)
+          .filter(e=>confirmedArtistCategory(meta,e.name)===label.toUpperCase())
+          .sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position)
+          .slice(0,5).map((e,i)=>({...e,position:i+1}));
+      }
+      return {kind:'artist',title:'Top '+category+' Artists - '+label,rows};
+    }):[];
     const cards=await Promise.allSettled(genre?[...kinds.map(async kind=>({kind,title:'Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),rows:await yecGenreBrowserRows(year,category,kind)})),...genderCards]:(groups[category]||groups.Overall).map(async id=>{
       const data=await chartData(id);
       return {id,kind:data.kind||officialYearEnd[id].kind,title:allCharts.find(x=>x.id===id)?.title||data.title,rows:data.entriesByYear[year]||[]};
