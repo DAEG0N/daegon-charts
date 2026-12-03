@@ -1812,7 +1812,7 @@ async function renderYearEndIndex(){
     const genre=YEC_GENRES.includes(category);
     const kinds=['song','album','artist'];
     const curatedGender=CURATED_YEC_GENRES[year]?.[category];
-    const definitions=[['Male','MALE','artistMale'],['Female','FEMALE','artistFemale'],['Duo/Group','GROUP','artistGroup']];
+    const definitions=[['Duo/Group','GROUP','artistGroup'],['Female','FEMALE','artistFemale'],['Male','MALE','artistMale']];
     const limitRows=rows=>rows.slice(0,rows.length>=5?5:rows.length>=3?3:rows.length?1:0).map((e,i)=>({...e,position:i+1}));
     const sortRows=rows=>[...rows].sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position);
     async function splitArtists(title,base,metric,manual=null){
