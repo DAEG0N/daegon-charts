@@ -1797,22 +1797,13 @@ function ensureYecBrowserStyle(){
   .yec-feature-song .yec-feature-head h2{font-size:clamp(30px,5vw,64px);color:var(--accent);text-transform:uppercase;margin:0 0 18px;letter-spacing:-.04em}
   .yec-feature-song .yec-feature-head .yec-feature-view{display:inline-block;color:var(--accent)!important}
   .yec-feature-song .yec-feature-head .yec-feature-view:hover{color:#111!important}
-  .yec-feature-song .yec-feature-grid{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-areas:"leader leader heading heading heading heading" "leader leader second third fourth fifth";align-items:end}
-  .yec-feature-song .yec-feature-card:nth-of-type(2){grid-area:leader;align-self:start}
-  .yec-feature-song .yec-feature-card:nth-of-type(3){grid-area:second}
-  .yec-feature-song .yec-feature-card:nth-of-type(4){grid-area:third}
-  .yec-feature-song .yec-feature-card:nth-of-type(5){grid-area:fourth}
-  .yec-feature-song .yec-feature-card:nth-of-type(6){grid-area:fifth}
-  .yec-feature-song .yec-feature-card:nth-of-type(2) .yec-feature-rank{top:12px;left:12px;bottom:auto;font-size:clamp(28px,4vw,48px);height:clamp(44px,5vw,62px);min-width:clamp(44px,5vw,62px)}
   .yec-editorial .yec-browser{padding:var(--yec-space);margin:0;background:var(--card)}
   .yec-editorial .yec-browser>h2{font-weight:900;letter-spacing:-.02em}
   .yec-editorial .yec-browser-select,.yec-editorial .yec-browser-back{border-radius:0}
   .yec-editorial .yec-browser-rank{background:var(--accent);color:#111}
   @media(max-width:760px){
     .yec-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
-    .yec-feature-song .yec-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"heading heading" "leader leader" "second third" "fourth fifth";align-items:start}
     .yec-feature-song .yec-feature-head{margin-bottom:4px}
-    .yec-feature-song .yec-feature-card:nth-of-type(2){max-width:440px;width:100%;justify-self:center}
     .yec-feature-head{margin-bottom:18px}
     .yec-feature-rank{font-size:18px;height:28px;min-width:28px}
   }
@@ -1823,7 +1814,6 @@ function ensureYecBrowserStyle(){
   @media(min-width:761px){
     .yec-editorial .yec-feature-grid{max-width:940px;margin-inline:auto;gap:18px}
     .yec-editorial .yec-feature-head,.yec-editorial .yec-feature-kicker{max-width:940px;margin-inline:auto}
-    .yec-editorial .yec-feature-song .yec-feature-grid{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:minmax(110px,auto) auto;align-items:start}
     .yec-editorial .yec-feature-song .yec-feature-head{width:100%;margin:0}
     .yec-editorial .yec-feature-song .yec-feature-head h2{font-size:clamp(28px,3.3vw,46px)}
     .yec-editorial .yec-feature-song{padding-top:36px;padding-bottom:76px}
@@ -1831,7 +1821,6 @@ function ensureYecBrowserStyle(){
     .yec-editorial .yec-feature-name{font-size:16px}
     .yec-editorial .yec-feature-credit{font-size:14px}
     .yec-editorial .yec-feature-head h2{font-size:30px}
-    .yec-editorial .yec-feature-song .yec-feature-card:nth-of-type(2) .yec-feature-rank{height:46px;min-width:46px;font-size:36px}
     .yec-editorial .yec-browser-grid{max-width:940px;margin-inline:auto}
   }
   @media(min-width:1350px){
@@ -1845,17 +1834,30 @@ function ensureYecBrowserStyle(){
   .yec-editorial .yec-feature-name{margin:0;line-height:1.22}
   .yec-editorial .yec-feature-credit{margin:4px 0 0;line-height:1.25}
   @media(min-width:761px){
-    .yec-editorial .yec-feature-song .yec-feature-grid{align-items:start!important;grid-template-rows:auto auto;row-gap:18px}
     .yec-editorial .yec-feature-song .yec-feature-head{align-self:start!important}
-    .yec-editorial .yec-feature-song .yec-feature-card:nth-of-type(n+3){align-self:start!important}
+  }
+
+  .yec-editorial .yec-song-overview{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,4fr);gap:20px;max-width:940px;margin-inline:auto;align-items:start}
+  .yec-editorial .yec-song-leader,.yec-editorial .yec-song-side{min-width:0}
+  .yec-editorial .yec-song-side{display:flex;flex-direction:column;align-items:stretch}
+  .yec-editorial .yec-song-side .yec-feature-head{display:block;margin:0;width:100%;max-width:none;flex:none}
+  .yec-editorial .yec-song-side .yec-feature-head h2{font-size:clamp(26px,3vw,44px);line-height:1.06}
+  .yec-editorial .yec-song-runners{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:start!important;margin-top:clamp(24px,4vw,52px)}
+  .yec-editorial .yec-song-runners>.yec-feature-card{align-self:start!important;margin:0!important;min-width:0}
+  .yec-editorial .yec-song-runners .yec-feature-art{width:100%;aspect-ratio:1;flex:none;margin:0 0 14px!important}
+  .yec-editorial .yec-song-leader .yec-feature-rank{top:12px;left:12px;bottom:auto;height:46px;min-width:46px;font-size:36px}
+  @media(max-width:760px){
+    .yec-editorial .yec-song-overview{grid-template-columns:1fr;gap:24px}
+    .yec-editorial .yec-song-leader{max-width:400px;width:100%;justify-self:center}
+    .yec-editorial .yec-song-runners{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px;margin-top:24px}
   }
   `;document.head.appendChild(style);
 }
 function yecEditorialTop5(title,entries,kind,path,year){
   if(!entries?.length)return '';
   const head='<div class="yec-feature-head"><h2>'+esc(title)+'</h2><a class="yec-feature-view" href="'+escAttr(appHref(path))+'" data-portal-link="'+escAttr(path)+'">VIEW CHART</a></div>';
-  const cards=entries.slice(0,5).map((e,i)=>'<div class="yec-feature-card"><div class="yec-feature-art">'+refThumb(e,kind,true)+'<span class="yec-feature-rank">'+(i+1)+'</span></div><div class="yec-feature-name">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="yec-feature-credit">'+artistLink(e.artist||'')+'</div>')+'</div>').join('');
-  return '<section class="yec-feature yec-feature-'+kind+'">'+(kind==='song'?'<div class="yec-feature-kicker">Year-End Charts '+esc(year)+'</div><div class="yec-feature-grid">'+head+cards+'</div>':head+'<div class="yec-feature-grid">'+cards+'</div>')+'</section>';
+  const cards=entries.slice(0,5).map((e,i)=>'<div class="yec-feature-card"><div class="yec-feature-art">'+refThumb(e,kind,true)+'<span class="yec-feature-rank">'+(i+1)+'</span></div><div class="yec-feature-name">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="yec-feature-credit">'+artistLink(e.artist||'')+'</div>')+'</div>');
+  return '<section class="yec-feature yec-feature-'+kind+'">'+(kind==='song'?'<div class="yec-feature-kicker">Year-End Charts '+esc(year)+'</div><div class="yec-song-overview"><div class="yec-song-leader">'+cards[0]+'</div><div class="yec-song-side">'+head+'<div class="yec-song-runners">'+cards.slice(1).join('')+'</div></div></div>':head+'<div class="yec-feature-grid">'+cards.join('')+'</div>')+'</section>';
 }
 async function renderYearEndIndex(){
   loading('Year-End Charts');
