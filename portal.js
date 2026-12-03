@@ -1207,10 +1207,11 @@ async function renderDetail(kind,slug){
 // Calendar-year YEC; release completed editions only after the local year ends.
 function yecEnd(year){return String(year)+'-12-31'}
 function yecYear(date){return date.slice(0,4)}
+function completedCalendarYec2026(){return Number(new Intl.DateTimeFormat('en',{timeZone:'America/Maceio',year:'numeric'}).format(new Date()))>2026;}
 function completedYecYear(year){
   const localDate=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Maceio',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
   const currentYear=Number(localDate.find(p=>p.type==='year').value);
-  return Number(year)<currentYear;
+  return Number(year)<currentYear||(Number(year)===2026&&currentYear===2026);
 }
 function yecPeriodLabel(year){
   const first=String(year)+'-01-01';
@@ -1845,6 +1846,7 @@ async function renderYearEndIndex(){
         [['/methodology','See the full methodology'],['/stats','Explore chart records']]
       )+
       originalYearControls('Year',years,selected,'year')+
+      (selected==='2026'&&!completedCalendarYec2026()?'<p class="orig-period-label">2026 provisional - rankings to date</p>':'')+
       originalTop5('Daegon 100',(songs.entriesByYear[selected]||[]).slice(0,5),'song','/year-end/yearEndSongs?year='+encodeURIComponent(selected))+
       originalTop5('Top 100 Albums',(albums.entriesByYear[selected]||[]).slice(0,5),'album','/year-end/yearEndAlbums?year='+encodeURIComponent(selected))+
       originalTop5('Top Artists',(artists.entriesByYear[selected]||[]).slice(0,5),'artist','/year-end/yearEndArtists?year='+encodeURIComponent(selected))+
