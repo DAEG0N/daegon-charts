@@ -1774,7 +1774,55 @@ function ensureYecBrowserStyle(){
   .yec-browser-back{background:var(--card);color:inherit;border:1px solid var(--border);border-radius:5px;padding:9px 14px;cursor:pointer;font:inherit}
   @media(max-width:900px){.yec-browser-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}}
   @media(max-width:600px){.yec-browser-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.yec-browser-art,.yec-browser-art .ref-thumb{border-radius:0!important}}
+
+  .yec-editorial{--yec-space:clamp(16px,3vw,40px)}
+  .yec-editorial .yec-feature{padding:var(--yec-space);margin:0 0 22px;background:var(--card);color:var(--foreground);min-width:0;border-radius:0}
+  .yec-editorial .yec-feature-song{background:linear-gradient(180deg,color-mix(in srgb,var(--accent) 28%,#141414),#080808 85%);color:#fff;padding-top:clamp(24px,4vw,52px);padding-bottom:clamp(30px,5vw,64px)}
+  .yec-feature-kicker{font-size:12px;letter-spacing:.28em;font-weight:800;color:var(--accent);border-bottom:1px solid var(--accent);padding:0 0 12px;margin-bottom:clamp(20px,5vw,60px);text-transform:uppercase}
+  .yec-feature-kicker:before{content:'';display:inline-block;width:12px;height:22px;background:var(--accent);vertical-align:middle;margin-right:14px}
+  .yec-feature-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 24px}
+  .yec-feature-head h2{font-size:clamp(24px,3vw,38px);font-weight:900;line-height:1.05;margin:0;color:inherit;letter-spacing:-.035em}
+  .yec-feature-view{color:inherit!important;border:1px solid currentColor;border-radius:0;padding:7px 12px;font-size:11px;font-weight:700;letter-spacing:.12em;white-space:nowrap;text-decoration:none!important}
+  .yec-feature-view:hover{background:var(--accent);color:#111!important;border-color:var(--accent)}
+  .yec-feature-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2vw,24px);align-items:start}
+  .yec-feature-card{min-width:0;color:inherit}
+  .yec-feature-art{position:relative;aspect-ratio:1;margin-bottom:17px;background:var(--muted);isolation:isolate}
+  .yec-editorial .yec-feature-art .ref-thumb{width:100%!important;height:100%!important;aspect-ratio:1!important;border-radius:0!important;overflow:hidden!important;margin:0!important}
+  .yec-editorial .yec-feature-art img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;border-radius:0!important;transform:none!important;scale:none!important}
+  .yec-feature-rank{position:absolute;bottom:-8px;left:0;min-width:32px;height:32px;padding:0 8px;display:grid;place-items:center;background:var(--accent);color:#111;font-weight:900;font-size:22px;line-height:1;z-index:2}
+  .yec-feature-name{font-size:clamp(14px,1.65vw,20px);font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+  .yec-feature-credit{font-size:clamp(12px,1.4vw,17px);line-height:1.3;opacity:.82;margin-top:4px;overflow-wrap:anywhere}
+  .yec-feature-name a,.yec-feature-credit a{color:inherit!important}
+  .yec-feature-song .yec-feature-head{display:block;grid-area:heading;align-self:start;margin:0}
+  .yec-feature-song .yec-feature-head h2{font-size:clamp(30px,5vw,64px);color:var(--accent);text-transform:uppercase;margin:0 0 18px;letter-spacing:-.04em}
+  .yec-feature-song .yec-feature-head .yec-feature-view{display:inline-block;color:var(--accent)!important}
+  .yec-feature-song .yec-feature-head .yec-feature-view:hover{color:#111!important}
+  .yec-feature-song .yec-feature-grid{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-areas:"leader leader heading heading heading heading" "leader leader second third fourth fifth";align-items:end}
+  .yec-feature-song .yec-feature-card:nth-of-type(2){grid-area:leader;align-self:start}
+  .yec-feature-song .yec-feature-card:nth-of-type(3){grid-area:second}
+  .yec-feature-song .yec-feature-card:nth-of-type(4){grid-area:third}
+  .yec-feature-song .yec-feature-card:nth-of-type(5){grid-area:fourth}
+  .yec-feature-song .yec-feature-card:nth-of-type(6){grid-area:fifth}
+  .yec-feature-song .yec-feature-card:nth-of-type(2) .yec-feature-rank{top:12px;left:12px;bottom:auto;font-size:clamp(28px,4vw,48px);height:clamp(44px,5vw,62px);min-width:clamp(44px,5vw,62px)}
+  .yec-editorial .yec-browser{padding:var(--yec-space);margin:0;background:var(--card)}
+  .yec-editorial .yec-browser>h2{font-weight:900;letter-spacing:-.02em}
+  .yec-editorial .yec-browser-select,.yec-editorial .yec-browser-back{border-radius:0}
+  .yec-editorial .yec-browser-rank{background:var(--accent);color:#111}
+  @media(max-width:760px){
+    .yec-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+    .yec-feature-song .yec-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"heading heading" "leader leader" "second third" "fourth fifth";align-items:start}
+    .yec-feature-song .yec-feature-head{margin-bottom:4px}
+    .yec-feature-song .yec-feature-card:nth-of-type(2){max-width:440px;width:100%;justify-self:center}
+    .yec-feature-head{margin-bottom:18px}
+    .yec-feature-rank{font-size:18px;height:28px;min-width:28px}
+  }
   `;document.head.appendChild(style);
+}
+function yecEditorialTop5(title,entries,kind,path,year){
+  if(!entries?.length)return '';
+  const head='<div class="yec-feature-head"><h2>'+esc(title)+'</h2><a class="yec-feature-view" href="'+escAttr(appHref(path))+'" data-portal-link="'+escAttr(path)+'">VIEW CHART</a></div>';
+  const cards=entries.slice(0,5).map((e,i)=>'<div class="yec-feature-card"><div class="yec-feature-art">'+refThumb(e,kind,true)+'<span class="yec-feature-rank">'+(i+1)+'</span></div><div class="yec-feature-name">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="yec-feature-credit">'+artistLink(e.artist||'')+'</div>')+'</div>').join('');
+  return '<section class="yec-feature yec-feature-'+kind+'">'+(kind==='song'?'<div class="yec-feature-kicker">Year-End Charts '+esc(year)+'</div><div class="yec-feature-grid">'+head+cards+'</div>':head+'<div class="yec-feature-grid">'+cards+'</div>')+'</section>';
 }
 async function renderYearEndIndex(){
   loading('Year-End Charts');
@@ -1908,7 +1956,7 @@ async function renderYearEndIndex(){
     bindLinks();hydratePortalImages();
   }
   const draw=()=>{
-    const main='<div class="orig-page">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual calendar-year rankings from June 24, 2017 onward')+
+    const main='<div class="orig-page yec-editorial">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual calendar-year rankings from June 24, 2017 onward')+
       editorialBlock(
         'How the Year-End Charts work',
         [
@@ -1919,9 +1967,9 @@ async function renderYearEndIndex(){
       )+
       originalYearControls('Year',years,selected,'year')+
       (selected==='2026'&&!completedCalendarYec2026()?'<p class="orig-period-label">2026 provisional - rankings to date</p>':'')+
-      originalTop5('Daegon 100',(songs.entriesByYear[selected]||[]).slice(0,5),'song','/year-end/yearEndSongs?year='+encodeURIComponent(selected))+
-      originalTop5('Top 100 Albums',(albums.entriesByYear[selected]||[]).slice(0,5),'album','/year-end/yearEndAlbums?year='+encodeURIComponent(selected))+
-      originalTop5('Top Artists',(artists.entriesByYear[selected]||[]).slice(0,5),'artist','/year-end/yearEndArtists?year='+encodeURIComponent(selected))+
+      yecEditorialTop5('Daegon 100 Songs',(songs.entriesByYear[selected]||[]).slice(0,5),'song','/year-end/yearEndSongs?year='+encodeURIComponent(selected),selected)+
+      yecEditorialTop5('Top 100 Albums',(albums.entriesByYear[selected]||[]).slice(0,5),'album','/year-end/yearEndAlbums?year='+encodeURIComponent(selected),selected)+
+      yecEditorialTop5('Top Artists',(artists.entriesByYear[selected]||[]).slice(0,5),'artist','/year-end/yearEndArtists?year='+encodeURIComponent(selected),selected)+
       '<section class="yec-browser"><h2>Browse All Year-End Charts</h2><select class="yec-browser-select" id="yec-browser-select" aria-label="Select chart category">'+browserOptions.map(g=>'<option '+(g===browserSelected?'selected ':'')+'value="'+escAttr(g)+'">'+esc(g==='Dance/Eletronic'?'Dance/Electronic':g)+'</option>').join('')+'</select><div id="yec-browser-grid"></div><div id="yec-browser-detail" class="yec-browser-detail" hidden></div></section>'+
       '<div class="orig-bottom-control">'+originalYearControls('Year',years,selected,'yearbottom')+'</div></div>';
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Year-End Charts','The definitive year-end rankings across every chart.','/year-end');
