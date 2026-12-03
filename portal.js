@@ -1252,7 +1252,7 @@ async function computeYearEndExact(weeklyId){
   generatedYecCache.set(weeklyId,job);
   try{return await job}catch(err){generatedYecCache.delete(weeklyId);throw err}
 }
-async function computeArtistAggregateExact(weeklyId,title,metricField){
+async function computeArtistAggregateExact(weeklyId,title,metricField,limit=20){
   const chartData=await loadOfficialPeriodWeekly(weeklyId),years={};
   for(const date of chartData.dates){
     const year=yecYear(date);if(!years[year])years[year]={};
@@ -1265,7 +1265,7 @@ async function computeArtistAggregateExact(weeklyId,title,metricField){
   }
   const entriesByYear={};
   for(const [year,obj] of Object.entries(years)){
-    entriesByYear[year]=Object.values(obj).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,20).map((e,i)=>({position:i+1,name:e.name,artist:e.artist,peak:e.peak,weeks:e.weeks,weeksAt1:e.weeksAt1,totalUnits:e.totalUnits,entries:e.entriesSet.size,kind:'artist'}));
+    entriesByYear[year]=Object.values(obj).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,limit).map((e,i)=>({position:i+1,name:e.name,artist:e.artist,peak:e.peak,weeks:e.weeks,weeksAt1:e.weeksAt1,totalUnits:e.totalUnits,entries:e.entriesSet.size,kind:'artist'}));
   }
   return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:'artist',title};
 }
@@ -1724,11 +1724,11 @@ function curatedGenreRows(list,kind,selection){
     return {...match,position:i+1};
   });
 }
-function genreCards(title,rows,kind,curated=false){
+function genreCards(title,rows,kind,curated=false,metricOverride=''){
   const limit=curated?rows.length:rows.length>=10?10:Math.min(5,rows.length);
   return '<section class="orig-top5"><h2>'+esc(title)+' - Top '+limit+'</h2><div class="exact-goat-page"><div class="exact-chart-list">'+rows.slice(0,limit).map((e,i)=>{
-    const rank=i+1, metric=kind==='song'?'TOTAL POINTS':'TOTAL UNITS';
-    return '<article class="chart-card goat-weekly-card"><div class="desktop-row"><div class="rank-wrap"><div class="rank-num">'+rank+'</div></div><div class="cover">'+refThumb(e,kind,true)+'</div><div class="entry"><div class="entry-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="artist">'+artistLink(e.artist)+'</div>')+'</div><div class="right"><div class="actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div></div><div class="mobile-row"><div class="m-rank"><div class="m-rank-num">'+rank+'</div></div><div class="m-cover">'+refThumb(e,kind,true)+'</div><div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="m-artist">'+artistLink(e.artist)+'</div>')+'</div><div class="m-actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div><div class="details-panel goat-weekly-details"><div class="details-grid"><div class="detail-box"><span>'+metric+'</span><strong>'+(e.totalUnits==null?'—':fmtNum(e.totalUnits))+'</strong></div></div></div></article>';
+    const rank=i+1, metric=metricOverride||(kind==='song'?'TOTAL POINTS':'TOTAL UNITS');
+    return '<article class="chart-card goat-weekly-card"><div class="desktop-row"><div class="rank-wrap"><div class="rank-num">'+rank+'</div></div><div class="cover">'+refThumb(e,kind,true)+'</div><div class="entry"><div class="entry-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="artist">'+artistLink(e.artist)+'</div>')+'</div><div class="right"><div class="actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div></div><div class="mobile-row"><div class="m-rank"><div class="m-rank-num">'+rank+'</div></div><div class="m-cover">'+refThumb(e,kind,true)+'</div><div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="m-artist">'+artistLink(e.artist)+'</div>')+'</div><div class="m-actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div><div class="details-panel goat-weekly-details"><div class="details-grid"><div class="detail-box"><span>'+metric+'</span><strong>'+(e.totalUnits==null?'—':metric==='TOTAL STREAMS'?fmtYecStreams(e.totalUnits):fmtNum(e.totalUnits))+'</strong></div></div></div></article>';
   }).join('')+'</div></div>'+(!limit?'<p>No classified eligible entries yet.</p>':'')+'</section>';
 }
 async function yecGenreBrowserRows(year,genre,kind){
@@ -1812,33 +1812,52 @@ async function renderYearEndIndex(){
     const genre=YEC_GENRES.includes(category);
     const kinds=['song','album','artist'];
     const curatedGender=CURATED_YEC_GENRES[year]?.[category];
-    const genderCards=genre?['Male','Female'].map(async label=>{
-      const key='artist'+label;
-      let rows=[];
-      if(curatedGender&&Object.prototype.hasOwnProperty.call(curatedGender,key)){
-        rows=curatedGenreRows(await genreYearEntries(year,'artist'),'artist',curatedGender[key]);
-      }else if(Number(year)>=2017&&Number(year)<=2025&&curatedGender?.artist?.length){
-        const [list,meta]=await Promise.all([genreYearEntries(year,'artist'),loadExactArtistMetadata()]);
-        rows=curatedGenreRows(list,'artist',curatedGender.artist)
-          .filter(e=>confirmedArtistCategory(meta,e.name)===label.toUpperCase())
-          .sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position)
-          .slice(0,5).map((e,i)=>({...e,position:i+1}));
+    const definitions=[['Male','MALE','artistMale'],['Female','FEMALE','artistFemale'],['Duo/Group','GROUP','artistGroup']];
+    const limitRows=rows=>rows.slice(0,rows.length>=5?5:rows.length>=3?3:rows.length?1:0).map((e,i)=>({...e,position:i+1}));
+    const sortRows=rows=>[...rows].sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position);
+    async function splitArtists(title,base,metric,manual=null){
+      const meta=await loadExactArtistMetadata();
+      const list=manual?await genreYearEntries(year,'artist'):null;
+      const slices=definitions.map(([label,classification,key])=>{
+        const rows=manual&&Object.prototype.hasOwnProperty.call(manual,key)
+          ?curatedGenreRows(list,'artist',manual[key])
+          :sortRows(base.filter(e=>confirmedArtistCategory(meta,e.name)===classification));
+        return {kind:'artist',title:title+' - '+label,rows:limitRows(rows),metric};
+      }).filter(c=>c.rows.length);
+      return slices.length>=2?slices:[];
+    }
+    const excluded=new Set(['yecArtist50DuoGroup','yecArtist50Female','yecArtist50Male']);
+    const aggregateDefs={yecHot100Artists:['songs','points','TOTAL POINTS'],yecTop100AlbumsArtists:['albums','units','TOTAL UNITS'],yecRadioSongsArtists:['radioSongs','audience','TOTAL AUDIENCE']};
+    async function fullArtistData(id){
+      const key='full:'+id;
+      if(!chartCache.has(key)){
+        let job;
+        if(id==='yearEndArtists')job=computeTopArtistsYec(false);
+        else if(id==='yecStreamingArtists'||id==='yecSalesArtists')job=combinedArtistPeriods(id==='yecStreamingArtists'?'streams':'sales','year').then(entriesByYear=>({entriesByYear}));
+        else {const def=aggregateDefs[id];job=computeArtistAggregateExact(def[0],officialYearEnd[id].title,def[1],undefinedFullLimit);}
+        chartCache.set(key,job.catch(e=>{chartCache.delete(key);throw e}));
       }
-      const limit=rows.length>=5?5:rows.length>=3?3:rows.length>=1?1:0;
-      rows=rows.slice(0,limit).map((e,i)=>({...e,position:i+1}));
-      return {kind:'artist',title:'Top '+category+' Artists - '+label,rows};
-    }):[];
-    const cards=await Promise.allSettled(genre?[...kinds.map(async kind=>({kind,title:'Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),rows:await yecGenreBrowserRows(year,category,kind)})),...genderCards]:(groups[category]||groups.Overall).map(async id=>{
+      return chartCache.get(key);
+    }
+    const undefinedFullLimit=Infinity;
+    const cards=await Promise.allSettled(genre?kinds.map(async kind=>{
+      const title='Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]);
+      const rows=await yecGenreBrowserRows(year,category,kind);
+      const card={kind,title,rows};
+      if(kind!=='artist'||!rows.length)return [card];
+      try{return [card,...await splitArtists(title,rows,'TOTAL UNITS',curatedGender)]}
+      catch(e){console.warn('Genre artist subdivisions unavailable',e);return [card]}
+    }):(groups[category]||groups.Overall).filter(id=>!excluded.has(id)).map(async id=>{
       const data=await chartData(id);
-      return {id,kind:data.kind||officialYearEnd[id].kind,title:allCharts.find(x=>x.id===id)?.title||data.title,rows:data.entriesByYear[year]||[]};
+      const kind=data.kind||officialYearEnd[id].kind,title=allCharts.find(x=>x.id===id)?.title||data.title,rows=data.entriesByYear[year]||[];
+      const card={id,kind,title,rows};
+      if(kind!=='artist'||id==='yearEndNewArtists'||!rows.length)return [card];
+      const metric=aggregateDefs[id]?.[2]||(id==='yecStreamingArtists'?'TOTAL STREAMS':id==='yecSalesArtists'?'TOTAL SALES':'TOTAL UNITS');
+      try{const full=await fullArtistData(id);return [card,...await splitArtists(title,full.entriesByYear[year]||[],metric)]}
+      catch(e){console.warn('Artist subdivisions unavailable',e);return [card]}
     }));
     if(!root.isConnected||year!==selected||category!==browserSelected)return;
-    let entries=cards.filter(x=>x.status==='fulfilled').map(x=>x.value).filter(x=>x.rows.length);
-    if(genre){
-      const maleTitle='Top '+category+' Artists - Male',femaleTitle='Top '+category+' Artists - Female';
-      const hasMale=entries.some(c=>c.title===maleTitle),hasFemale=entries.some(c=>c.title===femaleTitle);
-      if(!hasMale||!hasFemale)entries=entries.filter(c=>c.title!==maleTitle&&c.title!==femaleTitle);
-    }
+    const entries=cards.filter(x=>x.status==='fulfilled').flatMap(x=>x.value).filter(x=>x.rows.length);
     root.innerHTML=entries.length?'<div class="yec-browser-grid">'+entries.map((c,i)=>{
       const e=c.rows[0],art='<div class="yec-browser-art">'+refThumb(e,c.kind,true)+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
       const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(e.artist):'')+'</span>';
@@ -1850,7 +1869,7 @@ async function renderYearEndIndex(){
       const c=entries[Number(btn.dataset.yecBrowserCard)];
       root.querySelectorAll('[data-yec-browser-card]').forEach(b=>b.setAttribute('aria-expanded',String(b===btn)));
       detail.hidden=false;
-      detail.innerHTML='<button type="button" class="yec-browser-back">← Back to chart leaders</button>'+genreCards(c.title,c.rows,c.kind,true);
+      detail.innerHTML='<button type="button" class="yec-browser-back">← Back to chart leaders</button>'+genreCards(c.title,c.rows,c.kind,true,c.metric);
       detail.querySelector('.yec-browser-back').onclick=()=>{detail.hidden=true;detail.innerHTML='';btn.setAttribute('aria-expanded','false');btn.focus();btn.scrollIntoView({block:'nearest'})};
       detail.querySelectorAll('[data-genre-detail]').forEach(b=>b.onclick=()=>{const article=b.closest('article'),open=article.querySelector('.details-panel').classList.toggle('open');article.querySelectorAll('[data-genre-detail]').forEach(x=>{x.textContent=open?'−':'+';x.setAttribute('aria-expanded',String(open))})});
       bindLinks();hydratePortalImages();detail.scrollIntoView({block:'start',behavior:'smooth'});
