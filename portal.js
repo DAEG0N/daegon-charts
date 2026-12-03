@@ -1211,7 +1211,11 @@ function completedCalendarYec2026(){return Number(new Intl.DateTimeFormat('en',{
 function completedYecYear(year){
   const localDate=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Maceio',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
   const currentYear=Number(localDate.find(p=>p.type==='year').value);
-  return Number(year)<currentYear||(Number(year)===2026&&currentYear===2026);
+  if(Number(year)===2026){
+    const date=Object.fromEntries(localDate.map(p=>[p.type,p.value]));
+    return date.year+'-'+date.month+'-'+date.day>='2026-12-31';
+  }
+  return Number(year)<currentYear;
 }
 function yecPeriodLabel(year){
   const first=String(year)+'-01-01';
