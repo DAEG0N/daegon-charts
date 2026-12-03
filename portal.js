@@ -1837,6 +1837,18 @@ function ensureYecBrowserStyle(){
   @media(min-width:1350px){
     body.portal-mode .orig-page.yec-editorial{max-width:1120px!important}
   }
+
+  /* Anchor artwork, not the bottom of variable-length titles. */
+  .yec-editorial .yec-feature-card{align-self:start!important;display:flex;flex-direction:column;justify-content:flex-start;min-width:0}
+  .yec-editorial .yec-feature-art{flex:none;width:100%;aspect-ratio:1;box-sizing:border-box;margin:0 0 14px}
+  .yec-editorial .yec-feature-name,.yec-editorial .yec-feature-credit{position:static;white-space:normal;overflow-wrap:anywhere}
+  .yec-editorial .yec-feature-name{margin:0;line-height:1.22}
+  .yec-editorial .yec-feature-credit{margin:4px 0 0;line-height:1.25}
+  @media(min-width:761px){
+    .yec-editorial .yec-feature-song .yec-feature-grid{align-items:start!important;grid-template-rows:auto auto;row-gap:18px}
+    .yec-editorial .yec-feature-song .yec-feature-head{align-self:start!important}
+    .yec-editorial .yec-feature-song .yec-feature-card:nth-of-type(n+3){align-self:start!important}
+  }
   `;document.head.appendChild(style);
 }
 function yecEditorialTop5(title,entries,kind,path,year){
