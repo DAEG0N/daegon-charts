@@ -1858,6 +1858,11 @@ function ensureYecBrowserStyle(){
     .yec-editorial .yec-song-leader{max-width:400px;width:100%;justify-self:center}
     .yec-editorial .yec-song-runners{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px;margin-top:24px}
   }
+
+  /* Match Browse artwork to the five-column featured artist grid. */
+  .yec-editorial .yec-browser-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:28px clamp(12px,2vw,24px);align-items:start}
+  @media(min-width:761px){.yec-editorial .yec-browser-grid{max-width:940px;gap:28px 18px;margin-inline:auto}}
+  @media(max-width:760px){.yec-editorial .yec-browser-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
   `;document.head.appendChild(style);
 }
 function yecEditorialTop5(title,entries,kind,path,year){
