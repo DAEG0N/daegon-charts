@@ -1840,14 +1840,41 @@ async function renderYearEndIndex(){
       return chartCache.get(key);
     }
     const undefinedFullLimit=Infinity;
-    const cards=await Promise.allSettled(genre?kinds.map(async kind=>{
+    async function newGenreArtistCard(){
+      const curated=CURATED_YEC_GENRES[year]||{},newCandidates=CURATED_NEW_ARTISTS_EXACT[year]||[];
+      const norm=name=>genreIdentity('artist',{name});
+      const eligibleKeys=new Set(newCandidates.map(norm));
+      const [base,metadata]=await Promise.all([genreYearEntries(year,'artist'),loadGenreMetadata().catch(()=>({entries:{}}))]);
+      // Prefer the user's classifications for the selected year (including gender-specific lists).
+      // Use verified historical artist genre classifications only when no editorial category exists.
+      function artistGenres(e){
+        const key=norm(e.name);
+        const fromYear=Object.entries(curated).filter(([,v])=>['artist','artistMale','artistFemale','artistGroup'].some(k=>(v[k]||[]).some(n=>norm(Array.isArray(n)?n[0]:n)===key))).map(([g])=>g);
+        if(fromYear.length)return fromYear;
+        const historical=new Set();
+        for(const data of Object.values(CURATED_YEC_GENRES))for(const [g,v] of Object.entries(data)){
+          if((v.artist||[]).some(n=>norm(Array.isArray(n)?n[0]:n)===key))historical.add(g);
+        }
+        if(historical.size)return [...historical];
+        const entry=metadata.entries?.[key];
+        if(!entry?.genre||entry.source==='unresolved')return [];
+        const g=String(entry.genre);
+        return genreCategories(g).concat(/alternativo/i.test(g)?['Rock & Alternative']:[]);
+      }
+      const seen=new Set();
+      const matches=base.filter(e=>eligibleKeys.has(norm(e.name))&&e.totalUnits>0&&artistGenres(e).includes(category)).filter(e=>{const k=norm(e.name);if(seen.has(k))return false;seen.add(k);return true});
+      const rows=limitRows(sortRows(matches));
+      const display=category==='Dance/Eletronic'?'Dance/Electronic':category;
+      return [{kind:'artist',title:'Top New '+display+' '+(rows.length===1?'Artist':'Artists'),rows,metric:'TOTAL UNITS'}];
+    }
+    const cards=await Promise.allSettled(genre?[...kinds.map(async kind=>{
       const title='Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]);
       const rows=await yecGenreBrowserRows(year,category,kind);
       const card={kind,title,rows};
       if(kind!=='artist'||!rows.length)return [card];
       try{return [card,...await splitArtists(title,rows,'TOTAL UNITS',curatedGender)]}
       catch(e){console.warn('Genre artist subdivisions unavailable',e);return [card]}
-    }):(groups[category]||groups.Overall).filter(id=>!excluded.has(id)).map(async id=>{
+    }),newGenreArtistCard()]:(groups[category]||groups.Overall).filter(id=>!excluded.has(id)).map(async id=>{
       const data=await chartData(id);
       const kind=data.kind||officialYearEnd[id].kind,title=allCharts.find(x=>x.id===id)?.title||data.title,rows=data.entriesByYear[year]||[];
       const card={id,kind,title,rows};
