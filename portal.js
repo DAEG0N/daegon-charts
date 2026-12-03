@@ -773,7 +773,7 @@ async function renderHome(){
     '<div id="refTopCharts">'+topSection('songs')+'</div>'+numberOnes+first+beat+
     '<a href="'+appHref('/chart-battle')+'" data-portal-link="/chart-battle" class="ref-battle-float"><span>VS</span><div><small>New Mini-Game!</small><strong>Play Chart Battle 🏆</strong></div></a>';
 
-  setMode(true);portalEl.innerHTML=shellHtml(main,true);setMeta('Daegon Charts — Weekly Music Charts & Historical Archive','Weekly music charts, year-end rankings and greatest of all time lists.','/',true);
+  setMode(true);portalEl.innerHTML=shellHtml(main,true);setMeta('Daegon Charts - Weekly Music Charts & Historical Archive','Weekly music charts, year-end rankings and greatest of all time lists.','/',true);
   bindLinks();hydratePortalImages();hydrateChartBeatDeezer();bindHomeSidebar();
 
   let active='songs';
