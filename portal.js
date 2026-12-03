@@ -1846,6 +1846,13 @@ function ensureYecBrowserStyle(){
   .yec-editorial .yec-song-runners>.yec-feature-card{align-self:start!important;margin:0!important;min-width:0}
   .yec-editorial .yec-song-runners .yec-feature-art{width:100%;aspect-ratio:1;flex:none;margin:0 0 14px!important}
   .yec-editorial .yec-song-leader .yec-feature-rank{top:12px;left:12px;bottom:auto;height:46px;min-width:46px;font-size:36px}
+  @media(min-width:761px){
+    /* Align all five artwork bottoms, independently of title height. */
+    .yec-editorial .yec-song-overview{container-type:inline-size;--yec-leader-size:calc((100cqw - 20px)/3);--yec-runner-size:calc(((100cqw - 20px)*2/3 - 54px)/4)}
+    .yec-editorial .yec-song-side{display:grid;grid-template-rows:minmax(0,calc(var(--yec-leader-size) - var(--yec-runner-size))) auto;align-items:start}
+    .yec-editorial .yec-song-runners{margin-top:0!important}
+    .yec-editorial .yec-song-leader .yec-feature-art,.yec-editorial .yec-song-runners .yec-feature-art{margin-bottom:14px!important}
+  }
   @media(max-width:760px){
     .yec-editorial .yec-song-overview{grid-template-columns:1fr;gap:24px}
     .yec-editorial .yec-song-leader{max-width:400px;width:100%;justify-self:center}
