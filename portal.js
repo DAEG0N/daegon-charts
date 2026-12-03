@@ -1816,6 +1816,27 @@ function ensureYecBrowserStyle(){
     .yec-feature-head{margin-bottom:18px}
     .yec-feature-rank{font-size:18px;height:28px;min-width:28px}
   }
+
+  /* Editorial overview: keep the complete chart within a comfortable reading width. */
+  body.portal-mode .orig-page.yec-editorial{width:100%;max-width:1160px!important;margin-inline:auto!important;box-sizing:border-box}
+  .yec-editorial .yec-feature,.yec-editorial .yec-browser{box-sizing:border-box;padding-inline:clamp(18px,4.2vw,56px)}
+  @media(min-width:761px){
+    .yec-editorial .yec-feature-grid{max-width:940px;margin-inline:auto;gap:18px}
+    .yec-editorial .yec-feature-head,.yec-editorial .yec-feature-kicker{max-width:940px;margin-inline:auto}
+    .yec-editorial .yec-feature-song .yec-feature-grid{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:minmax(110px,auto) auto;align-items:start}
+    .yec-editorial .yec-feature-song .yec-feature-head{width:100%;margin:0}
+    .yec-editorial .yec-feature-song .yec-feature-head h2{font-size:clamp(28px,3.3vw,46px)}
+    .yec-editorial .yec-feature-song{padding-top:36px;padding-bottom:76px}
+    .yec-editorial .yec-feature-kicker{margin-bottom:54px}
+    .yec-editorial .yec-feature-name{font-size:16px}
+    .yec-editorial .yec-feature-credit{font-size:14px}
+    .yec-editorial .yec-feature-head h2{font-size:30px}
+    .yec-editorial .yec-feature-song .yec-feature-card:nth-of-type(2) .yec-feature-rank{height:46px;min-width:46px;font-size:36px}
+    .yec-editorial .yec-browser-grid{max-width:940px;margin-inline:auto}
+  }
+  @media(min-width:1350px){
+    body.portal-mode .orig-page.yec-editorial{max-width:1120px!important}
+  }
   `;document.head.appendChild(style);
 }
 function yecEditorialTop5(title,entries,kind,path,year){
