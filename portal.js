@@ -1824,6 +1824,8 @@ async function renderYearEndIndex(){
           .sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position)
           .slice(0,5).map((e,i)=>({...e,position:i+1}));
       }
+      const limit=rows.length>=5?5:rows.length>=3?3:rows.length>=1?1:0;
+      rows=rows.slice(0,limit).map((e,i)=>({...e,position:i+1}));
       return {kind:'artist',title:'Top '+category+' Artists - '+label,rows};
     }):[];
     const cards=await Promise.allSettled(genre?[...kinds.map(async kind=>({kind,title:'Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]),rows:await yecGenreBrowserRows(year,category,kind)})),...genderCards]:(groups[category]||groups.Overall).map(async id=>{
