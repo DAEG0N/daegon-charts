@@ -3956,13 +3956,12 @@ function exactTitle(a,b){
   return exactish(a,b);
 }
 function artworkIdentityTitle(kind,value){
-  let x=comparable(value);
+  let x=comparable(artworkSearchTitle(kind,value));
   if(kind==='song'){
     x=x
       .replace(/\bpt\s*(\d+)\b/g,'part $1')
       .replace(/\bpart\s*(\d+)\b/g,'part $1')
       .replace(/\b(?:radio edit|single version|album version|edit|remaster(?:ed)?(?: \d{4})?|mono|stereo|explicit|clean)\b/g,'')
-      .replace(/\b(?:with|feat|ft|featuring)\b.*$/g,'')
       .replace(/\s+/g,' ')
       .trim();
   }
@@ -3973,7 +3972,7 @@ function artworkSearchTitle(kind,value){
   if(kind!=='song')return x;
   return x
     .replace(/\s*[\(\[]\s*(?:with|feat\.?|ft\.?|featuring)\b[^\)\]]*[\)\]]/gi,'')
-    .replace(/\s+(?:with|feat\.?|ft\.?|featuring)\s+.+$/gi,'')
+    .replace(/\s+(?:feat\.?|ft\.?|featuring)\s+.+$/gi,'')
     .replace(/\s*[\(\[]\s*(?:radio edit|single version|album version|edit|remaster(?:ed)?(?:\s+\d{4})?|mono|stereo|explicit|clean)\s*[\)\]]\s*$/gi,'')
     .replace(/\s+/g,' ')
     .trim();
@@ -4413,7 +4412,7 @@ function visibleChartTitle(name){
   const raw=String(name||'');
   return raw
     .replace(/\s*[\(\[]\s*(?:with|feat\.?|ft\.?|featuring)\s+[^\)\]]+[\)\]]?\s*$/i,'')
-    .replace(/\s+(?:with|feat\.?|ft\.?|featuring)\s+.+$/i,'')
+    .replace(/\s+(?:feat\.?|ft\.?|featuring)\s+.+$/i,'')
     .trim()||raw;
 }
 
@@ -4458,27 +4457,8 @@ function songCreditHtml(primary,credit){
   return base+' feat. '+collaborators.map(x=>weeklyArtistLink(x)).join(', ');
 }
 async function hydrateSongCredits(rows,chartDate){
-  const nodes=[...content.querySelectorAll('[data-song-credit]')];
-  if(!nodes.length)return;
-  const byKey=new Map();
-  for(const node of nodes){
-    const key=node.dataset.creditKey;
-    if(!byKey.has(key))byKey.set(key,[]);
-    byKey.get(key).push(node);
-  }
-  const entries=[...byKey.keys()].map(k=>rows.find(e=>itemKey(e)===k)).filter(Boolean);
-  let cursor=0;
-  async function worker(){
-    while(cursor<entries.length){
-      const e=entries[cursor++];
-      if(chartTitleCollaboration(e.name))continue;
-      const credit=await resolveAppleSongCredit(e,chartDate);
-      if(!credit)continue;
-      const html=songCreditHtml(e.artist,credit);
-      for(const node of byKey.get(itemKey(e))||[])if(node.isConnected)node.innerHTML=html;
-    }
-  }
-  await Promise.all(Array.from({length:Math.min(6,entries.length)},()=>worker()));
+  // The spreadsheet is authoritative: chartSongCredit already handles explicit parenthesized collaborations.
+  // Do not infer additional artists from words inside a song title.
 }
 window.resolveAppleSongCredit=resolveAppleSongCredit;
 window.appleSongCreditCache=appleSongCreditCache;
