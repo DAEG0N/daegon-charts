@@ -4086,6 +4086,12 @@ async function spotifyArtwork(name,artist,kind){
 }
 
 async function resolveImage(e,cfg){
+  // User-selected PRIMA artwork from the exact Last.fm image identifier.
+  if(cfg.kind==='album' && String(e.name||'').trim().toLowerCase()==='prima' &&
+     String(e.artist||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase()==='adela'){
+    return 'https://lastfm.freetls.fastly.net/i/u/770x0/907ddb337ebf0e67be1673368c94d8ea.jpg';
+  }
+
   if(cfg.kind==='artist'){
     if(typeof window.DaegonDeezerArtist!=='function')await new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})});
     return (await window.DaegonDeezerArtist?.(e.name||e.artist))||'';
