@@ -889,6 +889,8 @@ function detailRunGrid(title,chartId,runs){
   const peak=Math.min(...sorted.map(x=>Number(x.position)||999));
   const weeks=sorted.length;
   const weeksAt1=sorted.filter(x=>Number(x.position)===1).length;
+  const weeksTop5=sorted.filter(x=>Number(x.position)>=1&&Number(x.position)<=5).length;
+  const weeksTop10=sorted.filter(x=>Number(x.position)>=1&&Number(x.position)<=10).length;
   let cells='';
   sorted.forEach((x,i)=>{
     if(i){
@@ -898,11 +900,11 @@ function detailRunGrid(title,chartId,runs){
     }
     const pos=Number(x.position)||0;
     const tone=pos<=10?' top10':pos<=25?' top25':pos<=50?' top50':'';
-    cells+='<a class="orig-run-cell'+tone+'" href="'+appHref(chartPath(chartId,x.date))+'" title="'+fmtDate(x.date)+' — #'+pos+'">'+pos+'</a>';
+    cells+='<a class="orig-run-cell'+tone+'" href="'+appHref(chartPath(chartId,x.date))+'" title="'+fmtDate(x.date)+' — #'+pos+'" aria-label="'+escAttr(fmtDate(x.date)+' — #'+pos)+'" style="display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-width:0;height:auto;min-height:46px;padding:5px 2px;box-sizing:border-box;line-height:1.1"><strong>'+pos+'</strong><time datetime="'+escAttr(x.date)+'" style="font-size:9px;font-weight:600;white-space:nowrap">'+esc(x.date.slice(8,10)+'/'+x.date.slice(5,7)+'/'+x.date.slice(2,4))+'</time></a>';
   });
   return '<section class="orig-run-card">'+
     '<div class="orig-run-title">'+esc(title)+'</div>'+
-    '<div class="orig-run-chips"><span>Peak #'+peak+'</span><span>'+weeks+' weeks</span>'+(weeksAt1?'<span class="no1">'+weeksAt1+' #1'+(weeksAt1>1?'s':'')+'</span>':'')+'</div>'+
+    '<div class="orig-run-chips"><span>Peak #'+peak+'</span><span>'+weeks+' weeks</span>'+(weeksAt1?'<span class="no1">'+weeksAt1+' #1'+(weeksAt1>1?'s':'')+'</span>':'')+'<span>'+weeksTop5+' weeks Top 5</span><span>'+weeksTop10+' weeks Top 10</span></div>'+
     '<div class="orig-run-grid">'+cells+'</div>'+
   '</section>';
 }
