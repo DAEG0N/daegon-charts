@@ -1507,7 +1507,7 @@ async function computeGoatExact(chartId){
         if(pos===1)x.weeksAt1++;
         const isDaegon100=chartId==='goatSongs';
         const weeklyPoints=isDaegon100?daegonSongWeeklyPoints(e):metricNumber(e.points);
-        x.chartPerformance+=cfg.metric?metricNumber(e[cfg.metric]):isDaegon100?weeklyPoints:goatHistoricalPerformance(pos,cfg.kind);
+        x.chartPerformance+=cfg.metric?metricNumber(e[cfg.metric]):goatHistoricalPerformance(pos,cfg.kind);
         // GOAT Songs is ranked by accumulated Daegon 100 Points; other GOAT charts are unchanged.
         x.totalUnits+=metricNumber(e.units);
         x.totalStreams+=metricNumber(e.streams);
@@ -1517,8 +1517,8 @@ async function computeGoatExact(chartId){
       }
     }
     const entries=Object.values(aggregated)
-      .sort((a,b)=>b.chartPerformance-a.chartPerformance||b.weeks-a.weeks||b.weeksAt1-a.weeksAt1||a.peak-b.peak)
-      .slice(0,chartId==='goatRadioArtists'?20:500)
+      .sort((a,b)=>(chartId==='goatSongs'?b.totalPoints-a.totalPoints:b.chartPerformance-a.chartPerformance)||b.weeks-a.weeks||b.weeksAt1-a.weeksAt1||a.peak-b.peak)
+      .slice(0,chartId==='goatSongs'?undefined:chartId==='goatRadioArtists'?20:500)
       .map((e,i)=>({...e,position:i+1}));
     return {entries,kind:cfg.kind,title:cfg.title};
   })();
@@ -2096,7 +2096,7 @@ async function renderGoatIndex(){
       'What Greatest of All Time means here',
       [
         'All GOAT rankings use only the weekly spreadsheet records from June 24, 2017 onward. Earlier charts and Supabase historical data are not counted.',
-        'GOAT Songs is ranked by Total Points: the sum of the original Points column from each weekly Daegon 100 appearance since June 24, 2017.',
+        'GOAT Songs defaults to Total Points: the sum of the original Points column from each weekly Daegon 100 appearance since June 24, 2017. Chart Performance is an alternate ranking based on weekly positions (100 for No. 1 through 1 for No. 100).',
         'GOAT Albums, Artists and Radio retain their existing chart-performance methodology. Additional sales, streaming and artist rankings use accumulated weekly metrics from the corresponding charts; artist categories follow the Year-End metadata. Weeks on Chart remains available as a separate longevity view.'
       ],
       [['/methodology','How chart metrics are calculated'],['/number-ones','Browse every No. 1']]
@@ -2670,6 +2670,7 @@ async function renderGoat(chartSeg){
 
   const sortOptions=[
     ['performance',cfg.metricLabel||(chartSeg==='goatSongs'?'Total Points':'Chart Performance')],
+    ...(chartSeg==='goatSongs'?[['chartPerformance','Chart Performance']]:[]),
     ['weeks','Weeks on Chart'],
     ...(['goatSongs','goatAlbums','goatArtists'].includes(chartSeg)?[['units','Total Units']]:[])
   ];
@@ -2686,10 +2687,12 @@ async function renderGoat(chartSeg){
     let sorted=[...data.entries];
     const sorters={
       performance:(a,b)=>chartSeg==='goatSongs'?(b.totalPoints-a.totalPoints||b.weeks-a.weeks||b.weeksAt1-a.weeksAt1||a.peak-b.peak):(b.chartPerformance-a.chartPerformance||b.weeks-a.weeks||b.weeksAt1-a.weeksAt1||a.peak-b.peak),
+      chartPerformance:(a,b)=>b.chartPerformance-a.chartPerformance||b.weeks-a.weeks||b.weeksAt1-a.weeksAt1||a.peak-b.peak,
       weeks:(a,b)=>b.weeks-a.weeks||(chartSeg==='goatSongs'?b.totalPoints-a.totalPoints:b.chartPerformance-a.chartPerformance)||b.weeksAt1-a.weeksAt1||a.peak-b.peak,
       units:(a,b)=>b.totalUnits-a.totalUnits||(chartSeg==='goatSongs'?b.totalPoints-a.totalPoints:b.chartPerformance-a.chartPerformance)||b.weeks-a.weeks||a.peak-b.peak
     };
     sorted.sort(sorters[sort]||sorters.performance);
+    if(chartSeg==='goatSongs')sorted=sorted.slice(0,500);
     sorted=sorted.map((e,i)=>({...e,position:i+1}));
 
     let filtered=sorted;
@@ -2722,8 +2725,8 @@ async function renderGoat(chartSeg){
       const key='goat-'+chartSeg+'-'+e.position+'-'+slugify(e.name);
       const isFirst=e.position===1;
       const expanded=openDetails.has(key);
-      const mainMetric=sort==='units'?'TOTAL UNITS':(sort==='weeks'?'WEEKS ON CHART':(cfg.metricLabel?cfg.metricLabel.toUpperCase():chartSeg==='goatSongs'?'TOTAL POINTS':'CHART PERFORMANCE'));
-      const mainNumber=sort==='units'?fmtNum(e.totalUnits):(sort==='weeks'?fmtNum(e.weeks):(chartSeg==='goatSongs'?fmtNum(e.totalPoints):Number(e.chartPerformance||0).toLocaleString('en-US',{maximumFractionDigits:1})));
+      const mainMetric=sort==='chartPerformance'?'CHART PERFORMANCE':sort==='units'?'TOTAL UNITS':(sort==='weeks'?'WEEKS ON CHART':(cfg.metricLabel?cfg.metricLabel.toUpperCase():chartSeg==='goatSongs'?'TOTAL POINTS':'CHART PERFORMANCE'));
+      const mainNumber=sort==='chartPerformance'?fmtNum(e.chartPerformance):sort==='units'?fmtNum(e.totalUnits):(sort==='weeks'?fmtNum(e.weeks):(chartSeg==='goatSongs'?fmtNum(e.totalPoints):Number(e.chartPerformance||0).toLocaleString('en-US',{maximumFractionDigits:1})));
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle GOAT details" aria-expanded="'+expanded+'" data-goat-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
@@ -2745,7 +2748,7 @@ async function renderGoat(chartSeg){
             '<div class="detail-box"><span>Peak</span><strong>#'+(e.peak||e.position)+'</strong></div>'+
             '<div class="detail-box"><span>Weeks on Chart</span><strong>'+fmtNum(e.weeks)+'</strong></div>'+
             '<div class="detail-box"><span>Weeks at No. 1</span><strong>'+fmtNum(e.weeksAt1)+'</strong></div>'+
-            '<div class="detail-box"><span>'+esc(mainMetric)+'</span><strong>'+esc(mainNumber)+'</strong></div>'+
+            '<div class="detail-box"><span>'+esc(mainMetric)+'</span><strong>'+esc(mainNumber)+'</strong></div>'+(chartSeg==='goatSongs'&&sort!=='chartPerformance'?'<div class="detail-box"><span>Chart Performance</span><strong>'+fmtNum(e.chartPerformance)+'</strong></div>':'')+(chartSeg==='goatSongs'&&sort!=='performance'?'<div class="detail-box"><span>Total Points</span><strong>'+fmtNum(e.totalPoints)+'</strong></div>':'')+
           '</div>'+
         '</div>'+
       '</article>';
