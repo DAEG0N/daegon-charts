@@ -968,18 +968,32 @@ async function renderItemDetailExact(kind,slug,found){
   for(let i=0;i<ids.length;i++){
     const data=datasets[i];if(!data)continue;
     const runs=[];
-    for(const date of data.dates){
+    for(const date of [...data.dates].sort()){
       const e=(data.entriesByDate[date]||[]).find(x=>entitySlug(x,kind)===slug);
       if(e)runs.push({...e,date});
     }
     if(runs.length)grids.push({id:ids[i],title:labels[ids[i]]||charts[ids[i]]?.title||ids[i],runs});
   }
-  const primary=grids.find(g=>g.id===(kind==='song'?'songs':'albums'))||grids[0];
+  const mainChartId=kind==='song'?'songs':'albums';
+  const primary=grids.find(g=>g.id===mainChartId)||grids[0];
   const allRuns=primary?.runs||[];
   const peak=allRuns.length?Math.min(...allRuns.map(x=>Number(x.position)||999)):'—';
   const weeks=allRuns.length;
   const latest=allRuns[allRuns.length-1]||found;
   const metric=(...keys)=>{for(const k of keys){const v=latest?.[k];if(v!==undefined&&v!==null&&String(v).trim()!=='')return fmtNum(metricNumber(v))}return null};
+  // Lifetime points must match GOAT: sum the original weekly Points column,
+  // never the latest week's points or a positional estimate.
+  const officialMain=await loadOfficialPeriodWeekly(mainChartId).catch(()=>null);
+  const officialRuns=officialMain?officialMain.dates.flatMap(date=>{
+    const entry=(officialMain.entriesByDate[date]||[]).find(x=>entitySlug(x,kind)===slug);
+    return entry?[{...entry,date}]:[];
+  }):[];
+  const metricRuns=officialMain?officialRuns:(grids.find(g=>g.id===mainChartId)?.runs||[]).filter(e=>e.date>=PERIOD_FIRST_WEEK);
+  const totalPoints=metricRuns.reduce((sum,e)=>sum+daegonSongWeeklyPoints(e),0);
+  const reportedUnits=[...metricRuns].reverse().find(e=>String(e.totalUnits??'').trim()!==''&&String(e.totalUnits).trim()!=='-');
+  const lifetimeUnits=reportedUnits?metricNumber(reportedUnits.totalUnits):metricRuns.reduce((sum,e)=>sum+metricNumber(e.units),0);
+  const reportedCert=[...metricRuns].reverse().map(e=>String(e.certification??'').trim()).find(v=>v&&v!=='-'&&v!=='—'&&v!=='0'&&v.toLowerCase()!=='none');
+  const cert=reportedCert||(typeof certification==='function'?certification(lifetimeUnits,kind):'');
   // Mirror daegoncharts/src/lib/charts.functions.ts: sales and streams are
   // cumulative weekly figures from their dedicated component charts.
   // As in the original daegoncharts: streaming figures in the sheet are
@@ -1009,11 +1023,12 @@ async function renderItemDetailExact(kind,slug,found){
   const art='<div class="orig-detail-cover" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(found.name)+'" data-artist="'+escAttr(found.artist||found.name)+'"><i class="fas '+iconFor(kind)+'"></i></div>';
   let stats=detailStat('Peak','#'+peak)+detailStat('Weeks',weeks);
   if(kind==='song'){
-    const points=metric('totalPoints','points'),units=metric('totalUnits','units'),sales=detailSales,streams=detailStreams,aud=metric('totalAudience','audience');
-    if(points)stats+=detailStat('Points',points); if(units)stats+=detailStat('Total Units',units); if(sales)stats+=detailStat('Sales',sales); if(streams)stats+=detailStat('Streams',streams); if(aud)stats+=detailStat('Audience',aud);
+    const points=metricRuns.length?fmtNum(totalPoints):'—',units=metricRuns.length?fmtNum(lifetimeUnits):null,sales=detailSales,streams=detailStreams,aud=metric('totalAudience','audience');
+    stats+=detailStat('Total Points',points); if(units)stats+=detailStat('Total Units',units); if(sales)stats+=detailStat('Sales',sales); if(streams)stats+=detailStat('Streams',streams); if(aud)stats+=detailStat('Audience',aud);
   }else{
-    stats+=detailStat('Total Units',metric('totalUnits','units')||'—')+detailStat('Sales',detailSales||'—')+detailStat('Streams',detailStreams||'—');
+    stats+=detailStat('Total Units',metricRuns.length?fmtNum(lifetimeUnits):'—')+detailStat('Sales',detailSales||'—')+detailStat('Streams',detailStreams||'—');
   }
+  stats+=detailStat('Certification',cert||'—',!!cert);
   const main='<div class="orig-detail-page">'+
     '<a class="orig-detail-back" href="'+appHref(back)+'"><i class="fas fa-arrow-left"></i> '+backLabel+'</a>'+
     '<section class="orig-detail-hero-card">'+art+
