@@ -4151,6 +4151,30 @@ async function resolveImage(e,cfg){
     }catch{}
   }
 
+  // Slayyyter: use the official expanded edition artwork without changing chart identity.
+  if(cfg.kind==='album' &&
+     String(e.name||'').trim().toLowerCase()==='wor$t girl in america' &&
+     comparable(e.artist)==='slayyyter'){
+    const overrideKey='artwork-edition-6818244685';
+    if(state.images.has(overrideKey))return state.images.get(overrideKey);
+    for(const country of ['us','br']){
+      try{
+        const d=await fetch('https://itunes.apple.com/lookup?id=6818244685&country='+country)
+          .then(r=>r.ok?r.json():null);
+        const hit=(d?.results||[]).find(x=>String(x.collectionId)==='6818244685');
+        const art=String(hit?.artworkUrl100||hit?.artworkUrl60||'').replace(/\/\d+x\d+bb(?:-\d+)?\.(jpg|png)$/i,'/1200x1200bb.$1');
+        if(usableImage(art)&&/^https?:\/\//i.test(art)){
+          state.images.set(overrideKey,art);
+          state.images.set(key,art);
+          try{localStorage.setItem('img:'+key,art)}catch{}
+          return art;
+        }
+      }catch{}
+    }
+    const art=await window.DaegonAppleReleaseArtwork?.({name:'WOR$T GIRL IN AMERICA / wor$t man in america',artist:'Slayyyter'},'album');
+    if(usableImage(art)&&/^https?:\/\//i.test(art)){state.images.set(overrideKey,art);return art}
+  }
+
   if(state.images.has(key))return state.images.get(key);
 
   const persistedKey='img:'+key;
