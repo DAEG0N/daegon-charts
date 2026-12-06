@@ -4085,7 +4085,59 @@ async function spotifyArtwork(name,artist,kind){
   }catch{return ''}
 }
 
+
+// For these two albums, prefer exact standalone single artwork; otherwise
+// inherit the pinned album cover only after confirming track membership.
+const pinnedTrackArtworkJobs=new Map();
+const pinnedArtistKey=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
+const pinnedReleaseKey=v=>pinnedArtistKey(v).replace(/[^a-z0-9]+/g,' ').trim();
+async function pinnedTrackArtwork(e){
+  const artist=pinnedArtistKey(e.artist);
+  const album=artist==='adela'?'PRIMA':artist==='slayyyter'?'WOR$T GIRL IN AMERICA':'';
+  if(!album)return '';
+  const title=pinnedReleaseKey(artworkSearchTitle('song',e.name));
+  const key=artist+'|'+title+'|'+pinnedReleaseKey(e.album);
+  if(pinnedTrackArtworkJobs.has(key))return pinnedTrackArtworkJobs.get(key);
+  const job=(async()=>{
+    const isAlbum=v=>{const n=pinnedReleaseKey(v),base=pinnedReleaseKey(album);return n===base||(artist==='slayyyter'&&n.startsWith(base+' '))};
+    let member=isAlbum(e.album);
+    let single='';
+    let successfulSearch=false;
+    for(const country of ['us','br']){
+      try{
+        const d=await jsonFetch('https://itunes.apple.com/search?term='+encodeURIComponent(e.name+' '+e.artist)+'&entity=song&limit=100&country='+country,8000);
+        if(!d||!Array.isArray(d.results))continue;
+        successfulSearch=true;
+        const matches=d.results.filter(x=>pinnedArtistKey(x.artistName)===artist&&pinnedReleaseKey(artworkSearchTitle('song',x.trackName))===title);
+        for(const x of matches){
+          const release=String(x.collectionName||'');
+          if(isAlbum(release))member=true;
+          if(/[-–]\s*(single|ep)\s*$/i.test(release)&&!isAlbum(release)){
+            const base=release.replace(/\s*[-–]\s*(single|ep)\s*$/i,'');
+            if(pinnedReleaseKey(artworkSearchTitle('song',base))===title||Number(x.trackCount)===1){
+              const art=String(x.artworkUrl100||x.artworkUrl60||'').replace(/\/\d+x\d+bb(?:-\d+)?\.(jpg|png)$/i,'/1200x1200bb.$1');
+              if(usableImage(art)&&/^https?:\/\//i.test(art))single=art;
+            }
+          }
+        }
+        if(member&&single)return single;
+      }catch{}
+    }
+    if(!member||!successfulSearch)return '';
+    if(single)return single;
+    return await resolveImage({name:album,artist:e.artist},{kind:'album'});
+  })();
+  pinnedTrackArtworkJobs.set(key,job);
+  const result=await job;
+  if(!result)pinnedTrackArtworkJobs.delete(key);
+  return result;
+}
 async function resolveImage(e,cfg){
+  if(cfg.kind==='song'&&['adela','slayyyter'].includes(pinnedArtistKey(e.artist))){
+    const pinned=await pinnedTrackArtwork(e);
+    if(pinned)return pinned;
+  }
+
   // User-selected PRIMA artwork from the exact Last.fm image identifier.
   if(cfg.kind==='album' && String(e.name||'').trim().toLowerCase()==='prima' &&
      String(e.artist||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase()==='adela'){
