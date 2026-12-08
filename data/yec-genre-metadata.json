@@ -255,6 +255,11 @@
       "genre": "Hip-Hop/Rap",
       "source": "apple-itunes-exact"
     },
+    "album|7|nelly furtado": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|8 days of christmas|destiny s child": {
       "checked": "2026-12-06",
       "genre": "Pop",
@@ -273,6 +278,11 @@
       "checked": "2026-12-07",
       "genre": null,
       "source": "unresolved"
+    },
+    "album|96 months|calvin harris": {
+      "checked": "2026-12-08",
+      "genre": "Dance",
+      "source": "apple-itunes-exact"
     },
     "album|a arte de charlie brown jr|charlie brown jr": {
       "genre": "Latin",
@@ -540,6 +550,11 @@
       "genre": "Dance",
       "source": "daegon-releases-sheet"
     },
+    "album|abbey road|the beatles": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|abrigo ep|diogo picarra": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -782,8 +797,18 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|alive|jessie j": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|all for you|janet jackson": {
       "checked": "2026-11-30",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "album|all i ever wanted|kelly clarkson": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -805,6 +830,11 @@
       "checked": "2026-12-07",
       "genre": "Rock",
       "source": "apple-itunes-exact"
+    },
+    "album|all your fault pt 1|bebe rexha": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|alligator bites never heal|doechii": {
       "checked": "2026-12-03",
@@ -1675,6 +1705,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|bangerz|miley cyrus": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|bang|anitta": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -1686,6 +1721,11 @@
     "album|barao vermelho|barao vermelho": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|barbie the album|dua lipa": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|barrio fino bonus track version|daddy yankee": {
       "genre": "Latin",
@@ -1712,6 +1752,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|bb ang3l|tinashe": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|be runway|bree runway": {
       "checked": "2026-12-04",
       "genre": null,
@@ -1721,6 +1766,11 @@
       "checked": "2026-11-30",
       "genre": null,
       "source": "unresolved"
+    },
+    "album|beauty behind the madness|the weeknd": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
     },
     "album|bebendo e amando vol 1|banda encantu s": {
       "genre": "Latin",
@@ -1813,6 +1863,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "album|big ideas|remi wolf": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|big willie style|will smith": {
       "checked": "2026-12-07",
       "genre": "Hip-Hop/Rap",
@@ -1889,6 +1944,11 @@
     },
     "album|blonde|frank ocean": {
       "checked": "2026-12-01",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "album|bloom|troye sivan": {
+      "checked": "2026-12-08",
       "genre": null,
       "source": "unresolved"
     },
@@ -1995,6 +2055,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|bouquet|gwen stefani": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|box natiruts|natiruts": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -2002,6 +2067,11 @@
     "album|box roberto carlos anos 60 versao remasterizada|roberto carlos": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|boy|luke hemmings": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
     },
     "album|br oz 2021 remastered|br oz": {
       "genre": "Latin",
@@ -2104,6 +2174,11 @@
     "album|burguesia|cazuza": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|but here we are|foo fighters": {
+      "checked": "2026-12-08",
+      "genre": "Rock",
+      "source": "apple-itunes-exact"
     },
     "album|butch queen|rupaul": {
       "checked": "2026-12-05",
@@ -2342,6 +2417,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "album|carrie lowell|sufjan stevens": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|carrossel vol 2|turma do carrossel": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -2480,6 +2560,11 @@
       "checked": "2026-12-03",
       "genre": null,
       "source": "unresolved"
+    },
+    "album|charm|clairo": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
     },
     "album|chasing lights|the saturdays": {
       "checked": "2026-12-07",
@@ -2668,6 +2753,11 @@
     "album|circus|britney spears": {
       "checked": "2026-12-01",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "album|city cinderella|jt": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
       "source": "apple-itunes-exact"
     },
     "album|claraboia|anavitoria": {
@@ -2936,6 +3026,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|cover sessions vol 3|boyce avenue": {
+      "checked": "2026-12-08",
+      "genre": "Cantores/Compositores",
+      "source": "apple-itunes-exact"
+    },
     "album|covers|mariana nolasco": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -3089,6 +3184,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|dancing with the devil the art of starting over|demi lovato": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|dangerous the double album|morgan wallen": {
       "checked": "2026-11-30",
       "genre": "Country",
@@ -3096,6 +3196,11 @@
     },
     "album|dangerous woman|ariana grande": {
       "checked": "2026-11-30",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "album|dangerously in love|beyonce": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -3356,6 +3461,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|diana|diana ross": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
     "album|diante do trono 10 anos tempo de festa live|diante do trono": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -3424,6 +3534,11 @@
     "album|djavan|djavan": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|dlow curry|bossman dlow": {
+      "checked": "2026-12-08",
+      "genre": "Rap",
+      "source": "apple-itunes-exact"
     },
     "album|dna|little mix": {
       "checked": "2026-12-05",
@@ -3814,6 +3929,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "album|empathogen|willow": {
+      "checked": "2026-12-08",
+      "genre": "Jazz",
+      "source": "apple-itunes-exact"
+    },
     "album|empezar desde cero|rbd": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -4161,6 +4281,16 @@
       "genre": "R&B",
       "source": "daegon-releases-sheet"
     },
+    "album|everything i thought it was|justin timberlake": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "album|evita the complete motion picture music soundtrack|madonna": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|evolution|sabrina carpenter": {
       "checked": "2026-12-05",
       "genre": "Pop",
@@ -4291,6 +4421,11 @@
       "genre": "Country",
       "source": "apple-itunes-exact"
     },
+    "album|feed the beast|kim petras": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|feijao com arroz|daniela mercury": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -4394,8 +4529,18 @@
       "genre": "Hip-Hop/Rap",
       "source": "apple-itunes-exact"
     },
+    "album|fine line|harry styles": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|fireworks rollerblades|benson boone": {
       "checked": "2026-12-03",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "album|five|five": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -4535,6 +4680,11 @@
     "album|fountain baby|amaarae": {
       "genre": "R&B",
       "source": "daegon-releases-sheet"
+    },
+    "album|four|one direction": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "album|fractal|clube dezenove": {
       "genre": "Latin",
@@ -4843,6 +4993,11 @@
     "album|gnx|kendrick lamar": {
       "checked": "2026-11-30",
       "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
+    },
+    "album|god said no|omar apollo": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "album|goela abaixo|liniker": {
@@ -5280,6 +5435,11 @@
       "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
+    "album|i love you|the neighbourhood": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|i m only f king myself|lola young": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -5355,6 +5515,11 @@
     "album|imagina a sentada ao vivo|matheus kauan": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|imaginal disk|magdalena bay": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|imensuravel|aline barros": {
       "genre": "Latin",
@@ -5689,6 +5854,11 @@
       "genre": "R&B/Soul",
       "source": "apple-itunes-exact"
     },
+    "album|justice|justin bieber": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|k o|danna paola": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -5752,6 +5922,11 @@
       "checked": "2026-12-06",
       "genre": null,
       "source": "unresolved"
+    },
+    "album|killing me softly|roberta flack": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "album|kiss all the time disco occasionally|harry styles": {
       "checked": "2026-11-30",
@@ -5864,6 +6039,11 @@
     "album|lady leste|gloria groove": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|lady wood|tove lo": {
+      "checked": "2026-12-08",
+      "genre": "Alternative",
+      "source": "apple-itunes-exact"
     },
     "album|lagum live performance vevo|lagum": {
       "genre": "Latin",
@@ -6262,6 +6442,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "album|madonna|madonna": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|magia tropical|a cor do som": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -6427,6 +6612,11 @@
     "album|mao no sonho|lua blanco": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|map of the soul 7|bts": {
+      "checked": "2026-12-08",
+      "genre": "K-pop",
+      "source": "apple-itunes-exact"
     },
     "album|maquina do tempo|matue": {
       "genre": "Latin",
@@ -6596,6 +6786,11 @@
     "album|me deixa louca|gretchen": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|me i am mariah the elusive chanteuse|mariah carey": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "album|me sabe mal|marlena": {
       "genre": "Latin",
@@ -6808,6 +7003,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|midnight memories|one direction": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|midnight sun|zara larsson": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -6919,6 +7119,11 @@
     "album|monstruo|cami": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|montero|lil nas x": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "album|more life|drake": {
       "checked": "2026-12-06",
@@ -7251,6 +7456,11 @@
       "checked": "2026-12-07",
       "genre": null,
       "source": "unresolved"
+    },
+    "album|night visions|imagine dragons": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
     },
     "album|nine track mind|charlie puth": {
       "checked": "2026-12-05",
@@ -7693,6 +7903,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "album|on the 6|jennifer lopez": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|one in a million|aaliyah": {
       "genre": "R&B",
       "source": "daegon-releases-sheet"
@@ -7972,6 +8187,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|people s champion|kaarija": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|people watching|sam fender": {
       "checked": "2026-12-04",
       "genre": "Alternativo",
@@ -8081,6 +8301,11 @@
     "album|plano b|dorgival dantas": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|plastic hearts|miley cyrus": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "album|playa saturno|rauw alejandro": {
       "genre": "Latin",
@@ -8387,6 +8612,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|querencia|chung ha": {
+      "checked": "2026-12-08",
+      "genre": "K-pop",
+      "source": "apple-itunes-exact"
+    },
     "album|quero mais|patricia marx": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -8523,6 +8753,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|read my lips|sophie ellis bextor": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|real fantasia deluxe edition|ivete sangalo": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -8539,6 +8774,11 @@
     "album|realidade ao vivo em manaus|marilia mendonca": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|reasonable woman|sia": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "album|rebel heart|madonna": {
       "checked": "2026-12-03",
@@ -8646,6 +8886,11 @@
       "checked": "2026-11-30",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "album|rent original motion picture soundtrack|soundtrack": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|reputation|taylor swift": {
       "checked": "2026-11-30",
@@ -8817,6 +9062,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "album|rodeo|travis scott": {
+      "checked": "2026-12-08",
+      "genre": "Rap",
+      "source": "apple-itunes-exact"
+    },
     "album|rokstarr|taio cruz": {
       "checked": "2026-12-06",
       "genre": "Pop",
@@ -8842,6 +9092,11 @@
     "album|ronnie von|ronnie von": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|room under the stairs|zayn": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
     },
     "album|roots reggae classics e outras cancoes vol 1|edu ribeiro": {
       "genre": "Latin",
@@ -8916,6 +9171,11 @@
     "album|sacos plasticos 2019 remastered|titas": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|sail out|jhene aiko": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|saints sinners|all saints": {
       "genre": "R&B",
@@ -8994,6 +9254,11 @@
     "album|savage the 1st mini album|aespa": {
       "genre": "Dance",
       "source": "daegon-releases-sheet"
+    },
+    "album|sawayama|rina sawayama": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|saxobeats|alexandra stan": {
       "genre": "Dance",
@@ -9973,6 +10238,11 @@
       "genre": "Hard rock",
       "source": "apple-itunes-exact"
     },
+    "album|the age of pleasure|janelle monae": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
     "album|the album|blackpink": {
       "checked": "2026-12-05",
       "genre": "K-pop",
@@ -9992,6 +10262,11 @@
       "checked": "2026-11-30",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "album|the beatles|the beatles": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|the bends|radiohead": {
       "checked": "2026-12-04",
@@ -10072,6 +10347,11 @@
       "genre": "Hip-Hop/Rap",
       "source": "apple-itunes-exact"
     },
+    "album|the essential skeeter davis|skeeter davis": {
+      "checked": "2026-12-08",
+      "genre": "Country",
+      "source": "apple-itunes-exact"
+    },
     "album|the essential|elis regina": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -10119,6 +10399,21 @@
       "genre": "Rock",
       "source": "daegon-releases-sheet"
     },
+    "album|the kick inside|kate bush": {
+      "checked": "2026-12-08",
+      "genre": "Pop/Rock",
+      "source": "apple-itunes-exact"
+    },
+    "album|the land is inhospitable and so are we|mitski": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
+    "album|the lead|flo": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|the life of a showgirl|taylor swift": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -10142,10 +10437,20 @@
       "genre": "Hip-Hop",
       "source": "daegon-releases-sheet"
     },
+    "album|the miseducation of lauryn hill|ms lauryn hill": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|the neighbourhood|the neighbourhood": {
       "checked": "2026-12-04",
       "genre": null,
       "source": "unresolved"
+    },
+    "album|the new classic|iggy azalea": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
     },
     "album|the new sound of brazil piano of joao donato|joao donato": {
       "genre": "Latin",
@@ -10171,6 +10476,16 @@
     "album|the razors edge|ac dc": {
       "genre": "Rock",
       "source": "daegon-releases-sheet"
+    },
+    "album|the red summer summer mini album|red velvet": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "album|the reve festival finale|red velvet": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|the rise and fall of a midwest princess|chappell roan": {
       "checked": "2026-11-30",
@@ -10206,9 +10521,19 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "album|the truth about love|p nk": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|the web hits|gretchen": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|the year i turned 21|ayra starr": {
+      "checked": "2026-12-08",
+      "genre": "Música do mundo",
+      "source": "apple-itunes-exact"
     },
     "album|therapy at the club|flo": {
       "checked": "2026-11-30",
@@ -10368,6 +10693,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|too young to be sad|tate mcrae": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|top hits|zeca baleiro": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -10387,6 +10717,11 @@
     "album|totalmente diferente|naiara azevedo": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|toto iv|toto": {
+      "checked": "2026-12-08",
+      "genre": "Rock",
+      "source": "apple-itunes-exact"
     },
     "album|tour celestial 2007 hecho en espana live|rbd": {
       "genre": "Latin",
@@ -10421,6 +10756,11 @@
       "genre": "Latin",
       "source": "daegon-releases-sheet"
     },
+    "album|traumazine|megan thee stallion": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
+    },
     "album|trava linguas|linn da quebrada": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -10432,6 +10772,11 @@
     "album|treme|gaby amarantos": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|trespassing|adam lambert": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "album|tres|iza": {
       "genre": "Latin",
@@ -10452,6 +10797,11 @@
     "album|trio esperanca|trio esperanca": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|trip|jhene aiko": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
     },
     "album|troco likes|tiago iorc": {
       "genre": "Latin",
@@ -10484,8 +10834,18 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "album|true colors|cyndi lauper": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "album|true romance|charli xcx": {
       "checked": "2026-12-06",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "album|true|solange": {
+      "checked": "2026-12-08",
       "genre": null,
       "source": "unresolved"
     },
@@ -10648,6 +11008,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "album|under my skin|avril lavigne": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|ungodly hour|chloe x halle": {
       "checked": "2026-12-03",
       "genre": "R&B/soul",
@@ -10660,6 +11025,21 @@
     "album|universo invertido deluxe|wanessa": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
+    },
+    "album|universo invertido|wanessa": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "album|unorthodox jukebox|bruno mars": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "album|unreal unearth unaired|hozier": {
+      "checked": "2026-12-08",
+      "genre": "Folk alternativo",
+      "source": "apple-itunes-exact"
     },
     "album|unstoppable|karol g": {
       "genre": "Latin",
@@ -11143,6 +11523,11 @@
       "genre": "Country",
       "source": "apple-itunes-exact"
     },
+    "album|while we wait|kehlani": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "album|whiplash the 5th mini album|aespa": {
       "genre": "Dance",
       "source": "daegon-releases-sheet"
@@ -11287,6 +11672,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "album|y2k|ice spice": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
+    },
     "album|ya no somos los mismos|elsa y elmar": {
       "genre": "Latin",
       "source": "daegon-releases-sheet"
@@ -11308,9 +11698,19 @@
       "genre": "Natal",
       "source": "apple-itunes-exact"
     },
+    "album|you re a winner baby|rupaul": {
+      "checked": "2026-12-08",
+      "genre": "Eletrônica",
+      "source": "apple-itunes-exact"
+    },
     "album|you seem pretty sad for a girl so in love|olivia rodrigo": {
       "checked": "2026-11-30",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "album|you should be here|kehlani": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
       "source": "apple-itunes-exact"
     },
     "album|youngblood deluxe|5 seconds of summer": {
@@ -11364,6 +11764,11 @@
     "artist|5 a seco": {
       "checked": "2026-12-06",
       "genre": "MPB",
+      "source": "apple-itunes-exact"
+    },
+    "artist|5 seconds of summer": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "artist|50 cent": {
@@ -11431,6 +11836,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|alceu valenca": {
+      "checked": "2026-12-08",
+      "genre": "MPB",
+      "source": "apple-itunes-exact"
+    },
     "artist|alcione": {
       "checked": "2026-12-06",
       "genre": null,
@@ -11441,6 +11851,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|alfie templeman": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
     "artist|alicia keys": {
       "checked": "2026-12-01",
       "genre": "R&B/soul",
@@ -11449,6 +11864,11 @@
     "artist|alina baraz": {
       "checked": "2026-12-03",
       "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
+    "artist|allie x": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "artist|alma": {
@@ -11485,6 +11905,11 @@
       "checked": "2026-12-05",
       "genre": "MPB",
       "source": "apple-itunes-exact"
+    },
+    "artist|ananda": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "artist|anastacia": {
       "checked": "2026-11-30",
@@ -11596,6 +12021,21 @@
       "genre": "Brasileira",
       "source": "apple-itunes-exact"
     },
+    "artist|banda gol": {
+      "checked": "2026-12-08",
+      "genre": "Música Latina",
+      "source": "apple-itunes-exact"
+    },
+    "artist|banda karisma": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "artist|banda magnificos": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "artist|banda uo": {
       "checked": "2026-12-04",
       "genre": "Pop",
@@ -11638,6 +12078,11 @@
     },
     "artist|belinda": {
       "checked": "2026-12-04",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "artist|belo": {
+      "checked": "2026-12-08",
       "genre": null,
       "source": "unresolved"
     },
@@ -11776,6 +12221,11 @@
       "genre": "Rock",
       "source": "apple-itunes-exact"
     },
+    "artist|bruno gadiol": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "artist|bruno mars": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -11790,6 +12240,11 @@
       "checked": "2026-11-30",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|c tangana": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
     },
     "artist|ca7riel paco amoroso": {
       "checked": "2026-12-04",
@@ -12011,6 +12466,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|claudia leitte": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "artist|cleo": {
       "checked": "2026-12-07",
       "genre": null,
@@ -12106,6 +12566,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|david guetta": {
+      "checked": "2026-12-08",
+      "genre": "Dance",
+      "source": "apple-itunes-exact"
+    },
     "artist|day limns": {
       "checked": "2026-12-03",
       "genre": "Pop",
@@ -12115,6 +12580,11 @@
       "checked": "2026-12-03",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|debbie gibson": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "artist|declan mckenna": {
       "checked": "2026-11-30",
@@ -12150,6 +12620,16 @@
       "checked": "2026-12-05",
       "genre": "R&B/soul",
       "source": "apple-itunes-exact"
+    },
+    "artist|detonautas roque clube": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "artist|di ferrero": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "artist|diana ross": {
       "checked": "2026-12-05",
@@ -12231,6 +12711,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|dorgival dantas": {
+      "checked": "2026-12-08",
+      "genre": "Forró",
+      "source": "apple-itunes-exact"
+    },
     "artist|dove cameron": {
       "checked": "2026-12-07",
       "genre": "Trilha sonora",
@@ -12281,6 +12766,21 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|ella mai": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
+    "artist|elle king": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
+    "artist|elley duhe": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "artist|ellie goulding": {
       "checked": "2026-12-04",
       "genre": "Pop",
@@ -12294,6 +12794,11 @@
     "artist|elza soares": {
       "checked": "2026-12-07",
       "genre": "MPB",
+      "source": "apple-itunes-exact"
+    },
+    "artist|em beihold": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "artist|emilia": {
@@ -12326,6 +12831,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|erykah badu": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
     "artist|eslabon armado": {
       "checked": "2026-12-06",
       "genre": "Regional Mexicano",
@@ -12349,6 +12859,11 @@
     "artist|faccao central": {
       "checked": "2026-12-07",
       "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
+    },
+    "artist|falamansa": {
+      "checked": "2026-12-08",
+      "genre": "Forró",
       "source": "apple-itunes-exact"
     },
     "artist|fall out boy": {
@@ -12476,6 +12991,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|gabeu": {
+      "checked": "2026-12-08",
+      "genre": "Sertanejo",
+      "source": "apple-itunes-exact"
+    },
     "artist|gabriel o pensador": {
       "checked": "2026-12-06",
       "genre": null,
@@ -12511,6 +13031,21 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|gayle": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "artist|geo": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "artist|george ezra": {
+      "checked": "2026-12-08",
+      "genre": "Cantores/Compositores",
+      "source": "apple-itunes-exact"
+    },
     "artist|george michael": {
       "checked": "2026-12-06",
       "genre": null,
@@ -12531,9 +13066,29 @@
       "genre": "MPB",
       "source": "apple-itunes-exact"
     },
+    "artist|girls aloud": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "artist|girls generation": {
       "checked": "2026-11-30",
       "genre": "K-pop",
+      "source": "apple-itunes-exact"
+    },
+    "artist|giulia be": {
+      "checked": "2026-12-08",
+      "genre": "Brasileira",
+      "source": "apple-itunes-exact"
+    },
+    "artist|giveon": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
+    "artist|glass animals": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
     "artist|glee cast": {
@@ -12601,6 +13156,11 @@
       "genre": "Hard rock",
       "source": "apple-itunes-exact"
     },
+    "artist|gustavo mioto": {
+      "checked": "2026-12-08",
+      "genre": "Sertanejo",
+      "source": "apple-itunes-exact"
+    },
     "artist|gusttavo lima": {
       "checked": "2026-12-05",
       "genre": null,
@@ -12646,6 +13206,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|hikaru utada": {
+      "checked": "2026-12-08",
+      "genre": "J-pop",
+      "source": "apple-itunes-exact"
+    },
     "artist|hinder": {
       "checked": "2026-12-03",
       "genre": "Hard rock",
@@ -12660,6 +13225,11 @@
       "checked": "2026-11-30",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|i dle": {
+      "checked": "2026-12-08",
+      "genre": "K-pop",
+      "source": "apple-itunes-exact"
     },
     "artist|ice spice": {
       "checked": "2026-12-03",
@@ -12716,6 +13286,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|jackson wang": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "artist|jade": {
       "checked": "2026-11-30",
       "genre": null,
@@ -12754,6 +13329,11 @@
     "artist|jaquelline": {
       "checked": "2026-12-06",
       "genre": "Baile Funk",
+      "source": "apple-itunes-exact"
+    },
+    "artist|jay z": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
       "source": "apple-itunes-exact"
     },
     "artist|jazmine sullivan": {
@@ -12801,6 +13381,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|joao bosco vinicius": {
+      "checked": "2026-12-08",
+      "genre": "Sertanejo",
+      "source": "apple-itunes-exact"
+    },
     "artist|joao gomes": {
       "checked": "2026-11-30",
       "genre": null,
@@ -12816,10 +13401,20 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|john lennon yoko ono": {
+      "checked": "2026-12-08",
+      "genre": "Rock",
+      "source": "apple-itunes-exact"
+    },
     "artist|john mayer": {
       "checked": "2026-12-01",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|johnny hooker": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "artist|joji": {
       "checked": "2026-12-06",
@@ -12836,6 +13431,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|jorge drexler": {
+      "checked": "2026-12-08",
+      "genre": "Pop em espanhol",
+      "source": "apple-itunes-exact"
+    },
     "artist|jorge mateus": {
       "checked": "2026-12-07",
       "genre": "Sertanejo",
@@ -12844,6 +13444,11 @@
     "artist|jorge vercillo": {
       "checked": "2026-12-03",
       "genre": "MPB",
+      "source": "apple-itunes-exact"
+    },
+    "artist|jorja smith": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
       "source": "apple-itunes-exact"
     },
     "artist|jovem dionisio": {
@@ -12858,6 +13463,11 @@
     },
     "artist|juca chaves": {
       "checked": "2026-12-06",
+      "genre": "MPB",
+      "source": "apple-itunes-exact"
+    },
+    "artist|jucara marcal": {
+      "checked": "2026-12-08",
       "genre": "MPB",
       "source": "apple-itunes-exact"
     },
@@ -12905,6 +13515,11 @@
       "checked": "2026-12-01",
       "genre": "Country",
       "source": "apple-itunes-exact"
+    },
+    "artist|kaleidoscopio": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "artist|kali uchis": {
       "checked": "2026-11-30",
@@ -13011,8 +13626,18 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|l7nnon": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
+    },
     "artist|la cruz": {
       "checked": "2026-12-06",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "artist|labrinth": {
+      "checked": "2026-12-08",
       "genre": null,
       "source": "unresolved"
     },
@@ -13041,6 +13666,16 @@
       "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
+    "artist|lara suleiman": {
+      "checked": "2026-12-08",
+      "genre": "Trilha sonora",
+      "source": "apple-itunes-exact"
+    },
+    "artist|larinhx": {
+      "checked": "2026-12-08",
+      "genre": "Baile Funk",
+      "source": "apple-itunes-exact"
+    },
     "artist|las ketchup": {
       "checked": "2026-12-07",
       "genre": null,
@@ -13061,6 +13696,11 @@
       "genre": "Jazz",
       "source": "apple-itunes-exact"
     },
+    "artist|lauren jauregui": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "artist|lauren spencer smith": {
       "checked": "2026-12-07",
       "genre": "Pop",
@@ -13074,6 +13714,11 @@
     "artist|le sserafim": {
       "checked": "2026-12-01",
       "genre": "K-pop",
+      "source": "apple-itunes-exact"
+    },
+    "artist|leah kate": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "artist|legiao urbana": {
@@ -13110,6 +13755,11 @@
       "checked": "2026-12-05",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|letrux": {
+      "checked": "2026-12-08",
+      "genre": "Brasileira",
+      "source": "apple-itunes-exact"
     },
     "artist|lia clark": {
       "checked": "2026-12-01",
@@ -13211,10 +13861,20 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|luan santana": {
+      "checked": "2026-12-08",
+      "genre": "Sertanejo",
+      "source": "apple-itunes-exact"
+    },
     "artist|lucas pretti": {
       "checked": "2026-11-30",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "artist|lucky daye": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "artist|lucy dacus": {
       "checked": "2026-12-03",
@@ -13291,6 +13951,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|major lazer": {
+      "checked": "2026-12-08",
+      "genre": "Eletrônica",
+      "source": "apple-itunes-exact"
+    },
     "artist|malta": {
       "checked": "2026-12-06",
       "genre": null,
@@ -13306,10 +13971,25 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|marcelo d2": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
+    },
     "artist|margareth menezes": {
       "checked": "2026-12-05",
       "genre": "Axé",
       "source": "apple-itunes-exact"
+    },
+    "artist|mari evangelista": {
+      "checked": "2026-12-08",
+      "genre": "Trilha sonora",
+      "source": "apple-itunes-exact"
+    },
+    "artist|maria": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "artist|maria becerra": {
       "checked": "2026-12-04",
@@ -13376,6 +14056,16 @@
       "genre": "Eletrônica",
       "source": "apple-itunes-exact"
     },
+    "artist|mateus carrilho": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "artist|max cruise": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "artist|mc kitinho": {
       "checked": "2026-12-06",
       "genre": null,
@@ -13426,6 +14116,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|mimi webb": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "artist|mimicat": {
       "checked": "2026-12-01",
       "genre": "Pop",
@@ -13464,6 +14159,11 @@
     "artist|muni long": {
       "checked": "2026-12-05",
       "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
+    "artist|mxmtoon": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "artist|mylla karvalho": {
@@ -13506,6 +14206,11 @@
       "genre": "Música latina urbana",
       "source": "apple-itunes-exact"
     },
+    "artist|nayeon": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "artist|negra li": {
       "checked": "2026-12-03",
       "genre": "Pop",
@@ -13514,6 +14219,11 @@
     "artist|nelly furtado": {
       "checked": "2026-11-30",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "artist|neutral milk hotel": {
+      "checked": "2026-12-08",
+      "genre": "Rock",
       "source": "apple-itunes-exact"
     },
     "artist|newjeans": {
@@ -13571,6 +14281,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|nx zero": {
+      "checked": "2026-12-08",
+      "genre": "Brasileira",
+      "source": "apple-itunes-exact"
+    },
     "artist|o rappa": {
       "checked": "2026-12-01",
       "genre": "Brasileira",
@@ -13586,10 +14301,20 @@
       "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
+    "artist|olivia newton john": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "artist|olivia rodrigo": {
       "checked": "2026-11-30",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "artist|olly alexander years years": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "artist|omar apollo": {
       "checked": "2026-12-04",
@@ -13629,6 +14354,11 @@
     "artist|os paralamas do sucesso": {
       "checked": "2026-12-03",
       "genre": "MPB",
+      "source": "apple-itunes-exact"
+    },
+    "artist|ozzy osbourne": {
+      "checked": "2026-12-08",
+      "genre": "Metal",
       "source": "apple-itunes-exact"
     },
     "artist|p nk": {
@@ -13826,6 +14556,16 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|rebecca": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "artist|rebelde la serie": {
+      "checked": "2026-12-08",
+      "genre": "Pop em espanhol",
+      "source": "apple-itunes-exact"
+    },
     "artist|rebeldes": {
       "checked": "2026-12-01",
       "genre": null,
@@ -13846,6 +14586,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "artist|rico dalasam": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
+    },
     "artist|rihanna": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -13860,6 +14605,11 @@
       "checked": "2026-11-30",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|rita ora": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "artist|ritchie": {
       "checked": "2026-12-07",
@@ -13895,6 +14645,11 @@
       "checked": "2026-12-03",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|rosa neon": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "artist|rosalia": {
       "checked": "2026-11-30",
@@ -13964,6 +14719,11 @@
     "artist|sandy e junior": {
       "checked": "2026-11-30",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "artist|sangiovanni": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
       "source": "apple-itunes-exact"
     },
     "artist|sara bareilles": {
@@ -14101,10 +14861,20 @@
       "genre": null,
       "source": "unresolved"
     },
+    "artist|sophia abrahao": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "artist|sophie ellis bextor": {
       "checked": "2026-12-04",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|sorriso maroto": {
+      "checked": "2026-12-08",
+      "genre": "Pagode",
+      "source": "apple-itunes-exact"
     },
     "artist|soulidified": {
       "checked": "2026-12-01",
@@ -14144,6 +14914,11 @@
     "artist|stevie nicks": {
       "checked": "2026-12-04",
       "genre": "Rock",
+      "source": "apple-itunes-exact"
+    },
+    "artist|sudan archives": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
       "source": "apple-itunes-exact"
     },
     "artist|summer walker": {
@@ -14186,6 +14961,11 @@
       "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
+    "artist|terno rei": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
     "artist|thalia": {
       "checked": "2026-12-04",
       "genre": null,
@@ -14210,6 +14990,11 @@
       "checked": "2026-12-04",
       "genre": null,
       "source": "unresolved"
+    },
+    "artist|the kid laroi": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "artist|the last dinner party": {
       "checked": "2026-12-03",
@@ -14271,6 +15056,11 @@
       "genre": "Brasileira",
       "source": "apple-itunes-exact"
     },
+    "artist|tiesto": {
+      "checked": "2026-12-08",
+      "genre": "Dance",
+      "source": "apple-itunes-exact"
+    },
     "artist|tiffany": {
       "checked": "2026-12-06",
       "genre": null,
@@ -14313,6 +15103,11 @@
     },
     "artist|tocanna": {
       "checked": "2026-12-04",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "artist|tom aspaul": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -14491,6 +15286,11 @@
       "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
+    "artist|wet leg": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
     "artist|wham": {
       "checked": "2026-12-03",
       "genre": null,
@@ -14651,6 +15451,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|ai ai ai mega principe|pabllo vittar": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|ain t in la|adela": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -14694,6 +15499,11 @@
     "song|all over me|haim": {
       "checked": "2026-12-05",
       "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
+    "song|all the love|katy perry": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "song|all the stars with sza|kendrick lamar": {
@@ -14811,6 +15621,11 @@
       "genre": "Música Latina",
       "source": "apple-itunes-exact"
     },
+    "song|bandido corazon|ney matogrosso": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "song|barcelona|jao": {
       "checked": "2026-12-06",
       "genre": "Pop",
@@ -14869,6 +15684,11 @@
     "song|big feelings|ariana grande": {
       "checked": "2026-11-30",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|big spender feat prince charlez|kiana lede": {
+      "checked": "2026-12-08",
+      "genre": "Soundtrack",
       "source": "apple-itunes-exact"
     },
     "song|birds of a feather|billie eilish": {
@@ -14946,6 +15766,16 @@
       "genre": "R&B/soul",
       "source": "apple-itunes-exact"
     },
+    "song|buenos aires|nathy peluso": {
+      "checked": "2026-12-08",
+      "genre": "Pop em espanhol",
+      "source": "apple-itunes-exact"
+    },
+    "song|business woman|nathy peluso": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "song|busy woman|sabrina carpenter": {
       "checked": "2026-12-06",
       "genre": null,
@@ -14953,6 +15783,11 @@
     },
     "song|but daddy i love him|taylor swift": {
       "checked": "2026-12-07",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|butterfly|marina": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -14984,6 +15819,11 @@
     "song|capa de revista|anitta": {
       "checked": "2026-12-06",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|cardigan|taylor swift": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
     "song|cards|doja cat": {
@@ -15020,6 +15860,11 @@
       "checked": "2026-11-30",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "song|cerveja voadora|gaby amarantos": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|chariot|gavin degraw": {
       "checked": "2026-12-03",
@@ -15086,8 +15931,18 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|coisas da vida|rita lee": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "song|coisas naturais|marina sena": {
       "checked": "2026-12-01",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "song|cold hearted|paula abdul": {
+      "checked": "2026-12-08",
       "genre": null,
       "source": "unresolved"
     },
@@ -15096,9 +15951,19 @@
       "genre": null,
       "source": "unresolved"
     },
+    "song|colors|halsey": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
     "song|combo da sorte|marina sena": {
       "checked": "2026-11-30",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|come closer|sombr": {
+      "checked": "2026-12-08",
+      "genre": "Indie Rock",
       "source": "apple-itunes-exact"
     },
     "song|come home to god|amaarae": {
@@ -15129,6 +15994,11 @@
     "song|contact|kelela": {
       "checked": "2026-12-06",
       "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
+    "song|cool for the summer|demi lovato": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "song|couples therapy|doja cat": {
@@ -15178,6 +16048,11 @@
     },
     "song|cual es tu plan|bad bunny": {
       "checked": "2026-12-01",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "song|cuando me enamoro|enrique iglesias": {
+      "checked": "2026-12-08",
       "genre": null,
       "source": "unresolved"
     },
@@ -15241,6 +16116,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "song|dead and gone|leigh anne": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|dead feat summer walker|cardi b": {
       "checked": "2026-12-06",
       "genre": "Hip-Hop/Rap",
@@ -15260,6 +16140,11 @@
       "checked": "2026-12-06",
       "genre": null,
       "source": "unresolved"
+    },
+    "song|december|ariana grande": {
+      "checked": "2026-12-08",
+      "genre": "Natal",
+      "source": "apple-itunes-exact"
     },
     "song|defying gravity|cynthia erivo": {
       "checked": "2026-12-07",
@@ -15290,6 +16175,11 @@
       "checked": "2026-11-30",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "song|die with a smile|lady gaga": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|diet pepsi|addison rae": {
       "checked": "2026-11-30",
@@ -15416,6 +16306,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|emotion|carly rae jepsen": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|end of an era|dua lipa": {
       "checked": "2026-12-07",
       "genre": "Pop",
@@ -15478,6 +16373,21 @@
     },
     "song|eurosummer|zara larsson": {
       "checked": "2026-12-01",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|everyday|ariana grande": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "song|everytime|britney spears": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|exhale|sabrina carpenter": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -15575,6 +16485,11 @@
       "checked": "2026-12-03",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "song|freedom|kesha": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|french exit|dua lipa": {
       "checked": "2026-12-06",
@@ -15681,6 +16596,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|go baby|justin bieber": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|go go juice|sabrina carpenter": {
       "checked": "2026-12-01",
       "genre": "Pop",
@@ -15721,6 +16641,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|government hooker|lady gaga": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|greedy|tate mcrae": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -15728,6 +16653,11 @@
     },
     "song|greenlight|tate mcrae": {
       "checked": "2026-12-06",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|grown|little mix": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -15771,6 +16701,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|hasta los dientes|camila cabello": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "song|hate that i made you love me|ariana grande": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -15778,6 +16713,16 @@
     },
     "song|headphones on|addison rae": {
       "checked": "2026-12-01",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|heartbreaker|pat benatar": {
+      "checked": "2026-12-08",
+      "genre": "Rock",
+      "source": "apple-itunes-exact"
+    },
+    "song|hello|adele": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -15800,6 +16745,11 @@
       "checked": "2026-12-04",
       "genre": null,
       "source": "unresolved"
+    },
+    "song|higher|rihanna": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "song|high|priscilla": {
       "checked": "2026-11-30",
@@ -15871,6 +16821,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|hung up|madonna": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|i can fix him no really i can|taylor swift": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -15926,6 +16881,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|i m his he s mine feat doechii|katy perry": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|i miss you|adele": {
       "checked": "2026-12-06",
       "genre": "Pop",
@@ -15949,6 +16909,11 @@
     "song|ideologia|cazuza": {
       "checked": "2026-11-30",
       "genre": "MPB",
+      "source": "apple-itunes-exact"
+    },
+    "song|if you think you know how to love me single version|pat benatar": {
+      "checked": "2026-12-08",
+      "genre": "Rock",
       "source": "apple-itunes-exact"
     },
     "song|ii most wanted|beyonce": {
@@ -16066,6 +17031,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "song|judas|lady gaga": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|julho|jao": {
       "checked": "2026-12-07",
       "genre": "Pop",
@@ -16081,10 +17051,25 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|just a girl|no doubt": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|just in case|morgan wallen": {
+      "checked": "2026-12-08",
+      "genre": "Country",
+      "source": "apple-itunes-exact"
+    },
     "song|just keep watching from f1 the movie|tate mcrae": {
       "checked": "2026-11-30",
       "genre": null,
       "source": "unresolved"
+    },
+    "song|kill for love|lady gaga": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "song|killah feat gesaffelstein|lady gaga": {
       "checked": "2026-12-01",
@@ -16131,6 +17116,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "song|leave me alone|renee rapp": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|left outside alone|anastacia": {
       "checked": "2026-12-03",
       "genre": "Pop",
@@ -16159,6 +17149,16 @@
     "song|life s no fun through clear waters|addison rae": {
       "checked": "2026-12-06",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|lightning|little mix": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|like him feat lola young|tyler the creator": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
       "source": "apple-itunes-exact"
     },
     "song|like i do|ariana grande": {
@@ -16191,6 +17191,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|lo que le paso a hawaii|bad bunny": {
+      "checked": "2026-12-08",
+      "genre": "Música Latina",
+      "source": "apple-itunes-exact"
+    },
     "song|lobos|jao": {
       "checked": "2026-12-04",
       "genre": null,
@@ -16205,6 +17210,11 @@
       "checked": "2026-11-30",
       "genre": null,
       "source": "unresolved"
+    },
+    "song|looking at me|sabrina carpenter": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
     },
     "song|losing my way|justin timberlake": {
       "checked": "2026-12-06",
@@ -16221,8 +17231,18 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|love galore feat travis scott|sza": {
+      "checked": "2026-12-08",
+      "genre": "R&B/soul",
+      "source": "apple-itunes-exact"
+    },
     "song|love hangover feat dominic fike|jennie": {
       "checked": "2026-12-01",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "song|love is a battlefield|pat benatar": {
+      "checked": "2026-12-08",
       "genre": null,
       "source": "unresolved"
     },
@@ -16251,8 +17271,23 @@
       "genre": null,
       "source": "unresolved"
     },
+    "song|lucid dreams|juice wrld": {
+      "checked": "2026-12-08",
+      "genre": "Hip-Hop/Rap",
+      "source": "apple-itunes-exact"
+    },
+    "song|lunch|billie eilish": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
     "song|lush life|zara larsson": {
       "checked": "2026-11-30",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|m i a|katseye": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -16311,6 +17346,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|manhas de setembro|vanusa": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "song|mantra|jennie": {
       "checked": "2026-12-03",
       "genre": "Pop",
@@ -16320,6 +17360,16 @@
       "checked": "2026-12-05",
       "genre": null,
       "source": "unresolved"
+    },
+    "song|maria|dua lipa": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|me ajude a salvar os domingos|liniker": {
+      "checked": "2026-12-08",
+      "genre": "Contemporâneo adulto",
+      "source": "apple-itunes-exact"
     },
     "song|mean girls|katseye": {
       "checked": "2026-12-07",
@@ -16496,6 +17546,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|navillera|gfriend": {
+      "checked": "2026-12-08",
+      "genre": "K-pop",
+      "source": "apple-itunes-exact"
+    },
     "song|needed me|rihanna": {
       "checked": "2026-11-30",
       "genre": "Pop",
@@ -16521,6 +17576,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|no air glee cast version|glee cast": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|no good deed|cynthia erivo": {
       "checked": "2026-11-30",
       "genre": "Trilha sonora",
@@ -16530,6 +17590,11 @@
       "checked": "2026-12-06",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "song|no me digas que no|enrique iglesias": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|no one mourns the wicked|wicked movie cast": {
       "checked": "2026-11-30",
@@ -16596,6 +17661,11 @@
       "genre": null,
       "source": "unresolved"
     },
+    "song|o amor tem dessas e e melhor assim|luisa sonza": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|o assassinato da flor|cazuza": {
       "checked": "2026-12-01",
       "genre": "MPB",
@@ -16613,6 +17683,11 @@
     },
     "song|oh|girls generation": {
       "checked": "2026-12-03",
+      "genre": null,
+      "source": "unresolved"
+    },
+    "song|ojos asi|shakira": {
+      "checked": "2026-12-08",
       "genre": null,
       "source": "unresolved"
     },
@@ -16671,6 +17746,11 @@
       "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
+    "song|pagan poetry|bjork": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "song|pais e filhos|legiao urbana": {
       "checked": "2026-12-05",
       "genre": null,
@@ -16708,6 +17788,11 @@
     },
     "song|past life|ariana grande": {
       "checked": "2026-11-30",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|peacock|katy perry": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -16794,6 +17879,11 @@
     "song|ponta solta|anavitoria": {
       "checked": "2026-12-06",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|popstar|liniker": {
+      "checked": "2026-12-08",
+      "genre": "Contemporâneo adulto",
       "source": "apple-itunes-exact"
     },
     "song|popular|ariana grande": {
@@ -16921,6 +18011,11 @@
       "genre": "Hip-Hop/Rap",
       "source": "apple-itunes-exact"
     },
+    "song|same ol mistakes|rihanna": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|sana sana|nathy peluso": {
       "checked": "2026-12-06",
       "genre": null,
@@ -16934,6 +18029,11 @@
     "song|santa tell me|ariana grande": {
       "checked": "2026-12-01",
       "genre": "Natal",
+      "source": "apple-itunes-exact"
+    },
+    "song|sao amores|pabllo vittar": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
       "source": "apple-itunes-exact"
     },
     "song|sao paulo 2015|jao": {
@@ -16961,10 +18061,20 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|schei e|lady gaga": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|se eu usasse sapato|anavitoria": {
       "checked": "2026-12-04",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "song|sei que tu me odeia|anitta": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|sem lei|marina sena": {
       "checked": "2026-12-01",
@@ -16986,6 +18096,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|sex with me|rihanna": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|sexy ladies|justin timberlake": {
       "checked": "2026-12-06",
       "genre": "Pop",
@@ -17001,10 +18116,20 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|shake it out|florence the machine": {
+      "checked": "2026-12-08",
+      "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
     "song|sharpest tool|sabrina carpenter": {
       "checked": "2026-12-03",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "song|short beira cu|gaby amarantos": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|shut up and drive|rihanna": {
       "checked": "2026-12-01",
@@ -17023,6 +18148,16 @@
     },
     "song|sim|nando reis": {
       "checked": "2026-12-07",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|sinking boat|infinity song": {
+      "checked": "2026-12-08",
+      "genre": "Cantores/Compositores",
+      "source": "apple-itunes-exact"
+    },
+    "song|sledgehammer|fifth harmony": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -17066,6 +18201,11 @@
       "genre": "Alternativo",
       "source": "apple-itunes-exact"
     },
+    "song|somebody that i used to know from the netflix series building the band live|szn4": {
+      "checked": "2026-12-08",
+      "genre": "Trilha sonora",
+      "source": "apple-itunes-exact"
+    },
     "song|somebody that i used to know|gotye": {
       "checked": "2026-12-04",
       "genre": null,
@@ -17093,6 +18233,11 @@
     },
     "song|sports car|tate mcrae": {
       "checked": "2026-11-30",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|starlight|jennie": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -17144,6 +18289,11 @@
     "song|sugar talking|sabrina carpenter": {
       "checked": "2026-11-30",
       "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|sugga|nathy peluso": {
+      "checked": "2026-12-08",
+      "genre": "Música latina urbana",
       "source": "apple-itunes-exact"
     },
     "song|summer forever|addison rae": {
@@ -17201,6 +18351,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|take you back|sabrina carpenter": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|taste|sabrina carpenter": {
       "checked": "2026-12-01",
       "genre": "Pop",
@@ -17255,6 +18410,11 @@
       "checked": "2026-12-03",
       "genre": "Country",
       "source": "apple-itunes-exact"
+    },
+    "song|thank goodness i couldn t be happier|ariana grande": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|that s so true|gracie abrams": {
       "checked": "2026-11-30",
@@ -17341,6 +18501,11 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|these boots are made for walkin|nancy sinatra": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
+    },
     "song|these walls|dua lipa": {
       "checked": "2026-12-07",
       "genre": "Pop",
@@ -17363,6 +18528,11 @@
     },
     "song|times like these|addison rae": {
       "checked": "2026-11-30",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
+    "song|time|anastacia": {
+      "checked": "2026-12-08",
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
@@ -17401,10 +18571,20 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|toxic till the end|rose": {
+      "checked": "2026-12-08",
+      "genre": "Pop",
+      "source": "apple-itunes-exact"
+    },
     "song|toy soldiers|martika": {
       "checked": "2026-12-05",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "song|trio|nathy peluso": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|triste pra sempre|jao": {
       "checked": "2026-12-04",
@@ -17476,10 +18656,20 @@
       "genre": "Pop",
       "source": "apple-itunes-exact"
     },
+    "song|under the mat|sombr": {
+      "checked": "2026-12-08",
+      "genre": "Indie Rock",
+      "source": "apple-itunes-exact"
+    },
     "song|underneath the tree|kelly clarkson": {
       "checked": "2026-12-04",
       "genre": null,
       "source": "unresolved"
+    },
+    "song|undressed|sombr": {
+      "checked": "2026-12-08",
+      "genre": "Indie Rock",
+      "source": "apple-itunes-exact"
     },
     "song|us feat taylor swift|gracie abrams": {
       "checked": "2026-12-07",
@@ -17505,6 +18695,11 @@
       "checked": "2026-12-07",
       "genre": "Pop",
       "source": "apple-itunes-exact"
+    },
+    "song|verano rosa|karol g": {
+      "checked": "2026-12-08",
+      "genre": null,
+      "source": "unresolved"
     },
     "song|vermelho farol|day limns": {
       "checked": "2026-12-06",
@@ -17689,6 +18884,11 @@
     "song|wish you were dead|lola young": {
       "checked": "2026-11-30",
       "genre": "Alternativo",
+      "source": "apple-itunes-exact"
+    },
+    "song|wit it this christmas|ariana grande": {
+      "checked": "2026-12-08",
+      "genre": "Natal",
       "source": "apple-itunes-exact"
     },
     "song|with the ie way up|jennie": {
