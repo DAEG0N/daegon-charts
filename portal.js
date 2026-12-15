@@ -2211,6 +2211,7 @@ async function renderStats(){
     const {id,data}=item,kind=charts[id]?.kind||'song',items=aggregateCatalog(data,kind);
     (data.dates||[]).forEach(d=>availableYears.add(d.slice(0,4)));
     const key=x=>kind==='artist'?String(x.name).toLowerCase():String(x.name).toLowerCase()+'||'+String(x.artist).toLowerCase();
+    const simultaneousLimits=[5,10,50], simultaneousTop=new Map(simultaneousLimits.map(limit=>[limit,new Map()]));
     const stats=new Map(),simul=new Map(),artistEntries=new Map(),artistTop=new Map(),artistDebuts=new Map(),changesUp=[],changesDown=[];
     let previous=new Map();
     for(const date of data.dates){
@@ -2260,10 +2261,15 @@ async function renderStats(){
           if(delta<=-5)changesDown.push({name:e.name,artist:e.artist||e.name,peak:s.peak,firstDate:date,value:-delta,details:'#'+previous.get(k)+' → #'+pos+' · '+date});
         }
         if(!counts.has(art))counts.set(art,[]);
-        counts.get(art).push(e.name);
+        counts.get(art).push({name:e.name,position:pos});
       }
       for(const [art,names] of counts){
-        const p=simul.get(art);if(names.length>=2&&(!p||names.length>p.value))simul.set(art,{name:art,artist:art,value:names.length,firstDate:date,details:names.join(', ')});
+        const p=simul.get(art);if(names.length>=2&&(!p||names.length>p.value))simul.set(art,{name:art,artist:art,value:names.length,firstDate:date,details:names.map(x=>x.name).join(', ')});
+        for(const limit of simultaneousLimits){
+          const eligible=[...new Map(names.filter(x=>x.position>=1&&x.position<=limit).sort((a,b)=>a.position-b.position).map(x=>[x.name.toLowerCase(),x])).values()];
+          const records=simultaneousTop.get(limit), prior=records.get(art);
+          if(eligible.length>=2&&(!prior||eligible.length>prior.value))records.set(art,{name:art,artist:art,value:eligible.length,firstDate:date,details:eligible.map(x=>'#'+x.position+' '+x.name).join(' · ')});
+        }
       }
       previous=current;
     }
@@ -2309,6 +2315,7 @@ async function renderStats(){
       number([...artistWeeksMap.values()],x=>x.top10,v=>v+' weeks','fa-chart-line','Artists with Most Weeks in Top 10'),
       number([...artistWeeksMap.values()],x=>x.top50,v=>v+' weeks','fa-list-ol','Artists with Most Weeks in Top 50'),
       number([...simul.values()],x=>x.value,v=>v+' entries','fa-layer-group','Most Simultaneous Entries'),
+      ...simultaneousLimits.map(limit=>({...number([...simultaneousTop.get(limit).values()],x=>x.value,v=>v+' entries','fa-layer-group','Most Simultaneous Entries in Top '+limit),artistRecord:true})),
       entries,
       change(changesDown,'Biggest Drops','fa-arrow-down','▼'),
       change(changesUp,'Biggest Gainers','fa-arrow-up','▲'),
@@ -2328,7 +2335,7 @@ async function renderStats(){
   const PAGE_SIZE=50;
   const years=[...availableYears].sort().reverse();
   const draw=()=>{
-    const cats=chartStats[active],cat=cats[type]||cats[0],kind=charts[active]?.kind||'song';
+    const cats=chartStats[active],cat=cats[type]||cats[0],kind=cat.artistRecord?'artist':charts[active]?.kind||'song';
     const allArtists=[...new Set(cat.records.map(x=>x.artist||x.name).filter(Boolean))].sort((a,b)=>a.localeCompare(b));
     let records=cat.records.filter(x=>{
       const d=String(x.firstDate||x.date||'');
@@ -2339,7 +2346,7 @@ async function renderStats(){
     else if(sort==='value-asc'||sort==='value-desc')records.sort((a,b)=>(cat.metric(a)-cat.metric(b))*(sort==='value-asc'?1:-1));
     const pages=Math.max(1,Math.ceil(records.length/PAGE_SIZE));page=Math.max(1,Math.min(page,pages));
     const summary=cats.map(c=>{const x=c.records[0];return '<div class="orig-summary-card"><div class="orig-summary-head"><span class="orig-summary-icon"><i class="fas '+c.icon+'"></i></span><span>'+esc(c.title)+'</span></div>'+(x?'<div class="orig-summary-name">'+esc(portalText(x.name))+'</div>'+(kind!=='artist'?'<div class="orig-summary-artist">'+artistLink(x.artist||'')+'</div>':'')+'<div class="orig-summary-value">'+esc(c.value(x))+'</div>':'')+'</div>'}).join('');
-    const rows=records.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).map((x,i)=>'<div class="orig-record-row"><div class="orig-record-rank '+(i+(page-1)*PAGE_SIZE<3?'top':'')+'">'+(i+1+(page-1)*PAGE_SIZE)+'</div>'+refThumb(x,kind)+'<div class="orig-record-main"><div class="orig-record-name">'+entityLink(x,kind)+'</div>'+(kind!=='artist'?'<div class="orig-record-artist">'+artistLink(x.artist||'')+'</div>':'')+'</div><div class="orig-record-value">'+esc(cat.value(x))+(x.peak?'<small>Peak #'+x.peak+'</small>':'')+'</div></div>').join('');
+    const rows=records.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).map((x,i)=>'<div class="orig-record-row"><div class="orig-record-rank '+(i+(page-1)*PAGE_SIZE<3?'top':'')+'">'+(i+1+(page-1)*PAGE_SIZE)+'</div>'+refThumb(x,kind)+'<div class="orig-record-main"><div class="orig-record-name">'+entityLink(x,kind)+'</div>'+(kind!=='artist'?'<div class="orig-record-artist">'+artistLink(x.artist||'')+'</div>':'')+'</div><div class="orig-record-value">'+esc(cat.value(x))+(x.peak?'<small>Peak #'+x.peak+'</small>':'')+(cat.artistRecord?'<small>'+esc(fmtDate(x.firstDate))+'</small>':'')+'</div></div>').join('');
     const select=(id,options,selected)=>'<select id="'+id+'">'+options.map(o=>'<option value="'+escAttr(String(o[0]))+'" '+(String(o[0])===String(selected)?'selected':'')+'>'+esc(String(o[1]))+'</option>').join('')+'</select>';
     const style='<style id="stats-extended-style">.orig-stats-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.orig-stats-tools select,.orig-stats-tools input{min-width:0;flex:1 1 170px;padding:12px;border:1px solid var(--border,#444);border-radius:8px;background:var(--card,#181818);color:var(--foreground,#fff);font:inherit}.orig-stats-tools input{flex:2 1 220px}.orig-stats-count{margin:18px 0;color:var(--muted-foreground,#999);font-size:13px}.orig-stats-pagination{display:flex;justify-content:center;align-items:center;gap:12px;margin:24px 0}.orig-stats-pagination button{padding:10px 18px;border:1px solid var(--border,#444);background:var(--card,#222);color:inherit;border-radius:8px;cursor:pointer}.orig-stats-pagination button:disabled{opacity:.35;cursor:default}@media(max-width:620px){.orig-stats-tools select,.orig-stats-tools input{flex-basis:calc(50% - 6px)}.orig-record-row{min-width:0}}</style>';
     const main='<div class="orig-stats-page">'+style+originalHero('STATS','Stats','Records, milestones & chart history across every chart')+
