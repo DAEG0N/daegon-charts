@@ -1046,7 +1046,7 @@ async function renderItemDetailExact(kind,slug,found){
     '</section>'+
     (kind==='album'?albumTrackHistorySection(found.name,found.artist,albumSongsData):'')+
   '</div>';
-  setMode(true);portalEl.innerHTML=shellHtml(main);setMeta(found.name+' — '+(found.artist||''),found.name+' chart history on Daegon Charts.',entityPath(found,kind));
+  setMode(true);portalEl.innerHTML=shellHtml(main);setMeta(found.name+' - '+(found.artist||''),found.name+' chart history on Daegon Charts.',entityPath(found,kind));
   bindLinks();hydratePortalImages();bindDetailActions(found.name);
 }
 
@@ -1159,7 +1159,7 @@ async function renderArtistDetailExact(slug,found){
       '<div class="orig-detail-bottom-back"><a href="'+appHref('/artists')+'"><i class="fas fa-arrow-left"></i> Browse all artists</a></div>'+
     '</div>';
 
-    setMode(true);portalEl.innerHTML=shellHtml(main);setMeta(artistName+' — chart history',artistName+' chart history and entries.',entityPath(found,'artist'));
+    setMode(true);portalEl.innerHTML=shellHtml(main);setMeta(artistName+' - chart history',artistName+' chart history and entries.',entityPath(found,'artist'));
     bindLinks();hydratePortalImages();bindDetailActions(artistName);
 
     const sel=document.getElementById('origArtistChartSelect');
@@ -3017,7 +3017,7 @@ async function renderChartBeat(){
     const backToArticles=requestedArticle?'<a class="beat-ref-related" href="'+appHref('/chart-beat/'+active)+'" data-portal-link="/chart-beat/'+active+'">← All '+esc(config.title)+' articles</a>':'';
     const tabs='<nav class="beat-ref-tabs" aria-label="Chart Beat categories">'+Object.entries(CHART_BEAT_BLOGS).map(([key,c])=>'<a href="'+appHref('/chart-beat/'+key)+'" data-beat-blog="'+key+'" class="'+(key===active?'active':'')+'" '+(key===active?'aria-current="page"':'')+'>'+esc(c.title)+'</a>').join('')+'</nav>';
     portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+refHero('BEAT','Chart Beat','Stories, analysis and insights from the charts')+tabs+backToArticles+'<div class="beat-ref-layout">'+archive+'<main class="beat-ref-articles">'+(activePosts.length?activePosts.slice(0,visibleCount).map(article).join('')+(activePosts.length>visibleCount?'<button class="beat-ref-more" id="beatMore" type="button">Load more articles ('+(activePosts.length-visibleCount)+' remaining)</button>':''):'<div class="portal-empty">No posts yet.</div>')+'</main></div></div>');
-    setMeta(config.title+' — Chart Beat','Stories, analysis and insights from the charts.','/chart-beat/'+active);
+    setMeta(config.title+' - Chart Beat','Stories, analysis and insights from the charts.','/chart-beat/'+active);
     bindLinks();
     const more=document.getElementById('beatMore');
     if(more)more.onclick=()=>{visibleCount+=12;render()};
