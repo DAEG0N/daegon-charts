@@ -717,8 +717,27 @@ async function renderHome(){
   const songLatest=latest('songs');
   const latestDate=songLatest.date;
   const currentYear=latestDate?Number(latestDate.slice(0,4)):new Date().getFullYear();
-  const years=[];
-  for(let y=currentYear;y>=2000;y--)years.push(y);
+  // Only show years with a published edition near the anniversary of this chart week.
+  const onWeekByYear=new Map();
+  const firstYear=Number(PERIOD_FIRST_WEEK.slice(0,4));
+  for(let year=currentYear;year>=firstYear;year--){
+    const target=latestDate?new Date(latestDate+'T00:00:00Z'):new Date();
+    target.setUTCFullYear(year);
+    const items=mainIds.map(id=>{
+      const data=byId[id];
+      let best='',diff=Infinity;
+      for(const date of data.dates){
+        if(date<PERIOD_FIRST_WEEK||Number(date.slice(0,4))!==year)continue;
+        const distance=Math.abs(new Date(date+'T00:00:00Z')-target);
+        if(distance<diff&&distance<=6*86400000&&(data.entriesByDate[date]||[]).length){
+          diff=distance;best=date;
+        }
+      }
+      return {id,date:best,e:(data.entriesByDate[best]||[])[0]};
+    });
+    if(items.some(item=>item.e))onWeekByYear.set(year,items);
+  }
+  const years=[...onWeekByYear.keys()];
 
   const topSection=(active='songs')=>{
     const cfg=charts[active],l=latest(active),entries=l.entries.slice(0,5);
@@ -790,15 +809,12 @@ async function renderHome(){
 
   const on=document.getElementById('refOnThisWeek');
   if(on){
-    let selected=years[Math.min(new Date().getDay(),years.length-1)]||currentYear;
+    if(!years.length)return;
+    let selected=years[Math.min(new Date().getDay(),years.length-1)];
     const drawOn=()=>{
-      const items=mainIds.map(id=>{
-        const d=byId[id],target=latestDate?new Date(latestDate+'T00:00:00'):new Date();target.setFullYear(selected);
-        let best='',diff=Infinity;
-        for(const dt of d.dates){const dd=Math.abs(new Date(dt+'T00:00:00')-target);if(dd<diff){diff=dd;best=dt}}
-        const e=(d.entriesByDate[best]||[])[0];return{id,date:best,e};
-      });
-      on.innerHTML='<div class="ref-side-section ref-on-week"><div class="ref-side-title">On This Week</div><div class="ref-year-scroll">'+years.map(y=>'<button data-on-year="'+y+'" class="'+(y===selected?'active':'')+'">'+y+'</button>').join('')+'</div><div class="ref-on-list">'+items.filter(x=>x.e).map(x=>'<div class="ref-on-item">'+refThumb(x.e,charts[x.id].kind)+'<div><div class="ref-no1-chart">'+esc(charts[x.id].title)+'</div><div class="ref-on-title">'+entityLink(x.e,charts[x.id].kind)+'</div>'+(charts[x.id].kind!=='artist'?'<div class="ref-on-artist">'+artistLink(x.e.artist)+'</div>':'')+'</div></div>').join('')+'</div><a class="ref-on-view" href="'+appHref(chartPath('songs',items[0]?.date||latestDate))+'">View Full Chart <i class="fas fa-arrow-right"></i></a></div>';
+      const items=onWeekByYear.get(selected);
+      const destination=items.find(item=>item.e);
+      on.innerHTML='<div class="ref-side-section ref-on-week"><div class="ref-side-title">On This Week</div><div class="ref-year-scroll">'+years.map(y=>'<button data-on-year="'+y+'" class="'+(y===selected?'active':'')+'">'+y+'</button>').join('')+'</div><div class="ref-on-list">'+items.filter(x=>x.e).map(x=>'<div class="ref-on-item">'+refThumb(x.e,charts[x.id].kind)+'<div><div class="ref-no1-chart">'+esc(charts[x.id].title)+'</div><div class="ref-on-title">'+entityLink(x.e,charts[x.id].kind)+'</div>'+(charts[x.id].kind!=='artist'?'<div class="ref-on-artist">'+artistLink(x.e.artist)+'</div>':'')+'</div></div>').join('')+'</div><a class="ref-on-view" href="'+appHref(chartPath(destination.id,destination.date))+'">View Full Chart <i class="fas fa-arrow-right"></i></a></div>';
       bindLinks();hydratePortalImages();on.querySelectorAll('[data-on-year]').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.onYear);drawOn()});
     };
     drawOn();
