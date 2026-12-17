@@ -4770,3 +4770,19 @@ html body .global-static-header .theme-btn .fa-moon{
   .exact-goat-page .goat-mobile-points strong{color:var(--foreground)}
   .exact-goat-page .goat-weekly-details .details-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Weekly chart date picker: override the desktop light-only background in dark mode. */
+html.dark .week-picker-button{
+  background:var(--muted);
+  color:var(--foreground);
+  border-color:var(--border-dark);
+}
+html.dark .week-picker-button:hover,
+html.dark .week-picker-button:focus-visible,
+html.dark .week-picker.open .week-picker-button{
+  border-color:var(--accent);
+}
+html.dark .week-picker-button:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
