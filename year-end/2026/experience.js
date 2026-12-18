@@ -2,6 +2,7 @@
 'use strict';
 const YEAR='2026', START='2026-01-01', END='2026-12-31', LAST='2026-12-26', DAY=86400000;
 const IDS=['songs','albums','artists'];
+const RACE_LIMIT=10;
 const DEFINITIONS={
  songs:{kind:'song',label:'Daegon 100',award:'Song of the Year',metric:'points',metricLabel:'Total points',yec:'yearEndSongs'},
  albums:{kind:'album',label:'Top 100 Albums',award:'Album of the Year',metric:'units',metricLabel:'Total units',yec:'yearEndAlbums'},
@@ -58,7 +59,7 @@ function buildSeries(data,id,until,metricNumber){
   }else streak={key:'',weeks:0};
   if(id!=='artists')for(const a of groups.values())take('simultaneous',a.count,{name:a.name,artist:a.name},date);
   const sorted=[...totals.values()].sort((a,b)=>sortRows(a,b,id));
-  snapshots.push({date,rows:sorted.slice(0,8).map((e,i)=>({...e,position:i+1}))});
+  snapshots.push({date,rows:sorted.slice(0,RACE_LIMIT).map((e,i)=>({...e,position:i+1}))});
   previous=current;previousDate=date;
  }
  const rows=[...totals.values()].sort((a,b)=>sortRows(a,b,id)).map((e,i)=>({...e,position:i+1}));
@@ -74,7 +75,7 @@ if(typeof module!=='undefined'&&module.exports)module.exports=api;
 if(!root||!root.document)return;
 root.DaegonYec2026={...api,render};
 async function render(ctx){
- const {portalEl,shellHtml,setMode,setMeta,appHref,esc,escAttr,fmtDate,fmtNum,entityPath,chartPath,refThumb,bindLinks,hydratePortalImages,loadOfficialPeriodWeekly,loadYecExact,metricNumber,curatedNewArtists,isActive}=ctx;
+ const {portalEl,shellHtml,setMode,setMeta,appHref,esc,escAttr,fmtDate,fmtNum,entityPath,chartPath,refThumb,bindLinks,hydratePortalImages,resolveImage,loadOfficialPeriodWeekly,loadYecExact,metricNumber,curatedNewArtists,isActive}=ctx;
  const now=localDate();
  const daysLeft=Math.max(0,days('2027-01-01',now));
  const link=(path,label,cls='')=>'<a class="'+cls+'" href="'+escAttr(appHref(path))+'">'+label+'</a>';
@@ -88,7 +89,7 @@ async function render(ctx){
  '<div class="ym-notice" id="ym-notice" role="status"><span>PREVIEW</span> Loading the published weekly archive. The official annual results are not yet confirmed.</div>'+
  '<section class="ym-section" id="ym-stories"><div class="ym-section-head"><div><h2>2026 Stories</h2><p>Watch the year unfold in animated, shareable collages made from the published rankings.</p></div></div><div id="ym-story-studio" class="ym-placeholder" aria-live="off">Preparing stories from the chart archive…</div></section>'+
  '<section class="ym-section" id="ym-big"><div class="ym-section-head"><div><h2>The Big Three</h2><p id="ym-big-caption">The leaders of the three flagship charts.</p></div></div><div class="ym-big-grid" id="ym-big-grid">'+IDS.map(id=>'<div class="ym-placeholder"><div> '+DEFINITIONS[id].award+'</div><span>Loading chart data…</span></div>').join('')+'</div></section>'+
- '<section class="ym-section" id="ym-race"><div class="ym-section-head"><div><h2>Chart Race</h2><p>Watch the cumulative standings evolve with each published week.</p></div>'+selector('race','songs')+'</div><div class="ym-race-box"><div class="ym-race-top"><div><span class="ym-small" id="ym-race-metric">TOTAL POINTS</span><h3 id="ym-race-date">Loading…</h3></div><button class="ym-btn ym-play" data-race-play disabled>▶ Play</button></div><div id="ym-race-bars" class="ym-bars" aria-live="off"></div><div class="ym-race-controls"><button type="button" data-race-step="-1" aria-label="Previous week">←</button><input aria-label="Chart week" id="ym-range" type="range" min="0" max="0" value="0" disabled><button type="button" data-race-step="1" aria-label="Next week">→</button></div><div class="ym-range-labels"><span id="ym-first"></span><span id="ym-last"></span></div></div></section>'+
+ '<section class="ym-section" id="ym-race"><div class="ym-section-head"><div><h2>Chart Race</h2><p>Watch the cumulative Top 10 evolve with each published week.</p></div>'+selector('race','songs')+'</div><div class="ym-race-box"><div class="ym-race-top"><div><span class="ym-small" id="ym-race-metric">TOTAL POINTS</span><h3 id="ym-race-date">Loading…</h3></div><button class="ym-btn ym-play" data-race-play disabled>▶ Play</button></div><div id="ym-race-bars" class="ym-bars" aria-live="off"></div><div class="ym-race-controls"><button type="button" data-race-step="-1" aria-label="Previous week">←</button><input aria-label="Chart week" id="ym-range" type="range" min="0" max="0" value="0" disabled><button type="button" data-race-step="1" aria-label="Next week">→</button></div><div class="ym-range-labels"><span id="ym-first"></span><span id="ym-last"></span></div></div></section>'+
  '<section class="ym-section" id="ym-no1"><div class="ym-section-head"><div><h2>The Number Ones</h2><p>Every reign, in chronological order.</p></div>'+selector('leaders','songs')+'</div><div class="ym-summary" id="ym-no1-summary"></div><div class="ym-leaders" id="ym-leaders-list"></div><button class="ym-btn ym-outline" id="ym-leaders-more" hidden>Show all reigns</button></section>'+
  '<section class="ym-section" id="ym-records"><div class="ym-section-head"><div><h2>The Record Book</h2><p>Records from the published 2026 weeks, not all-time totals.</p></div>'+selector('records','songs')+'</div><div class="ym-record-grid" id="ym-record-grid"></div></section>'+
  '<section class="ym-section" id="ym-class"><div class="ym-section-head"><div><h2>The Class of 2026</h2><p>Eligible new artists, ranked by Artist 50 units.</p></div></div><div class="ym-class-grid" id="ym-class-grid"></div></section>'+
@@ -124,6 +125,30 @@ async function render(ctx){
  let race=available[0]||'songs',leader=race,record=race,raceIndex=0,timer=null,more=false;
  const pressed=(group,id)=>qa('[data-'+group+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[group]===id)));
  function stop(){clearInterval(timer);timer=null;q('[data-race-play]').textContent='▶ Play'}
+ // Retain a row (and its artwork) by chart identity across the weekly animation.
+ // Only visible entries need an artwork request; completed requests are reused on replay.
+ const raceRows=new Map();
+ const raceBars=q('#ym-race-bars');
+ function raceRow(e,id){
+  const key=id+'|'+keyOf(e,id);
+  if(raceRows.has(key))return raceRows.get(key);
+  const kind=DEFINITIONS[id].kind,row=document.createElement('div');
+  row.className='ym-bar-row';
+  row.innerHTML='<span class="ym-bar-rank"></span><div class="ym-race-art">'+refThumb(e,kind,true)+'</div><span class="ym-bar-name">'+esc(e.name)+sub(e,id)+'</span><div class="ym-bar-track" aria-hidden="true"><div class="ym-bar-fill"></div></div><strong></strong>';
+  const thumb=row.querySelector('.ref-thumb');
+  // Use the site's existing square artwork resolver, not repeated page-wide hydration.
+  thumb.removeAttribute('data-portal-image');thumb.setAttribute('aria-hidden','true');
+  const ref={row,rank:row.querySelector('.ym-bar-rank'),name:row.querySelector('.ym-bar-name'),fill:row.querySelector('.ym-bar-fill'),value:row.querySelector('strong')};
+  raceRows.set(key,ref);
+  Promise.resolve().then(()=>typeof resolveImage==='function'?resolveImage(e,{kind}):'').then(url=>{
+   if(!url||!alive())return;
+   const img=document.createElement('img');
+   img.alt='';img.decoding='async';
+   img.onload=()=>thumb.replaceChildren(img);
+   img.src=url;
+  }).catch(()=>{});
+  return ref;
+ }
  function drawRace(){
   const s=series[race],snap=s.snapshots[raceIndex];pressed('race',race);
   const range=q('#ym-range'),play=q('[data-race-play]');
@@ -135,7 +160,18 @@ async function render(ctx){
   q('#ym-first').textContent=s.dates.length?fmtDate(s.dates[0]):'';
   q('#ym-last').textContent=s.dates.length?fmtDate(s.dates.at(-1)):'';
   const max=Math.max(1,...(snap?.rows||[]).map(e=>e.totalUnits));
-  q('#ym-race-bars').innerHTML=snap?snap.rows.map((e,i)=>'<div class="ym-bar-row"><span class="ym-bar-rank">'+(i+1)+'</span><span class="ym-bar-name">'+esc(e.name)+sub(e,race)+'</span><div class="ym-bar-track"><div class="ym-bar-fill" style="width:'+Math.max(0,e.totalUnits/max*100).toFixed(2)+'%"></div></div><strong>'+fmtNum(e.totalUnits)+'</strong></div>').join(''):'<p class="ym-empty">No chart data available.</p>';
+  if(!snap){raceBars.innerHTML='<p class="ym-empty">No chart data available.</p>';return}
+  const refs=snap.rows.map((e,i)=>{
+   const ref=raceRow(e,race);
+   ref.rank.textContent=String(i+1);
+   ref.name.innerHTML=esc(e.name)+sub(e,race);
+   ref.fill.style.width=Math.max(0,e.totalUnits/max*100).toFixed(2)+'%';
+   ref.value.textContent=fmtNum(e.totalUnits);
+   return ref;
+  });
+  const keep=new Set(refs.map(ref=>ref.row));
+  for(const child of [...raceBars.children])if(!keep.has(child))child.remove();
+  refs.forEach((ref,i)=>{if(raceBars.children[i]!==ref.row)raceBars.insertBefore(ref.row,raceBars.children[i]||null)});
  }
  raceIndex=Math.max(0,series[race].dates.length-1);
  qa('[data-race]').forEach(b=>b.onclick=()=>{stop();race=b.dataset.race;raceIndex=Math.max(0,series[race].dates.length-1);drawRace()});
