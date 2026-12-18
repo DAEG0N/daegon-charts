@@ -14,7 +14,7 @@ function buildDeck(series,newRows,complete){
  for(const id of available){
   const data=series[id],m=META[id],rows=data.rows.slice(0,5).map(e=>entry(e,id)),date=data.dates.at(-1);
   result.push({id:id+'-top',type:'collage',label:'Top '+rows.length+' '+m.noun,kicker:m.label,entries:rows,date,metric:m.metric});
-  result.push({id:id+'-leader',type:'leader',label:(complete?'No. 1':'No. 1 to date')+' '+m.noun.slice(0,-1),kicker:m.label,entries:[rows[0]],date,metric:m.metric});
+  result.push({id:id+'-leader',type:'leader',label:'No. 1 '+m.noun.slice(0,-1)+(complete?'':' (to date)'),kicker:m.label,entries:[rows[0]],date,metric:m.metric});
  }
  if(newRows?.length){
   const rows=newRows.slice(0,5).map(e=>entry(e,'artists'));
@@ -23,7 +23,7 @@ function buildDeck(series,newRows,complete){
  const song=series.songs;
  if(song?.records?.no1weeks){
   const rec=song.records.no1weeks;
-  result.push({id:'number-ones',type:'record',label:'The longest reign',kicker:'DAEGON 100 / MOST WEEKS AT NO. 1',entries:[entry(rec.entry,'songs')],value:rec.value,unit:'WEEKS AT NO. 1',shared:rec.ties>1,date:song.dates.at(-1)});
+  result.push({id:'number-ones',type:'record',label:'Most weeks at No. 1',kicker:'DAEGON 100 / MOST WEEKS AT NO. 1',entries:[entry(rec.entry,'songs')],value:rec.value,unit:'WEEKS AT NO. 1',shared:rec.ties>1,date:song.dates.at(-1)});
  }
  result.push({id:'closing',type:'outro',label:'2026, on record',entries:top});
  return result;
@@ -53,7 +53,15 @@ function reveal(c,p,delay,fn,dx=0,dy=60){
  c.save();c.globalAlpha*=a;c.translate(dx*(1-a),dy*(1-a));fn();c.restore();
 }
 function poly(c,points,color){c.fillStyle=color;c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fill()}
+let textureLayer=null;
 function texture(c){
+ if(root?.document){
+  if(!textureLayer){textureLayer=root.document.createElement('canvas');textureLayer.width=W;textureLayer.height=H;drawTexture(textureLayer.getContext('2d'))}
+  c.drawImage(textureLayer,0,0);return;
+ }
+ drawTexture(c);
+}
+function drawTexture(c){
  c.save();c.globalAlpha=.10;let n=1987;
  for(let i=0;i<1800;i++){n=(n*16807)%2147483647;const x=n%W;n=(n*16807)%2147483647;const y=n%H;rect(c,x,y,i%13===0?3:1,i%7===0?3:1,i%2?PAPER:INK)}c.restore();
 }
@@ -86,7 +94,7 @@ function footer(c,s,complete,light){
  text(c,'DAEGONCHARTS.COM.BR',60,1842,25,light?'#60564b':MUTED,700);
 }
 function artwork(c,e,x,y,w,h,assets,rot=0,p=1,rank=null){
- const im=assets.get(assetKey(e))?.image;
+ const asset=assets.get(assetKey(e)),im=asset?.image;
  c.save();c.translate(x+w/2,y+h/2);c.rotate(rot);c.translate(-w/2,-h/2);
  rect(c,12,14,w,h,'rgba(0,0,0,.45)');rect(c,-7,-7,w+14,h+14,PAPER);
  c.save();c.beginPath();c.rect(0,0,w,h);c.clip();
@@ -98,7 +106,7 @@ function artwork(c,e,x,y,w,h,assets,rot=0,p=1,rank=null){
   c.strokeStyle='#ff7200';c.lineWidth=4;c.beginPath();c.arc(w*.5,h*.45,w*.30,0,Math.PI*2);c.stroke();
   const initials=String(e.name||'?').split(/\s+/).slice(0,2).map(x=>x[0]).join('').toUpperCase();
   text(c,initials,w/2,h*.30,w*.21,ORANGE,900,'center',w*.7);
-  text(c,'ARTWORK UNAVAILABLE',w/2,h*.80,w*.06,MUTED,700,'center',w*.9);
+  text(c,(!asset||asset.done)?'ARTWORK UNAVAILABLE':'LOADING ARTWORK',w/2,h*.80,w*.06,MUTED,700,'center',w*.9);
  }
  c.restore();
  if(rank!==null){const size=Math.max(66,Math.min(w*.25,102));rect(c,-7,-7,size,size,ORANGE);text(c,String(rank),size/2-7,4,size*.69,INK,900,'center',size*.82)}
@@ -113,6 +121,9 @@ function collage(c,s,p,assets,theme){
  const light=theme==='film',fg=light?INK:PAPER,muted=light?'#66594a':MUTED;
  reveal(c,p,.015,()=>{text(c,s.kicker,60,257,31,light?'#9b3b00':ORANGE,900);fit(c,s.label.toUpperCase(),60,300,960,105,52,fg)},0,55);
  const layout=layouts[theme]||layouts.editorial;
+ if(theme==='film')reveal(c,p,.04,()=>{
+  for(const y of [407,1090]){rect(c,60,y,960,32,INK);for(let x=74;x<1000;x+=76)rect(c,x,y+8,39,16,PAPER)}
+ });
  s.entries.forEach((e,i)=>{const [x,y,w,h,r]=layout[i];reveal(c,p,.07+i*.045,()=>artwork(c,e,x,y,w,h,assets,r,p,i+1),i%2?110:-110,75)});
  reveal(c,p,.28,()=>{
   rect(c,60,1140,960,4,ORANGE);
@@ -171,7 +182,7 @@ function createAssetCache(resolveImage){
  const map=new Map();
  function request(e){
   const key=assetKey(e);if(map.has(key))return map.get(key).promise;
-  const obj={image:null,promise:null};map.set(key,obj);
+  const obj={image:null,promise:null,done:false};map.set(key,obj);
   obj.promise=(async()=>{
    if(typeof resolveImage!=='function')return;
    let url;try{url=await Promise.race([resolveImage(e,{kind:e.kind}),new Promise(r=>setTimeout(()=>r(''),12000))])}catch{return}
@@ -182,7 +193,7 @@ function createAssetCache(resolveImage){
     const timer=setTimeout(()=>finish(false),9000);
     im.onload=()=>finish(true);im.onerror=()=>finish(false);im.src=url;
    });
-  })();return obj.promise;
+  })().finally(()=>{obj.done=true});return obj.promise;
  }
  async function prepare(entries){await Promise.all(entries.map(request))}
  return {map,prepare};
@@ -200,7 +211,7 @@ function mount(host,{series,newRows,complete,resolveImage}){
  const cache=createAssetCache(resolveImage);
  const match=window.matchMedia('(prefers-reduced-motion: reduce)');
  let index=0,theme='editorial',playing=false,elapsed=DURATION*.70,last=0,frame=0,exporting=false,disposed=false,seen=false;
- host.innerHTML='<div class="ys-studio"><div class="ys-viewer"><div class="ys-progress" aria-label="Story progress"></div><div class="ys-stage"><canvas width="1080" height="1920" role="img" aria-label="Daegon Charts story"></canvas><button type="button" class="ys-touch ys-touch-back" aria-label="Previous story"></button><button type="button" class="ys-touch ys-touch-next" aria-label="Next story"></button><button type="button" class="ys-start">▶ Play stories</button></div><div class="ys-controls"><button type="button" data-ys="prev" aria-label="Previous story">‹</button><button type="button" data-ys="play">▶ Play</button><button type="button" data-ys="next" aria-label="Next story">›</button><button type="button" data-ys="restart" aria-label="Restart stories">↻</button></div></div><div class="ys-editor"><div class="ys-intro"><span class="ys-overline">9:16 / 1080 × 1920</span><h3 data-ys-title></h3><p data-ys-caption></p></div><label for="ys-story">Choose a story</label><select id="ys-story"></select><label for="ys-layout">Collage style</label><div class="ys-layout" role="group" aria-label="Collage style"><button type="button" data-layout="editorial" aria-pressed="true"><span class="ys-swatch ed"></span>Editorial</button><button type="button" data-layout="mosaic" aria-pressed="false"><span class="ys-swatch mo"></span>Mosaic</button><button type="button" data-layout="film" aria-pressed="false"><span class="ys-swatch fi"></span>Film strip</button></div><p class="ys-hint">Select a collage layout to regenerate the Top Songs, Albums, Artists or New Artists story.</p><div class="ys-downloads"><button type="button" class="ym-btn" data-ys="png">Download PNG</button><button type="button" class="ym-btn ym-outline" data-ys="video">Export video</button></div><p class="ys-hint">Full-resolution image or silent animated video. Use in Instagram Stories and other vertical formats.</p><p class="ys-feedback" role="status"></p></div></div>';
+ host.innerHTML='<div class="ys-studio"><div class="ys-viewer"><div class="ys-progress" aria-label="Story progress"></div><div class="ys-stage"><canvas width="1080" height="1920" role="img" aria-label="Daegon Charts story"></canvas><button type="button" class="ys-touch ys-touch-back" aria-label="Previous story"></button><button type="button" class="ys-touch ys-touch-next" aria-label="Next story"></button><button type="button" class="ys-start">▶ Play stories</button></div><div class="ys-controls"><button type="button" data-ys="prev" aria-label="Previous story">‹</button><button type="button" data-ys="play">▶ Play</button><button type="button" data-ys="next" aria-label="Next story">›</button><button type="button" data-ys="restart" aria-label="Restart stories">↻</button><button type="button" data-ys="expand" aria-label="Full screen">⛶</button></div></div><div class="ys-editor"><div class="ys-intro"><span class="ys-overline">9:16 / 1080 × 1920</span><h3 data-ys-title></h3><p data-ys-caption></p></div><label for="ys-story">Choose a story</label><select id="ys-story"></select><label for="ys-layout">Collage style</label><div class="ys-layout" role="group" aria-label="Collage style"><button type="button" data-layout="editorial" aria-pressed="true"><span class="ys-swatch ed"></span>Editorial</button><button type="button" data-layout="mosaic" aria-pressed="false"><span class="ys-swatch mo"></span>Mosaic</button><button type="button" data-layout="film" aria-pressed="false"><span class="ys-swatch fi"></span>Film strip</button></div><p class="ys-hint">Select a collage layout to regenerate the Top Songs, Albums, Artists or New Artists story.</p><div class="ys-downloads"><button type="button" class="ym-btn" data-ys="png">Download PNG</button><button type="button" class="ym-btn ym-outline" data-ys="video">Export video</button></div><p class="ys-hint">Full-resolution image or silent animated video. Use in Instagram Stories and other vertical formats.</p><p class="ys-feedback" role="status"></p></div></div>';
  const q=s=>host.querySelector(s),qa=s=>[...host.querySelectorAll(s)],canvas=q('canvas'),c=canvas.getContext('2d');
  if(!c){host.textContent='Your browser does not support canvas stories.';return}
  const sel=q('#ys-story'),title=q('[data-ys-title]'),caption=q('[data-ys-caption]'),feedback=q('.ys-feedback'),start=q('.ys-start');
@@ -222,16 +233,23 @@ function mount(host,{series,newRows,complete,resolveImage}){
  function stop(){playing=false;cancelAnimationFrame(frame);frame=0;last=0;q('[data-ys="play"]').textContent='▶ Play'}
  function tick(t){
   if(!host.isConnected){dispose();return}if(!playing)return;
-  if(last)elapsed+=Math.min(100,t-last);last=t;
+  if(last)elapsed+=Math.max(0,t-last);last=t;
   if(elapsed>=DURATION){if(index===deck.length-1){elapsed=DURATION;stop();draw();return}index++;elapsed=0;sync()}
   draw();frame=requestAnimationFrame(tick);
  }
  function play(){if(exporting)return;if(playing){stop();return}seen=true;start.hidden=true;if(elapsed>=DURATION){if(index===deck.length-1)index=0;elapsed=0}else if(elapsed===DURATION*.7)elapsed=0;
   playing=true;last=0;sync();frame=requestAnimationFrame(tick)}
  function go(i){if(exporting)return;index=clamp(i,0,deck.length-1);elapsed=playing?0:DURATION*.7;seen=true;sync()}
- function dispose(){disposed=true;stop();observer.disconnect();document.removeEventListener('visibilitychange',onVisibility)}
+ function dispose(){disposed=true;stop();observer.disconnect();document.removeEventListener('visibilitychange',onVisibility);document.removeEventListener('keydown',onEscape)}
  const onVisibility=()=>{if(document.hidden&&playing)stop()};
  document.addEventListener('visibilitychange',onVisibility);
+ const viewer=q('.ys-viewer'),expand=q('[data-ys="expand"]');
+ function toggleExpand(force){
+  const active=typeof force==='boolean'?force:!viewer.classList.contains('ys-expanded');
+  viewer.classList.toggle('ys-expanded',active);expand.textContent=active?'×':'⛶';expand.setAttribute('aria-label',active?'Exit full screen':'Full screen');expand.setAttribute('aria-pressed',String(active));
+ }
+ const onEscape=e=>{if(e.key==='Escape'&&viewer.classList.contains('ys-expanded'))toggleExpand(false)};
+ expand.onclick=()=>toggleExpand();document.addEventListener('keydown',onEscape);
  const observer=new MutationObserver(()=>{if(!host.isConnected)dispose()});observer.observe(document.body,{childList:true,subtree:true});
  start.onclick=play;q('[data-ys="play"]').onclick=play;q('[data-ys="prev"]').onclick=()=>go(index-1);q('[data-ys="next"]').onclick=()=>go(index+1);
  q('.ys-touch-back').onclick=()=>go(index-1);q('.ys-touch-next').onclick=()=>go(index+1);
