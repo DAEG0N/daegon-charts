@@ -39,3 +39,20 @@
 .ys-expanded .ys-stage,.ys-expanded .ys-progress,.ys-expanded .ys-controls{width:min(390px,calc(100vw - 24px),calc(56.25dvh - 57px));max-width:100%}
 .ys-expanded .ys-stage{flex:none;aspect-ratio:9/16}
 .ys-expanded .ys-controls{grid-template-columns:minmax(25px,40px) 1fr minmax(25px,40px) minmax(25px,40px) minmax(25px,40px)}
+
+/* The portrait viewer uses the available width on mobile; full screen stays opt-in. */
+@media(max-width:560px){
+ .ys-studio{gap:20px;padding:10px}
+ .ys-viewer{max-width:100%;width:min(100%,390px)}
+ .ys-progress{gap:4px;margin-bottom:8px}
+ .ys-progress button{height:12px}
+ .ys-controls{grid-template-columns:40px 1fr 40px 40px 40px;gap:5px}
+ .ys-controls button{min-height:46px}
+ .ys-editor{gap:12px;padding:0 2px}
+ .ys-intro h3{font-size:clamp(26px,8vw,38px)}
+ .ys-editor select{font-size:16px;min-height:46px}
+ .ys-layout button{min-height:68px}
+ .ys-downloads{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .ys-downloads button{min-height:44px;white-space:normal;padding-inline:7px}
+ .ys-expanded .ys-controls{grid-template-columns:minmax(25px,40px) 1fr minmax(25px,40px) minmax(25px,40px) minmax(25px,40px)}
+}

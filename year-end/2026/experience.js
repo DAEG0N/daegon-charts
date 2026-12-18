@@ -84,9 +84,10 @@ async function render(ctx){
  const titleLink=(e,kind)=>link(entityPath(e,kind),esc(e.name),'ym-entry-link');
  const selector=(name,id)=>'<div class="ym-switch" role="group" aria-label="'+name+'">'+IDS.map(x=>'<button type="button" data-'+name+'="'+x+'" aria-pressed="'+(x===id)+'">'+({songs:'Songs',albums:'Albums',artists:'Artists'}[x])+'</button>').join('')+'</div>';
  const main='<main class="ym-page" id="ym-page">'+
- '<header class="ym-hero"><div class="ym-hero-inner"><div class="ym-hero-top"><span>DAEGON CHARTS</span><span class="ym-pill" id="ym-status">2026 PREVIEW</span></div><div class="ym-hero-body"><div class="ym-year" aria-label="2026">2026</div><div class="ym-hero-copy"><h1>THE YEAR<br>IN MOTION<span>.</span></h1><p>One year. Every chart. All the moments that made it.</p></div></div><div class="ym-hero-footer"><span>JAN 1 — DEC 31, 2026</span><span id="ym-cutoff">'+(daysLeft?daysLeft+' DAYS TO YEAR-END':'CALENDAR YEAR COMPLETE')+'</span><a class="ym-hero-link" href="#ym-stories">Watch the stories ↓</a></div></div></header>'+
- '<div class="ym-wrap"><nav class="ym-jump" aria-label="Year in Motion sections"><a href="#ym-stories">Stories</a><a href="#ym-big">The Big Three</a><a href="#ym-race">Chart Race</a><a href="#ym-no1">Number Ones</a><a href="#ym-records">Records</a><a href="#ym-class">New Artists</a><a href="#artist-report">Artist Report</a><a href="#ym-decade">2017–2026</a></nav>'+
+ '<header class="ym-hero"><div class="ym-hero-inner"><div class="ym-hero-top"><span>DAEGON CHARTS</span><span class="ym-pill" id="ym-status">2026 PREVIEW</span></div><div class="ym-hero-body"><div class="ym-year" aria-label="2026">2026</div><div class="ym-hero-copy"><h1>THE YEAR<br>IN MOTION<span>.</span></h1><p>One year. Every chart. All the moments that made it.</p></div></div><div class="ym-hero-footer"><span>JAN 1 — DEC 31, 2026</span><span id="ym-cutoff">'+(daysLeft?daysLeft+' DAYS TO YEAR-END':'CALENDAR YEAR COMPLETE')+'</span><a class="ym-hero-link" href="#ym-overview">Explore 2026 ↓</a></div></div></header>'+
+ '<div class="ym-wrap"><div class="ym-nav-slot"><div class="ym-nav-band"><nav class="ym-jump" aria-label="Year in Motion sections"><a href="#ym-overview">Overview</a><a href="#ym-stories">Stories</a><a href="#ym-big">The Big Three</a><a href="#ym-race">Chart Race</a><a href="#ym-no1">Number Ones</a><a href="#ym-records">Records</a><a href="#ym-class">New Artists</a><a href="#artist-report">Artist Report</a><a href="#ym-decade">2017–2026</a></nav><div class="ym-reading-track" aria-hidden="true"><div class="ym-reading-fill"></div></div></div></div>'+
  '<div class="ym-notice" id="ym-notice" role="status"><span>PREVIEW</span> Loading the published weekly archive. The official annual results are not yet confirmed.</div>'+
+ '<section class="ym-section ym-overview" id="ym-overview"><div class="ym-section-head"><div><h2>2026 in numbers</h2><p>Every published week contributes to the year-end snapshot.</p></div></div><div class="ym-overview-grid" id="ym-overview-grid"><div class="ym-placeholder">Loading the 2026 chart archive…</div></div></section>'+
  '<section class="ym-section" id="ym-stories"><div class="ym-section-head"><div><h2>2026 Stories</h2><p>Watch the year unfold in animated, shareable collages made from the published rankings.</p></div></div><div id="ym-story-studio" class="ym-placeholder" aria-live="off">Preparing stories from the chart archive…</div></section>'+
  '<section class="ym-section" id="ym-big"><div class="ym-section-head"><div><h2>The Big Three</h2><p id="ym-big-caption">The leaders of the three flagship charts.</p></div></div><div class="ym-big-grid" id="ym-big-grid">'+IDS.map(id=>'<div class="ym-placeholder"><div> '+DEFINITIONS[id].award+'</div><span>Loading chart data…</span></div>').join('')+'</div></section>'+
  '<section class="ym-section" id="ym-race"><div class="ym-section-head"><div><h2>Chart Race</h2><p>Watch the cumulative Top 10 evolve with each published week.</p></div>'+selector('race','songs')+'</div><div class="ym-race-box"><div class="ym-race-top"><div><span class="ym-small" id="ym-race-metric">TOTAL POINTS</span><h3 id="ym-race-date">Loading…</h3></div><button class="ym-btn ym-play" data-race-play disabled>▶ Play</button></div><div id="ym-race-bars" class="ym-bars" aria-live="off"></div><div class="ym-race-controls"><button type="button" data-race-step="-1" aria-label="Previous week">←</button><input aria-label="Chart week" id="ym-range" type="range" min="0" max="0" value="0" disabled><button type="button" data-race-step="1" aria-label="Next week">→</button></div><div class="ym-range-labels"><span id="ym-first"></span><span id="ym-last"></span></div></div></section>'+
@@ -103,6 +104,7 @@ async function render(ctx){
  setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('2026 - The Year in Motion','Explore the Daegon Charts 2026 year-end experience, chart race, number ones, records and artist reports.','/year-end/2026');
  const page=portalEl.querySelector('#ym-page'),q=s=>page.querySelector(s),qa=s=>[...page.querySelectorAll(s)];
  const alive=()=>page.isConnected&&isActive();
+ const motion=window.DaegonYecMotion?.mount(page,{fmtNum,isActive:alive});
  const pending=await Promise.allSettled(IDS.map(id=>loadOfficialPeriodWeekly(id)));
  if(!alive())return;
  const datasets=Object.fromEntries(IDS.map((id,i)=>[id,pending[i].status==='fulfilled'?pending[i].value:null]));
@@ -111,6 +113,15 @@ async function render(ctx){
  const available=IDS.filter(id=>series[id].dates.length);
  const through=available.map(id=>series[id].dates.at(-1)).sort()[0];
  const status=complete?'YEAR-END 2026':'PROVISIONAL';
+ const countAttr=value=>typeof value==='number'&&Number.isFinite(value)&&value>=0&&Number.isInteger(value)?' data-ym-count="'+value+'"':'';
+ const numberMarkup=value=>typeof value==='number'?fmtNum(value):esc(String(value));
+ const overview=[
+  ['Published weeks',available.length===3?series.songs.dates.filter(d=>series.albums.dates.includes(d)&&series.artists.dates.includes(d)).length:null,'Across all three charts'],
+  ['Songs charted',series.songs.dates.length?series.songs.rows.length:null,'Daegon 100'],
+  ['Albums charted',series.albums.dates.length?series.albums.rows.length:null,'Top 100 Albums'],
+  ['Artists charted',series.artists.dates.length?series.artists.rows.length:null,'Artist 50']
+ ];
+ q('#ym-overview-grid').innerHTML=overview.map(([label,value,detail])=>'<article class="ym-overview-card"><span>'+label+'</span><strong'+countAttr(value)+'>'+ (value===null?'—':fmtNum(value))+'</strong><small>'+detail+'</small></article>').join('');
  q('#ym-status').textContent=complete?'2026 OFFICIAL EDITION':'2026 PREVIEW • NOT FINAL';
  q('#ym-notice').innerHTML='<span>'+status+'</span> '+(complete?'The calendar year is complete and the 52 weekly editions of the three flagship charts are available.':through?'Preview based on published weeks through '+esc(fmtDate(through))+' (latest common coverage). Official annual results remain locked until the calendar year and final editions are complete.':'Published chart data could not be loaded. No results have been estimated.');
  if(available.length<3)q('#ym-notice').insertAdjacentHTML('beforeend',' <button class="ym-inline" data-retry>Retry data</button>');
@@ -120,7 +131,7 @@ async function render(ctx){
   const def=DEFINITIONS[id],e=series[id].rows[0];
   if(!e)return '<article class="ym-placeholder"><strong>'+def.award+'</strong><span>Data unavailable</span></article>';
   const open=complete?link('/year-end/'+def.yec+'?year=2026','Full chart →','ym-big-link'):link(entityPath(e,def.kind),'Chart history →','ym-big-link');
-  return '<article class="ym-winner"><div class="ym-winner-label"><span>'+def.award+'</span><b>'+ (complete?'#1':'#1 TO DATE')+'</b></div>'+art(e,def.kind)+'<div class="ym-winner-copy"><h3>'+titleLink(e,def.kind)+'</h3>'+sub(e,id)+'<div class="ym-winner-value"><strong>'+fmtNum(e.totalUnits)+'</strong><span>'+def.metricLabel+'</span></div>'+open+'</div></article>';
+  return '<article class="ym-winner"><div class="ym-winner-label"><span>'+def.award+'</span><b>'+ (complete?'#1':'#1 TO DATE')+'</b></div>'+art(e,def.kind)+'<div class="ym-winner-copy"><h3>'+titleLink(e,def.kind)+'</h3>'+sub(e,id)+'<div class="ym-winner-value"><strong'+countAttr(e.totalUnits)+'>'+fmtNum(e.totalUnits)+'</strong><span>'+def.metricLabel+'</span></div>'+open+'</div></article>';
  }).join('');
  let race=available[0]||'songs',leader=race,record=race,raceIndex=0,timer=null,more=false;
  const pressed=(group,id)=>qa('[data-'+group+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[group]===id)));
@@ -170,8 +181,17 @@ async function render(ctx){
    return ref;
   });
   const keep=new Set(refs.map(ref=>ref.row));
+  // FLIP reordering keeps the chart race in motion while the cumulative bars grow.
+  const moving=timer&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const positions=moving?new Map([...raceBars.children].filter(el=>keep.has(el)).map(el=>[el,el.getBoundingClientRect().top])):null;
   for(const child of [...raceBars.children])if(!keep.has(child))child.remove();
   refs.forEach((ref,i)=>{if(raceBars.children[i]!==ref.row)raceBars.insertBefore(ref.row,raceBars.children[i]||null)});
+  if(positions)for(const {row} of refs){
+   const before=positions.get(row),rect=row.getBoundingClientRect();
+   if(before!==undefined&&rect.bottom>0&&rect.top<window.innerHeight&&Math.abs(before-rect.top)>1&&typeof row.animate==='function'){
+    row.animate([{translate:'0 '+(before-rect.top)+'px'},{translate:'0 0px'}],{duration:310,easing:'cubic-bezier(.2,.75,.2,1)'});
+   }
+  }
  }
  raceIndex=Math.max(0,series[race].dates.length-1);
  qa('[data-race]').forEach(b=>b.onclick=()=>{stop();race=b.dataset.race;raceIndex=Math.max(0,series[race].dates.length-1);drawRace()});
@@ -181,7 +201,8 @@ async function render(ctx){
  drawRace();
  function drawLeaders(){
   const s=series[leader],def=DEFINITIONS[leader];pressed('leaders',leader);
-  q('#ym-no1-summary').innerHTML=s.dates.length?'<strong>'+new Set(s.leaders.map(x=>x.key)).size+'</strong> unique chart leaders <span>·</span> <strong>'+s.leaders.reduce((n,x)=>n+x.weeks,0)+'</strong> weeks with a recorded #1':'No published weeks loaded.';
+  const uniqueLeaders=new Set(s.leaders.map(x=>x.key)).size,leaderWeeks=s.leaders.reduce((n,x)=>n+x.weeks,0);
+  q('#ym-no1-summary').innerHTML=s.dates.length?'<strong'+countAttr(uniqueLeaders)+'>'+fmtNum(uniqueLeaders)+'</strong> unique chart leaders <span>·</span> <strong'+countAttr(leaderWeeks)+'>'+fmtNum(leaderWeeks)+'</strong> weeks with a recorded #1':'No published weeks loaded.';
   q('#ym-leaders-list').innerHTML=(more?s.leaders:s.leaders.slice(0,8)).map(x=>'<article class="ym-leader">'+art(x.entry,def.kind)+'<div><span class="ym-small">'+esc(fmtDate(x.start))+(x.end!==x.start?' – '+esc(fmtDate(x.end)):'')+'</span><h3>'+titleLink(x.entry,def.kind)+'</h3>'+sub(x.entry,leader)+'<span class="ym-leader-weeks">'+x.weeks+' '+(x.weeks===1?'week':'weeks')+' at #1</span>'+link(chartPath(leader,x.start),'View edition →','ym-edition')+'</div></article>').join('')||'<p class="ym-empty">No published leaders for this chart.</p>';
   const button=q('#ym-leaders-more');button.hidden=s.leaders.length<=8;button.textContent=more?'Show fewer reigns':'Show all '+s.leaders.length+' reigns';
   bindLinks();hydratePortalImages();
@@ -196,14 +217,14 @@ async function render(ctx){
   q('#ym-record-grid').innerHTML=specs.map(([key,label,unit])=>{
    const r=s.records[key];if(!r)return '<article class="ym-record"><span>'+label+'</span><strong>—</strong><small>No documented result</small></article>';
    const kind=['simultaneous','entries'].includes(key)?'artist':def.kind;
-   return '<article class="ym-record"><span>'+label+'</span><strong>'+fmtNum(r.value)+'</strong><small>'+unit+(r.ties>1?' · shared record':'')+'</small><h3>'+titleLink(r.entry,kind)+'</h3>'+(kind!=='artist'?sub(r.entry,record):'')+(r.date?link(chartPath(record,r.date),'View edition →','ym-edition'):'')+'</article>';
+   return '<article class="ym-record"><span>'+label+'</span><strong'+countAttr(r.value)+'>'+fmtNum(r.value)+'</strong><small>'+unit+(r.ties>1?' · shared record':'')+'</small><h3>'+titleLink(r.entry,kind)+'</h3>'+(kind!=='artist'?sub(r.entry,record):'')+(r.date?link(chartPath(record,r.date),'View edition →','ym-edition'):'')+'</article>';
   }).join('');
   bindLinks();
  }
  qa('[data-records]').forEach(b=>b.onclick=()=>{record=b.dataset.records;drawRecords()});drawRecords();
  const eligible=new Set((curatedNewArtists||[]).map(norm));
  const newRows=series.artists.rows.filter(e=>eligible.has(norm(e.name))).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,10);
- q('#ym-class-grid').innerHTML=newRows.map((e,i)=>'<article class="ym-new">'+art(e,'artist')+'<div><span class="ym-small">#'+(i+1)+(complete?'':' TO DATE')+'</span><h3>'+titleLink(e,'artist')+'</h3><span class="ym-credit">'+fmtNum(e.totalUnits)+' units</span></div></article>').join('')||'<p class="ym-empty">New artist data unavailable.</p>';
+ q('#ym-class-grid').innerHTML=newRows.map((e,i)=>'<article class="ym-new">'+art(e,'artist')+'<div><span class="ym-small">#'+(i+1)+(complete?'':' TO DATE')+'</span><h3>'+titleLink(e,'artist')+'</h3><span class="ym-credit"><b'+countAttr(e.totalUnits)+'>'+fmtNum(e.totalUnits)+'</b> units</span></div></article>').join('')||'<p class="ym-empty">New artist data unavailable.</p>';
  const storyHost=q('#ym-story-studio');
  storyHost.classList.remove('ym-placeholder');
  if(window.DaegonYecStories)window.DaegonYecStories.mount(storyHost,{series,newRows,complete,resolveImage:ctx.resolveImage});
@@ -220,14 +241,14 @@ async function render(ctx){
   const song=series.songs.byArtist.get(key),album=series.albums.byArtist.get(key);
   return {name:artistMap.get(key)||name,a,old,song,album};
  }
- function stat(label,value){return '<div><strong>'+esc(String(value))+'</strong><span>'+label+'</span></div>'}
+ function stat(label,value){return '<div><strong'+countAttr(value)+'>'+numberMarkup(value)+'</strong><span>'+label+'</span></div>'}
  function drawReport(){
   const name=input.value.trim(),key=norm(name);
   if(!artistMap.has(key)){q('#ym-report').innerHTML='<p class="ym-empty">Select an artist with a published 2026 chart entry.</p>';return}
   const r=reportFor(name),a=r.a,rank=a&&a.position<=100?'#'+a.position:'—';
   const datum=(id,value)=>datasets[id]?value:'—';
   const movement=r.old&&a?'2025 #'+r.old.position+' → 2026 #'+a.position:'';
-  q('#ym-report').innerHTML='<div class="ym-report-card"><div class="ym-report-header">'+art({name:r.name,artist:r.name},'artist')+'<div><span class="ym-small">'+status+' ARTIST REPORT</span><h3>'+link(entityPath({name:r.name,artist:r.name},'artist'),esc(r.name))+'</h3><span>'+esc(movement)+'</span></div><b class="ym-report-year">26</b></div><div class="ym-report-grid">'+stat('Year-End Artists'+(complete?'':' to date'),rank)+stat('Artist 50 units',a?fmtNum(a.totalUnits):datum('artists','—'))+stat('Artist 50 weeks',a?.weeks??datum('artists',0))+stat('Weeks at #1',a?.weeksAt1??datum('artists',0))+stat('Weeks in Top 5',a?.top5??datum('artists',0))+stat('Weeks in Top 10',a?.top10??datum('artists',0))+stat('Songs charted',datum('songs',r.song?.titles.size??0))+stat('Albums charted',datum('albums',r.album?.titles.size??0))+'</div><div class="ym-report-actions"><button class="ym-btn" data-report-download>Download PNG</button><button class="ym-btn ym-outline" data-report-copy>Copy text</button><span role="status" data-report-status></span></div></div>';
+  q('#ym-report').innerHTML='<div class="ym-report-card"><div class="ym-report-header">'+art({name:r.name,artist:r.name},'artist')+'<div><span class="ym-small">'+status+' ARTIST REPORT</span><h3>'+link(entityPath({name:r.name,artist:r.name},'artist'),esc(r.name))+'</h3><span>'+esc(movement)+'</span></div><b class="ym-report-year">26</b></div><div class="ym-report-grid">'+stat('Year-End Artists'+(complete?'':' to date'),rank)+stat('Artist 50 units',a?a.totalUnits:datum('artists','—'))+stat('Artist 50 weeks',a?.weeks??datum('artists',0))+stat('Weeks at #1',a?.weeksAt1??datum('artists',0))+stat('Weeks in Top 5',a?.top5??datum('artists',0))+stat('Weeks in Top 10',a?.top10??datum('artists',0))+stat('Songs charted',datum('songs',r.song?.titles.size??0))+stat('Albums charted',datum('albums',r.album?.titles.size??0))+'</div><div class="ym-report-actions"><button class="ym-btn" data-report-download>Download PNG</button><button class="ym-btn ym-outline" data-report-copy>Copy text</button><span role="status" data-report-status></span></div></div>';
   const lines=[r.name+' | Daegon Charts 2026 '+status,'Year-End Artists: '+rank,'Artist 50 units: '+(a?fmtNum(a.totalUnits):'—'),'Weeks at #1: '+(a?.weeksAt1??datum('artists',0)),'Songs charted: '+datum('songs',r.song?.titles.size??0),'Albums charted: '+datum('albums',r.album?.titles.size??0),'Data through '+(through?fmtDate(through):'available published weeks')];
   q('[data-report-copy]').onclick=async()=>{try{await navigator.clipboard.writeText(lines.join('\n'));q('[data-report-status]').textContent='Copied'}catch{q('[data-report-status]').textContent='Clipboard unavailable. Use Download PNG instead.'}};
   q('[data-report-download]').onclick=()=>{
@@ -247,6 +268,7 @@ async function render(ctx){
  if(requested)input.value=artistMap.get(norm(requested))||requested;
  else input.value=series.artists.rows[0]?.name||artistNames[0]||'';
  if(input.value)drawReport();else q('#ym-report').innerHTML='<p class="ym-empty">Artist reports will be available when chart data loads.</p>';
+ if(!requested&&location.hash!=='#ym-decade')motion?.restoreAnchor();
  const historyResult=await Promise.allSettled(IDS.map(id=>datasets[id]?loadYecExact(DEFINITIONS[id].yec):Promise.resolve(null)));
  if(!alive())return;
  history=Object.fromEntries(IDS.map((id,i)=>[id,historyResult[i].status==='fulfilled'?historyResult[i].value:null]));
@@ -266,6 +288,7 @@ async function render(ctx){
  q('#ym-crown').innerHTML='<div><span class="ym-small">THE TRIPLE CROWN</span><h3>One artist. Three year-end #1s.</h3><p>Song, album and artist of the year credited to the same main artist, evaluated only for completed editions.</p></div><div>'+(crowns.length?crowns.map(x=>'<p><strong>'+x.y+'</strong> '+esc(x.rows[2].name)+'</p>').join(''):hasCompleteHistory?'<strong>No Triple Crown recorded in completed editions.</strong>':'<strong>Historical coverage incomplete.</strong>')+'</div>';
  if(input.value&&artistMap.has(norm(input.value)))drawReport();
  if(requested&&alive())requestAnimationFrame(()=>q('#artist-report').scrollIntoView({block:'start'}));
+ else motion?.restoreAnchor();
  bindLinks();hydratePortalImages();
 }
 })(typeof window!=='undefined'?window:null);
