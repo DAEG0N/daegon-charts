@@ -1920,13 +1920,13 @@ function yec2026Promo(label='Explore 2026'){
 }
 function ensureYec2026Style(){
   if(document.getElementById('yec-2026-css'))return;
-  const css=document.createElement('link');css.id='yec-2026-css';css.rel='stylesheet';css.href=appHref('/year-end/2026/experience.css?v=20261218-6');document.head.appendChild(css);
+  const css=document.createElement('link');css.id='yec-2026-css';css.rel='stylesheet';css.href=appHref('/year-end/2026/experience.css?v=20261218-7');document.head.appendChild(css);
 }
 async function renderYearEndExperience(){
   ensureYec2026Style();
   if(!yec2026Assets)yec2026Assets=new Promise((resolve,reject)=>{
-    const css=document.createElement('link');css.rel='stylesheet';css.id='yec-2026-stories-css';css.href=appHref('/year-end/2026/stories.css?v=20261218-6');if(!document.getElementById(css.id))document.head.appendChild(css);
-    const load=(file)=>new Promise((ok,fail)=>{const script=document.createElement('script');script.src=appHref('/year-end/2026/'+file+'?v=20261218-6');
+    const css=document.createElement('link');css.rel='stylesheet';css.id='yec-2026-stories-css';css.href=appHref('/year-end/2026/stories.css?v=20261218-7');if(!document.getElementById(css.id))document.head.appendChild(css);
+    const load=(file)=>new Promise((ok,fail)=>{const script=document.createElement('script');script.src=appHref('/year-end/2026/'+file+'?v=20261218-7');
       script.onload=ok;script.onerror=()=>{script.remove();fail(new Error('The 2026 experience could not load.'))};document.head.appendChild(script)});
     Promise.all([load('stories.js').catch(()=>null),load('motion.js').catch(()=>null),load('experience.js')]).then(resolve,error=>{yec2026Assets=null;reject(error)});
   });

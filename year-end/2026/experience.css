@@ -419,3 +419,32 @@ body:has(.ym-race-modal[open]){overflow:hidden;overscroll-behavior:none}
  .ym-page .ym-genre-entry .ym-art{clip-path:none!important;transition:none!important}
  .ym-page .ym-race-modal .ym-bar-fill{transition:none!important}
 }
+
+/* Ten chart years: one continuous historical race with compact navigation. */
+.ym-historical-race{margin-top:clamp(32px,5vw,64px);scroll-margin-top:var(--ym-anchor-offset,125px)}
+.ym-historical-race .ym-section-head{border-top:1px solid var(--ym-line);padding-top:clamp(24px,4vw,40px)}
+.ym-race-actions{display:flex;align-items:center;justify-content:flex-end;gap:7px;flex:none}
+.ym-race-select{background:#262626;color:var(--ym-ink);color-scheme:dark;border:1px solid var(--ym-line);padding:9px 6px;min-height:42px;max-width:100%;font-weight:800;font-size:13px;cursor:pointer;font-family:inherit;touch-action:manipulation}
+.ym-race-select:focus-visible{outline:2px solid var(--ym-orange);outline-offset:2px}
+.ym-race-select:disabled{opacity:.55;cursor:not-allowed}
+.ym-race-select option{background:#191919;color:#fff}
+.ym-range-labels:has(.ym-race-year){align-items:center;gap:7px}
+.ym-range-labels:has(.ym-race-year)>span:last-child{text-align:right}
+.ym-race-year{min-height:36px;padding:5px 9px;flex:none}
+.ym-page .ym-race-box .ym-bar-fill{transition:width var(--ym-race-duration,.28s) ease,transform .7s cubic-bezier(.2,.75,.2,1)}
+.ym-page .ym-race-modal .ym-race-box .ym-bar-fill{transition:width var(--ym-race-duration,.28s) ease}
+.ym-race-modal .ym-race-historical{--ym-modal-thumb:clamp(25px,calc((100dvh - 218px)/10 - 6px),52px)}
+.ym-race-modal .ym-race-select{min-height:40px}
+.ym-race-modal .ym-race-year{min-height:32px}
+@media(max-width:560px){
+ .ym-race-actions{gap:5px}
+ .ym-race-select{min-height:44px;font-size:13px;padding:5px}
+ .ym-race-year{min-height:40px}
+ .ym-race-historical .ym-race-top h3{font-size:clamp(16px,4.4vw,22px)}
+ .ym-race-historical .ym-race-top .ym-small{font-size:9px;letter-spacing:.02em}
+ .ym-race-historical .ym-play{padding:8px 7px;white-space:nowrap}
+ .ym-race-modal .ym-race-historical{--ym-modal-thumb:clamp(25px,calc((100dvh - 230px)/10 - 5px),50px)}
+}
+@media(prefers-reduced-motion:reduce){
+ .ym-page .ym-race-box .ym-bar-fill,.ym-page .ym-race-modal .ym-race-box .ym-bar-fill{transition:none!important}
+}
