@@ -4,7 +4,7 @@
 const REVEAL=[
  '.ym-hero-top','.ym-year','.ym-hero-copy','.ym-hero-footer',
  '.ym-section-head','.ym-overview-card','.ym-winner','.ym-leader','.ym-new',
- '.ym-bar-row','.ym-record','.ym-summary','.ym-race-top','.ym-race-controls',
+ '.ym-bar-row','.ym-genre','.ym-genre-entry','.ym-record','.ym-summary','.ym-race-top','.ym-race-controls',
  '.ym-range-labels','.ym-report-control','.ym-report-header','.ym-report-grid>div',
  '.ym-report-actions','.ym-history-grid','.ym-history-head','.ym-history-cards>article',
  '.ym-crown','.ym-more','.ym-footer','.ys-studio'
