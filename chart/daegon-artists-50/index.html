@@ -3926,8 +3926,8 @@ function copyText(e,cfg,date,data){
   else annotation='*peak: #'+e.peak+'*';
   const weeksPart=isNew?'':'['+e.weeks+' weeks].';
   const copyTitle=cfg.id==='songs'?'100 Songs':cfg.title;
-  const artistPart=(cfg.kind==='song'?chartSongCredit(e).text:e.artist)+(isNew?'.':'');
-  return ['Daegon\'s '+copyTitle+':',pos,(cfg.kind==='song'?visibleChartTitle(e.name):e.name)+',',artistPart,detail,weeksPart,isNew?'':annotation].filter(Boolean).join(' ')+'\n\nChart dated '+fmtDate(date)+'.';
+  const artistPart=cfg.kind==='artist'?'':(cfg.kind==='song'?chartSongCredit(e).text:e.artist)+(isNew?'.':'');
+  return ['Daegon\'s '+copyTitle+':',pos,(cfg.kind==='song'?visibleChartTitle(e.name):e.name)+(cfg.kind==='artist'?(isNew?'.':'') : ','),artistPart,detail,weeksPart,isNew?'':annotation].filter(Boolean).join(' ')+'\n\nChart dated '+fmtDate(date)+'.';
 }
 
 function comparable(value){
