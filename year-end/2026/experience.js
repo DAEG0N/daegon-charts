@@ -1,0 +1,230 @@
+(function(root){
+'use strict';
+const YEAR='2026', START='2026-01-01', END='2026-12-31', LAST='2026-12-26', DAY=86400000;
+const IDS=['songs','albums','artists'];
+const DEFINITIONS={
+ songs:{kind:'song',label:'Daegon 100',award:'Song of the Year',metric:'points',metricLabel:'Total points',yec:'yearEndSongs'},
+ albums:{kind:'album',label:'Top 100 Albums',award:'Album of the Year',metric:'units',metricLabel:'Total units',yec:'yearEndAlbums'},
+ artists:{kind:'artist',label:'Artist 50',award:'Artist of the Year',metric:'units',metricLabel:'Total units',yec:'yearEndArtists'}
+};
+const norm=v=>String(v??'').trim().toLowerCase();
+const keyOf=(e,id)=>id==='artists'?norm(e.name):norm(e.name+'||'+e.artist);
+const amount=(e,id,metricNumber)=>metricNumber(e[DEFINITIONS[id].metric]??(id==='artists'?0:e.units??0));
+const days=(a,b)=>(Date.parse(a+'T00:00:00Z')-Date.parse(b+'T00:00:00Z'))/DAY;
+const localDate=()=>{
+ const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Maceio',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+ const p=Object.fromEntries(parts.map(x=>[x.type,x.value]));return p.year+'-'+p.month+'-'+p.day;
+};
+function sortRows(a,b,id){
+ return b.totalUnits-a.totalUnits||(id==='artists'?a.name.localeCompare(b.name):a.peak-b.peak);
+}
+function buildSeries(data,id,until,metricNumber){
+ const dates=(data?.dates||[]).filter(d=>d>=START&&d<=END&&d<=until&&(data.entriesByDate[d]||[]).some(e=>e.name&&Number(e.position)>0)).sort();
+ const totals=new Map(),snapshots=[],leaders=[],byArtist=new Map();
+ let previous=new Map(),previousDate='';
+ const records={};
+ const take=(key,value,e,date)=>{
+  if(!Number.isFinite(value)||value<=0)return;
+  const old=records[key];
+  if(!old||value>old.value)records[key]={value,entry:{name:e.name,artist:e.artist||e.name},date,ties:1};
+  else if(value===old.value&&keyOf(e,id)!==keyOf(old.entry,id))old.ties++;
+ };
+ let streak={key:'',weeks:0};
+ for(const date of dates){
+  const entries=(data.entriesByDate[date]||[]).filter(e=>e.name&&Number(e.position)>0);
+  if(previousDate&&days(date,previousDate)!==7){previous=new Map();streak={key:'',weeks:0}}
+  const current=new Map(),groups=new Map();
+  for(const e of entries){
+   const key=keyOf(e,id),pos=Number(e.position),value=amount(e,id,metricNumber);
+   current.set(key,pos);
+   let row=totals.get(key);
+   if(!row){row={name:e.name,artist:e.artist||e.name,totalUnits:0,weeks:0,peak:pos,weeksAt1:0,top5:0,top10:0,first:date,last:date};totals.set(key,row)}
+   row.totalUnits+=value;row.weeks++;row.peak=Math.min(row.peak,pos);row.last=date;
+   if(pos===1)row.weeksAt1++;if(pos<=5)row.top5++;if(pos<=10)row.top10++;
+   if(e.diff==='NEW')take('debut',value,e,date);
+   if(previous.has(key))take('climb',previous.get(key)-pos,e,date);
+   const name=id==='artists'?e.name:e.artist;
+   if(name){const ak=norm(name);let a=byArtist.get(ak);if(!a){a={name,titles:new Set(),dates:new Set(),no1:new Set(),top10:new Set()};byArtist.set(ak,a)}
+    a.titles.add(key);a.dates.add(date);if(pos===1)a.no1.add(key);if(pos<=10)a.top10.add(key);
+    groups.set(ak,{name,count:(groups.get(ak)?.count||0)+1});}
+  }
+  const winner=entries.find(e=>Number(e.position)===1);
+  if(winner){
+   const key=keyOf(winner,id),last=leaders[leaders.length-1];
+   if(last&&last.key===key&&days(date,last.end)===7){last.end=date;last.weeks++}
+   else leaders.push({key,entry:winner,start:date,end:date,weeks:1});
+   streak=streak.key===key?{key,weeks:streak.weeks+1}:{key,weeks:1};
+   take('reign',streak.weeks,winner,date);
+  }else streak={key:'',weeks:0};
+  if(id!=='artists')for(const a of groups.values())take('simultaneous',a.count,{name:a.name,artist:a.name},date);
+  const sorted=[...totals.values()].sort((a,b)=>sortRows(a,b,id));
+  snapshots.push({date,rows:sorted.slice(0,8).map((e,i)=>({...e,position:i+1}))});
+  previous=current;previousDate=date;
+ }
+ const rows=[...totals.values()].sort((a,b)=>sortRows(a,b,id)).map((e,i)=>({...e,position:i+1}));
+ for(const row of rows){take('longevity',row.weeks,row,row.last);take('no1weeks',row.weeksAt1,row,row.last)}
+ if(id!=='artists')for(const a of byArtist.values())take('entries',a.titles.size,{name:a.name,artist:a.name},'');
+ return {id,dates,snapshots,rows,leaders,records,byArtist};
+}
+function matchCrown(song,album,artist){
+ return !!(song?.artist&&album?.artist&&artist?.name&&norm(song.artist)===norm(artist.name)&&norm(album.artist)===norm(artist.name));
+}
+const api={buildSeries,matchCrown};
+if(typeof module!=='undefined'&&module.exports)module.exports=api;
+if(!root||!root.document)return;
+root.DaegonYec2026={...api,render};
+async function render(ctx){
+ const {portalEl,shellHtml,setMode,setMeta,appHref,esc,escAttr,fmtDate,fmtNum,entityPath,chartPath,refThumb,bindLinks,hydratePortalImages,loadOfficialPeriodWeekly,loadYecExact,metricNumber,curatedNewArtists,isActive}=ctx;
+ const now=localDate();
+ const daysLeft=Math.max(0,days('2027-01-01',now));
+ const link=(path,label,cls='')=>'<a class="'+cls+'" href="'+escAttr(appHref(path))+'">'+label+'</a>';
+ const art=(e,kind)=>'<div class="ym-art">'+refThumb(e,kind,true)+'</div>';
+ const sub=(e,id)=>id==='artists'?'': '<span class="ym-credit">'+esc(e.artist||'')+'</span>';
+ const titleLink=(e,kind)=>link(entityPath(e,kind),esc(e.name),'ym-entry-link');
+ const selector=(name,id)=>'<div class="ym-switch" role="group" aria-label="'+name+'">'+IDS.map(x=>'<button type="button" data-'+name+'="'+x+'" aria-pressed="'+(x===id)+'">'+({songs:'Songs',albums:'Albums',artists:'Artists'}[x])+'</button>').join('')+'</div>';
+ const main='<main class="ym-page" id="ym-page">'+
+ '<header class="ym-hero"><div class="ym-hero-inner"><div class="ym-hero-top"><span>DAEGON CHARTS</span><span class="ym-pill" id="ym-status">2026 PREVIEW</span></div><div class="ym-hero-body"><div class="ym-year" aria-label="2026">2026</div><div class="ym-hero-copy"><h1>THE YEAR<br>IN MOTION<span>.</span></h1><p>One year. Every chart. All the moments that made it.</p></div></div><div class="ym-hero-footer"><span>JAN 1 — DEC 31, 2026</span><span id="ym-cutoff">'+(daysLeft?daysLeft+' DAYS TO YEAR-END':'CALENDAR YEAR COMPLETE')+'</span><a class="ym-hero-link" href="#ym-big">Explore the year ↓</a></div></div></header>'+
+ '<div class="ym-wrap"><nav class="ym-jump" aria-label="Year in Motion sections"><a href="#ym-big">The Big Three</a><a href="#ym-race">Chart Race</a><a href="#ym-no1">Number Ones</a><a href="#ym-records">Records</a><a href="#ym-class">New Artists</a><a href="#artist-report">Artist Report</a><a href="#ym-decade">2017–2026</a></nav>'+
+ '<div class="ym-notice" id="ym-notice" role="status"><span>PREVIEW</span> Loading the published weekly archive. The official annual results are not yet confirmed.</div>'+
+ '<section class="ym-section" id="ym-big"><div class="ym-section-head"><div><h2>The Big Three</h2><p id="ym-big-caption">The leaders of the three flagship charts.</p></div></div><div class="ym-big-grid" id="ym-big-grid">'+IDS.map(id=>'<div class="ym-placeholder"><div> '+DEFINITIONS[id].award+'</div><span>Loading chart data…</span></div>').join('')+'</div></section>'+
+ '<section class="ym-section" id="ym-race"><div class="ym-section-head"><div><h2>Chart Race</h2><p>Watch the cumulative standings evolve with each published week.</p></div>'+selector('race','songs')+'</div><div class="ym-race-box"><div class="ym-race-top"><div><span class="ym-small" id="ym-race-metric">TOTAL POINTS</span><h3 id="ym-race-date">Loading…</h3></div><button class="ym-btn ym-play" data-race-play disabled>▶ Play</button></div><div id="ym-race-bars" class="ym-bars" aria-live="off"></div><div class="ym-race-controls"><button type="button" data-race-step="-1" aria-label="Previous week">←</button><input aria-label="Chart week" id="ym-range" type="range" min="0" max="0" value="0" disabled><button type="button" data-race-step="1" aria-label="Next week">→</button></div><div class="ym-range-labels"><span id="ym-first"></span><span id="ym-last"></span></div></div></section>'+
+ '<section class="ym-section" id="ym-no1"><div class="ym-section-head"><div><h2>The Number Ones</h2><p>Every reign, in chronological order.</p></div>'+selector('leaders','songs')+'</div><div class="ym-summary" id="ym-no1-summary"></div><div class="ym-leaders" id="ym-leaders-list"></div><button class="ym-btn ym-outline" id="ym-leaders-more" hidden>Show all reigns</button></section>'+
+ '<section class="ym-section" id="ym-records"><div class="ym-section-head"><div><h2>The Record Book</h2><p>Records from the published 2026 weeks, not all-time totals.</p></div>'+selector('records','songs')+'</div><div class="ym-record-grid" id="ym-record-grid"></div></section>'+
+ '<section class="ym-section" id="ym-class"><div class="ym-section-head"><div><h2>The Class of 2026</h2><p>Eligible new artists, ranked by Artist 50 units.</p></div></div><div class="ym-class-grid" id="ym-class-grid"></div></section>'+
+ '<section class="ym-section" id="artist-report"><div class="ym-section-head"><div><h2>Artist Report 2026</h2><p>Look up an artist and create a shareable annual report card.</p></div></div><div class="ym-report-control"><label for="ym-artist-search">Artist</label><input id="ym-artist-search" type="search" placeholder="Search an artist…" list="ym-artist-list" autocomplete="off" disabled><datalist id="ym-artist-list"></datalist><button class="ym-btn" id="ym-report-submit" disabled>View report</button></div><div id="ym-report" class="ym-report"></div></section>'+
+ '<section class="ym-section" id="ym-decade"><div class="ym-section-head"><div><h2>Ten Chart Years</h2><p>2017–2026 · The archive begins June 24, 2017.</p></div></div><div class="ym-history-grid" id="ym-years"></div><div id="ym-history-detail"></div><div class="ym-crown" id="ym-crown"></div></section>'+
+ '<section class="ym-section"><div class="ym-section-head"><div><h2>Beyond the rankings</h2></div></div><div class="ym-more-grid">'+
+ link('/year-end','<span>YEAR-END ARCHIVE</span><strong>Explore every chart</strong><small>Overall, genres, streaming, sales and radio →</small>','ym-more')+
+ link('/chart-beat','<span>CHART BEAT</span><strong>The stories behind the numbers</strong><small>Read the archive →</small>','ym-more')+
+ link('/awards','<span>DAEGON AWARDS</span><strong>Artistic recognition</strong><small>Separate from the statistical rankings →</small>','ym-more')+'</div></section>'+
+ '<footer class="ym-footer"><span>DAEGON CHARTS • 2026</span><p>Data: official weekly Daegon Charts archive. Rankings sum points for songs and units for albums and artists. All annual results are provisional until the tracking period and final published editions are complete.</p>'+link('/methodology','Methodology →')+'</footer></div></main>';
+ setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('2026 - The Year in Motion','Explore the Daegon Charts 2026 year-end experience, chart race, number ones, records and artist reports.','/year-end/2026');
+ const page=portalEl.querySelector('#ym-page'),q=s=>page.querySelector(s),qa=s=>[...page.querySelectorAll(s)];
+ const alive=()=>page.isConnected&&isActive();
+ const pending=await Promise.allSettled(IDS.map(id=>loadOfficialPeriodWeekly(id)));
+ if(!alive())return;
+ const datasets=Object.fromEntries(IDS.map((id,i)=>[id,pending[i].status==='fulfilled'?pending[i].value:null]));
+ const series=Object.fromEntries(IDS.map(id=>[id,buildSeries(datasets[id],id,now,metricNumber)]));
+ const complete=now>END&&IDS.every(id=>series[id].dates.includes(LAST)&&series[id].dates.length===52);
+ const available=IDS.filter(id=>series[id].dates.length);
+ const through=available.map(id=>series[id].dates.at(-1)).sort()[0];
+ const status=complete?'YEAR-END 2026':'PROVISIONAL';
+ q('#ym-status').textContent=complete?'2026 OFFICIAL EDITION':'2026 PREVIEW • NOT FINAL';
+ q('#ym-notice').innerHTML='<span>'+status+'</span> '+(complete?'The calendar year is complete and the 52 weekly editions of the three flagship charts are available.':through?'Preview based on published weeks through '+esc(fmtDate(through))+' (latest common coverage). Official annual results remain locked until the calendar year and final editions are complete.':'Published chart data could not be loaded. No results have been estimated.');
+ if(available.length<3)q('#ym-notice').insertAdjacentHTML('beforeend',' <button class="ym-inline" data-retry>Retry data</button>');
+ const retry=q('[data-retry]');if(retry)retry.onclick=()=>render(ctx);
+ q('#ym-big-caption').textContent=complete?'The official year-end chart leaders.':'Current leaders to date — not the final winners.';
+ q('#ym-big-grid').innerHTML=IDS.map(id=>{
+  const def=DEFINITIONS[id],e=series[id].rows[0];
+  if(!e)return '<article class="ym-placeholder"><strong>'+def.award+'</strong><span>Data unavailable</span></article>';
+  const open=complete?link('/year-end/'+def.yec+'?year=2026','Full chart →','ym-big-link'):link(entityPath(e,def.kind),'Chart history →','ym-big-link');
+  return '<article class="ym-winner"><div class="ym-winner-label"><span>'+def.award+'</span><b>'+ (complete?'#1':'#1 TO DATE')+'</b></div>'+art(e,def.kind)+'<div class="ym-winner-copy"><h3>'+titleLink(e,def.kind)+'</h3>'+sub(e,id)+'<div class="ym-winner-value"><strong>'+fmtNum(e.totalUnits)+'</strong><span>'+def.metricLabel+'</span></div>'+open+'</div></article>';
+ }).join('');
+ let race=available[0]||'songs',leader=race,record=race,raceIndex=0,timer=null,more=false;
+ const pressed=(group,id)=>qa('[data-'+group+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[group]===id)));
+ function stop(){clearInterval(timer);timer=null;q('[data-race-play]').textContent='▶ Play'}
+ function drawRace(){
+  const s=series[race],snap=s.snapshots[raceIndex];pressed('race',race);
+  const range=q('#ym-range'),play=q('[data-race-play]');
+  range.disabled=!snap;play.disabled=s.snapshots.length<2;range.max=Math.max(0,s.snapshots.length-1);range.value=raceIndex;
+  q('[data-race-step="-1"]').disabled=raceIndex===0||!snap;
+  q('[data-race-step="1"]').disabled=!snap||raceIndex>=s.snapshots.length-1;
+  q('#ym-race-metric').textContent=DEFINITIONS[race].metricLabel.toUpperCase();
+  q('#ym-race-date').textContent=snap?fmtDate(snap.date):'No published weeks';
+  q('#ym-first').textContent=s.dates.length?fmtDate(s.dates[0]):'';
+  q('#ym-last').textContent=s.dates.length?fmtDate(s.dates.at(-1)):'';
+  const max=Math.max(1,...(snap?.rows||[]).map(e=>e.totalUnits));
+  q('#ym-race-bars').innerHTML=snap?snap.rows.map((e,i)=>'<div class="ym-bar-row"><span class="ym-bar-rank">'+(i+1)+'</span><span class="ym-bar-name">'+esc(e.name)+sub(e,race)+'</span><div class="ym-bar-track"><div class="ym-bar-fill" style="width:'+Math.max(0,e.totalUnits/max*100).toFixed(2)+'%"></div></div><strong>'+fmtNum(e.totalUnits)+'</strong></div>').join(''):'<p class="ym-empty">No chart data available.</p>';
+ }
+ raceIndex=Math.max(0,series[race].dates.length-1);
+ qa('[data-race]').forEach(b=>b.onclick=()=>{stop();race=b.dataset.race;raceIndex=Math.max(0,series[race].dates.length-1);drawRace()});
+ q('#ym-range').oninput=e=>{stop();raceIndex=Number(e.target.value);drawRace()};
+ qa('[data-race-step]').forEach(b=>b.onclick=()=>{stop();raceIndex=Math.max(0,Math.min(series[race].dates.length-1,raceIndex+Number(b.dataset.raceStep)));drawRace()});
+ q('[data-race-play]').onclick=()=>{if(timer){stop();return}if(series[race].dates.length<2)return;if(raceIndex===series[race].dates.length-1)raceIndex=0;drawRace();q('[data-race-play]').textContent='❚❚ Pause';timer=setInterval(()=>{if(!alive()){clearInterval(timer);return}if(raceIndex>=series[race].dates.length-1){stop();return}raceIndex++;drawRace()},650)};
+ drawRace();
+ function drawLeaders(){
+  const s=series[leader],def=DEFINITIONS[leader];pressed('leaders',leader);
+  q('#ym-no1-summary').innerHTML=s.dates.length?'<strong>'+new Set(s.leaders.map(x=>x.key)).size+'</strong> unique chart leaders <span>·</span> <strong>'+s.leaders.reduce((n,x)=>n+x.weeks,0)+'</strong> weeks with a recorded #1':'No published weeks loaded.';
+  q('#ym-leaders-list').innerHTML=(more?s.leaders:s.leaders.slice(0,8)).map(x=>'<article class="ym-leader">'+art(x.entry,def.kind)+'<div><span class="ym-small">'+esc(fmtDate(x.start))+(x.end!==x.start?' – '+esc(fmtDate(x.end)):'')+'</span><h3>'+titleLink(x.entry,def.kind)+'</h3>'+sub(x.entry,leader)+'<span class="ym-leader-weeks">'+x.weeks+' '+(x.weeks===1?'week':'weeks')+' at #1</span>'+link(chartPath(leader,x.start),'View edition →','ym-edition')+'</div></article>').join('')||'<p class="ym-empty">No published leaders for this chart.</p>';
+  const button=q('#ym-leaders-more');button.hidden=s.leaders.length<=8;button.textContent=more?'Show fewer reigns':'Show all '+s.leaders.length+' reigns';
+  bindLinks();hydratePortalImages();
+ }
+ qa('[data-leaders]').forEach(b=>b.onclick=()=>{leader=b.dataset.leaders;more=false;drawLeaders()});
+ q('#ym-leaders-more').onclick=()=>{more=!more;drawLeaders()};
+ drawLeaders();
+ function drawRecords(){
+  const s=series[record],def=DEFINITIONS[record];pressed('records',record);
+  const specs=[['debut','Biggest Debut',def.metric==='points'?'points':'units'],['climb','Biggest Climber','positions'],['longevity','Longest Chart Run','weeks in 2026'],['reign','Longest Consecutive Reign','consecutive weeks at #1'],['no1weeks','Most Weeks at #1','weeks at #1']];
+  if(record!=='artists')specs.push(['simultaneous','Most Simultaneous Entries','entries in one week'],['entries','Most Chart Entries','distinct entries in 2026']);
+  q('#ym-record-grid').innerHTML=specs.map(([key,label,unit])=>{
+   const r=s.records[key];if(!r)return '<article class="ym-record"><span>'+label+'</span><strong>—</strong><small>No documented result</small></article>';
+   const kind=['simultaneous','entries'].includes(key)?'artist':def.kind;
+   return '<article class="ym-record"><span>'+label+'</span><strong>'+fmtNum(r.value)+'</strong><small>'+unit+(r.ties>1?' · shared record':'')+'</small><h3>'+titleLink(r.entry,kind)+'</h3>'+(kind!=='artist'?sub(r.entry,record):'')+(r.date?link(chartPath(record,r.date),'View edition →','ym-edition'):'')+'</article>';
+  }).join('');
+  bindLinks();
+ }
+ qa('[data-records]').forEach(b=>b.onclick=()=>{record=b.dataset.records;drawRecords()});drawRecords();
+ const eligible=new Set((curatedNewArtists||[]).map(norm));
+ const newRows=series.artists.rows.filter(e=>eligible.has(norm(e.name))).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,10);
+ q('#ym-class-grid').innerHTML=newRows.map((e,i)=>'<article class="ym-new">'+art(e,'artist')+'<div><span class="ym-small">#'+(i+1)+(complete?'':' TO DATE')+'</span><h3>'+titleLink(e,'artist')+'</h3><span class="ym-credit">'+fmtNum(e.totalUnits)+' units</span></div></article>').join('')||'<p class="ym-empty">New artist data unavailable.</p>';
+ const artistMap=new Map();
+ for(const id of IDS)for(const [key,a] of series[id].byArtist)if(!artistMap.has(key))artistMap.set(key,a.name);
+ const artistNames=[...artistMap.values()].sort((a,b)=>a.localeCompare(b));
+ const input=q('#ym-artist-search'),submit=q('#ym-report-submit');
+ q('#ym-artist-list').innerHTML=artistNames.map(n=>'<option value="'+escAttr(n)+'"></option>').join('');
+ input.disabled=submit.disabled=!artistNames.length;
+ let history={};
+ function reportFor(name){
+  const key=norm(name),a=series.artists.rows.find(e=>norm(e.name)===key),old=history.artists?.entriesByYear?.['2025']?.find(e=>norm(e.name)===key);
+  const song=series.songs.byArtist.get(key),album=series.albums.byArtist.get(key);
+  return {name:artistMap.get(key)||name,a,old,song,album};
+ }
+ function stat(label,value){return '<div><strong>'+esc(String(value))+'</strong><span>'+label+'</span></div>'}
+ function drawReport(){
+  const name=input.value.trim(),key=norm(name);
+  if(!artistMap.has(key)){q('#ym-report').innerHTML='<p class="ym-empty">Select an artist with a published 2026 chart entry.</p>';return}
+  const r=reportFor(name),a=r.a,rank=a&&a.position<=100?'#'+a.position:'—';
+  const datum=(id,value)=>datasets[id]?value:'—';
+  const movement=r.old&&a?'2025 #'+r.old.position+' → 2026 #'+a.position:'';
+  q('#ym-report').innerHTML='<div class="ym-report-card"><div class="ym-report-header">'+art({name:r.name,artist:r.name},'artist')+'<div><span class="ym-small">'+status+' ARTIST REPORT</span><h3>'+link(entityPath({name:r.name,artist:r.name},'artist'),esc(r.name))+'</h3><span>'+esc(movement)+'</span></div><b class="ym-report-year">26</b></div><div class="ym-report-grid">'+stat('Year-End Artists'+(complete?'':' to date'),rank)+stat('Artist 50 units',a?fmtNum(a.totalUnits):datum('artists','—'))+stat('Artist 50 weeks',a?.weeks??datum('artists',0))+stat('Weeks at #1',a?.weeksAt1??datum('artists',0))+stat('Weeks in Top 5',a?.top5??datum('artists',0))+stat('Weeks in Top 10',a?.top10??datum('artists',0))+stat('Songs charted',datum('songs',r.song?.titles.size??0))+stat('Albums charted',datum('albums',r.album?.titles.size??0))+'</div><div class="ym-report-actions"><button class="ym-btn" data-report-download>Download PNG</button><button class="ym-btn ym-outline" data-report-copy>Copy text</button><span role="status" data-report-status></span></div></div>';
+  const lines=[r.name+' | Daegon Charts 2026 '+status,'Year-End Artists: '+rank,'Artist 50 units: '+(a?fmtNum(a.totalUnits):'—'),'Weeks at #1: '+(a?.weeksAt1??datum('artists',0)),'Songs charted: '+datum('songs',r.song?.titles.size??0),'Albums charted: '+datum('albums',r.album?.titles.size??0),'Data through '+(through?fmtDate(through):'available published weeks')];
+  q('[data-report-copy]').onclick=async()=>{try{await navigator.clipboard.writeText(lines.join('\n'));q('[data-report-status]').textContent='Copied'}catch{q('[data-report-status]').textContent='Clipboard unavailable. Use Download PNG instead.'}};
+  q('[data-report-download]').onclick=()=>{
+   const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1080;const c=canvas.getContext('2d');if(!c)return;
+   c.fillStyle='#141414';c.fillRect(0,0,1080,1080);c.fillStyle='#ff6d00';c.fillRect(0,0,1080,28);
+   c.font='bold 38px Arial';c.fillText('DAEGON CHARTS',64,99);c.font='900 188px Arial';c.fillText('2026',54,295);
+   c.fillStyle='#fff';let size=74;do{c.font='bold '+size+'px Arial';size-=2}while(c.measureText(r.name).width>950&&size>22);c.fillText(r.name,64,390,950);
+   c.font='bold 30px Arial';c.fillStyle='#ff6d00';c.fillText(status+' ARTIST REPORT',64,450);
+   c.fillStyle='#fff';c.font='bold 40px Arial';lines.slice(1,6).forEach((l,i)=>c.fillText(l,64,535+i*86,950));
+   c.fillStyle='#b5b5b5';c.font='28px Arial';c.fillText(lines.at(-1),64,1000,950);
+   canvas.toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='daegon-2026-'+r.name.replace(/[^\p{L}\p{N}]+/gu,'-')+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)},'image/png');
+  };
+  bindLinks();hydratePortalImages();
+ }
+ input.onchange=drawReport;input.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();drawReport()}};submit.onclick=drawReport;
+ const requested=new URLSearchParams(location.search).get('artist');
+ if(requested)input.value=artistMap.get(norm(requested))||requested;
+ else input.value=series.artists.rows[0]?.name||artistNames[0]||'';
+ if(input.value)drawReport();else q('#ym-report').innerHTML='<p class="ym-empty">Artist reports will be available when chart data loads.</p>';
+ const historyResult=await Promise.allSettled(IDS.map(id=>datasets[id]?loadYecExact(DEFINITIONS[id].yec):Promise.resolve(null)));
+ if(!alive())return;
+ history=Object.fromEntries(IDS.map((id,i)=>[id,historyResult[i].status==='fulfilled'?historyResult[i].value:null]));
+ let year='2026';
+ const entriesFor=y=>IDS.map(id=>y==='2026'?series[id].rows[0]:history[id]?.entriesByYear?.[y]?.[0]);
+ const years=Array.from({length:10},(_,i)=>String(2017+i));
+ q('#ym-years').innerHTML=years.map(y=>'<button type="button" data-year="'+y+'" aria-pressed="'+(y===year)+'">'+y+'</button>').join('');
+ function drawHistory(){
+  qa('[data-year]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.year===year)));
+  const rows=entriesFor(year);
+  q('#ym-history-detail').innerHTML='<div class="ym-history-head"><strong>'+year+(year==='2026'&&!complete?' • PROVISIONAL':'')+'</strong>'+link(year==='2026'&&!complete?'/year-end':'/year-end?year='+year,year==='2026'&&!complete?'Explore the archive →':'Full year-end charts →')+'</div><div class="ym-history-cards">'+rows.map((e,i)=>{const id=IDS[i],def=DEFINITIONS[id];return e?'<article>'+art(e,def.kind)+'<div><span class="ym-small">'+def.award+'</span><h3>'+titleLink(e,def.kind)+'</h3>'+sub(e,id)+'</div></article>':'<p class="ym-empty">'+def.award+' unavailable</p>'}).join('')+'</div>';
+  bindLinks();hydratePortalImages();
+ }
+ qa('[data-year]').forEach(b=>b.onclick=()=>{year=b.dataset.year;drawHistory()});drawHistory();
+ const crowns=years.filter(y=>y!=='2026'||complete).map(y=>({y,rows:entriesFor(y)})).filter(x=>matchCrown(...x.rows));
+ const hasCompleteHistory=years.filter(y=>y!=='2026').every(y=>entriesFor(y).every(Boolean));
+ q('#ym-crown').innerHTML='<div><span class="ym-small">THE TRIPLE CROWN</span><h3>One artist. Three year-end #1s.</h3><p>Song, album and artist of the year credited to the same main artist, evaluated only for completed editions.</p></div><div>'+(crowns.length?crowns.map(x=>'<p><strong>'+x.y+'</strong> '+esc(x.rows[2].name)+'</p>').join(''):hasCompleteHistory?'<strong>No Triple Crown recorded in completed editions.</strong>':'<strong>Historical coverage incomplete.</strong>')+'</div>';
+ if(input.value&&artistMap.has(norm(input.value)))drawReport();
+ if(requested&&alive())requestAnimationFrame(()=>q('#artist-report').scrollIntoView({block:'start'}));
+ bindLinks();hydratePortalImages();
+}
+})(typeof window!=='undefined'?window:null);

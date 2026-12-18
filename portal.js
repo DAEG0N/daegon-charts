@@ -698,6 +698,7 @@ function catalogEditorial(kind){
 }
 
 async function renderHome(){
+  ensureYec2026Style();
   loading('Home');
   // Load all eight official weekly charts for the No. 1 This Week section.
   const ids=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','digitalSongsSales'];
@@ -789,6 +790,7 @@ async function renderHome(){
       ],
       [['/methodology','Read the methodology'],['/about','About the project']]
     )+
+    yec2026Promo('Explore 2026')+
     '<div id="refTopCharts">'+topSection('songs')+'</div>'+numberOnes+first+beat+
     '<a href="'+appHref('/chart-battle')+'" data-portal-link="/chart-battle" class="ref-battle-float"><span>VS</span><div><small>New Mini-Game!</small><strong>Play Chart Battle 🏆</strong></div></a>';
 
@@ -1067,6 +1069,7 @@ async function renderItemDetailExact(kind,slug,found){
 }
 
 async function renderArtistDetailExact(slug,found){
+  ensureYec2026Style();
   const artistName=found.name;
   const chartDefs=[
     ['songs','Hot 100 Songs','song'],['digitalSongsSales','Digital Songs Sales','song'],['streamingSongs','Streaming Songs','song'],['radioSongs','Top 40 Radio','song'],
@@ -1172,6 +1175,7 @@ async function renderArtistDetailExact(slug,found){
         '<select id="origArtistChartSelect">'+chartDefs.map(([id,title])=>'<option value="'+escAttr(id)+'" '+(id===selected?'selected':'')+'>'+esc(title)+'</option>').join('')+'</select>'+
         table+
       '</section>'+
+      '<a class="ym-promo" href="'+appHref('/year-end/2026?artist='+encodeURIComponent(artistName))+'"><div><small>2026 YEAR IN MOTION</small><strong>Artist Report 2026</strong></div><b>View report →</b></a>'+
       '<div class="orig-detail-bottom-back"><a href="'+appHref('/artists')+'"><i class="fas fa-arrow-left"></i> Browse all artists</a></div>'+
     '</div>';
 
@@ -1908,7 +1912,29 @@ function yecEditorialTop5(title,entries,kind,path,year){
   const cards=entries.slice(0,5).map((e,i)=>'<div class="yec-feature-card"><div class="yec-feature-art">'+refThumb(e,kind,true)+'<span class="yec-feature-rank">'+(i+1)+'</span></div><div class="yec-feature-name">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="yec-feature-credit">'+artistLink(e.artist||'')+'</div>')+'</div>');
   return '<section class="yec-feature yec-feature-'+kind+'">'+(kind==='song'?'<div class="yec-feature-kicker">Year-End Charts '+esc(year)+'</div><div class="yec-song-overview"><div class="yec-song-leader">'+cards[0]+'</div><div class="yec-song-side">'+head+'<div class="yec-song-runners">'+cards.slice(1).join('')+'</div></div></div>':head+'<div class="yec-feature-grid">'+cards.join('')+'</div>')+'</section>';
 }
+// The 2026 special is a separate, lazy-loaded experience; annual chart routes stay unchanged.
+let yec2026Assets=null;
+function yec2026Promo(label='Explore 2026'){
+  return '<a class="ym-promo" href="'+appHref('/year-end/2026')+'" data-portal-link="/year-end/2026"><div><small>2026 YEAR-END SPECIAL</small><strong>The Year in Motion</strong></div><b>'+esc(label)+' →</b></a>';
+}
+function ensureYec2026Style(){
+  if(document.getElementById('yec-2026-css'))return;
+  const css=document.createElement('link');css.id='yec-2026-css';css.rel='stylesheet';css.href=appHref('/year-end/2026/experience.css?v=20261218-1');document.head.appendChild(css);
+}
+async function renderYearEndExperience(){
+  ensureYec2026Style();
+  if(!yec2026Assets)yec2026Assets=new Promise((resolve,reject)=>{
+    const script=document.createElement('script');script.src=appHref('/year-end/2026/experience.js?v=20261218-1');
+    script.onload=resolve;script.onerror=()=>{script.remove();yec2026Assets=null;reject(new Error('The 2026 experience could not load.'))};document.head.appendChild(script);
+  });
+  await yec2026Assets;
+  const isActive=()=>{const p=routeParts();return p[0]==='year-end'&&p[1]==='2026'};
+  if(!isActive())return;
+  if(!window.DaegonYec2026)throw new Error('The 2026 experience did not initialize.');
+  await window.DaegonYec2026.render({portalEl,shellHtml,setMode,setMeta,appHref,esc,escAttr,fmtDate,fmtNum,entityPath,chartPath,refThumb,bindLinks,hydratePortalImages,loadOfficialPeriodWeekly,loadYecExact,metricNumber,curatedNewArtists:CURATED_NEW_ARTISTS_EXACT['2026'],isActive});
+}
 async function renderYearEndIndex(){
+  ensureYec2026Style();
   loading('Year-End Charts');
   const [songs,albums,artists]=await Promise.all([
     loadYecExact('yearEndSongs'),
@@ -2047,6 +2073,7 @@ async function renderYearEndIndex(){
   }
   const draw=()=>{
     const main='<div class="orig-page yec-editorial">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual calendar-year rankings from June 24, 2017 onward')+
+      yec2026Promo('Explore 2026')+
       editorialBlock(
         'How the Year-End Charts work',
         [
@@ -3410,7 +3437,8 @@ async function renderRoute(){
   const skeleton=routeSkeletonMeta(p);
   loading(skeleton.title,skeleton.kind);
   try{
-    if(!p.length){await renderHome()}
+    if(!p.length&&new URLSearchParams(location.search).get('experience')==='2026'){history.replaceState({},'',appHref('/year-end/2026'));await renderYearEndExperience()}
+    else if(!p.length){await renderHome()}
     else if(p[0]==='songs')await renderCatalog('song');
     else if(p[0]==='albums')await renderCatalog('album');
     else if(p[0]==='artists')await renderCatalog('artist');
@@ -3419,7 +3447,7 @@ async function renderRoute(){
     else if(p[0]==='artist'&&p[1])await renderDetail('artist',p[1]);
     else if(p[0]==='number-ones')await renderNumberOnes();
     else if(p[0]==='stats')await renderStats();
-    else if(p[0]==='year-end'){if(p[1])await renderPeriod('year',({songs:'yearEndSongs',albums:'yearEndAlbums',artists:'yearEndArtists'}[p[1]]||p[1]));else await renderYearEndIndex()}
+    else if(p[0]==='year-end'){if(p[1]==='2026')await renderYearEndExperience();else if(p[1])await renderPeriod('year',({songs:'yearEndSongs',albums:'yearEndAlbums',artists:'yearEndArtists'}[p[1]]||p[1]));else await renderYearEndIndex()}
     else if(p[0]==='decade-end'){if(p[1])await renderPeriod('decade',p[1]);else await renderDecadeIndex()}
     else if(p[0]==='goat'){if(p[1])await renderGoat(({songs:'goatSongs',albums:'goatAlbums',artists:'goatArtists',radio:'goatRadio'}[p[1]]||p[1]));else await renderGoatIndex()}
     else if(p[0]==='chart-beat')await renderChartBeat();
