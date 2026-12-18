@@ -1919,19 +1919,21 @@ function yec2026Promo(label='Explore 2026'){
 }
 function ensureYec2026Style(){
   if(document.getElementById('yec-2026-css'))return;
-  const css=document.createElement('link');css.id='yec-2026-css';css.rel='stylesheet';css.href=appHref('/year-end/2026/experience.css?v=20261218-1');document.head.appendChild(css);
+  const css=document.createElement('link');css.id='yec-2026-css';css.rel='stylesheet';css.href=appHref('/year-end/2026/experience.css?v=20261218-2');document.head.appendChild(css);
 }
 async function renderYearEndExperience(){
   ensureYec2026Style();
   if(!yec2026Assets)yec2026Assets=new Promise((resolve,reject)=>{
-    const script=document.createElement('script');script.src=appHref('/year-end/2026/experience.js?v=20261218-1');
-    script.onload=resolve;script.onerror=()=>{script.remove();yec2026Assets=null;reject(new Error('The 2026 experience could not load.'))};document.head.appendChild(script);
+    const css=document.createElement('link');css.rel='stylesheet';css.id='yec-2026-stories-css';css.href=appHref('/year-end/2026/stories.css?v=20261218-2');if(!document.getElementById(css.id))document.head.appendChild(css);
+    const load=(file)=>new Promise((ok,fail)=>{const script=document.createElement('script');script.src=appHref('/year-end/2026/'+file+'?v=20261218-2');
+      script.onload=ok;script.onerror=()=>{script.remove();fail(new Error('The 2026 experience could not load.'))};document.head.appendChild(script)});
+    Promise.all([load('stories.js').catch(()=>null),load('experience.js')]).then(resolve,error=>{yec2026Assets=null;reject(error)});
   });
   await yec2026Assets;
   const isActive=()=>{const p=routeParts();return p[0]==='year-end'&&p[1]==='2026'};
   if(!isActive())return;
   if(!window.DaegonYec2026)throw new Error('The 2026 experience did not initialize.');
-  await window.DaegonYec2026.render({portalEl,shellHtml,setMode,setMeta,appHref,esc,escAttr,fmtDate,fmtNum,entityPath,chartPath,refThumb,bindLinks,hydratePortalImages,loadOfficialPeriodWeekly,loadYecExact,metricNumber,curatedNewArtists:CURATED_NEW_ARTISTS_EXACT['2026'],isActive});
+  await window.DaegonYec2026.render({portalEl,shellHtml,setMode,setMeta,appHref,esc,escAttr,fmtDate,fmtNum,entityPath,chartPath,refThumb,bindLinks,hydratePortalImages,loadOfficialPeriodWeekly,loadYecExact,metricNumber,resolveImage,curatedNewArtists:CURATED_NEW_ARTISTS_EXACT['2026'],isActive});
 }
 async function renderYearEndIndex(){
   ensureYec2026Style();
