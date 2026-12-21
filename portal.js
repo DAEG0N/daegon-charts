@@ -495,10 +495,11 @@ async function hydrateChartBeatDeezer(root=portalEl){
 function hydratePortalImages(){
   for(const node of portalEl.querySelectorAll('[data-portal-image]')){
     const kind=node.dataset.kind,name=node.dataset.name,artist=node.dataset.artist||name;
-    window.DaegonArtwork.observe(node,async()=>{
+    const artwork=window.DaegonArtwork||{observe:(el,fn)=>fn(),resolve:(entry,cfg,resolver)=>resolver(entry,cfg)};
+    artwork.observe(node,async()=>{
       const cfg={kind};
       const entry={name,artist,album:node.dataset.album||''};
-      const url=await window.DaegonArtwork.resolve(entry,cfg,resolveImage);
+      const url=await artwork.resolve(entry,cfg,resolveImage);
       if(url&&node.isConnected)node.innerHTML='<img class="dc-art-reveal" src="'+escAttr(url)+'" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">';
     });
   }
@@ -2975,10 +2976,18 @@ async function renderGoat(chartSeg){
 }
 
 const CHART_BEAT_BLOGS={
-  hot100:{title:'Daegon 100 Songs',gid:'1019123057',chart:'songs'},
-  artists:{title:'Top 50 Artists',gid:'157219648',chart:'artists'},
-  top100Albums:{title:'Top 100 Albums',gid:'677909186',chart:'albums'}
+  hot100:{title:'Daegon 100 Songs',chart:'songs'},
+  top100Albums:{title:'Top 100 Albums',chart:'albums'},
+  artists:{title:'Artist 50',chart:'artists'},
+  radioSongs:{title:'Radio Songs',chart:'radioSongs'},
+  streamingSongs:{title:'Streaming Songs',chart:'streamingSongs'},
+  digitalSongsSales:{title:'Digital Songs Sales',chart:'digitalSongsSales'},
+  topStreamingAlbums:{title:'Top Streaming Albums',chart:'topStreamingAlbums'},
+  topAlbumSales:{title:'Top Album Sales',chart:'topAlbumSales'}
 };
+const chartBeatTabStyle=document.createElement('style');
+chartBeatTabStyle.textContent='.beat-ref-tabs{flex-wrap:wrap;gap:8px!important}.beat-ref-tabs a{white-space:nowrap;flex-shrink:0}@media(max-width:700px){.beat-ref-tabs{flex-wrap:nowrap!important;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;-webkit-overflow-scrolling:touch;padding-bottom:6px;justify-content:flex-start!important}.beat-ref-tabs a{flex:0 0 auto}}';
+document.head.appendChild(chartBeatTabStyle);
 // Prepared editorial JSON is the only publication source. No runtime text generation.
 const chartBeatCache=new Map();
 let chartBeatBundlePromise=null;
@@ -3026,7 +3035,16 @@ async function loadChartBeatPosts(blog){
   if(chartBeatCache.has(blog))return chartBeatCache.get(blog);
   const promise=(async()=>{
     const prepared=await loadChartBeatBundle();
-    const entries=prepared?.posts?.[blog];
+    let entries=prepared?.posts?.[blog];
+    // Fetch only the requested archive; the home page stays on the small manifest.
+    const archive=prepared?.archives?.[blog];
+    if(archive){
+      if(archive!=='/data/chart-beat/'+blog+'.json')throw new Error('Invalid editorial archive path');
+      const version=String(prepared.sourceHash||'').slice(0,16);
+      const response=await fetch(appHref(archive)+(version?'?v='+encodeURIComponent(version):''),{cache:'default'});
+      if(!response.ok)throw new Error('Chart Beat archive unavailable (HTTP '+response.status+')');
+      entries=await response.json();
+    }
     if(!Array.isArray(entries))throw new Error('No editorial collection for '+blog);
     return entries.map((p,i)=>({...p,key:p.key??i}))
       .filter(p=>p.title&&p.text)
@@ -3063,7 +3081,7 @@ async function renderChartBeat(){
       portalEl.querySelector('#beatRetry').onclick=()=>{chartBeatCache.delete(active);chartBeatBundlePromise=null;render()};
       return;
     }
-    if(serial!==sequence)return;
+    if(serial!==sequence||routeStamp!==routeEpoch)return;
     const config=CHART_BEAT_BLOGS[active];
     let years=new Map();
     for(const p of posts){
@@ -3478,7 +3496,7 @@ function bindLinks(){
   portalEl.querySelectorAll('[data-go]').forEach(x=>x.onclick=()=>go(x.dataset.go));
 }
 async function renderRoute(){
-  const stamp=++routeEpoch,motion=window.DaegonMotion,progress=motion.begin();
+  const stamp=++routeEpoch,motion=window.DaegonMotion||{begin:()=>0,reveal:()=>{},finish:()=>{}},progress=motion.begin();
   closePortalMenu();
   ensureShell();
   const p=routeParts();
@@ -3566,3 +3584,4 @@ window.addEventListener('pageshow',closePortalMenu);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)closePortalMenu()});
 if(!activateWeeklyIfNeeded())renderRoute();
 })();
+

@@ -1,45 +1,77 @@
-name: Prepare Chart Beat editorial drafts
-
+name: Publish Chart Beat
 on:
   workflow_dispatch:
-    inputs:
-      chart_date:
-        description: "Optional chart date (YYYY-MM-DD); blank selects latest sheet date"
-        required: false
-        type: string
+  repository_dispatch:
+    types: [charts-updated]
+  push:
+    branches: [main]
+    paths:
+      - scripts/build-chart-beat.mjs
+      - scripts/test-chart-beat.mjs
+      - .github/workflows/chart-beat-editorial.yml
   schedule:
-    # Saturday, 09:00 Brasília time (UTC-3), after Thursday chart close.
-    - cron: "0 12 * * 6"
+    # Offset from the hour to avoid the busiest Actions scheduling interval.
+    - cron: '7,22,37,52 * * * *'
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
+
+concurrency:
+  group: chart-beat-publication
+  cancel-in-progress: false
 
 jobs:
-  prepare:
+  editorial:
     runs-on: ubuntu-latest
-    if: ${{ vars.EDITORIAL_MODEL != '' }}
+    timeout-minutes: 10
     steps:
-      - name: Check out charts
+      - name: Check out the published archive
         uses: actions/checkout@v4
-      - name: Set up Node
-        uses: actions/setup-node@v4
         with:
-          node-version: "22"
-      - name: Generate offline editorial drafts
-        env:
-          EDITORIAL_API_KEY: ${{ secrets.EDITORIAL_API_KEY }}
-          EDITORIAL_MODEL: ${{ vars.EDITORIAL_MODEL }}
-          CHART_DATE: ${{ inputs.chart_date }}
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify reporting rules
+        run: node --test scripts/test-chart-beat.mjs
+      - name: Read the eight charts and regenerate verified reporting
+        run: node scripts/build-chart-beat.mjs
+      - name: Commit updated stories as one edition
+        id: publish
         run: |
-          if [ -z "$EDITORIAL_API_KEY" ]; then
-            echo "Missing EDITORIAL_API_KEY secret. Configure before running."
-            exit 1
+          git add data/chart-beat-editorial.json data/chart-beat/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No chart changes."
+          else
+            git config user.name 'Daegon Chart Beat'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Publish Chart Beat for updated weekly charts"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-          node scripts/build-chart-beat.mjs
-      - name: Upload drafts for editorial fact-checking
-        uses: actions/upload-artifact@v4
-        with:
-          name: chart-beat-drafts
-          path: data/chart-beat-drafts.json
-          if-no-files-found: error
-          retention-days: 30
+      - name: Request GitHub Pages rebuild
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANGED: ${{ steps.publish.outputs.changed }}
+        run: |
+          EXPECTED=$(node -p "require('./data/chart-beat-editorial.json').sourceHash")
+          # A previous rebuild could fail or be delayed. Compare production to the
+          # committed manifest on unchanged runs, and retry publication if stale.
+          if [ "$CHANGED" != "true" ]; then
+            LIVE=$(curl -fsSL --max-time 20 "https://daegoncharts.com.br/data/chart-beat-editorial.json?v=$EXPECTED" | node -e 'let s="";process.stdin.on("data",c=>s+=c);process.stdin.on("end",()=>{try{console.log(JSON.parse(s).sourceHash||"")}catch{}})' || true)
+            if [ "$LIVE" = "$EXPECTED" ]; then
+              echo "Production is already current."
+              exit 0
+            fi
+          fi
+          # A GITHUB_TOKEN push alone does not trigger branch-based Pages builds.
+          # Explicitly request a build of the latest published commit.
+          for attempt in 1 2 3; do
+            if gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"; then
+              exit 0
+            fi
+            sleep 15
+          done
+          exit 1
