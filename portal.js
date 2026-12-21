@@ -143,7 +143,7 @@ const officialGoat={
 const exactYearEndIds=['yearEndSongs','yearEndArtists','yearEndAlbums','yearEndRadio','yearEndDigitalSongsSales','yearEndStreamingSongs','yearEndTopAlbumSales','yearEndTopStreamingAlbums','yecHot100Artists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists','yecTop100AlbumsArtists','yecSalesArtists','yecStreamingArtists','yecRadioSongsArtists'];
 const goatLastIds=['goatSalesArtists','goatStreamingArtists','goatRadioArtists'];
 const exactGoatIds=[...Object.keys(officialGoat).filter(id=>!goatLastIds.includes(id)),...goatLastIds];
-let portalEl=null,weeklyEl=null,navEl=null;
+let portalEl=null,weeklyEl=null,navEl=null,routeEpoch=0;
 const portalState={catalog:null,catalogKind:null,battleKind:'song'};
 
 function basePrefix(){return location.hostname.endsWith('github.io')?'/daegon-charts':''}
@@ -199,16 +199,7 @@ function keepViewportPosition(y){
   setTimeout(restore,80);
   setTimeout(restore,180);
 }
-function scrollPageTop(){
-  const top=()=>window.scrollTo({top:0,left:0,behavior:'auto'});
-  top();
-  requestAnimationFrame(()=>{
-    top();
-    requestAnimationFrame(top);
-  });
-  setTimeout(top,60);
-  setTimeout(top,180);
-}
+function scrollPageTop(){window.scrollTo({top:0,left:0,behavior:'auto'});}
 function go(path,replace=false){
   closePortalMenu();
   const target=appHref(path);
@@ -216,12 +207,8 @@ function go(path,replace=false){
   scrollPageTop();
   // Weekly charts are rendered by the chart router, not the portal router.
   // Without this branch, the global Daegon 100 link shows the portal 404 until refresh.
-  if(activateWeeklyIfNeeded()){
-    setTimeout(scrollPageTop,80);
-    return;
-  }
-  const job=renderRoute();
-  Promise.resolve(job).finally(scrollPageTop);
+  if(activateWeeklyIfNeeded())return;
+  renderRoute();
 }
 function rankPoints(pos,chartId){
   const n=periodLimits[chartId]||100;
@@ -505,22 +492,18 @@ async function hydrateChartBeatDeezer(root=portalEl){
     }
   }));
 }
-async function hydratePortalImages(){
-  const nodes=[...portalEl.querySelectorAll('[data-portal-image]')];
-  const limit=6;let i=0;
-  async function worker(){
-    while(i<nodes.length){
-      const node=nodes[i++],kind=node.dataset.kind,name=node.dataset.name,artist=node.dataset.artist||name;
+function hydratePortalImages(){
+  for(const node of portalEl.querySelectorAll('[data-portal-image]')){
+    const kind=node.dataset.kind,name=node.dataset.name,artist=node.dataset.artist||name;
+    window.DaegonArtwork.observe(node,async()=>{
       const cfg={kind};
-      try{
-        const squareArtist=kind==='artist';
-        const url=squareArtist?await window.DaegonDeezerArtist(name):await resolveImage({name,artist},cfg);
-        if(url&&node.isConnected)node.innerHTML='<img src="'+escAttr(url)+'" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">';
-      }catch{}
-    }
+      const entry={name,artist,album:node.dataset.album||''};
+      const url=await window.DaegonArtwork.resolve(entry,cfg,resolveImage);
+      if(url&&node.isConnected)node.innerHTML='<img class="dc-art-reveal" src="'+escAttr(url)+'" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">';
+    });
   }
-  await Promise.all(Array.from({length:Math.min(limit,nodes.length)},()=>worker()));
 }
+
 function thumb(e,kind,size=54){
   return '<div data-portal-image data-kind="'+kind+'" data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist||e.name)+'" style="width:'+size+'px;height:'+size+'px;background:var(--muted);display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="fas '+iconFor(kind)+'" style="opacity:.28"></i></div>';
 }
@@ -698,16 +681,18 @@ function catalogEditorial(kind){
 }
 
 async function renderHome(){
+  const routeStamp=routeEpoch;
   ensureYec2026Style();
   loading('Home');
-  // Load all eight official weekly charts for the No. 1 This Week section.
+  // Render flagship charts first. Secondary charts and editorial are independent sections.
   const ids=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','digitalSongsSales'];
-  const editorialPromise=loadChartBeatBundle().catch(error=>{console.warn('Chart Beat home unavailable:',error);return null});
-  const all=await Promise.all(ids.map(async id=>{try{return await loadWeekly(id)}catch{return {chartId:id,dates:[],entriesByDate:{}}}}));
-  const byId=Object.fromEntries(ids.map((id,i)=>[id,all[i]]));
-  const mainIds=['songs','albums','artists'];
-  const latest=id=>{const d=byId[id],date=d.dates[d.dates.length-1]||'';return{date,entries:d.entriesByDate[date]||[]}};
-  const no1s=ids.map(id=>{const l=latest(id);return{id,date:l.date,e:l.entries[0]||null}});
+  const mainIds=ids.slice(0,3),secondaryIds=ids.slice(3);
+  const read=async id=>{try{return await loadWeekly(id)}catch{return {chartId:id,dates:[],entriesByDate:{}}}};
+  const primary=await Promise.all(mainIds.map(read));
+  if(routeStamp!==routeEpoch)return;
+  const byId=Object.fromEntries(mainIds.map((id,i)=>[id,primary[i]]));
+  const latest=id=>{const d=byId[id],date=d?.dates[d.dates.length-1]||'';return{date,entries:d?.entriesByDate[date]||[]}};
+  const no1s=()=>ids.map(id=>{const l=latest(id);return{id,date:l.date,e:l.entries[0]||null}});
   const artistsData=byId.artists,firstTimers=[];
   for(const d of [...artistsData.dates].reverse()){
     for(const e of artistsData.entriesByDate[d]||[]){
@@ -747,16 +732,16 @@ async function renderHome(){
       '<div class="ref-top-grid">'+entries.map(e=>'<div class="ref-top-card"><div class="ref-top-art">'+refThumb(e,cfg.kind)+'<div class="ref-rank-badge">'+e.position+'</div></div><div class="ref-top-copy"><div class="ref-top-title">'+entityLink(e,cfg.kind)+'</div>'+(cfg.kind!=='artist'?'<div class="ref-top-sub">'+artistLink(e.artist)+'</div>':'')+'</div></div>').join('')+'</div></section>';
   };
 
-  const numberOnes='<section class="ref-home-section"><div class="ref-section-banner"><span>No. 1 This Week</span><a href="'+appHref('/number-ones')+'" data-portal-link="/number-ones">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-home-no1-grid">'+
-    no1s.filter(x=>x.e).map(x=>'<div class="ref-home-no1"><div class="ref-home-no1-body">'+refThumb(x.e,charts[x.id].kind)+'<div><div class="ref-no1-chart">'+esc(charts[x.id].title)+'</div><div class="ref-no1-title">'+entityLink(x.e,charts[x.id].kind)+'</div>'+(charts[x.id].kind!=='artist'?'<div class="ref-no1-artist">'+artistLink(x.e.artist)+'</div>':'')+'</div></div><a href="'+appHref(chartPath(x.id,x.date))+'" class="ref-no1-view">View Chart →</a></div>').join('')+
-    '</div></section>';
+  const numberOnes=(pending=false)=>'<section class="ref-home-section"><div class="ref-section-banner"><span>No. 1 This Week</span><a href="'+appHref('/number-ones')+'" data-portal-link="/number-ones">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-home-no1-grid">'+
+    no1s().filter(x=>x.e).map(x=>'<div class="ref-home-no1"><div class="ref-home-no1-body">'+refThumb(x.e,charts[x.id].kind)+'<div><div class="ref-no1-chart">'+esc(charts[x.id].title)+'</div><div class="ref-no1-title">'+entityLink(x.e,charts[x.id].kind)+'</div>'+(charts[x.id].kind!=='artist'?'<div class="ref-no1-artist">'+artistLink(x.e.artist)+'</div>':'')+'</div></div><a href="'+appHref(chartPath(x.id,x.date))+'" class="ref-no1-view">View Chart →</a></div>').join('')+
+    '</div>'+(pending?'<p class="portal-empty" role="status">Loading more chart leaders…</p>':'')+'</section>';
 
   const first='<section class="ref-home-section"><div class="ref-section-banner"><span>First-Timers</span><a href="'+appHref('/artists')+'" data-portal-link="/artists">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-first-grid">'+
     firstTimers.map(e=>'<div class="ref-first-card"><div class="ref-first-chart">'+esc(charts.artists.title)+'</div><div class="ref-first-art">'+refThumb(e,'artist')+'<span>DEBUT</span></div><div class="ref-first-copy"><div class="ref-first-pos">NO. '+e.position+'</div><div class="ref-first-title">'+entityLink(e,'artist')+'</div><a href="'+appHref(chartPath('artists',e.date))+'" class="ref-first-see">See Chart</a></div></div>').join('')+
     '</div></section>';
 
   // Feature the newest published editorial article from each flagship chart.
-  const publishedBeat=await editorialPromise;
+  const buildBeat=(publishedBeat)=>{
   const featuredBeat=[
     ['hot100','DAEGON 100','songs'],
     ['top100Albums','TOP 100 ALBUMS','albums'],
@@ -771,7 +756,7 @@ async function renderHome(){
     // Never label an article from a previous edition as the newest Chart Beat story.
     return {blog,label,date:currentDate,post:articleDate===currentDate?newest:null};
   }).filter(Boolean);
-  const beat='<section class="ref-home-section"><div class="ref-section-banner"><span>Chart Beat</span><a href="'+appHref('/chart-beat')+'" data-portal-link="/chart-beat">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-beat-list">'+
+  return '<section class="ref-home-section"><div class="ref-section-banner"><span>Chart Beat</span><a href="'+appHref('/chart-beat')+'" data-portal-link="/chart-beat">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-beat-list">'+
     (featuredBeat.length?featuredBeat.map(({blog,label,date,post})=>{
       if(!post)return '<div class="ref-beat-card ref-beat-pending"><div class="ref-beat-copy"><div class="ref-no1-chart">'+esc(label)+'</div><div class="ref-beat-title">Latest chart edition: '+esc(fmtDate(date))+'</div><div class="ref-beat-deck">Editorial article in preparation. Previous stories remain in the Chart Beat archive.</div></div></div>';
       const target='/chart-beat/'+blog+'?article='+encodeURIComponent(String(post.key));
@@ -780,6 +765,7 @@ async function renderHome(){
         (post.subtitle?'<div class="ref-beat-deck">'+esc(post.subtitle)+'</div>':'')+
         '<div class="ref-beat-date">'+esc(post.date||'')+'</div></div></a>';
     }).join(''):'<p class="portal-empty">No published articles yet.</p>')+'</div></section>';
+  };
 
   const main='<div class="ref-home-hero"><div>CHARTS</div><h1>daegon charts</h1><p>Weekly music charts, year-end rankings & greatest of all time lists</p></div>'+
     editorialBlock(
@@ -791,11 +777,28 @@ async function renderHome(){
       [['/methodology','Read the methodology'],['/about','About the project']]
     )+
     yec2026Promo('Explore 2026')+
-    '<div id="refTopCharts">'+topSection('songs')+'</div>'+numberOnes+first+beat+
+    '<div id="refTopCharts">'+topSection('songs')+'</div><div id="dcHomeLeaders">'+numberOnes(true)+'</div>'+first+'<div id="dcHomeBeat"><section class="ref-home-section"><div class="ref-section-banner"><span>Chart Beat</span><a href="'+appHref('/chart-beat')+'">View All <i class="fas fa-arrow-right"></i></a></div><p class="portal-empty" role="status">Loading articles…</p></section></div>'+
     '<a href="'+appHref('/chart-battle')+'" data-portal-link="/chart-battle" class="ref-battle-float"><span>VS</span><div><small>New Mini-Game!</small><strong>Play Chart Battle 🏆</strong></div></a>';
 
+  if(routeStamp!==routeEpoch)return;
   setMode(true);portalEl.innerHTML=shellHtml(main,true);setMeta('Daegon Charts - Weekly Music Charts & Historical Archive','Weekly music charts, year-end rankings and greatest of all time lists.','/',true);
-  bindLinks();hydratePortalImages();hydrateChartBeatDeezer();bindHomeSidebar();
+  bindLinks();hydratePortalImages();bindHomeSidebar();
+  const leaders=document.getElementById('dcHomeLeaders'),beatNode=document.getElementById('dcHomeBeat');
+  // Let the browser paint the flagship content before starting the remaining history and editorial.
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    if(routeStamp!==routeEpoch)return;
+    Promise.all(secondaryIds.map(read)).then(results=>{
+      if(routeStamp!==routeEpoch||!leaders.isConnected)return;
+      secondaryIds.forEach((id,i)=>{byId[id]=results[i]});
+      leaders.innerHTML=numberOnes();bindLinks();hydratePortalImages();
+    }).catch(()=>{if(routeStamp===routeEpoch&&leaders.isConnected)leaders.innerHTML=numberOnes()});
+    loadChartBeatBundle().then(bundle=>{
+      if(routeStamp!==routeEpoch||!beatNode.isConnected)return;
+      beatNode.innerHTML=buildBeat(bundle);bindLinks();hydrateChartBeatDeezer(beatNode);
+    }).catch(()=>{
+      if(routeStamp===routeEpoch&&beatNode.isConnected)beatNode.innerHTML='<section class="ref-home-section"><div class="ref-section-banner"><span>Chart Beat</span><a href="'+appHref('/chart-beat')+'">View All</a></div><p class="portal-empty">Articles temporarily unavailable.</p></section>';
+    });
+  }));
 
   let active='songs';
   const bindTabs=()=>{
@@ -824,6 +827,7 @@ async function renderHome(){
 }
 
 async function renderCatalog(kind){
+  const routeStamp=routeEpoch;
   const id=chartIdForKind(kind);
   loading(labelFor(kind)+'s');
   const data=await loadWeekly(id),items=aggregateCatalog(data,kind).map(x=>({...x,entries:x.weeks,slug:entitySlug(x,kind)}));
@@ -848,6 +852,7 @@ async function renderCatalog(kind){
       '<div class="ref-catalog-sub">'+(kind==='artist'?fmtNum(x.entries)+' entries':artistLink(x.artist)+' · '+fmtNum(x.entries)+' entries')+'</div></div></a>'
     ).join('')+'</div></section>').join('');
 
+    if(routeStamp!==routeEpoch)return;
     portalEl.innerHTML=shellHtml(
       refHero(title.toUpperCase(),title,fmtNum(items.length)+' '+title.toLowerCase()+' tracked across all charts')+
       catalogEditorial(kind)+
@@ -868,6 +873,7 @@ async function renderCatalog(kind){
       const ni=document.getElementById('refCatalogSearch'); if(ni){ni.focus();ni.setSelectionRange(searchValue.length,searchValue.length)}
     };
   };
+  if(routeStamp!==routeEpoch)return;
   setMode(true);setMeta(title,'Every '+labelFor(kind).toLowerCase()+' that has appeared on Daegon Charts.','/'+kind+'s');drawPage();
 }
 
@@ -980,6 +986,7 @@ function albumTrackHistorySection(album,albumArtist,songsData){
 }
 
 async function renderItemDetailExact(kind,slug,found){
+  const routeStamp=routeEpoch;
   const ids=kind==='song'?['songs','digitalSongsSales','streamingSongs','radioSongs']:['albums','topStreamingAlbums','topAlbumSales'];
   const labels={songs:'Hot 100',digitalSongsSales:'Digital Songs Sales',streamingSongs:'Streaming Songs',radioSongs:'Radio Songs',albums:'Top 100 Albums',topStreamingAlbums:'Top Streaming Albums',topAlbumSales:'Top Album Sales'};
   const datasets=await Promise.all(ids.map(id=>loadWeekly(id).catch(()=>null)));
@@ -1064,11 +1071,13 @@ async function renderItemDetailExact(kind,slug,found){
     '</section>'+
     (kind==='album'?albumTrackHistorySection(found.name,found.artist,albumSongsData):'')+
   '</div>';
+  if(routeStamp!==routeEpoch)return;
   setMode(true);portalEl.innerHTML=shellHtml(main);setMeta(found.name+' - '+(found.artist||''),found.name+' chart history on Daegon Charts.',entityPath(found,kind));
   bindLinks();hydratePortalImages();bindDetailActions(found.name);
 }
 
 async function renderArtistDetailExact(slug,found){
+  const routeStamp=routeEpoch;
   ensureYec2026Style();
   const artistName=found.name;
   const chartDefs=[
@@ -1179,6 +1188,7 @@ async function renderArtistDetailExact(slug,found){
       '<div class="orig-detail-bottom-back"><a href="'+appHref('/artists')+'"><i class="fas fa-arrow-left"></i> Browse all artists</a></div>'+
     '</div>';
 
+    if(routeStamp!==routeEpoch)return;
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta(artistName+' - chart history',artistName+' chart history and entries.',entityPath(found,'artist'));
     bindLinks();hydratePortalImages();bindDetailActions(artistName);
 
@@ -1233,8 +1243,10 @@ async function renderArtistDetailExact(slug,found){
 }
 
 async function renderDetail(kind,slug){
+  const routeStamp=routeEpoch;
   loading(labelFor(kind));
   const {found}=await findEntity(kind,slug);
+  if(routeStamp!==routeEpoch)return;
   if(!found){renderNotFound();return}
   if(kind==='artist')return renderArtistDetailExact(slug,found);
   return renderItemDetailExact(kind,slug,found);
@@ -1923,6 +1935,7 @@ function ensureYec2026Style(){
   const css=document.createElement('link');css.id='yec-2026-css';css.rel='stylesheet';css.href=appHref('/year-end/2026/experience.css?v=20261218-7');document.head.appendChild(css);
 }
 async function renderYearEndExperience(){
+  const routeStamp=routeEpoch;
   ensureYec2026Style();
   if(!yec2026Assets)yec2026Assets=new Promise((resolve,reject)=>{
     const css=document.createElement('link');css.rel='stylesheet';css.id='yec-2026-stories-css';css.href=appHref('/year-end/2026/stories.css?v=20261218-7');if(!document.getElementById(css.id))document.head.appendChild(css);
@@ -1931,12 +1944,13 @@ async function renderYearEndExperience(){
     Promise.all([load('stories.js').catch(()=>null),load('motion.js').catch(()=>null),load('experience.js')]).then(resolve,error=>{yec2026Assets=null;reject(error)});
   });
   await yec2026Assets;
-  const isActive=()=>{const p=routeParts();return p[0]==='year-end'&&p[1]==='2026'};
+  const isActive=()=>{const p=routeParts();return routeStamp===routeEpoch&&p[0]==='year-end'&&p[1]==='2026'};
   if(!isActive())return;
   if(!window.DaegonYec2026)throw new Error('The 2026 experience did not initialize.');
   await window.DaegonYec2026.render({portalEl,shellHtml,setMode,setMeta,appHref,esc,escAttr,fmtDate,fmtNum,entityPath,chartPath,refThumb,bindLinks,hydratePortalImages,loadOfficialPeriodWeekly,loadYecExact,metricNumber,resolveImage,curatedNewArtists:CURATED_NEW_ARTISTS_EXACT['2026'],genres:YEC_GENRES,loadGenreRows:yecGenreBrowserRows,isActive});
 }
 async function renderYearEndIndex(){
+  const routeStamp=routeEpoch;
   ensureYec2026Style();
   loading('Year-End Charts');
   const [songs,albums,artists]=await Promise.all([
@@ -2092,6 +2106,7 @@ async function renderYearEndIndex(){
       yecEditorialTop5('Top Artists',(artists.entriesByYear[selected]||[]).slice(0,5),'artist','/year-end/yearEndArtists?year='+encodeURIComponent(selected),selected)+
       '<section class="yec-browser"><h2>Browse All Year-End Charts</h2><select class="yec-browser-select" id="yec-browser-select" aria-label="Select chart category">'+browserOptions.map(g=>'<option '+(g===browserSelected?'selected ':'')+'value="'+escAttr(g)+'">'+esc(g==='Dance/Eletronic'?'Dance/Electronic':g)+'</option>').join('')+'</select><div id="yec-browser-grid"></div><div id="yec-browser-detail" class="yec-browser-detail" hidden></div></section>'+
       '<div class="orig-bottom-control">'+originalYearControls('Year',years,selected,'yearbottom')+'</div></div>';
+    if(routeStamp!==routeEpoch)return;
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Year-End Charts','The definitive year-end rankings across every chart.','/year-end');
     const change=v=>{selected=v;history.replaceState({},'',appHref('/year-end')+'?year='+encodeURIComponent(v));draw()};
     for(const key of ['year','yearbottom']){
@@ -2111,6 +2126,7 @@ async function renderYearEndIndex(){
 }
 
 async function renderDecadeIndex(){
+  const routeStamp=routeEpoch;
   loading('Decade-End Charts');
   const ids=['songs','albums','artists'],data=await Promise.all(ids.map(loadOfficialPeriodWeekly));
   const years=[...new Set(data.flatMap(d=>d.dates.map(x=>Number(x.slice(0,4)))))].sort((a,b)=>b-a);
@@ -2143,6 +2159,7 @@ async function renderDecadeIndex(){
         {id:'albumsArtists',title:'Top 100 Albums - Artists'},{id:'salesArtists',title:'Top Sales Artists'},{id:'streamingArtists',title:'Top Streaming Artists'},{id:'radioArtists',title:'Radio Songs - Artists'}
       ],'/decade-end/')+
     '</div>';
+    if(routeStamp!==routeEpoch)return;
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Decade-End Charts','The definitive decade-end rankings across every chart.','/decade-end');
     const vals=decades.map(x=>x+'s'),sel=selected+'s',idx=vals.indexOf(sel),prev=idx<vals.length-1?vals[idx+1]:null,next=idx>0?vals[idx-1]:null;
     const toggle=portalEl.querySelector('[data-decade-toggle]'),menu=portalEl.querySelector('[data-decade-menu]');
@@ -2155,6 +2172,7 @@ async function renderDecadeIndex(){
   draw();
 }
 async function renderGoatIndex(){
+  const routeStamp=routeEpoch;
   loading('Greatest of All Time');
   const [songs,albums,artists]=await Promise.all([computeGoatExact('goatSongs'),computeGoatExact('goatAlbums'),computeGoatExact('goatArtists')]);
   const topSongs=[...songs.entries].sort((a,b)=>b.totalPoints-a.totalPoints||b.weeks-a.weeks).slice(0,5).map((e,i)=>({...e,position:i+1}));
@@ -2176,10 +2194,12 @@ async function renderGoatIndex(){
     originalTop5('Greatest Artists',topArtists,'artist','/goat/goatArtists')+
     originalChartGrid('All Charts',allCharts,'/goat/')+
   '</div>';
+  if(routeStamp!==routeEpoch)return;
   setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Greatest of All Time','The definitive all-time rankings.','/goat');bindLinks();hydratePortalImages();
 }
 
 async function renderNumberOnes(){
+  const routeStamp=routeEpoch;
   loading("#1's");
   const ids=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','digitalSongsSales'];
   const datasets=await Promise.all(ids.map(async id=>{try{return await loadWeekly(id)}catch{return {chartId:id,dates:[],entriesByDate:{}}}}));
@@ -2193,6 +2213,7 @@ async function renderNumberOnes(){
       if(!entry)return '<div class="ref-no1-card"><div class="ref-no1-empty">No data</div></div>';
       return '<div class="ref-no1-card"><div class="ref-no1-body">'+refThumb(entry,cfg.kind)+'<div class="ref-no1-copy"><div class="ref-no1-chart">'+esc(cfg.title)+'</div><div class="ref-no1-title">'+entityLink(entry,cfg.kind)+'</div>'+(cfg.kind!=='artist'?'<div class="ref-no1-artist">'+esc(portalArtist(entry.artist))+'</div>':'')+'</div></div><a class="ref-no1-view" href="'+appHref(chartPath(id,selected))+'">View Chart →</a></div>';
     }).join('');
+    if(routeStamp!==routeEpoch)return;
     portalEl.innerHTML=shellHtml(
       refHero("#1'S","#1's","The #1 hit on every chart this week")+
       '<div class="ref-week"><div class="ref-week-label">Week</div><div class="ref-week-controls">'+
@@ -2207,6 +2228,7 @@ async function renderNumberOnes(){
     document.getElementById('refNo1DateBtn').onclick=()=>document.getElementById('refNo1DateMenu').classList.toggle('open');
     portalEl.querySelectorAll('[data-no1-date]').forEach(x=>x.onclick=()=>{selected=x.dataset.no1Date;draw()});
   };
+  if(routeStamp!==routeEpoch)return;
   setMode(true);setMeta("#1's","See the #1 hit on every chart for any given week.","/number-ones");draw();
 }
 
@@ -2233,6 +2255,7 @@ function statsDebutMetric(e,chartId){
 }
 
 async function renderStats(){
+  const routeStamp=routeEpoch;
   loading('Stats');
   const ids=['songs','streamingSongs','radioSongs','digitalSongsSales','albums','topStreamingAlbums','topAlbumSales','artists'];
   // Stats uses spreadsheet chart rows only, starting with the first active week (2017-06-24).
@@ -2376,6 +2399,7 @@ async function renderStats(){
 
   }
   const present=ids.filter(id=>chartStats[id]);
+  if(routeStamp!==routeEpoch)return;
   if(!present.length){portalEl.innerHTML=shellHtml('<div class="orig-stats-page"><h1>Stats</h1><p>Chart data is temporarily unavailable.</p></div>');return}
   let active=present[0],type=0,year='all',search='',artist='all',sort='auto',page=1;
   const PAGE_SIZE=50;
@@ -2408,6 +2432,7 @@ async function renderStats(){
       '<section class="orig-record-list">'+(rows||'<p>No records found. Try another filter.</p>')+'</section>'+
       (pages>1?'<div class="orig-stats-pagination"><button id="statsPrev" '+(page===1?'disabled':'')+'>Prev</button><span>Page '+page+' of '+pages+'</span><button id="statsNext" '+(page===pages?'disabled':'')+'>Next</button></div>':'')+
       '</div>';
+    if(routeStamp!==routeEpoch)return;
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Stats','Records, milestones & chart history across every chart.','/stats');bindLinks();hydratePortalImages();
     const bind=(id,fn,event='change')=>{const el=document.getElementById(id);if(el)el.addEventListener(event,e=>fn(e.target.value))};
     bind('origStatsChart',v=>{active=v;type=0;year='all';artist='all';page=1;draw()});
@@ -2448,6 +2473,7 @@ function yecSortSelect(metric,sort,id){
   return '<label>Sort By <select class="yec-browser-select" id="'+id+'">'+[['official',metric],['weeks','Weeks on Chart'],['chartPerformance','Chart Performance']].map(([k,v])=>'<option value="'+k+'" '+(sort===k?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></label>';
 }
 async function renderPeriod(type,chartSeg){
+  const routeStamp=routeEpoch;
   ensurePeriodDesktopStyle();
   if(type!=='year')return renderDecadeDetailExact(chartSeg);
 
@@ -2535,6 +2561,7 @@ async function renderPeriod(type,chartSeg){
         '</main>'+
       '</div></div>';
 
+    if(routeStamp!==routeEpoch)return;
     setMode(true);
     portalEl.innerHTML=shellHtml(main);
     setMeta('Year-End Charts - '+cfg.title,cfg.title,path);
@@ -2632,6 +2659,7 @@ async function aggregateDecadeArtists(sourceId,metricField,predicate,category){
 }
 
 async function renderDecadeDetailExact(chartSeg){
+  const routeStamp=routeEpoch;
   ensurePeriodDesktopStyle();
   const baseMap={songs:'songs',albums:'albums',radio:'radioSongs','streaming-songs':'streamingSongs','digital-songs-sales':'digitalSongsSales','top-streaming-albums':'topStreamingAlbums','top-album-sales':'topAlbumSales'};
   const artistView=decadeArtistViews[chartSeg]||null;
@@ -2719,6 +2747,7 @@ async function renderDecadeDetailExact(chartSeg){
         '<div class="exact-chart-list">'+cards+'</div>'+
       '</main></div></div>';
 
+    if(routeStamp!==routeEpoch)return;
     setMode(true);
     portalEl.innerHTML=shellHtml(main);
     setMeta('Decade-End - '+title,title+' decade-end rankings for the '+selected+'s.',path);
@@ -2760,6 +2789,7 @@ async function renderDecadeDetailExact(chartSeg){
 }
 
 async function renderGoat(chartSeg){
+  const routeStamp=routeEpoch;
   ensurePeriodDesktopStyle();
   const cfg=officialGoat[chartSeg]||officialGoat.goatSongs;
   loading('Greatest of All Time');
@@ -2879,6 +2909,7 @@ async function renderGoat(chartSeg){
         '</div>'+
       '</div>';
 
+    if(routeStamp!==routeEpoch)return;
     setMode(true);
     portalEl.innerHTML=shellHtml(main);
     setMeta(cfg.title,cfg.title,'/goat/'+chartSeg);
@@ -3006,6 +3037,7 @@ async function loadChartBeatPosts(blog){
   return promise;
 }
 async function renderChartBeat(){
+  const routeStamp=routeEpoch;
   loading('Chart Beat');
   const requested=routeParts()[1];
   let active=CHART_BEAT_BLOGS[requested]?requested:'hot100';
@@ -3015,8 +3047,10 @@ async function renderChartBeat(){
   let sequence=0,visibleCount=12;
   const render=async()=>{
     const serial=++sequence;
+    if(routeStamp!==routeEpoch)return;
     setMode(true);
     if(!chartBeatCache.has(active)){
+      if(routeStamp!==routeEpoch)return;
       portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+refHero('BEAT','Chart Beat','Stories, analysis and insights from the charts')+'<div class="beat-ref-loading">Loading articles…</div></div>');
     }
     setMeta('Chart Beat','Stories, analysis and insights from the charts.','/chart-beat');
@@ -3024,6 +3058,7 @@ async function renderChartBeat(){
     try{posts=await loadChartBeatPosts(active)}
     catch(error){
       if(serial!==sequence)return;
+      if(routeStamp!==routeEpoch)return;
       portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+refHero('BEAT','Chart Beat','Stories, analysis and insights from the charts')+'<div class="portal-empty">Unable to load Chart Beat articles. '+esc(error.message||'')+' <button type="button" id="beatRetry">Try again</button></div></div>');
       portalEl.querySelector('#beatRetry').onclick=()=>{chartBeatCache.delete(active);chartBeatBundlePromise=null;render()};
       return;
@@ -3062,6 +3097,7 @@ async function renderChartBeat(){
     };
     const backToArticles=requestedArticle?'<a class="beat-ref-related" href="'+appHref('/chart-beat/'+active)+'" data-portal-link="/chart-beat/'+active+'">← All '+esc(config.title)+' articles</a>':'';
     const tabs='<nav class="beat-ref-tabs" aria-label="Chart Beat categories">'+Object.entries(CHART_BEAT_BLOGS).map(([key,c])=>'<a href="'+appHref('/chart-beat/'+key)+'" data-beat-blog="'+key+'" class="'+(key===active?'active':'')+'" '+(key===active?'aria-current="page"':'')+'>'+esc(c.title)+'</a>').join('')+'</nav>';
+    if(routeStamp!==routeEpoch)return;
     portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+refHero('BEAT','Chart Beat','Stories, analysis and insights from the charts')+tabs+backToArticles+'<div class="beat-ref-layout">'+archive+'<main class="beat-ref-articles">'+(activePosts.length?activePosts.slice(0,visibleCount).map(article).join('')+(activePosts.length>visibleCount?'<button class="beat-ref-more" id="beatMore" type="button">Load more articles ('+(activePosts.length-visibleCount)+' remaining)</button>':''):'<div class="portal-empty">No posts yet.</div>')+'</main></div></div>');
     setMeta(config.title+' - Chart Beat','Stories, analysis and insights from the charts.','/chart-beat/'+active);
     bindLinks();
@@ -3282,12 +3318,14 @@ function awardEnableSearch(){
 }
 let awardSearchSignal=new AbortController();
 async function renderAwards(){
+  const routeStamp=routeEpoch;
   awardSearchSignal.abort();awardSearchSignal=new AbortController();
   const parts=routeParts(),section=parts[1]||'',active=['categories','artists','stats','about'].includes(section)?'/awards/'+section:'/awards';
   const year=/^\d{4}$/.test(section)?Number(section):null;
   const title=year?'Daegon Awards '+year:section==='categories'?'All Categories':section==='artists'?'All Artists':section==='stats'?'Award Statistics':section==='about'?'About Daegon Awards':'Daegon Music Awards';
   let initial=year?awardHeading(title)+awardLoading:section==='about'?awardAbout():!section?awardHome():awardHeading(title)+awardLoading;
   if(year&&!AWARD_GIDS[year])initial=awardHeading(title)+'<p>Edition not available.</p>';
+  if(routeStamp!==routeEpoch)return;
   setMode(true);portalEl.innerHTML=shellHtml(awardFrame(active,initial));setMeta(title,'Daegon Music Awards.','/awards'+(section?'/'+section:''));
   awardEnableSearch();awardBindInteractions();
   if(!section||section==='about'||(year&&!AWARD_GIDS[year]))return;
@@ -3309,6 +3347,7 @@ async function renderAwards(){
 }
 
 async function renderBattle(){
+  const routeStamp=routeEpoch;
   loading('Chart Battle');
   const artistData=await loadWeekly('artists');
   const artists=aggregateCatalog(artistData,'artist').map(x=>x.name).sort((a,b)=>a.localeCompare(b));
@@ -3341,6 +3380,7 @@ async function renderBattle(){
 
   const draw=()=>{
     if(!started){
+      if(routeStamp!==routeEpoch)return;
       portalEl.innerHTML=shellHtml(
         '<div class="ref-battle-page">'+refHero('BATTLE','Chart Battle','Select two artists and a chart to see who dominates').replace('<h1>','<h1><i class="fas fa-bolt"></i> ')+
         '<div class="ref-battle-setup"><div class="ref-battle-picks">'+selectHtml('Artist 1','a1',a1)+'<div class="ref-vs">VS</div>'+selectHtml('Artist 2','a2',a2)+'</div>'+
@@ -3375,6 +3415,7 @@ async function renderBattle(){
     const statRows=[
       ["#1's",'totalNo1s'],["Top 10's",'totalTop10s'],['Weeks','totalWeeks'],['Entries','totalEntries'],['Units','totalUnits']
     ].map(([label,k])=>'<div class="ref-battle-stat"><div class="ref-battle-stat-label">'+label+'</div><div class="ref-battle-stat-values"><strong class="'+(s1[k]>s2[k]?'better':'')+'">'+(k==='totalUnits'?fmtNum(s1[k]):s1[k])+'</strong><i class="fas fa-arrows-alt-h"></i><strong class="'+(s2[k]>s1[k]?'better':'')+'">'+(k==='totalUnits'?fmtNum(s2[k]):s2[k])+'</strong></div></div>').join('');
+    if(routeStamp!==routeEpoch)return;
     portalEl.innerHTML=shellHtml('<div class="ref-battle-page">'+
       refHero('BATTLE','Chart Battle','Select two artists and a chart to see who dominates').replace('<h1>','<h1><i class="fas fa-bolt"></i> ')+
       '<button id="refResetBattle" class="ref-reset"><i class="fas fa-redo"></i> New Battle</button>'+
@@ -3382,12 +3423,15 @@ async function renderBattle(){
       '<div class="ref-battle-trophy"><i class="fas fa-trophy"></i><div>'+(p1>p2?esc(a1)+' WINS!':p2>p1?esc(a2)+' WINS!':"IT'S A TIE!")+'</div></div></div>');
     document.getElementById('refResetBattle').onclick=()=>{a1=null;a2=null;started=false;draw()};hydratePortalImages();
   };
+  if(routeStamp!==routeEpoch)return;
   setMode(true);setMeta('Chart Battle','Compare two artists in a head-to-head chart battle!','/chart-battle');draw();
 }
 
 async function renderSearch(){
+  const routeStamp=routeEpoch;
   loading('Search');
   const main='<div class="portal-hero"><div class="portal-kicker">Archive search</div><h1 class="portal-title">Search</h1><p class="portal-subtitle">Search songs, albums and artists across the complete archive.</p></div><div class="portal-toolbar"><input id="globalSearch" class="portal-input" placeholder="Type a song, album or artist…" autofocus></div><div id="searchRows" class="portal-empty">Start typing to search.</div>';
+  if(routeStamp!==routeEpoch)return;
   setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Search','Search the Daegon Charts archive.','/search');
 
   const inp=document.getElementById('globalSearch'),rows=document.getElementById('searchRows');
@@ -3430,10 +3474,11 @@ function renderNotFound(){
   setMode(true);portalEl.innerHTML='<div class="portal-hero"><div class="portal-kicker">404</div><h1 class="portal-title">Page not found</h1><p class="portal-subtitle">This archive page does not exist.</p><button class="portal-btn" id="home404" style="margin-top:14px">Go home</button></div>';document.getElementById('home404').onclick=()=>go('/');
 }
 function bindLinks(){
-  portalEl.querySelectorAll('[data-portal-link]').forEach(a=>{a.onclick=e=>{e.preventDefault();go(a.dataset.portalLink)}});
+  portalEl.querySelectorAll('[data-portal-link]').forEach(a=>{a.onclick=e=>{if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();go(a.dataset.portalLink)}});
   portalEl.querySelectorAll('[data-go]').forEach(x=>x.onclick=()=>go(x.dataset.go));
 }
 async function renderRoute(){
+  const stamp=++routeEpoch,motion=window.DaegonMotion,progress=motion.begin();
   closePortalMenu();
   ensureShell();
   const p=routeParts();
@@ -3458,14 +3503,17 @@ async function renderRoute(){
     else if(p[0]==='chart-battle')await renderBattle();
     else if(p[0]==='search')await renderSearch();
     else renderNotFound();
-    bindLinks();
+    if(stamp!==routeEpoch)return;
+    bindLinks();motion.reveal(portalEl);
   }catch(err){
+    if(stamp!==routeEpoch)return;
     console.error(err);
     setMode(true);portalEl.innerHTML='<div class="portal-hero"><div class="portal-kicker">Error</div><h1 class="portal-title">This page did not load</h1><p class="portal-subtitle">'+esc(err?.message||'Unknown error')+'</p><button class="portal-btn" id="retryPortal" style="margin-top:14px">Try again</button></div>';document.getElementById('retryPortal').onclick=renderRoute;
-  }
+  }finally{motion.finish(progress)}
 }
 function activateWeeklyIfNeeded(){
   if(cleanPath().startsWith('/chart/')){
+    ++routeEpoch;
     setMode(false);
     const route=parseRoute();
     loadChart(route.id,route.date,{routeMode:'replace',scroll:false});
@@ -3481,7 +3529,7 @@ function closeMenuOnNavigationIntent(e){
   closePortalMenu();
 }
 function onDocumentClick(e){
-  if(e.defaultPrevented)return;
+  if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
   const a=e.target.closest('a');
   if(!a)return;
   const href=a.getAttribute('href')||'';
@@ -3494,7 +3542,6 @@ function onDocumentClick(e){
     history.pushState({},'',appHref(raw));
     scrollPageTop();
     activateWeeklyIfNeeded();
-    setTimeout(scrollPageTop,80);
     return;
   }
   const first=raw.split('/').filter(Boolean)[0]||'';
