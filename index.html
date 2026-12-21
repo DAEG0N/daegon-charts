@@ -36,6 +36,47 @@
       }catch(e){}
     })();
   </script>
+  <style id="daegon-motion-v1">
+    html::before{content:"";position:fixed;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#FF6D00,#FFB54A);z-index:2147483647;pointer-events:none;opacity:0;transform:scaleX(var(--dc-progress,0));transform-origin:left;transition:transform .22s cubic-bezier(.2,.75,.25,1),opacity .18s}
+    html.dc-loading::before{opacity:1;box-shadow:0 0 7px #FF6D0066}
+    @keyframes dc-enter{from{opacity:.78;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+    .dc-enter{animation:dc-enter .22s cubic-bezier(.2,.75,.25,1) both}
+    button,a,[role="button"]{touch-action:manipulation}
+    .gold-btn,.filter,.action,.week-picker-button,.chart-nav button,.mobile-more-charts,.mobile-active-chart,.portal-btn,.portal-topnav a,.portal-menu-toggle,.theme-btn{transition:background-color .16s,color .16s,border-color .16s,opacity .16s,transform .16s}
+    .gold-btn:not(:disabled):active,.filter:active,.action:active,.week-picker-button:active,.chart-nav button:active,.mobile-more-charts:active,.portal-btn:active,.theme-btn:active{transform:scale(.97)}
+    .dc-art-reveal{animation:dc-enter .2s ease-out both}
+    @media(prefers-reduced-motion:reduce){html::before{transition:none}.dc-enter,.dc-art-reveal{animation:none!important}button,a,[role="button"]{transition:none!important}}
+  </style>
+  <script>
+    (function(){
+      const root=document.documentElement;let serial=0,timers=[];
+      const clear=()=>{timers.forEach(clearTimeout);timers=[]};
+      const width=n=>root.style.setProperty('--dc-progress',String(n));
+      const motion={
+        begin(){const id=++serial;clear();root.classList.add('dc-loading');width(.09);[[200,.35],[650,.62],[1600,.82],[5000,.92]].forEach(([ms,n])=>timers.push(setTimeout(()=>{if(id===serial)width(n)},ms)));return id},
+        current(id){return id===serial},
+        finish(id){if(id!==serial)return;clear();width(1);timers.push(setTimeout(()=>{if(id===serial){root.classList.remove('dc-loading');timers.push(setTimeout(()=>{if(id===serial)width(0)},220))}},180))},
+        reveal(el){if(!el)return;el.classList.remove('dc-enter');requestAnimationFrame(()=>{if(el.isConnected)el.classList.add('dc-enter')})}
+      };
+      window.DaegonMotion=motion;motion.begin();
+      // Artwork lookup is distinct from browser image lazy loading: only resolve nearby/visible tiles.
+      const targets=new WeakMap(),jobs=new Map(),queue=[],pending=new Set();let active=0,pruning=false;
+      function pump(){while(active<5&&queue.length){const task=queue.shift();if(!task.node.isConnected){targets.delete(task.node);continue}active++;Promise.resolve().then(task.run).catch(()=>{}).finally(()=>{active--;pump()})}}
+      const start=node=>{const run=targets.get(node);if(!run)return;observer?.unobserve(node);pending.delete(node);queue.push({node,run});pump()};
+      const observer='IntersectionObserver' in window?new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting)start(entry.target)},{rootMargin:'450px 0px'}):null;
+      window.DaegonArtwork={
+        observe(node,run){if(!node||targets.has(node)||node.querySelector('img'))return;targets.set(node,run);if(observer){pending.add(node);observer.observe(node);if(!pruning){pruning=true;requestAnimationFrame(()=>{pruning=false;for(const old of pending){if(!old.isConnected){observer.unobserve(old);pending.delete(old);targets.delete(old)}}})}}else start(node)},
+        resolve(entry,cfg,resolver){const key=JSON.stringify([cfg.kind,entry.name,entry.artist||entry.name,entry.album||'']);if(jobs.has(key))return jobs.get(key);const job=Promise.resolve().then(()=>resolver(entry,cfg));jobs.set(key,job);job.finally(()=>{if(jobs.get(key)===job)jobs.delete(key)}).catch(()=>{});return job}
+      };
+      // IndexedDB avoids the small synchronous sessionStorage quota for multi-year archives.
+      let database;
+      function db(){if(!('indexedDB' in window))return Promise.resolve(null);if(!database)database=new Promise(resolve=>{try{const request=indexedDB.open('daegon-performance-v1',1);request.onupgradeneeded=()=>request.result.createObjectStore('csv');request.onsuccess=()=>resolve(request.result);request.onerror=request.onblocked=()=>resolve(null)}catch{resolve(null)}});return database}
+      window.DaegonCsvCache={
+        async get(key){try{const d=await db();if(!d)return null;return await new Promise(resolve=>{const req=d.transaction('csv').objectStore('csv').get(key);req.onsuccess=()=>resolve(req.result||null);req.onerror=()=>resolve(null)})}catch{return null}},
+        async put(key,value){try{const d=await db();if(d)d.transaction('csv','readwrite').objectStore('csv').put(value,key)}catch{}}
+      };
+    })();
+  </script>
   <style>
     @font-face{
   font-family:"Daegon Grotesk";
@@ -3418,7 +3459,20 @@ html.dark .sk{
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.min.js"></script>
+<script>
+  let chartImageLibraryPromise;
+  function ensureChartImageLibrary(){
+    if(window.htmlToImage?.toPng)return Promise.resolve();
+    if(!chartImageLibraryPromise)chartImageLibraryPromise=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src='https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.min.js';
+      script.onload=()=>window.htmlToImage?.toPng?resolve():reject(new Error('Image export unavailable'));
+      script.onerror=()=>{script.remove();reject(new Error('Image export unavailable'))};
+      document.head.appendChild(script);
+    }).catch(err=>{chartImageLibraryPromise=null;throw err});
+    return chartImageLibraryPromise;
+  }
+</script>
 <style id="weekly-deezer-square-final">
 html body .cover.weekly-square-art,html body .m-cover.weekly-square-art,html body .weekly-square-art .artwork-slot{border-radius:0!important;overflow:hidden!important;border:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
 html body .weekly-square-art .artwork-slot{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
@@ -3660,25 +3714,38 @@ function certification(units,type){
   else{if(units>=20000000)return'2x Diamond';if(units>=10000000)return'Diamond';if(units>=1000000){const x=Math.floor(units/1000000);return x>=2?x+'x Platinum':'Platinum'}if(units>=500000)return'Gold'}
   return'';
 }
-async function fetchText(url,retries=3){
-  const cached=sessionStorage.getItem('csv:'+url);
-  const ts=Number(sessionStorage.getItem('csvts:'+url)||0);
-  if(cached&&Date.now()-ts<10*60*1000)return cached;
-  let last;
-  for(let attempt=0;attempt<=retries;attempt++){
-    try{
-      const ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),30000);
-      const res=await fetch(url,{cache:'default',signal:ctrl.signal});clearTimeout(timer);
-      if(res.status===429&&attempt<retries){await new Promise(r=>setTimeout(r,1000*(attempt+1)));continue}
-      if(!res.ok)throw new Error('CSV '+res.status);
-      let text=await res.text();if(text.charCodeAt(0)===0xFEFF)text=text.slice(1);
-      try{sessionStorage.setItem('csv:'+url,text);sessionStorage.setItem('csvts:'+url,String(Date.now()))}catch{}
-      return text;
-    }catch(e){last=e;if(attempt<retries)await new Promise(r=>setTimeout(r,1000*(attempt+1)))}
-  }
-  throw last||new Error('CSV failed');
+const csvJobs=new Map();
+function fetchText(url,retries=3){
+  if(csvJobs.has(url))return csvJobs.get(url);
+  const job=(async()=>{
+    const ttl=10*60*1000;
+    // Reuse the existing session cache if it is fresh, then the larger persistent cache.
+    try{const cached=sessionStorage.getItem('csv:'+url),ts=Number(sessionStorage.getItem('csvts:'+url)||0);if(cached&&Date.now()-ts<ttl)return cached}catch{}
+    const entry=await Promise.race([window.DaegonCsvCache.get(url),new Promise(resolve=>setTimeout(()=>resolve(null),500))]);
+    if(entry?.text&&Date.now()-entry.ts<ttl)return entry.text;
+    let last;
+    for(let attempt=0;attempt<=retries;attempt++){
+      const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),30000);
+      try{
+        const res=await fetch(url,{cache:'default',signal:ctrl.signal});
+        if(!res.ok)throw new Error('CSV '+res.status);
+        let text=await res.text();if(text.charCodeAt(0)===0xFEFF)text=text.slice(1);
+        // Avoid large, synchronous storage operations on the rendering thread.
+        window.DaegonCsvCache.put(url,{text,ts:Date.now()});
+        return text;
+      }catch(e){last=e;if(attempt<retries)await new Promise(r=>setTimeout(r,1000*(attempt+1)))}
+      finally{clearTimeout(timer)}
+    }
+    throw last||new Error('CSV failed');
+  })();
+  csvJobs.set(url,job);job.finally(()=>{if(csvJobs.get(url)===job)csvJobs.delete(url)}).catch(()=>{});return job;
 }
-async function fetchRows(url){const text=await fetchText(url);return text.trim().split(/\r?\n/).filter(Boolean).map(parseCsvRow)}
+const rowJobs=new Map();
+function fetchRows(url){
+  if(rowJobs.has(url))return rowJobs.get(url);
+  const job=fetchText(url).then(text=>text.trim().split(/\r?\n/).filter(Boolean).map(parseCsvRow));
+  rowJobs.set(url,job);job.finally(()=>{if(rowJobs.get(url)===job)rowJobs.delete(url)}).catch(()=>{});return job;
+}
 
 const ALBUM_OVERRIDES={anitta:{'versions of me':'Girl from Rio'},waneesa:{'w (2005)':'W','w':'W'}};
 function parseSheet(rows,cfg){
@@ -3762,8 +3829,16 @@ async function loadSecondaryFromSupabase(chartId){
   }
 }
 
-async function loadWeekly(chartId){
-  if(state.cache.has(chartId))return state.cache.get(chartId);
+const weeklyJobs=new Map();
+function loadWeekly(chartId){
+  if(state.cache.has(chartId))return Promise.resolve(state.cache.get(chartId));
+  if(weeklyJobs.has(chartId))return weeklyJobs.get(chartId);
+  const job=loadWeeklyUncached(chartId);
+  weeklyJobs.set(chartId,job);
+  job.finally(()=>{if(weeklyJobs.get(chartId)===job)weeklyJobs.delete(chartId)}).catch(()=>{});
+  return job;
+}
+async function loadWeeklyUncached(chartId){
   const cfg=charts[chartId];
   const primaryPromise=fetchRows(cfg.url);
   // Do not query Supabase or the historical Google Sheets fallback while hidden.
@@ -3907,7 +3982,7 @@ function wordOrdinal(n){
   const w=['zeroth','first','second','third','fourth','fifth','sixth','seventh','eighth','ninth','tenth','eleventh','twelfth','thirteenth','fourteenth','fifteenth','sixteenth','seventeenth','eighteenth','nineteenth','twentieth'];
   return n>=0&&n<=20?w[n]:n+'th';
 }
-function copyText(e,cfg,date,data){
+function copyText(e,cfg,date,data,run=runEntries(e,data,date)){
   let copyDiff=e.diff;if(copyDiff==='NEW')copyDiff='new';else if(copyDiff==='RE')copyDiff='re';else if(String(copyDiff).startsWith('▲'))copyDiff='+'+copyDiff.slice(1);else if(String(copyDiff).startsWith('▼'))copyDiff='-'+copyDiff.slice(1);
   const isNew=e.diff==='NEW',isUp=String(e.diff).startsWith('▲'),isRe=e.diff==='RE',atPeak=e.position===e.peak,w1=e.weeksAt1||0;
   const pos=isNew?'#'+e.position+'(new)':'#'+e.position+'('+copyDiff+')';
@@ -3920,7 +3995,7 @@ function copyText(e,cfg,date,data){
   }else if(cfg.kind==='album'&&e.units){
     detail=formatValue(e.units,cfg.id)+(e.totalUnits?' ('+formatValue(e.totalUnits,cfg.id)+' units since release)':'');
   }
-  const run=runEntries(e,data,date),weeksAtPeak=run.filter(x=>x.position===e.peak).length;
+  const weeksAtPeak=run.filter(x=>x.position===e.peak).length;
   let annotation='';
   if(atPeak&&isUp&&!isNew&&e.position===1&&w1>1)annotation='*re-peak; '+wordOrdinal(w1)+' week at #1*';
   else if(e.position===1&&w1>1)annotation='*'+wordOrdinal(w1)+' week at #1*';
@@ -4336,43 +4411,19 @@ async function resolvePreview(e){
   let p='';try{const d=await fetch('https://itunes.apple.com/search?term='+encodeURIComponent(e.name+' '+e.artist)+'&entity=song&limit=5').then(r=>r.ok?r.json():null);const hit=(d?.results||[]).find(x=>String(x.trackName||'').toLowerCase()===e.name.toLowerCase())||(d?.results||[])[0];p=hit?.previewUrl||''}catch{}
   state.previews.set(key,p);return p;
 }
-async function hydrateImages(cfg,rows){
-  const nodes=[...content.querySelectorAll('[data-image-key]')];
-  const byKey=new Map();
-
-  for(const node of nodes){
-    const key=node.dataset.imageKey;
-    if(!key)continue;
-    if(!byKey.has(key))byKey.set(key,[]);
-    byKey.get(key).push(node);
+function hydrateImages(cfg,rows){
+  const byKey=new Map(rows.map(e=>[itemKey(e),e]));
+  for(const node of content.querySelectorAll('[data-image-key]')){
+    const entry=byKey.get(node.dataset.imageKey);if(!entry)continue;
+    window.DaegonArtwork.observe(node,async()=>{
+      const url=await window.DaegonArtwork.resolve(entry,cfg,resolveImage);
+      if(!url||!node.isConnected)return;
+      const slot=node.querySelector('.artwork-slot')||node;
+      slot.innerHTML='<img class="dc-art-reveal" src="'+esc(url)+'" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
+    });
   }
-
-  const entries=[...byKey.keys()]
-    .map(key=>rows.find(x=>itemKey(x)===key))
-    .filter(Boolean);
-
-  const concurrency=6;
-  let cursor=0;
-
-  async function worker(){
-    while(cursor<entries.length){
-      const e=entries[cursor++];
-      const key=itemKey(e);
-      const url=await resolveImage(e,cfg);
-      if(!url)continue;
-
-      for(const node of byKey.get(key)||[]){
-        if(node.isConnected){
-          const slot=node.querySelector('.artwork-slot');
-          if(slot) slot.innerHTML='<img src="'+esc(url)+'" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
-          else node.innerHTML='<img src="'+esc(url)+'" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
-        }
-      }
-    }
-  }
-
-  await Promise.all(Array.from({length:Math.min(concurrency,entries.length)},()=>worker()));
 }
+
 async function playEntry(e,btn){
   if(state.audio){state.audio.pause();state.audio=null;if(state.playingBtn)state.playingBtn.innerHTML='<i class="fas fa-play"></i>'}
   if(state.playingBtn===btn){state.playingBtn=null;return}
@@ -4431,8 +4482,8 @@ function metricsHtml(e){
   '</div>';
 }
 function mobileMetricsHtml(e){const lw=e.lastWeek&&e.lastWeek!=='0'?e.lastWeek:'-';const w1=Number(e.weeksAt1||0);return '<div class="m-metrics"><span><b>LW</b> '+esc(lw)+'</span><span><b>PEAK</b> '+esc(e.peak||'-')+'</span><span><b>WEEKS ON CHART</b> '+esc(e.weeks||'-')+'</span></div>'+(w1>0?'<div class="m-weeks-no1"><b>WEEKS AT NO. 1</b> '+esc(w1)+'</div>':'')}
-function detailHtml(e,cfg,data,date,copy){
-  const run=runEntries(e,data,date);
+function detailHtml(e,cfg,data,date){
+  const run=runEntries(e,data,date),copy=copyText(e,cfg,date,data,run);
   const copyBlock=
     '<button class="details-copy copy-detail" type="button" data-copy="'+esc(copy)+'">'+
       '<div class="details-copy-top"><span>Copy chart text</span><i class="fas fa-copy"></i></div>'+
@@ -4572,7 +4623,7 @@ function renderRows(data,date){
   const cfg=charts[state.active],all=data.entriesByDate[date]||[],rows=all.filter(e=>state.filters.has('all')||state.filters.has(diffType(e.diff)));
   if(!rows.length){content.innerHTML='<div class="error">No entries match these filters.</div>';return}
   content.innerHTML=rows.map(e=>{
-    const one=e.position===1,w1=e.weeksAt1||0,key=date+'|'+e.position+'|'+e.name+'|'+e.artist,open=state.details.has(key),award=awardsFor(e,all,state.active),copy=copyText(e,cfg,date,data);
+    const one=e.position===1,w1=e.weeksAt1||0,key=date+'|'+e.position+'|'+e.name+'|'+e.artist,open=state.details.has(key),award=awardsFor(e,all,state.active);
     const movementClass=colorClass(e.diff);
     return '<article class="chart-card '+movementClass+(state.diffColors&&movementClass?' diff-colors-active':'')+'" data-key="'+esc(key)+'">'+
       '<div class="desktop-row">'+
@@ -4592,7 +4643,7 @@ function renderRows(data,date){
         '<div class="m-entry"><div class="m-title">'+weeklyEntityLink(e,cfg.kind,cfg.kind==='song'?displayTitle(e.name):displayArtist(e.name))+'</div>'+(cfg.kind!=='artist'?'<div class="m-artist" '+(cfg.kind==='song'?'data-song-credit data-credit-key="'+esc(itemKey(e))+'"':'')+'>'+chartRowArtistHtml(e,cfg.kind)+'</div>':'')+(cfg.kind==='song'&&state.active!=='songs'&&e.album?'<div class="m-album-ref">'+weeklyAlbumLink(e.album,e.artist)+'</div>':'')+mobileMetricsHtml(e)+'</div>'+
         '<div class="m-actions">'+(award.hasStar?'<span class="award '+(award.gainer?'award-gainer':'award-performance')+'"><svg class="award-star-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.8l3.02 6.12 6.76.98-4.89 4.77 1.15 6.73L12 17.22 5.96 20.4l1.15-6.73L2.22 8.9l6.76-.98L12 1.8z"/></svg></span>':'')+'<button class="action details-btn" data-key="'+esc(key)+'">'+(open?'−':'+')+'</button></div>'+
       '</div>'+
-      (open?detailHtml(e,cfg,data,date,copy):'')+
+      (open?detailHtml(e,cfg,data,date):'')+
     '</article>';
   }).join('');
 
@@ -4627,7 +4678,7 @@ function renderRows(data,date){
 
     state.details.add(k);
     const template=document.createElement('template');
-    template.innerHTML=detailHtml(entry,cfg,data,date,copyText(entry,cfg,date,data)).trim();
+    template.innerHTML=detailHtml(entry,cfg,data,date).trim();
     const panel=template.content.firstElementChild;
     if(panel){
       card.appendChild(panel);
@@ -4654,18 +4705,17 @@ function renderRows(data,date){
   hydrateImages(cfg,rows);
   if(cfg.kind==='song')hydrateSongCredits(rows,date);
 }
-async function hydrateDropoutImages(cfg,outs){
-  const nodes=[...dropoutsEl.querySelectorAll('[data-dropout-image-key]')];
-  await Promise.all(nodes.map(async node=>{
-    const key=node.dataset.dropoutImageKey;
-    const e=outs.find(x=>itemKey(x)===key);
-    if(!e)return;
-    const url=await resolveImage(e,cfg);
-    if(url&&node.isConnected){
-      node.innerHTML='<img src="'+esc(url)+'" alt="'+esc(e.artist||e.name)+'" loading="lazy" decoding="async">';
-    }
-  }));
+function hydrateDropoutImages(cfg,outs){
+  const byKey=new Map(outs.map(e=>[itemKey(e),e]));
+  for(const node of dropoutsEl.querySelectorAll('[data-dropout-image-key]')){
+    const entry=byKey.get(node.dataset.dropoutImageKey);if(!entry)continue;
+    window.DaegonArtwork.observe(node,async()=>{
+      const url=await window.DaegonArtwork.resolve(entry,cfg,resolveImage);
+      if(url&&node.isConnected)node.innerHTML='<img class="dc-art-reveal" src="'+esc(url)+'" alt="'+esc(entry.artist||entry.name)+'" loading="lazy" decoding="async">';
+    });
+  }
 }
+
 function renderDropouts(data,date){
   const idx=data.dates.indexOf(date);
   if(idx<=0){dropoutsEl.innerHTML='';return}
@@ -4735,6 +4785,8 @@ function syncWeekButtons(data){
   for(const id of ['nextBtn','nextBtnBottom']){const b=document.getElementById(id);b.disabled=!next;b.onclick=()=>next&&setDate(next,data)}
 }
 function setDate(date,data,{routeMode='push',scroll=true}={}){
+  if(data.chartId!==state.active)return;
+  const progress=window.DaegonMotion.begin();
   state.date=date;
   updateBrowserRoute(state.active,date,routeMode==='replace');
   dateLabel.textContent='Chart week of '+fmtDate(date);
@@ -4743,7 +4795,9 @@ function setDate(date,data,{routeMode='push',scroll=true}={}){
   syncWeekButtons(data);
   renderRows(data,date);
   renderDropouts(data,date);
-  if(scroll)window.scrollTo({top:0,behavior:'smooth'});
+  if(scroll)window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  window.DaegonMotion.reveal(content);
+  requestAnimationFrame(()=>window.DaegonMotion.finish(progress));
 }
 
 function chartImageDateLabel(date){
@@ -4974,7 +5028,7 @@ async function generateTop10ChartImage(entries,cfg,date){
   try{
     await document.fonts.ready;
     await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
-    if(!window.htmlToImage?.toPng) throw new Error('html-to-image did not load');
+    await ensureChartImageLibrary();
     const dataUrl=await window.htmlToImage.toPng(root,{
       width:1080,
       pixelRatio:2,
@@ -5166,14 +5220,26 @@ async function runChartImage(mode){
   }
 }
 async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}){
-  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';
+  const motion=window.DaegonMotion,progress=motion.begin();
+  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;renderNav();
+  // Avoid showing a skeleton for an already-cached chart.
+  if(!state.cache.has(id)){content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';}
+  for(const buttonId of ['prevBtn','prevBtnBottom','nextBtn','nextBtnBottom'])document.getElementById(buttonId).disabled=true;
+  weekPicker.classList.remove('open');weekPickerButton.disabled=true;
   try{
-    const data=await loadWeekly(id);if(!data.dates.length)throw new Error('No dates');
-    let date=requestedDate&&data.entriesByDate[requestedDate]?requestedDate:data.dates[data.dates.length-1];state.date=date;
-    updateBrowserRoute(id,date,routeMode==='replace');
+    const data=await loadWeekly(id);
+    if(!motion.current(progress))return;
+    if(!data.dates.length)throw new Error('No dates');
+    const date=requestedDate&&data.entriesByDate[requestedDate]?requestedDate:data.dates[data.dates.length-1];
+    state.date=date;updateBrowserRoute(id,date,routeMode==='replace');
     renderWeekPicker(data);
     dateLabel.textContent='Chart week of '+fmtDate(date);renderNav();syncWeekButtons(data);renderRows(data,date);renderDropouts(data,date);
-  }catch(e){content.innerHTML='<div class="error">This chart did not load.<br><button class="gold-btn" style="margin-top:12px" id="retryChart">Try again</button></div>';document.getElementById('retryChart').onclick=()=>{state.cache.delete(state.active);loadChart(state.active,state.date,{routeMode:'replace'})}}
+    motion.reveal(content);
+  }catch(e){
+    if(!motion.current(progress))return;
+    content.innerHTML='<div class="error">This chart did not load.<br><button class="gold-btn" style="margin-top:12px" id="retryChart">Try again</button></div>';
+    document.getElementById('retryChart').onclick=()=>{state.cache.delete(id);loadChart(id,requestedDate,{routeMode:'replace'})}
+  }finally{if(motion.current(progress)){weekPickerButton.disabled=false;motion.finish(progress)}}
 }
 
 
@@ -5211,9 +5277,7 @@ mobileMoreCharts.onclick=()=>{
   mobileMoreCharts.textContent=open?'− Less':'+ More Charts';
 };
 
-let lastWeekPickerTouch=0;
 weekPickerButton.addEventListener('click',function(e){
-  if(Date.now()-lastWeekPickerTouch<700)return;
   e.preventDefault();
   e.stopPropagation();
   const open=weekPicker.classList.toggle('open');
@@ -5222,31 +5286,22 @@ weekPickerButton.addEventListener('click',function(e){
   }
 });
 
-weekPickerButton.addEventListener('touchend',function(e){
-  lastWeekPickerTouch=Date.now();
-  e.preventDefault();
-  e.stopPropagation();
-  const open=weekPicker.classList.toggle('open');
-  if(open){
-    requestAnimationFrame(centerSelectedWeekOption);
-  }
-},{passive:false});
+// Native click handles mouse, keyboard and touch without a duplicate touchend handler.
 
 document.addEventListener('click',function(e){
   if(!weekPicker.contains(e.target)) weekPicker.classList.remove('open');
 });
 
 window.addEventListener('popstate',()=>{
-  if(window.DaegonPortal&&window.DaegonPortal.handles())return;
+  if(window.DaegonPortal)return;
   const route=parseRoute();
   loadChart(route.id,route.date,{routeMode:'replace',scroll:false});
 });
 const initialRoute=parseRoute();
 renderNav();
-if(/\/chart\//.test(location.pathname)){
-  loadChart(initialRoute.id,initialRoute.date,{routeMode:'replace',scroll:false});
-}
+// The portal router owns initial and history navigation; keep an emergency fallback.
+window.addEventListener('load',()=>{if(!window.DaegonPortal&&/\/chart\//.test(location.pathname))loadChart(initialRoute.id,initialRoute.date,{routeMode:'replace',scroll:false});},{once:true});
 </script>
-<script src="/portal.js?v=20261218-yec-2026-v7"></script>
+<script src="/portal.js?v=20261220-motion-v1"></script>
 </body>
 </html>
