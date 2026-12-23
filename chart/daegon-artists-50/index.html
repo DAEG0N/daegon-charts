@@ -4784,7 +4784,98 @@ function splitChartHero(title){
   const m=t.match(/^(.*?)(\d+)\s*$/);
   return m?{label:m[1].trim(),number:m[2].trim()}:{label:t,number:''};
 }
+async function generateDaegon100Top10Image(entries,cfg,date){
+  const list=entries.slice(0,10);
+  const weeksAt1=chartImageWeeksAt1(list[0]);
+  const dateLabel=chartImageDateLabel(date);
+  const F='"Daegon Grotesk","Helvetica Neue",Arial,sans-serif';
+  const CREAM='#f7f0da',RED='#ef4b4b',INK='#111111',PILL='#e9ebee';
+  const titleCase=value=>String(value||'').replace(/[A-Za-zÀ-ÖØ-öø-ÿ]+(?:['’][A-Za-zÀ-ÖØ-öø-ÿ]+)*/g,word=>{
+    if(/[a-zà-öø-ÿ]/.test(word)&&/[A-ZÀ-ÖØ-Þ]/.test(word))return word;
+    if(word===word.toUpperCase()&&word.replace(/[^A-Za-zÀ-ÖØ-Þ]/g,'').length<=4)return word;
+    const lower=word.toLowerCase();
+    return lower.charAt(0).toUpperCase()+lower.slice(1);
+  });
+  const creditText=entry=>{
+    let artist=displayArtist(entry.artist);
+    let extra=chartImageFeatText(entry);
+    if(!extra){
+      const m=String(entry.name||'').match(/\s*[\(\[]\s*(with|feat\.?|ft\.?|featuring)\s+([^\]\)]+)[\]\)]\s*$/i);
+      if(m)extra=(/^with$/i.test(m[1])?'& ':'feat. ')+m[2].trim();
+    }
+    if(extra&&!artist.toLowerCase().includes(extra.replace(/^(feat\.|&)\s*/i,'').toLowerCase()))artist+=' '+extra;
+    return artist;
+  };
+
+  const host=document.createElement('div');
+  host.style.cssText='position:fixed;top:0;left:0;width:1080px;opacity:0;pointer-events:none;z-index:-99999;overflow:hidden;';
+  const root=document.createElement('div');
+  root.style.cssText='width:1080px;height:1350px;background:'+CREAM+';color:'+INK+';font-family:'+F+';display:flex;flex-direction:column;padding:28px 30px 26px;box-sizing:border-box;position:relative';
+
+  let rows='';
+  list.forEach((entry,i)=>{
+    const first=i===0;
+    const badge=first
+      ? '<div style="height:42px;margin-bottom:12px">'+(weeksAt1
+          ? '<div style="display:inline-flex;align-items:center;height:42px;padding:0 28px;border:3px solid '+RED+';border-radius:999px!important;color:'+RED+';font-size:27px;font-weight:500;line-height:1;letter-spacing:.01em;white-space:nowrap;box-sizing:border-box">'+weeksAt1+' '+(weeksAt1===1?'WEEK':'WEEKS')+' AT NUMBER 1</div>'
+          : '')+'</div>'
+      : '';
+    rows+=
+      '<div style="display:flex;align-items:flex-start;'+(first?'height:150px;flex-shrink:0;padding-top:12px':'flex:1;padding-top:14px')+';border-bottom:2px solid '+INK+';box-sizing:border-box">'+
+        '<div style="width:88px;flex-shrink:0;font-size:52px;font-weight:600;line-height:1">'+esc(entry.position)+'</div>'+
+        '<div style="flex:1;min-width:0">'+badge+
+          '<div class="d100-fit" data-max="34" data-min="24" style="font-size:34px;font-weight:600;line-height:1.08;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(titleCase(chartImageDisplayName(entry,cfg.kind)))+'</div>'+
+          '<div class="d100-fit" data-max="25" data-min="19" style="font-size:25px;font-weight:400;line-height:1.18;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px">'+esc(creditText(entry))+'</div>'+
+        '</div>'+
+        '<div style="width:96px;flex-shrink:0;text-align:right;font-size:28px;font-weight:600;line-height:1.1;padding-top:4px">'+esc(chartImageLastWeek(entry))+'</div>'+
+      '</div>';
+  });
+
+  root.innerHTML=
+    '<div style="display:flex;align-items:center;justify-content:space-between;height:56px;flex-shrink:0">'+
+      '<div style="display:flex;align-items:center;gap:12px">'+
+        '<div style="font-size:58px;font-weight:900;line-height:1;letter-spacing:-.04em">daegon</div>'+
+        '<div style="border:4px solid '+INK+';border-radius:999px!important;padding:5px 18px 7px;font-size:31px;font-weight:500;line-height:1;letter-spacing:.02em;box-sizing:border-box">CHARTS</div>'+
+      '</div>'+
+      '<div style="font-size:21px;line-height:1;white-space:nowrap;padding-top:4px">CHART DATED <span style="font-weight:800">'+esc(dateLabel)+'</span></div>'+
+    '</div>'+
+    '<div style="align-self:flex-start;display:flex;align-items:center;justify-content:center;height:150px;margin-top:22px;padding:0 40px;border:9px solid '+RED+';border-radius:999px!important;background:'+PILL+';color:'+RED+';font-size:122px;font-weight:300;line-height:1;letter-spacing:.005em;white-space:nowrap;box-sizing:border-box;flex-shrink:0">DAEGON 100</div>'+
+    '<div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:26px;padding-bottom:9px;border-bottom:2px solid '+INK+';font-size:23px;font-weight:500;line-height:1.1;letter-spacing:.01em;flex-shrink:0">'+
+      '<div>RANK</div><div>LAST WEEK</div>'+
+    '</div>'+
+    '<div style="flex:1;display:flex;flex-direction:column;min-height:0">'+rows+'</div>';
+
+  host.appendChild(root);
+  document.body.appendChild(host);
+  try{
+    await document.fonts.ready;
+    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+    root.querySelectorAll('.d100-fit').forEach(el=>{
+      let size=Number(el.dataset.max);
+      const min=Number(el.dataset.min);
+      while(size>min&&el.scrollWidth>el.clientWidth){size-=1;el.style.fontSize=size+'px';}
+    });
+    if(typeof ensureChartImageLibrary==='function')await ensureChartImageLibrary();
+    else if(!window.htmlToImage?.toPng)throw new Error('html-to-image did not load');
+    const dataUrl=await window.htmlToImage.toPng(root,{
+      width:1080,
+      height:1350,
+      pixelRatio:2,
+      backgroundColor:CREAM,
+      cacheBust:true
+    });
+    const img=new Image();
+    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=dataUrl});
+    const canvas=document.createElement('canvas');
+    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+    canvas.getContext('2d').drawImage(img,0,0);
+    return canvas;
+  }finally{
+    host.remove();
+  }
+}
 async function generateTop10ChartImage(entries,cfg,date){
+  if(state.active==='songs'&&cfg&&cfg.title==='Daegon 100')return generateDaegon100Top10Image(entries,cfg,date);
   const list=entries.slice(0,10);
   const theme=chartImageTheme(state.active);
   const accent=theme.accent;
