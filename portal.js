@@ -3325,6 +3325,26 @@ function awardStatsView(all){
 function awardAbout(){
   return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2025.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
 }
+const awardArtistArtCache=new Map();
+function awardArtistArtwork(artistName){
+  const name=String(artistName||'').trim();
+  if(!name)return Promise.resolve('');
+  const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const key=norm(name);
+  if(awardArtistArtCache.has(key))return awardArtistArtCache.get(key);
+  const promise=(async()=>{
+    try{
+      const r=await fetch('https://itunes.apple.com/search?term='+encodeURIComponent(name)+'&entity=album&limit=25&country=br');
+      if(!r.ok)return '';
+      const d=await r.json();
+      const results=d.results||[];
+      const match=results.find(x=>norm(x.artistName)===key)||results.find(x=>norm(x.artistName).startsWith(key));
+      return (match?.artworkUrl100||'').replace('100x100','600x600');
+    }catch{return '';}
+  })();
+  awardArtistArtCache.set(key,promise);
+  return promise;
+}
 function awardHydrateImages(){
   const nodes=[...portalEl.querySelectorAll('.orig-awards [data-portal-image]')];
   let active=0,index=0;
@@ -3336,6 +3356,7 @@ function awardHydrateImages(){
       const kind=node.dataset.kind||'artist';
       const load=kind==='artist'||typeof window.DaegonAppleReleaseArtwork!=='function'
         ?window.DaegonDeezerArtist(node.dataset.artist||node.dataset.name)
+          .then(url=>url||awardArtistArtwork(node.dataset.artist||node.dataset.name))
         :window.DaegonAppleReleaseArtwork({name:node.dataset.name,artist:node.dataset.artist},kind)
           .then(url=>url||window.DaegonDeezerArtist(node.dataset.artist));
       load.then(url=>{if(url&&node.isConnected)node.innerHTML='<img src="'+escAttr(url)+'" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">'})
