@@ -1,5 +1,5 @@
 /* 2026 special edition: a deliberately independent, orange-on-black editorial identity. */
-.ym-page{--ym-bg:#101010;--ym-panel:#191919;--ym-line:#353535;--ym-ink:#f6f3ee;--ym-muted:#b2b0ac;--ym-orange:#ff6d00;color:var(--ym-ink);background:var(--ym-bg);font-family:"Daegon Grotesk","Inter","Helvetica Neue",Arial,sans-serif;line-height:1.45;max-width:1440px;margin:0 auto;overflow:hidden}
+.ym-page{--ym-bg:#101010;--ym-panel:#191919;--ym-line:#353535;--ym-ink:#f6f3ee;--ym-muted:#b2b0ac;--ym-orange:#ff6d00;color:var(--ym-ink);background:var(--ym-bg);font-family:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.45;max-width:1440px;margin:0 auto;overflow:hidden}
 .ym-page *{box-sizing:border-box;border-radius:0!important}
 .ym-page a{color:inherit;text-decoration:none}
 .ym-page button,.ym-page input{font:inherit;border-radius:0;min-width:0}
