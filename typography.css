@@ -1,0 +1,78 @@
+/*
+  Daegon Charts typography — Billboard-style system (2026-12-23)
+
+  Billboard (billboard.com) uses the proprietary Crystal family plus
+  Azeret Mono. Crystal is not publicly licensed, so this maps each role
+  to the closest open equivalent, keeping the same weights and casing:
+    Crystal Ultra Condensed Black (900) -> Anton (condensed black)
+    Crystal Extra Bold (800)            -> Archivo 800
+    Crystal Medium (500) / Book (300)   -> Archivo 500 / 300
+    Azeret Mono (600-700)               -> Azeret Mono (identical, OFL)
+  Fonts are loaded from Google Fonts in each page's <head>.
+*/
+:root{
+  --font-display:"Anton","Archivo Narrow","Helvetica Neue",Arial,sans-serif;
+  --font-sans:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --font-mono:"Azeret Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+
+html,body{font-family:var(--font-sans)!important}
+button,select,input,textarea{font-family:var(--font-sans)}
+
+/* Ultra-condensed black headlines + main menu (Billboard H1 / nav) */
+h1,
+.portal-title,
+.portal-section-head h2,
+.chart-nav button,
+.desktop-chart-nav button,
+.mobile-chart-nav button,
+.portal-topnav a,
+.bottom-nav-btn,
+.mobile-active-chart,
+.mobile-more-charts{
+  font-family:var(--font-display)!important;
+  font-weight:400!important;
+  text-transform:uppercase!important;
+  letter-spacing:.015em!important;
+}
+h1,.portal-title{line-height:.98!important}
+.chart-nav button,
+.desktop-chart-nav button,
+.mobile-chart-nav button,
+.portal-topnav a,
+.bottom-nav-btn{letter-spacing:.05em!important}
+
+/* Extra-bold headlines, song titles and rank numbers (Crystal Extra Bold) */
+h2,h3,
+.entry-title,.m-title,
+.portal-card-title,.portal-row-title,
+.rank-num,.m-rank-num,
+.portal-rank,.portal-row-rank,.portal-no1-rank,
+.metrics .metric-v{
+  font-family:var(--font-sans)!important;
+  font-weight:800!important;
+  letter-spacing:-.01em;
+}
+
+/* Artists and supporting text (Crystal Book / Medium) */
+.artist,.m-artist,.album-ref,.m-album-ref,
+.portal-subtitle,.portal-card-sub,.portal-row-sub{
+  font-family:var(--font-sans)!important;
+  font-weight:400;
+}
+.artist,.m-artist{font-weight:500}
+
+/* Mono labels, dates and buttons (Azeret Mono, wide tracking) */
+.weekly-label,.week-label,.date-label,
+.portal-kicker,.portal-label,.portal-stat-sub,.portal-more,
+.portal-badge,.portal-btn,.portal-sidebox h3,.portal-table th,
+.metrics .metric-label,
+.filter,.gold-btn,.date-select,.week-picker-button,
+.badge-inline,.weeks1,.diff-badge,
+.footer-links a{
+  font-family:var(--font-mono)!important;
+  font-weight:600!important;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+.portal-kicker,.weekly-label{letter-spacing:.14em}
