@@ -4,14 +4,14 @@
   Billboard (billboard.com) uses the proprietary Crystal family plus
   Azeret Mono. Crystal is not publicly licensed, so this maps each role
   to the closest open equivalent, keeping the same weights and casing:
-    Crystal Ultra Condensed Black (900) -> Anton (condensed black)
+    Crystal Ultra Condensed Black (900) -> Archivo 900 (softened: wider, closer to the previous Daegon Grotesk)
     Crystal Extra Bold (800)            -> Archivo 800
     Crystal Medium (500) / Book (300)   -> Archivo 500 / 300
     Azeret Mono (600-700)               -> Azeret Mono (identical, OFL)
   Fonts are loaded from Google Fonts in each page's <head>.
 */
 :root{
-  --font-display:"Anton","Archivo Narrow","Helvetica Neue",Arial,sans-serif;
+  --font-display:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
   --font-sans:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
   --font-mono:"Azeret Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
 }
@@ -19,7 +19,7 @@
 html,body{font-family:var(--font-sans)!important}
 button,select,input,textarea{font-family:var(--font-sans)}
 
-/* Ultra-condensed black headlines + main menu (Billboard H1 / nav) */
+/* Black headlines + main menu (Billboard H1 / nav, softened) */
 h1,
 .portal-title,
 .portal-section-head h2,
@@ -31,16 +31,16 @@ h1,
 .mobile-active-chart,
 .mobile-more-charts{
   font-family:var(--font-display)!important;
-  font-weight:400!important;
+  font-weight:800!important;
   text-transform:uppercase!important;
-  letter-spacing:.015em!important;
+  letter-spacing:-.01em!important;
 }
-h1,.portal-title{line-height:.98!important}
+h1,.portal-title{line-height:1!important;font-weight:900!important;letter-spacing:-.02em!important}
 .chart-nav button,
 .desktop-chart-nav button,
 .mobile-chart-nav button,
 .portal-topnav a,
-.bottom-nav-btn{letter-spacing:.05em!important}
+.bottom-nav-btn{letter-spacing:.04em!important}
 
 /* Extra-bold headlines, song titles and rank numbers (Crystal Extra Bold) */
 h2,h3,
