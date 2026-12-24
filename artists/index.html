@@ -4785,12 +4785,12 @@ function splitChartHero(title){
   return m?{label:m[1].trim(),number:m[2].trim()}:{label:t,number:''};
 }
 async function generateDaegon100Top10Image(entries,cfg,date,model){
-  const albums=model==='albums';
+  const albums=model==='albums',artists=model==='artists';
   const list=entries.slice(0,10);
   const weeksAt1=chartImageWeeksAt1(list[0]);
   const dateLabel=chartImageDateLabel(date);
   const F='"Daegon Grotesk","Helvetica Neue",Arial,sans-serif';
-  const CREAM='#f7f0da',INK='#111111',ACCENT=albums?'#7d876c':'#ef4b4b',PILL=albums?'#8affac':'#e9ebee';
+  const CREAM='#f7f0da',INK='#111111',ACCENT=artists?'#8780b3':albums?'#7d876c':'#ef4b4b',PILL=artists?'#feee8e':albums?'#8affac':'#e9ebee';
   const titleCase=value=>String(value||'').replace(/[A-Za-zÀ-ÖØ-öø-ÿ]+(?:['’][A-Za-zÀ-ÖØ-öø-ÿ]+)*/g,word=>{
     if(/[a-zà-öø-ÿ]/.test(word)&&/[A-ZÀ-ÖØ-Þ]/.test(word))return word;
     if(word===word.toUpperCase()&&word.replace(/[^A-Za-zÀ-ÖØ-Þ]/g,'').length<=4)return word;
@@ -4818,15 +4818,15 @@ async function generateDaegon100Top10Image(entries,cfg,date,model){
     const first=i===0;
     const badge=first
       ? '<div style="height:42px;margin-bottom:12px">'+(weeksAt1
-          ? '<div style="display:inline-flex;align-items:center;height:42px;padding:0 28px;border:3px solid '+ACCENT+';border-radius:999px!important;background:'+(albums?PILL:'transparent')+';color:'+ACCENT+';font-size:27px;font-weight:500;line-height:1;letter-spacing:.01em;white-space:nowrap;box-sizing:border-box">'+weeksAt1+' '+(weeksAt1===1?'WEEK':'WEEKS')+' AT NUMBER 1</div>'
+          ? '<div style="display:inline-flex;align-items:center;height:42px;padding:0 28px;border:3px solid '+ACCENT+';border-radius:999px!important;background:'+(albums||artists?PILL:'transparent')+';color:'+ACCENT+';font-size:27px;font-weight:500;line-height:1;letter-spacing:.01em;white-space:nowrap;box-sizing:border-box">'+weeksAt1+' '+(weeksAt1===1?'WEEK':'WEEKS')+' AT NUMBER 1</div>'
           : '')+'</div>'
       : '';
     rows+=
-      '<div style="display:flex;align-items:flex-start;'+(first?'height:150px;flex-shrink:0;padding-top:12px':'flex:1;padding-top:14px')+';border-bottom:2px solid '+INK+';box-sizing:border-box">'+
+      '<div style="display:flex;align-items:flex-start;'+(first?'height:150px;flex-shrink:0;padding-top:12px':'flex:1;padding-top:'+(artists?'24px':'14px'))+';border-bottom:2px solid '+INK+';box-sizing:border-box">'+
         '<div style="width:88px;flex-shrink:0;font-size:52px;font-weight:600;line-height:1">'+esc(entry.position)+'</div>'+
         '<div style="flex:1;min-width:0">'+badge+
-          '<div class="d100-fit" data-max="34" data-min="24" style="font-size:34px;font-weight:600;line-height:1.08;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(albums?chartImageDisplayName(entry,cfg.kind):titleCase(chartImageDisplayName(entry,cfg.kind)))+'</div>'+
-          '<div class="d100-fit" data-max="25" data-min="19" style="font-size:25px;font-weight:400;line-height:1.18;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px">'+esc(creditText(entry))+'</div>'+
+          '<div class="d100-fit" data-max="'+(artists?'44':'34')+'" data-min="'+(artists?'28':'24')+'" style="font-size:'+(artists?'44px':'34px')+';font-weight:'+(artists?'500':'600')+';line-height:1.08;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(albums||artists?chartImageDisplayName(entry,cfg.kind):titleCase(chartImageDisplayName(entry,cfg.kind)))+'</div>'+
+          (artists?'':'<div class="d100-fit" data-max="25" data-min="19" style="font-size:25px;font-weight:400;line-height:1.18;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px">'+esc(creditText(entry))+'</div>')+
         '</div>'+
         '<div style="width:96px;flex-shrink:0;text-align:right;font-size:28px;font-weight:600;line-height:1.1;padding-top:4px">'+esc(chartImageLastWeek(entry))+'</div>'+
       '</div>';
@@ -4840,9 +4840,9 @@ async function generateDaegon100Top10Image(entries,cfg,date,model){
       '</div>'+
       '<div style="font-size:21px;line-height:1;white-space:nowrap;padding-top:4px">CHART DATED <span style="font-weight:800">'+esc(dateLabel)+'</span></div>'+
     '</div>'+
-    '<div style="align-self:'+(albums?'stretch':'flex-start')+';display:flex;align-items:center;justify-content:center;height:150px;margin-top:22px;padding:0 40px;border:9px solid '+ACCENT+';border-radius:999px!important;background:'+PILL+';color:'+ACCENT+';font-size:'+(albums?'116px':'122px')+';font-weight:300;line-height:1;letter-spacing:.005em;white-space:nowrap;box-sizing:border-box;flex-shrink:0">'+(albums?'TOP 100 ALBUMS':'DAEGON 100')+'</div>'+
+    '<div style="align-self:'+(albums?'stretch':'flex-start')+';display:flex;align-items:center;justify-content:center;height:150px;margin-top:22px;padding:0 '+(artists?'58px':'40px')+';border:9px solid '+ACCENT+';border-radius:999px!important;background:'+PILL+';color:'+ACCENT+';font-size:'+(artists?'152px':albums?'116px':'122px')+';font-weight:300;line-height:1;letter-spacing:.005em;white-space:nowrap;box-sizing:border-box;flex-shrink:0">'+(artists?'ARTIST 50':albums?'TOP 100 ALBUMS':'DAEGON 100')+'</div>'+
     '<div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:26px;padding-bottom:9px;border-bottom:2px solid '+INK+';font-size:23px;font-weight:500;line-height:1.1;letter-spacing:.01em;flex-shrink:0">'+
-      '<div>RANK</div><div>LAST WEEK</div>'+
+      (artists?'<div style="width:88px;flex-shrink:0">RANK</div><div style="flex:1">ARTIST</div><div style="width:140px;flex-shrink:0;text-align:right;white-space:nowrap">LAST WEEK</div>':'<div>RANK</div><div>LAST WEEK</div>')+
     '</div>'+
     '<div style="flex:1;display:flex;flex-direction:column;min-height:0">'+rows+'</div>';
 
@@ -4878,6 +4878,7 @@ async function generateDaegon100Top10Image(entries,cfg,date,model){
 async function generateTop10ChartImage(entries,cfg,date){
   if(state.active==='songs'&&cfg&&cfg.title==='Daegon 100')return generateDaegon100Top10Image(entries,cfg,date);
   if(state.active==='albums'&&cfg&&cfg.title==='Top 100 Albums')return generateDaegon100Top10Image(entries,cfg,date,'albums');
+  if(state.active==='artists'&&cfg&&cfg.title==='Artist 50')return generateDaegon100Top10Image(entries,cfg,date,'artists');
   const list=entries.slice(0,10);
   const theme=chartImageTheme(state.active);
   const accent=theme.accent;
