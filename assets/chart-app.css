@@ -1671,3 +1671,30 @@ body.dc-chart-toolbar .color-legend{display:none!important}
   .ct-panel,.ct-all-charts,.ct-icon-btn{transition:none}
   .ct-panel{transform:none}
 }
+
+/* descender-clip-fix 2026-12-24: tight line-height + overflow hidden was
+   truncating g/y/p/q/j descenders in chart rows. Give text vertical room
+   without changing type sizes; horizontal ellipsis behavior is preserved. */
+.entry-title{line-height:1.18!important;padding-bottom:.06em}
+.artist{line-height:1.22!important;padding-bottom:.06em}
+@media(max-width:767px){
+  .m-entry{height:auto!important;max-height:none!important;overflow:visible!important}
+  .m-title{
+    line-height:1.16!important;
+    max-height:calc(2.32em + .14em)!important;
+    padding-bottom:.07em!important;
+  }
+  .m-artist{
+    line-height:1.18!important;
+    max-height:calc(1.18em + .14em)!important;
+    padding-bottom:.07em!important;
+  }
+  .m-metrics,.m-weeks-no1{line-height:1.2!important;padding-bottom:.05em}
+}
+/* Same pattern elsewhere: one-line ellipsis labels in portal cards,
+   period landings, search and detail lists keep descenders whole. */
+.orig-top5-title,.orig-top5-artist,.orig-summary-name,.orig-summary-artist,
+.orig-period-artist,.ref-on-title,.ref-on-artist,.exact-podium-title,.exact-podium-artist{
+  line-height:1.25!important;
+  padding-bottom:.08em;
+}
