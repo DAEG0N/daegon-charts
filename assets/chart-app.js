@@ -1678,7 +1678,7 @@ function syncWeekButtons(data){
 function setDateLegacy(date,data,{routeMode='push',scroll=true}={}){
   state.date=date;
   updateBrowserRoute(state.active,date,routeMode==='replace');
-  dateLabel.textContent='Chart week of '+fmtDate(date);
+  dateLabel.textContent='Week of '+fmtDate(date);
   renderWeekPicker(data);
   renderNav();
   syncWeekButtons(data);
@@ -1692,7 +1692,7 @@ function setDate(date,data,{routeMode='push',scroll=true}={}){
   const progress=window.DaegonMotion.begin();
   state.date=date;
   updateBrowserRoute(state.active,date,routeMode==='replace');
-  dateLabel.textContent='Chart week of '+fmtDate(date);
+  dateLabel.textContent='Week of '+fmtDate(date);
   renderWeekPicker(data);
   renderNav();
   syncWeekButtons(data);
@@ -2608,7 +2608,7 @@ async function loadChartLegacy(id,requestedDate=null,{routeMode='push',scroll=tr
     let date=requestedDate&&data.entriesByDate[requestedDate]?requestedDate:data.dates[data.dates.length-1];state.date=date;
     updateBrowserRoute(id,date,routeMode==='replace');
     renderWeekPicker(data);
-    dateLabel.textContent='Chart week of '+fmtDate(date);renderNav();syncWeekButtons(data);renderRows(data,date);renderDropouts(data,date);
+    dateLabel.textContent='Week of '+fmtDate(date);renderNav();syncWeekButtons(data);renderRows(data,date);renderDropouts(data,date);
   }catch(e){content.innerHTML='<div class="error" role="alert">This chart did not load.<br><button class="gold-btn" style="margin-top:12px" id="retryChart">Try again</button></div>';document.getElementById('retryChart').onclick=()=>{state.cache.delete(state.active);loadChart(state.active,state.date,{routeMode:'replace'})}}
 }
 async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}){
@@ -2626,7 +2626,7 @@ async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}
     const date=requestedDate&&data.entriesByDate[requestedDate]?requestedDate:data.dates[data.dates.length-1];
     state.date=date;updateBrowserRoute(id,date,routeMode==='replace');
     renderWeekPicker(data);
-    dateLabel.textContent='Chart week of '+fmtDate(date);renderNav();syncWeekButtons(data);renderRows(data,date);renderDropouts(data,date);
+    dateLabel.textContent='Week of '+fmtDate(date);renderNav();syncWeekButtons(data);renderRows(data,date);renderDropouts(data,date);
     motion.reveal(content);
   }catch(e){
     if(!motion.current(progress))return;
