@@ -2039,3 +2039,51 @@ html.dark .ct-info-link:hover{color:var(--accent)}
 @media(prefers-reduced-motion:reduce){
   .ct-calendar-panel,.ct-info-panel{transition:none;transform:none}
 }
+
+/* weekly-chart-run-parity-v54 2026-12-24: expanded weekly items use
+   the individual page chart-run grid, gaps, legend and paging. */
+.details-panel{--run-accent:#f47b20;--run-line:var(--border,#dedee2);--run-wash:var(--muted,#f0f0f0);--run-sub:var(--muted-foreground,#65656b);font-variant-numeric:tabular-nums}
+.details-run-summary{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 15px}
+.details-run-chip{font-size:11px;padding:5px 9px;border-radius:999px;background:var(--run-wash);border:1px solid var(--run-line);color:var(--run-sub);font-weight:550;line-height:1.4}
+.details-run-chip b{color:var(--foreground);font-weight:650}
+.details-run-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:7px;min-width:0}
+.details-run-cell,.details-run-gap{display:flex;min-width:0;min-height:56px;align-items:center;justify-content:center;flex-direction:column;gap:5px;border-radius:10px;border:1px solid var(--run-line);background:var(--run-wash);color:var(--foreground);padding:8px 3px;text-align:center;line-height:1.1;font-family:inherit}
+.details-run-cell{cursor:pointer}
+.details-run-cell strong{font-size:17px;line-height:1;font-weight:600;letter-spacing:-.01em}
+.details-run-cell time{font-size:9.5px;color:var(--run-sub);font-weight:500;white-space:nowrap}
+.details-run-cell.rank-top10{border-color:#f47b2050;background:#f47b2015}
+.details-run-cell.rank-top10 strong{color:#c65e12}
+html.dark .details-run-cell.rank-top10 strong{color:#ffab70}
+.details-run-cell.rank-no1{background:#ff9b50;border-color:#ff9b50}
+.details-run-cell.rank-no1 strong,.details-run-cell.rank-no1 time{color:#241407!important}
+.details-run-cell:hover{border-color:var(--run-accent);transform:translateY(-1px)}
+.details-run-gap{font-size:9.5px;color:var(--run-sub);gap:6px;border-style:dashed}
+.details-run-gap b{font-size:10px;font-weight:600}
+.details-run-legend{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:14px 0 0;color:var(--run-sub);font-size:11px;line-height:1.45}
+.details-run-legend span{display:inline-flex;align-items:center;gap:5px}
+.details-run-legend i{height:9px;width:9px;border-radius:2px;background:var(--run-wash);border:1px solid var(--run-line)}
+.details-run-legend i.no1{background:#ff9b50;border-color:#ff9b50}
+.details-run-legend i.top10{background:#f47b202b;border-color:#f47b2088}
+.details-run-more{width:100%;margin:15px 0 0;min-height:44px;border-radius:10px;border:1px solid var(--run-line);color:var(--foreground);background:var(--run-wash);font-size:13px;font-weight:600;font-family:inherit;cursor:pointer}
+.details-run-more:hover{border-color:var(--run-accent)}
+.chart-card.diff-colors-active .details-panel .details-run-cell{background:var(--run-wash)!important}
+.chart-card.diff-colors-active .details-panel .details-run-cell time,
+.chart-card.diff-colors-active .details-panel .details-run-gap,
+.chart-card.diff-colors-active .details-panel .details-run-chip,
+.chart-card.diff-colors-active .details-panel .details-run-legend{color:var(--run-sub)!important}
+.chart-card.diff-colors-active .details-panel .details-run-cell.rank-top10{background:#f47b2015!important}
+.chart-card.diff-colors-active .details-panel .details-run-cell.rank-top10 strong{color:#c65e12!important}
+html.dark .chart-card.diff-colors-active .details-panel .details-run-cell.rank-top10 strong{color:#ffab70!important}
+.chart-card.diff-colors-active .details-panel .details-run-cell.rank-no1{background:#ff9b50!important}
+.chart-card.diff-colors-active .details-panel .details-run-cell.rank-no1 strong,
+.chart-card.diff-colors-active .details-panel .details-run-cell.rank-no1 time{color:#241407!important}
+@media(max-width:700px){
+  .details-run-grid{grid-template-columns:repeat(auto-fill,minmax(50px,1fr));gap:6px}
+  .details-run-cell,.details-run-gap{min-height:52px;padding:8px 2px}
+  .details-run-cell strong{font-size:16px}
+  .details-run-cell time{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  .details-run-cell{transition:none!important}
+  .details-run-cell:hover{transform:none}
+}

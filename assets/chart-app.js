@@ -1216,33 +1216,72 @@ function metricsHtml(e){
   '</div>';
 }
 function mobileMetricsHtml(e){const lw=e.lastWeek&&e.lastWeek!=='0'?e.lastWeek:'-';const w1=Number(e.weeksAt1||0);return '<div class="m-metrics"><span><b>LW</b> '+esc(lw)+'</span><span><b>PEAK</b> '+esc(e.peak||'-')+'</span><span><b>WEEKS ON CHART</b> '+esc(e.weeks||'-')+'</span></div>'+(w1>0?'<div class="m-weeks-no1"><b>WEEKS AT NO. 1</b> '+esc(w1)+'</div>':'')}
-function detailHtml(e,cfg,data,date){
+function weeklyRunCells(run,data,limit){
+  const runs=run.slice(-limit),dates=new Set(data.dates||[]);let html='';
+  for(let i=0;i<runs.length;i++){
+    const r=runs[i];
+    if(i){
+      const prev=runs[i-1],gap=Math.round((Date.parse(r.date+'T00:00:00Z')-Date.parse(prev.date+'T00:00:00Z'))/604800000)-1;
+      if(gap>0){
+        let out=0,missing=0;const start=Date.parse(prev.date+'T00:00:00Z');
+        for(let j=1;j<=gap;j++){const d=new Date(start+j*604800000).toISOString().slice(0,10);if(dates.has(d))out++;else missing++}
+        if(out)html+='<span class="details-run-gap" title="'+out+' published week'+(out===1?'':'s')+' outside chart"><b>OUT</b><span>'+out+' wk'+(out===1?'':'s')+'</span></span>';
+        if(missing)html+='<span class="details-run-gap" title="'+missing+' week'+(missing===1?'':'s')+' unavailable in archive"><b>GAP</b><span>'+missing+' wk'+(missing===1?'':'s')+'</span></span>';
+      }
+    }
+    const pos=Number(r.position),cls=pos===1?' rank-no1':pos<=10?' rank-top10':'';
+    html+='<button type="button" class="run-jump details-run-cell'+cls+'" data-date="'+esc(r.date)+'" aria-label="Week of '+esc(fmtShort(r.date))+', position '+pos+'" title="Week of '+esc(fmtShort(r.date))+'"><strong>'+pos+'</strong><time datetime="'+esc(r.date)+'">'+esc(r.date.slice(8,10)+'/'+r.date.slice(5,7)+'/'+r.date.slice(2,4))+'</time></button>';
+  }
+  return '<div class="details-run-grid" role="group" aria-label="Chart run by week">'+html+'</div>';
+}
+function weeklyRunLegend(){
+  return '<div class="details-run-legend"><span><i class="no1"></i>No. 1</span><span><i class="top10"></i>Top 10</span><span><i></i>Charted</span><span>OUT = off chart · GAP = missing archive</span></div>';
+}
+function detailHtml(e,cfg,data,date,runLimit=60){
   const run=runEntries(e,data,date),copy=copyText(e,cfg,date,data,run);
   const copyBlock=
     '<button class="details-copy copy-detail" type="button" data-copy="'+esc(copy)+'">'+
       '<div class="details-copy-top"><span>Copy chart text</span><i class="fas fa-copy"></i></div>'+
       '<div class="details-copy-text">'+esc(copy)+'</div>'+
     '</button>';
+  if(!run.length)return '<div class="details details-panel">'+copyBlock+'<div class="details-empty">No chart run available.</div></div>';
+  const peak=Math.min(...run.map(x=>Number(x.position)||Infinity));
+  const summary=[['Peak','#'+peak],['Weeks',run.length],['No. 1',run.filter(x=>Number(x.position)===1).length],['Top 5',run.filter(x=>Number(x.position)<=5).length],['Top 10',run.filter(x=>Number(x.position)<=10).length]]
+    .map(([label,value])=>'<span class="details-run-chip">'+label+' <b>'+value+'</b></span>').join('');
   return '<div class="details details-panel">'+
     copyBlock+
-    (run.length
-      ? '<div class="details-title">Chart run</div>'+
-        '<div class="details-run-list">'+
-          run.map(x=>{
-            const extras=[];
-            if(x.peak)extras.push('Peak: '+esc(x.peak));
-            if(x.weeks)extras.push('Weeks: '+esc(x.weeks));
-            return '<button class="run-jump details-run-card" data-date="'+esc(x.date)+'">'+
-              '<div class="details-run-head">'+
-                '<span>'+esc(fmtShort(x.date))+'</span>'+
-                '<span class="details-run-pos">'+esc(x.position)+'</span>'+
-              '</div>'+
-              '<div class="details-run-meta">'+extras.map(v=>'<span>'+v+'</span>').join('')+'</div>'+
-            '</button>';
-          }).join('')+
-        '</div>'
-      : '<div class="details-empty">No chart run available.</div>')+
+    '<div class="details-title" tabindex="-1">Chart run</div>'+
+    '<div class="details-run-summary">'+summary+'</div>'+
+    weeklyRunCells(run,data,runLimit)+
+    weeklyRunLegend()+
+    (run.length>runLimit?'<button type="button" class="details-run-more" data-run-limit="'+(runLimit+60)+'">Show '+Math.min(60,run.length-runLimit)+' earlier weeks ('+Math.min(runLimit,run.length)+' of '+run.length+')</button>':'')+
   '</div>';
+}
+function bindDetailPanel(panel,entry,cfg,data,date){
+  if(!panel)return;
+  const copyBtn=panel.querySelector('.copy-detail');
+  if(copyBtn)copyBtn.onclick=async()=>{
+    const text=copyBtn.dataset.copy||'';
+    try{
+      if(navigator.clipboard?.writeText) await navigator.clipboard.writeText(text);
+      else{
+        const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
+      }
+      const top=copyBtn.querySelector('.details-copy-top span');
+      if(top){const old=top.textContent;top.textContent='Copied!';setTimeout(()=>top.textContent=old,1200)}
+    }catch{}
+  };
+  panel.querySelectorAll('.run-jump').forEach(run=>run.onclick=()=>setDate(run.dataset.date,data));
+  const more=panel.querySelector('.details-run-more');
+  if(more)more.onclick=()=>{
+    const template=document.createElement('template');
+    template.innerHTML=detailHtml(entry,cfg,data,date,Number(more.dataset.runLimit)||120).trim();
+    const next=template.content.firstElementChild;
+    if(!next)return;
+    panel.replaceWith(next);
+    bindDetailPanel(next,entry,cfg,data,date);
+    (next.querySelector('.details-run-more')||next.querySelector('.details-title'))?.focus({preventScroll:true});
+  };
 }
 const DISPLAY_CASE_EXCEPTIONS=new Map([
   ['P!NK','P!nk'],['AC/DC','AC/DC'],['T.A.T.U.','t.A.T.u.'],['WILL.I.AM','will.i.am'],
@@ -1403,16 +1442,10 @@ function renderRows(data,date){
     '</article>';
   }).join('');
 
-  content.querySelectorAll('.copy-detail').forEach(b=>b.onclick=async()=>{
-    const text=b.dataset.copy||'';
-    try{
-      if(navigator.clipboard?.writeText) await navigator.clipboard.writeText(text);
-      else{
-        const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
-      }
-      const top=b.querySelector('.details-copy-top span');
-      if(top){const old=top.textContent;top.textContent='Copied!';setTimeout(()=>top.textContent=old,1200)}
-    }catch{}
+  content.querySelectorAll('.details-panel').forEach(panel=>{
+    const card=panel.closest('.chart-card');
+    const entry=rows.find(x=>(date+'|'+x.position+'|'+x.name+'|'+x.artist)===card?.dataset.key);
+    if(entry)bindDetailPanel(panel,entry,cfg,data,date);
   });
   content.querySelectorAll('.details-btn').forEach(b=>b.onclick=e=>{
     e.preventDefault();
@@ -1439,23 +1472,10 @@ function renderRows(data,date){
       card.appendChild(panel);
       card.querySelectorAll('.details-btn').forEach(btn=>{btn.textContent='−';btn.setAttribute('aria-expanded','true')});
 
-      const copyBtn=panel.querySelector('.copy-detail');
-      if(copyBtn)copyBtn.onclick=async()=>{
-        const text=copyBtn.dataset.copy||'';
-        try{
-          if(navigator.clipboard?.writeText) await navigator.clipboard.writeText(text);
-          else{
-            const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
-          }
-          const top=copyBtn.querySelector('.details-copy-top span');
-          if(top){const old=top.textContent;top.textContent='Copied!';setTimeout(()=>top.textContent=old,1200)}
-        }catch{}
-      };
-      panel.querySelectorAll('.run-jump').forEach(run=>run.onclick=()=>setDate(run.dataset.date,data));
+      bindDetailPanel(panel,entry,cfg,data,date);
     }
     b.blur();
   });
-  content.querySelectorAll('.run-jump').forEach(b=>b.onclick=()=>setDate(b.dataset.date,data));
   content.querySelectorAll('.play').forEach(b=>b.onclick=()=>{const e=all.find(x=>itemKey(x)===b.dataset.entry);if(e)playEntry(e,b)});
   hydrateImages(cfg,rows);
   if(cfg.kind==='song')hydrateSongCredits(rows,date);
