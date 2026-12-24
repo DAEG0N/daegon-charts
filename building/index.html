@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Building Chart - Daegon Charts</title>
+<meta name="description" content="The next Daegon chart taking shape during the tracking week. Provisional positions, updated as the week goes on.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+<style>
+@font-face{
+  font-family:"Daegon Grotesk";
+  src:url("https://raw.githubusercontent.com/RandomMaerks/Overused-Grotesk/master/fonts/variable/OverusedGrotesk-VF.woff2") format("woff2-variations");
+  font-style:normal;
+  font-weight:300 900;
+  font-display:swap;
+}
+:root{
+  --bg:#e8e8e8;--fg:#1a1a1a;--card:#fff;--muted:#5b6472;--border:#d4d4d4;
+  --accent:#FF6D00;--accent-text:#b34700;--yellow:#ffd54a;
+  --up:#137333;--down:#b3261e;--flat:#5b6472;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#1a1a1a;--fg:#f5f5f5;--card:#0f0f0f;--muted:#9ca3af;--border:#2a2a2a;
+  --accent-text:#ff8a3d;--up:#5fd08a;--down:#ff8a80;--flat:#9ca3af}
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);
+  font-family:"Daegon Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif}
+a{color:var(--accent-text)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-9999px;top:0;background:#0f0f0f;color:#f5f5f5;padding:10px 14px;z-index:10}
+.skip:focus{left:8px;top:8px}
+
+header{background:linear-gradient(to bottom,#0f0f0f,#161616);border-bottom:1px solid #2a2a2a}
+.head{max-width:1080px;margin:auto;padding:12px 16px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.brand{display:flex;align-items:center;gap:9px;color:#f5f5f5;text-decoration:none;white-space:nowrap}
+.brand-mark{width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;
+  background:var(--accent);color:#090909;font-size:15px;font-weight:900;letter-spacing:-.05em;
+  transform:skewX(-7deg);box-shadow:3px 3px 0 var(--yellow);flex:0 0 26px}
+.brand-word{font-size:20px;font-weight:900;letter-spacing:-.035em;text-transform:lowercase}
+.back{color:#cbd5e1;text-decoration:none;font-size:13px;font-weight:700}
+.back:hover{color:var(--accent)}
+
+main{max-width:1080px;margin:0 auto;padding:36px 18px 64px}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:var(--accent-text)}
+h1{font-size:42px;line-height:1.05;margin:8px 0 10px;text-transform:uppercase;letter-spacing:-.02em;
+  position:relative;padding-bottom:12px}
+h1::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:3px;
+  background:linear-gradient(90deg,var(--accent),var(--yellow))}
+.lede{font-size:15px;line-height:1.65;margin:0 0 20px;max-width:72ch}
+.badge{display:inline-block;background:var(--accent);color:#090909;font-size:11px;font-weight:900;
+  letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;vertical-align:2px;margin-left:10px}
+.badge.demo{background:var(--yellow)}
+
+.panel{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);
+  box-shadow:0 2px 10px rgba(0,0,0,.06);padding:18px;margin:0 0 18px}
+.week-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:16px}
+.week-grid .label{font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.week-grid .value{font-size:19px;font-weight:850;line-height:1.25;margin-top:3px}
+.week-grid .sub{font-size:12px;color:var(--muted);margin-top:2px}
+.progress-track{height:12px;background:var(--bg);border:1px solid var(--border);position:relative}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--yellow));
+  transition:width .6s ease}
+.progress-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  font-size:12px;color:var(--muted);margin-top:7px}
+.countdown{font-variant-numeric:tabular-nums;font-weight:850;color:var(--fg)}
+
+.chart-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chart-tabs button{min-height:42px;border:1px solid var(--border);background:var(--card);color:var(--fg);
+  padding:8px 14px;font:inherit;font-weight:800;text-transform:uppercase;font-size:11px;letter-spacing:.06em;cursor:pointer}
+.chart-tabs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#000}
+
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--border)}
+table{border-collapse:collapse;width:100%;min-width:680px}
+caption{text-align:left;padding:14px 16px 6px;font-weight:850;font-size:15px}
+caption .cap-sub{display:block;font-weight:500;font-size:12px;color:var(--muted);margin-top:3px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--border);text-align:left;vertical-align:middle}
+thead th{font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+  border-bottom:2px solid var(--accent);white-space:nowrap}
+tbody tr{transition:background .15s ease}
+tbody tr:hover{background:var(--bg)}
+td.rank{font-size:22px;font-weight:900;text-align:center;width:56px}
+td.move{white-space:nowrap;font-weight:850;font-size:13px;width:92px}
+.move .arrow{font-size:11px;margin-right:4px}
+.move.up{color:var(--up)} .move.down{color:var(--down)} .move.flat{color:var(--flat)}
+.move .tag{display:inline-block;background:var(--accent);color:#090909;font-size:10px;font-weight:900;
+  letter-spacing:.08em;padding:2px 6px}
+.move .lw{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-top:2px}
+.entry{display:flex;align-items:center;gap:12px;min-width:220px}
+.entry img{width:44px;height:44px;object-fit:cover;flex:0 0 44px;background:var(--bg);border:1px solid var(--border)}
+.entry .title{font-weight:850;line-height:1.25;overflow-wrap:anywhere}
+.entry .artist{font-size:12px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.points{font-weight:900}
+.partial-note{font-size:12px;color:var(--muted);line-height:1.6;margin:10px 2px 0}
+.partial-note strong{color:var(--fg)}
+
+.state{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);
+  padding:22px;margin:0 0 18px}
+.state h2{margin:0 0 8px;font-size:20px}
+.state p{margin:6px 0;font-size:14px;line-height:1.65}
+.state .muted{color:var(--muted);font-size:12px}
+[hidden]{display:none!important}
+
+footer{border-top:1px solid var(--border);padding:24px 16px;text-align:center;color:var(--muted);font-size:12px}
+footer a{font-weight:700;text-decoration:none}
+
+@media(max-width:640px){
+  main{padding-top:26px}
+  h1{font-size:30px}
+  .badge{display:block;width:max-content;margin:10px 0 0}
+  .head{padding:10px 14px}
+  .brand-word{font-size:17px}
+  th,td{padding:9px 8px}
+  td.rank{font-size:18px;width:42px}
+  table{min-width:600px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to building chart</a>
+<header>
+  <div class="head">
+    <a class="brand" href="/" aria-label="Daegon Charts home">
+      <span class="brand-mark" aria-hidden="true">d</span>
+      <span class="brand-word">daegon charts</span>
+    </a>
+    <a class="back" href="/">Back to charts</a>
+  </div>
+</header>
+
+<main id="main">
+  <p class="eyebrow">Daegon Charts &middot; Tracking week in progress</p>
+  <h1>Building Chart<span class="badge" id="status-badge">Provisional</span></h1>
+  <p class="lede">
+    This is the next chart taking shape during the tracking week, Friday through Thursday.
+    Positions and components below are <strong>partial and provisional</strong>: they move as new
+    data arrives and only become official when the week closes on Thursday at 23:59
+    (America/Maceio) and the chart is published on Saturday.
+  </p>
+
+  <section class="panel" aria-labelledby="week-heading">
+    <h2 id="week-heading" class="eyebrow" style="margin:0 0 14px">Week progress</h2>
+    <div class="week-grid">
+      <div>
+        <div class="label">Chart date (Saturday)</div>
+        <div class="value" id="chart-date">—</div>
+        <div class="sub" id="chart-date-sub">Official publication day</div>
+      </div>
+      <div>
+        <div class="label">Tracking window</div>
+        <div class="value" id="tracking-window">—</div>
+        <div class="sub">Friday to Thursday, America/Maceio</div>
+      </div>
+      <div>
+        <div class="label">Closes in</div>
+        <div class="value countdown" id="countdown">—</div>
+        <div class="sub" id="closes-at">Thursday 23:59, America/Maceio</div>
+      </div>
+      <div>
+        <div class="label">Last updated</div>
+        <div class="value" id="updated-at">—</div>
+        <div class="sub" id="updated-sub">Waiting for data</div>
+      </div>
+    </div>
+    <div class="progress-track" role="progressbar" id="progress" aria-label="Tracking week progress"
+         aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+    <div class="progress-meta">
+      <span id="progress-label">Week progress unavailable</span>
+      <span>Components are partial until the close</span>
+    </div>
+  </section>
+
+  <div class="chart-tabs" id="chart-tabs" role="group" aria-label="Choose chart" hidden></div>
+
+  <p id="live-status" aria-live="polite" class="partial-note" style="margin:0 0 10px">Loading the building chart…</p>
+
+  <section class="state" id="empty-state" hidden>
+    <h2 id="empty-title">No building data yet</h2>
+    <p id="empty-text">
+      The building chart has not started for this week. Once the tracking week begins and the
+      first update is published, provisional positions will appear here.
+    </p>
+    <p class="muted" id="empty-detail"></p>
+  </section>
+
+  <div class="table-wrap" id="table-wrap" hidden>
+    <table>
+      <caption id="table-caption">
+        Provisional positions
+        <span class="cap-sub">Movement is measured against the last official week. Streaming, radio and sales components are partial.</span>
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col" style="text-align:center">Rank</th>
+          <th scope="col">Move</th>
+          <th scope="col">Title / Artist</th>
+          <th scope="col" class="num">Streaming*</th>
+          <th scope="col" class="num">Radio*</th>
+          <th scope="col" class="num">Sales*</th>
+          <th scope="col" class="num">Points*</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="partial-note" id="partial-note" hidden>
+    <strong>* Partial / projection.</strong> Component points reflect the tracking week so far,
+    not the final week. Radio spins are provisional while the original radio source is being
+    reconnected. Final positions can change until Thursday 23:59 (America/Maceio).
+  </p>
+</main>
+
+<footer>
+  <a href="/">Daegon Charts</a> &middot; Building chart is provisional and does not replace the official weekly charts.
+</footer>
+
+<script>
+"use strict";
+/* pure:start — date helpers, kept dependency-free and unit-testable */
+var TZ = "America/Maceio";
+
+function zonedParts(date, timeZone) {
+  var fmt = new Intl.DateTimeFormat("en-US", {
+    timeZone: timeZone, year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",
+    weekday: "short"
+  });
+  var out = {};
+  fmt.formatToParts(date).forEach(function (p) { out[p.type] = p.value; });
+  return {
+    year: +out.year, month: +out.month, day: +out.day,
+    hour: +out.hour % 24, minute: +out.minute, second: +out.second,
+    weekday: out.weekday
+  };
+}
+
+/* Convert a wall-clock time in a time zone to a UTC Date. */
+function zonedTimeToUtc(year, month, day, hour, minute, second, timeZone) {
+  var guess = Date.UTC(year, month - 1, day, hour, minute, second);
+  for (var i = 0; i < 3; i++) {
+    var p = zonedParts(new Date(guess), timeZone);
+    var seen = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
+    var diff = Date.UTC(year, month - 1, day, hour, minute, second) - seen;
+    if (diff === 0) break;
+    guess += diff;
+  }
+  return new Date(guess);
+}
+
+var WEEKDAYS = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+
+function addDaysYmd(year, month, day, delta) {
+  var d = new Date(Date.UTC(year, month - 1, day + delta));
+  return { year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() };
+}
+
+/*
+ * Tracking week for a given moment, in America/Maceio:
+ * Friday 00:00 through Thursday 23:59:59, chart dated the following Saturday.
+ * On Friday/Saturday the building week is already the next one, while the
+ * just-closed chart is published on Saturday.
+ */
+function trackingWeekFor(now) {
+  var p = zonedParts(now, TZ);
+  var dow = WEEKDAYS[p.weekday];
+  /* Days since the most recent Friday (today counts). */
+  var sinceFriday = (dow - 5 + 7) % 7;
+  var start = addDaysYmd(p.year, p.month, p.day, -sinceFriday);
+  var closeDay = addDaysYmd(start.year, start.month, start.day, 6);   /* Thursday */
+  var chartDay = addDaysYmd(start.year, start.month, start.day, 8);   /* Saturday */
+  return {
+    start: zonedTimeToUtc(start.year, start.month, start.day, 0, 0, 0, TZ),
+    closesAt: zonedTimeToUtc(closeDay.year, closeDay.month, closeDay.day, 23, 59, 59, TZ),
+    chartDate: chartDay
+  };
+}
+
+function ymdToString(ymd) {
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  return ymd.year + "-" + pad(ymd.month) + "-" + pad(ymd.day);
+}
+
+function parseDateOnly(value) {
+  if (typeof value !== "string") return null;
+  var m = value.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m) return null;
+  return { year: +m[1], month: +m[2], day: +m[3] };
+}
+
+function parseInstant(value) {
+  if (typeof value !== "string" || !value) return null;
+  var d = new Date(value);
+  return isNaN(d.getTime()) ? null : d;
+}
+/* pure:end */
+
+var els = {};
+["status-badge", "chart-date", "chart-date-sub", "tracking-window", "countdown", "closes-at",
+ "updated-at", "updated-sub", "progress", "progress-fill", "progress-label", "chart-tabs",
+ "live-status", "empty-state", "empty-title", "empty-text", "empty-detail", "table-wrap",
+ "table-caption", "rows", "partial-note"].forEach(function (id) {
+  els[id] = document.getElementById(id);
+});
+
+var state = { charts: [], active: 0, week: null, demo: false };
+
+function fmtDateOnly(ymd) {
+  if (!ymd) return "—";
+  var d = zonedTimeToUtc(ymd.year, ymd.month, ymd.day, 12, 0, 0, TZ);
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: TZ, weekday: "short", month: "short", day: "numeric", year: "numeric"
+  }).format(d);
+}
+function fmtInstant(d) {
+  if (!d) return "—";
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone: TZ, month: "short", day: "numeric", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  }).format(d);
+}
+function fmtNumber(v) {
+  if (v === null || v === undefined || v === "" || isNaN(+v)) return "—";
+  return new Intl.NumberFormat("en-US", { maximumFractionDigits: 1 }).format(+v);
+}
+function pick(obj, keys) {
+  for (var i = 0; i < keys.length; i++) {
+    if (obj && obj[keys[i]] !== undefined && obj[keys[i]] !== null && obj[keys[i]] !== "") {
+      return obj[keys[i]];
+    }
+  }
+  return null;
+}
+
+/* Accept the documented building.json shape and close variants of it. */
+function normalizeEntry(raw, index) {
+  var comp = (raw && (raw.components || raw.componentPoints)) || {};
+  return {
+    rank: +(pick(raw, ["rank", "position", "currentRank"]) || index + 1),
+    title: String(pick(raw, ["title", "name", "song", "album"]) || "Untitled"),
+    artist: String(pick(raw, ["artist", "artists", "artistName"]) || ""),
+    lastWeek: pick(raw, ["lastWeek", "previousRank", "lastWeekRank", "lw"]),
+    status: String(pick(raw, ["status", "entryStatus", "movementType"]) || "").toLowerCase(),
+    image: pick(raw, ["image", "cover", "coverUrl", "artwork"]),
+    streaming: pick(comp, ["streaming", "streamingPoints"]) != null
+      ? pick(comp, ["streaming", "streamingPoints"])
+      : pick(raw, ["streaming", "streamingPoints"]),
+    radio: pick(comp, ["radio", "radioPoints", "airplay"]) != null
+      ? pick(comp, ["radio", "radioPoints", "airplay"])
+      : pick(raw, ["radio", "radioPoints", "airplay"]),
+    sales: pick(comp, ["sales", "salesPoints", "digital", "digitalSales"]) != null
+      ? pick(comp, ["sales", "salesPoints", "digital", "digitalSales"])
+      : pick(raw, ["sales", "salesPoints", "digital", "digitalSales"]),
+    points: pick(raw, ["points", "totalPoints", "score"])
+  };
+}
+
+function normalizeChart(raw, fallbackId) {
+  var entries = pick(raw, ["entries", "items", "rows", "chart"]) || [];
+  if (!Array.isArray(entries)) entries = [];
+  return {
+    id: String(pick(raw, ["id", "chartId", "slug"]) || fallbackId || "chart"),
+    name: String(pick(raw, ["name", "chartName", "title"]) || "Daegon 100"),
+    entries: entries.map(normalizeEntry).sort(function (a, b) { return a.rank - b.rank; })
+  };
+}
+
+function normalizeBuilding(data) {
+  var weekRaw = (data && data.week) || {};
+  var charts = [];
+  if (data && Array.isArray(data.charts)) {
+    charts = data.charts.map(function (c, i) { return normalizeChart(c, "chart-" + i); });
+  } else if (data && data.charts && typeof data.charts === "object") {
+    charts = Object.keys(data.charts).map(function (key) {
+      return normalizeChart(data.charts[key], key);
+    });
+  } else if (data) {
+    charts = [normalizeChart(data, pick(data, ["chartId", "id"]) || "daegon-100")];
+    if (!pick(data, ["name", "chartName", "title"]) && data.chart && typeof data.chart === "object") {
+      charts[0].name = String(pick(data.chart, ["name", "title"]) || charts[0].name);
+      charts[0].id = String(pick(data.chart, ["id", "slug"]) || charts[0].id);
+    }
+  }
+  return {
+    status: String(pick(data, ["status"]) || "building").toLowerCase(),
+    provisional: !data || data.provisional !== false,
+    chartDate: parseDateOnly(pick(weekRaw, ["chartDate", "date", "saturday"]) ||
+                             pick(data, ["chartDate", "date", "weekOf"])),
+    previousChartDate: parseDateOnly(pick(weekRaw, ["previousChartDate", "lastChartDate"]) ||
+                                     pick(data, ["previousChartDate", "lastChartDate"])),
+    trackingStart: parseInstant(pick(weekRaw, ["trackingStart", "start", "startsAt"]) ||
+                                pick(data, ["trackingStart", "startsAt"])),
+    closesAt: parseInstant(pick(weekRaw, ["closesAt", "trackingEnd", "end", "endsAt"]) ||
+                           pick(data, ["closesAt", "trackingEnd", "endsAt"])),
+    updatedAt: parseInstant(pick(data, ["generatedAt", "updatedAt", "lastUpdated"])),
+    charts: charts.filter(function (c) { return c.entries.length > 0; })
+  };
+}
+
+function movementCell(entry) {
+  var td = document.createElement("td");
+  td.className = "move";
+  var lw = entry.lastWeek === null ? null : +entry.lastWeek;
+  var label, cls, arrow = "";
+  if (entry.status === "new" || entry.status === "debut" || (lw === null && entry.status !== "reentry" && entry.status !== "re-entry")) {
+    label = "NEW"; cls = "flat";
+    td.setAttribute("aria-label", "New entry, not on last week's official chart");
+  } else if (entry.status === "reentry" || entry.status === "re-entry" || entry.status === "re") {
+    label = "RE"; cls = "flat";
+    td.setAttribute("aria-label", "Re-entry, not on last week's official chart");
+  } else if (lw === entry.rank) {
+    label = "0"; cls = "flat"; arrow = "=";
+    td.setAttribute("aria-label", "No movement from last week");
+  } else if (lw > entry.rank) {
+    label = "+" + (lw - entry.rank); cls = "up"; arrow = "▲";
+    td.setAttribute("aria-label", "Up " + (lw - entry.rank) + " from last week");
+  } else {
+    label = "−" + (entry.rank - lw); cls = "down"; arrow = "▼";
+    td.setAttribute("aria-label", "Down " + (entry.rank - lw) + " from last week");
+  }
+  td.classList.add(cls);
+  if (label === "NEW" || label === "RE") {
+    var tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = label;
+    td.appendChild(tag);
+  } else {
+    if (arrow) {
+      var a = document.createElement("span");
+      a.className = "arrow";
+      a.setAttribute("aria-hidden", "true");
+      a.textContent = arrow;
+      td.appendChild(a);
+    }
+    td.appendChild(document.createTextNode(label));
+  }
+  var sub = document.createElement("span");
+  sub.className = "lw";
+  sub.textContent = lw === null ? "LW —" : "LW " + lw;
+  td.appendChild(sub);
+  return td;
+}
+
+function renderRows(chart) {
+  var tbody = els["rows"];
+  while (tbody.firstChild) tbody.removeChild(tbody.firstChild);
+  chart.entries.forEach(function (entry) {
+    var tr = document.createElement("tr");
+
+    var rank = document.createElement("td");
+    rank.className = "rank";
+    rank.textContent = entry.rank;
+    tr.appendChild(rank);
+
+    tr.appendChild(movementCell(entry));
+
+    var main = document.createElement("td");
+    var wrap = document.createElement("div");
+    wrap.className = "entry";
+    if (typeof entry.image === "string" && /^https:\/\//.test(entry.image)) {
+      var img = document.createElement("img");
+      img.src = entry.image;
+      img.alt = "";
+      img.loading = "lazy";
+      wrap.appendChild(img);
+    }
+    var text = document.createElement("div");
+    var title = document.createElement("div");
+    title.className = "title";
+    title.textContent = entry.title;
+    text.appendChild(title);
+    if (entry.artist) {
+      var artist = document.createElement("div");
+      artist.className = "artist";
+      artist.textContent = entry.artist;
+      text.appendChild(artist);
+    }
+    wrap.appendChild(text);
+    main.appendChild(wrap);
+    tr.appendChild(main);
+
+    ["streaming", "radio", "sales", "points"].forEach(function (key) {
+      var td = document.createElement("td");
+      td.className = "num" + (key === "points" ? " points" : "");
+      td.textContent = fmtNumber(entry[key]);
+      tr.appendChild(td);
+    });
+
+    tbody.appendChild(tr);
+  });
+  els["table-caption"].firstChild.textContent =
+    chart.name + " — provisional positions";
+}
+
+function renderTabs() {
+  var tabs = els["chart-tabs"];
+  while (tabs.firstChild) tabs.removeChild(tabs.firstChild);
+  tabs.hidden = state.charts.length < 2;
+  state.charts.forEach(function (chart, i) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.textContent = chart.name;
+    btn.setAttribute("aria-pressed", i === state.active ? "true" : "false");
+    btn.addEventListener("click", function () {
+      state.active = i;
+      renderTabs();
+      renderRows(state.charts[i]);
+    });
+    tabs.appendChild(btn);
+  });
+}
+
+function showEmpty(title, text, detail) {
+  els["empty-title"].textContent = title;
+  els["empty-text"].textContent = text;
+  els["empty-detail"].textContent = detail || "";
+  els["empty-state"].hidden = false;
+  els["table-wrap"].hidden = true;
+  els["partial-note"].hidden = true;
+  els["chart-tabs"].hidden = true;
+  els["live-status"].textContent = title + ".";
+}
+
+function applyWeek(building) {
+  var now = new Date();
+  var fallback = trackingWeekFor(now);
+  var week = {
+    start: (building && building.trackingStart) || fallback.start,
+    closesAt: (building && building.closesAt) || fallback.closesAt,
+    chartDate: (building && building.chartDate) || fallback.chartDate
+  };
+  state.week = week;
+  els["chart-date"].textContent = fmtDateOnly(week.chartDate);
+  els["chart-date-sub"].textContent = building && building.previousChartDate
+    ? "Movement vs. official week of " + fmtDateOnly(building.previousChartDate)
+    : "Official publication day";
+  var startParts = zonedParts(week.start, TZ);
+  var closeParts = zonedParts(week.closesAt, TZ);
+  els["tracking-window"].textContent =
+    fmtDateOnly({ year: startParts.year, month: startParts.month, day: startParts.day }) +
+    " – " +
+    fmtDateOnly({ year: closeParts.year, month: closeParts.month, day: closeParts.day });
+  els["closes-at"].textContent = "Closes " + fmtInstant(week.closesAt) + ", America/Maceio";
+  if (building && building.updatedAt) {
+    els["updated-at"].textContent = fmtInstant(building.updatedAt);
+    els["updated-sub"].textContent = "America/Maceio";
+  } else {
+    els["updated-at"].textContent = "—";
+    els["updated-sub"].textContent = "Waiting for data";
+  }
+  tick();
+}
+
+function tick() {
+  if (!state.week) return;
+  var now = new Date();
+  var start = state.week.start.getTime();
+  var close = state.week.closesAt.getTime();
+  var total = Math.max(close - start, 1);
+  var pct = Math.min(100, Math.max(0, ((now.getTime() - start) / total) * 100));
+  els["progress-fill"].style.width = pct.toFixed(1) + "%";
+  els["progress"].setAttribute("aria-valuenow", String(Math.round(pct)));
+  els["progress-label"].textContent =
+    pct >= 100 ? "Tracking week closed" : Math.round(pct) + "% of the tracking week elapsed";
+
+  var remaining = close - now.getTime();
+  if (remaining <= 0) {
+    els["countdown"].textContent = "Closed";
+    els["closes-at"].textContent =
+      "Week closed. Official chart publishes Saturday " + fmtDateOnly(state.week.chartDate) + ".";
+    return;
+  }
+  var s = Math.floor(remaining / 1000);
+  var d = Math.floor(s / 86400);
+  var h = Math.floor((s % 86400) / 3600);
+  var m = Math.floor((s % 3600) / 60);
+  var sec = s % 60;
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  els["countdown"].textContent =
+    (d > 0 ? d + "d " : "") + pad(h) + ":" + pad(m) + ":" + pad(sec);
+}
+
+function loadBuilding() {
+  var params = new URLSearchParams(window.location.search);
+  state.demo = params.get("demo") === "1";
+  var urls = state.demo
+    ? ["example-building.json"]
+    : ["/data/charts/building.json", "../data/charts/building.json"];
+
+  function attempt(i) {
+    if (i >= urls.length) {
+      applyWeek(null);
+      showEmpty(
+        "No building data yet",
+        "The building chart has not started publishing updates for this week. " +
+        "Once the tracking week begins and the first update lands, provisional positions will appear here. " +
+        "The official weekly charts are unaffected.",
+        "First automatic chart: Saturday, January 2, 2027. Tracking runs Friday to Thursday, closing Thursday 23:59 (America/Maceio)."
+      );
+      return;
+    }
+    fetch(urls[i], { cache: "no-store", headers: { "Accept": "application/json" } })
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var building = normalizeBuilding(data);
+        applyWeek(building);
+        if (state.demo) {
+          els["status-badge"].textContent = "Demo data";
+          els["status-badge"].classList.add("demo");
+        }
+        if (!building.charts.length) {
+          showEmpty(
+            "Building data is empty",
+            "An update file exists, but it carries no provisional entries yet. " +
+            "Positions will appear here as soon as the next update is published.",
+            building.updatedAt ? "Last update received " + fmtInstant(building.updatedAt) + " (America/Maceio)." : ""
+          );
+          return;
+        }
+        state.charts = building.charts;
+        state.active = 0;
+        els["empty-state"].hidden = true;
+        els["table-wrap"].hidden = false;
+        els["partial-note"].hidden = false;
+        renderTabs();
+        renderRows(state.charts[0]);
+        els["live-status"].textContent =
+          (state.demo ? "Showing demo data. " : "") +
+          "Provisional " + state.charts[0].name + " for the chart dated " +
+          fmtDateOnly(state.week.chartDate) + ". Positions are partial until the Thursday close.";
+      })
+      .catch(function () { attempt(i + 1); });
+  }
+  attempt(0);
+}
+
+applyWeek(null);
+loadBuilding();
+setInterval(tick, 1000);
+</script>
+</body>
+</html>

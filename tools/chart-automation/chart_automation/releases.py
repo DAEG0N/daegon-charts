@@ -1,0 +1,248 @@
+"""Dynamic release registry.
+
+Seeded from the old manual "Releases" sheet tab (data/releases.json, compact
+JSON, versioned in the repo). A track released as a single can later be
+linked to an announced album (e.g. "hate that i made you love me", released
+as a single in May 2026, later part of the album "petal"): from the link
+onward the track counts for the album charts, and its scrobbles before the
+album release date become pre-sale in the album's first chart week (see
+aggregate.py). Already published weeks are never rewritten.
+
+Detection, in order of trust:
+1. Manual overrides (data/releases_overrides.json, versioned): link_track,
+   unlink_track, rename_album, set_type, add_release, set_release_date.
+2. Last.fm metadata: the Album field of a track stops being the single
+   title (or a known Single release) and becomes a known Album/EP name.
+   That auto-links the track. An unknown album name is NOT auto-linked:
+   the album-field plays still count as that album, but the case goes to
+   the review queue so a human confirms it is really this artist's album
+   (features and compilations would otherwise create bogus albums).
+3. Anything ambiguous (track moving between albums, unknown new release,
+   unknown type) goes to the review queue instead of silently changing
+   charts. The queue is a versioned JSON file; resolving an item means
+   adding an override and removing the queue entry.
+
+Single releases stay out of the album charts while they have no linked
+album. EP counts as an album. Unknown type counts as an album (that is how
+the sheet behaved) but is queued for review when it charts.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from .rules import norm, parse_date
+
+SEED_FORMAT = "daegon-releases/v1"
+OVERRIDES_FORMAT = "daegon-releases-overrides/v1"
+REVIEW_FORMAT = "daegon-review-queue/v1"
+
+ALBUM_TYPES = {"album", "ep"}
+
+
+class ReleaseRegistry:
+    def __init__(self):
+        self.albums = {}      # (album_norm, artist_norm) -> dict
+        self.track_link = {}  # (track_norm, artist_norm) -> album key
+        self.review_queue = []
+        self._review_seen = set()
+
+    # -- loading ---------------------------------------------------------
+    @classmethod
+    def from_files(cls, seed_path, overrides_path=None):
+        registry = cls()
+        seed = json.loads(Path(seed_path).read_text(encoding="utf-8"))
+        rows = seed.get("releases", []) if isinstance(seed, dict) else seed
+        for row in rows:
+            if isinstance(row, dict):
+                artist = row.get("artist", "")
+                album = row.get("album", "")
+                rtype = row.get("type", "")
+                rdate = row.get("release_date")
+            else:  # compact [artist, album, type, release_date]
+                artist, album = row[0], row[1]
+                rtype = row[2] if len(row) > 2 else ""
+                rdate = row[3] if len(row) > 3 else None
+            registry.add_release(artist, album, rtype, rdate, source="seed")
+        if overrides_path and Path(overrides_path).exists():
+            registry.apply_overrides(
+                json.loads(Path(overrides_path).read_text(encoding="utf-8")))
+        return registry
+
+    def add_release(self, artist, album, rtype="", release_date=None,
+                    source="manual"):
+        if not artist or not album:
+            return None
+        key = (norm(album), norm(artist))
+        self.albums[key] = {
+            "artist": artist,
+            "album": album,
+            "type": (rtype or "").strip(),
+            "release_date": parse_date(release_date),
+            "tracks": set(),
+            "source": source,
+        }
+        return key
+
+    def apply_overrides(self, data):
+        for item in data.get("add_release", []):
+            self.add_release(item["artist"], item["album"],
+                             item.get("type", "Album"),
+                             item.get("release_date"), source="override")
+        for item in data.get("link_track", []):
+            self.link_track(item["track"], item["artist"], item["album"],
+                            source="override",
+                            release_date=item.get("release_date"))
+        for item in data.get("unlink_track", []):
+            self.track_link.pop((norm(item["track"]), norm(item["artist"])),
+                                None)
+        for item in data.get("rename_album", []):
+            old = (norm(item["from"]), norm(item["artist"]))
+            new = (norm(item["to"]), norm(item["artist"]))
+            if old in self.albums:
+                self.albums[new] = self.albums.pop(old)
+                self.albums[new]["album"] = item["to"]
+                for tkey, akey in list(self.track_link.items()):
+                    if akey == old:
+                        self.track_link[tkey] = new
+        for item in data.get("set_type", []):
+            key = (norm(item["album"]), norm(item["artist"]))
+            if key in self.albums:
+                self.albums[key]["type"] = item["type"]
+        for item in data.get("set_release_date", []):
+            key = (norm(item["album"]), norm(item["artist"]))
+            if key in self.albums:
+                self.albums[key]["release_date"] = parse_date(
+                    item["release_date"])
+
+    # -- queries ---------------------------------------------------------
+    def info(self, album_key):
+        return self.albums.get(album_key)
+
+    def is_single(self, album_key):
+        info = self.albums.get(album_key)
+        return bool(info) and info["type"].lower() == "single"
+
+    def is_known_album(self, album_key):
+        info = self.albums.get(album_key)
+        return bool(info) and info["type"].lower() in ALBUM_TYPES
+
+    def release_date(self, album_key):
+        info = self.albums.get(album_key)
+        return info["release_date"] if info else None
+
+    def linked_tracks(self, album_key):
+        return [tkey for tkey, akey in self.track_link.items()
+                if akey == album_key]
+
+    def link_track(self, track, artist, album, source="detected",
+                   release_date=None):
+        akey = (norm(album), norm(artist))
+        if akey not in self.albums:
+            self.add_release(artist, album, "Album", release_date,
+                             source=source)
+        elif release_date and not self.albums[akey]["release_date"]:
+            self.albums[akey]["release_date"] = parse_date(release_date)
+        self.track_link[(norm(track), norm(artist))] = akey
+        self.albums[akey]["tracks"].add(norm(track))
+        return akey
+
+    # -- review queue ----------------------------------------------------
+    def queue_review(self, kind, track=None, artist=None, album=None,
+                     detail=None):
+        item = {"kind": kind, "track": track, "artist": artist,
+                "album": album, "detail": detail}
+        marker = (kind, norm(track), norm(artist), norm(album))
+        if marker in self._review_seen:
+            return None
+        self._review_seen.add(marker)
+        self.review_queue.append(item)
+        return item
+
+    # -- detection -------------------------------------------------------
+    def observe(self, track, artist, album_field):
+        """Feed one distinct (track, artist, album-field) combination from
+        incoming scrobbles. Returns a detection dict or None."""
+        if not album_field:
+            return None
+        akey = (norm(album_field), norm(artist))
+        tkey = (norm(track), norm(artist))
+        if norm(album_field) == norm(track) or self.is_single(akey):
+            return None  # still a single: stays out of the album charts
+        current = self.track_link.get(tkey)
+        if current == akey:
+            return None
+        if current is not None:
+            self.queue_review(
+                "track_moved_album", track=track, artist=artist,
+                album=album_field,
+                detail="track already linked to %r; not relinked"
+                       % self.albums.get(current, {}).get("album"))
+            return None
+        if self.is_known_album(akey):
+            self.link_track(track, artist, album_field,
+                            source="lastfm_album_field")
+            return {"kind": "single_linked_to_album", "track": track,
+                    "artist": artist, "album": album_field}
+        # Unknown album name: plays count under that album field, but do not
+        # link the track (and its pre-sale) until a human confirms.
+        self.queue_review(
+            "unknown_release", track=track, artist=artist, album=album_field,
+            detail="album field not in registry; confirm type/release date "
+                   "and link the track via overrides if it is an album")
+        return None
+
+
+def seed_from_sheet_export(sheet_export_path, out_path):
+    """Convert a local export of the Releases sheet tab ({header, rows})
+    into the compact versioned seed. Duplicate (album, artist) keys keep
+    the last row, matching how the sheet was read before. Only artist,
+    album, type and release date are kept; genres are dropped."""
+    data = json.loads(Path(sheet_export_path).read_text(encoding="utf-8"))
+    rows = data.get("rows", []) if isinstance(data, dict) else data
+    by_key = {}
+    order = []
+    for row in rows:
+        if len(row) < 2 or not row[0] or not row[1]:
+            continue
+        artist, album = str(row[0]).strip(), str(row[1]).strip()
+        rtype = str(row[2]).strip() if len(row) > 2 and row[2] else ""
+        rdate = None
+        if len(row) > 3 and row[3]:
+            parsed = parse_date(str(row[3]).strip())
+            rdate = parsed.isoformat() if parsed else None
+        key = (norm(album), norm(artist))
+        if key not in by_key:
+            order.append(key)
+        by_key[key] = [artist, album, rtype, rdate]
+    releases = [by_key[key] for key in order]
+    payload = {"format": SEED_FORMAT,
+               "seeded_from": "Releases sheet tab export",
+               "releases": releases}
+    Path(out_path).write_text(
+        json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8")
+    return len(releases)
+
+
+def merge_review_queue(path, new_items):
+    """Append new review items to the versioned queue file, de-duplicated.
+    Returns the total number of items in the file."""
+    path = Path(path)
+    existing = []
+    if path.exists():
+        data = json.loads(path.read_text(encoding="utf-8"))
+        existing = data.get("items", []) if isinstance(data, dict) else data
+    seen = {(i.get("kind"), norm(i.get("track")), norm(i.get("artist")),
+             norm(i.get("album"))) for i in existing}
+    for item in new_items:
+        marker = (item.get("kind"), norm(item.get("track")),
+                  norm(item.get("artist")), norm(item.get("album")))
+        if marker not in seen:
+            seen.add(marker)
+            existing.append(item)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"format": REVIEW_FORMAT, "items": existing},
+                               ensure_ascii=False, indent=2),
+                    encoding="utf-8")
+    return len(existing)

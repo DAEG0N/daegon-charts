@@ -1,0 +1,173 @@
+# Automação dos charts do Daegon
+
+Este documento descreve a automação que passa a gerar os charts a partir de 2027, sem a planilha manual. Nesta etapa tudo está **dormente**: nada publica sozinho até a ativação descrita abaixo, e nenhum chart oficial foi alterado.
+
+## Linha do tempo
+
+| Data | O que acontece |
+| --- | --- |
+| Sábado, 26/12/2026 | Última semana criada com planilha. |
+| Sexta, 25/12/2026 | Começa a contagem da primeira semana automática (sexta a quinta). |
+| Quinta, 31/12/2026, 23:59 (America/Maceio) | Fechamento da contagem da primeira semana automática. |
+| Sábado, 02/01/2027 | Publicação da primeira semana automática, datada de 02/01/2027. |
+
+A contagem de cada semana vai de sexta-feira 00:00 até quinta-feira 23:59, no fuso America/Maceio. A semana é datada do sábado seguinte ao fechamento e publicada nesse sábado. Durante a contagem, a página `/building/` mostra as posições provisórias se formando.
+
+## Como funciona
+
+1. **Coletor/gerador** em `tools/chart-automation/` (CLI em Python). Lê os scrobbles do Last.fm do usuário `dantaswt` usando a chave guardada no secret `LASTFM_API_KEY`, aplica as regras de streaming, sales e radio da página About do site, resolve singles, álbuns e EPs pelo cadastro de releases e calcula pontos, unidades, certificações e posições.
+2. **Dados gerados** em `data/charts/`:
+   - `building.json`: estado provisório da semana em contagem, lido pela página `/building/`.
+   - `weeks/AAAA-MM-DD.json`: semana oficial fechada, datada do sábado.
+   - `manifest.json`: índice das semanas oficiais e da semana mais recente.
+3. **Página building** em `building/index.html` (rota `/building/`). Lê `/data/charts/building.json`, mostra posição provisória, movimento contra a última semana oficial, componentes parciais marcados como parciais/projeção, progresso da semana e contagem para o fechamento de quinta 23:59. Sem dados novos, ela mostra uma mensagem clara e não quebra. Nesta etapa ela não entra na navegação do site.
+4. **Workflows** em `.github/workflows/`:
+   - `chart-building.yml`: a cada 3 horas quando ativado, regenera o `building.json`.
+   - `chart-weekly-close.yml`: no sábado de madrugada (America/Maceio), depois do fechamento de quinta 23:59, gera e publica a semana oficial datada daquele sábado, com repetições idempotentes no mesmo dia.
+
+Os dois workflows validam os dados antes de qualquer commit, só commitam arquivos dentro de `data/charts/`, pedem rebuild do GitHub Pages no mesmo padrão dos workflows existentes do repositório e falham de forma visível, sem publicar dado quebrado, quando algo está errado.
+
+### Interface assumida do CLI
+
+Os workflows e a página foram escritos contra esta interface. Se o gerador final divergir, ajuste os workflows e este documento na mesma mudança.
+
+```bash
+# Provisório da semana em contagem
+python tools/chart-automation/chart_automation.py building \
+  --output data/charts/building.json [--dry-run]
+
+# Fechamento oficial da semana datada do sábado informado
+python tools/chart-automation/chart_automation.py close \
+  --chart-date 2027-01-02 --output-dir data/charts [--dry-run]
+
+# Validação (sai com código diferente de zero se algo estiver errado)
+python tools/chart-automation/chart_automation.py validate --path data/charts/building.json
+python tools/chart-automation/chart_automation.py validate \
+  --chart-date 2027-01-02 --output-dir data/charts
+```
+
+Contrato esperado do CLI:
+
+- Lê a chave da variável de ambiente `LASTFM_API_KEY` e o usuário de `LASTFM_USER` (padrão `dantaswt`). Nunca imprime a chave em log.
+- Usa somente a biblioteca padrão do Python, ou declara dependências em `tools/chart-automation/requirements.txt` (os workflows instalam se o arquivo existir).
+- Escreve os arquivos de forma atômica e só dentro de `data/charts/`.
+- `--dry-run` gera e valida sem commitar nada (o commit é responsabilidade do workflow).
+- `close` é idempotente: rodar de novo para uma semana já publicada não duplica nem altera a semana.
+- `close` recusa semana oficial datada antes de 02/01/2027. Os workflows também recusam, em uma guarda própria, antes de chamar o CLI.
+
+Formato esperado do `building.json` (a página tolera variações próximas, como `items` no lugar de `entries` ou um único chart na raiz):
+
+```json
+{
+  "schemaVersion": 1,
+  "status": "building",
+  "provisional": true,
+  "generatedAt": "2026-12-28T15:00:00-03:00",
+  "week": {
+    "chartDate": "2027-01-02",
+    "previousChartDate": "2026-12-26",
+    "trackingStart": "2026-12-25T00:00:00-03:00",
+    "closesAt": "2026-12-31T23:59:59-03:00"
+  },
+  "charts": [
+    {
+      "id": "daegon-100",
+      "name": "Daegon 100",
+      "entries": [
+        {
+          "rank": 1,
+          "title": "Exemplo",
+          "artist": "Artista",
+          "lastWeek": 3,
+          "status": "charting",
+          "components": { "streaming": 412.5, "radio": 96.2, "sales": 41.0 },
+          "points": 1012.2
+        }
+      ]
+    }
+  ]
+}
+```
+
+`lastWeek: null` com `status: "new"` é estreia, e com `status: "reentry"` é reentrada. Um exemplo completo e fictício fica em `building/example-building.json`, visível na página com `/building/?demo=1`.
+
+## Cadastrar o secret LASTFM_API_KEY
+
+A chave é cadastrada por você direto no GitHub. Não envie a chave em conversa, issue, commit ou arquivo do repositório.
+
+1. Pegue a sua chave de API na sua conta do Last.fm, na página de API da conta (a chave associada ao seu usuário `dantaswt`).
+2. Abra o repositório no GitHub e vá em **Settings**.
+3. No menu lateral, abra **Secrets and variables** e depois **Actions**.
+4. Na aba **Secrets**, clique em **New repository secret**.
+5. Em **Name**, escreva exatamente `LASTFM_API_KEY`.
+6. Em **Secret**, cole a chave e clique em **Add secret**.
+
+Pronto. Os workflows leem a chave desse secret e falham com mensagem clara enquanto ele não existir. Para trocar a chave no futuro, repita o caminho e use a opção de atualizar o secret existente.
+
+## Ativar os workflows
+
+Os agendamentos ficam dormentes até a variável de ativação existir. A execução manual (`workflow_dispatch`) está sempre disponível e começa em modo dry-run, então testar não publica nada.
+
+1. Cadastre o secret `LASTFM_API_KEY` como acima.
+2. Confirme que o gerador em `tools/chart-automation/` e os dados históricos em `data/charts/` já estão na `main`.
+3. Teste manualmente: aba **Actions**, workflow **Chart Building (provisional)**, botão **Run workflow**, mantendo **Dry run** marcado. Confira o log e a validação.
+4. Repita o teste manual com **Chart Weekly Close (official)** em dry-run, informando `chart_date` de um sábado a partir de 02/01/2027.
+5. Para ligar o automático, vá em **Settings**, **Secrets and variables**, **Actions**, aba **Variables**, clique em **New repository variable**, nome `CHART_AUTOMATION_ENABLED` e valor `true`.
+6. A partir daí, o building roda a cada 3 horas e o fechamento roda no sábado de madrugada. Para desligar, apague a variável ou mude o valor para qualquer coisa diferente de `true`. Os agendamentos voltam a ficar dormentes na hora, sem apagar dados já publicados.
+
+Guardas que continuam valendo mesmo depois de ativar:
+
+- Semana oficial datada antes de 02/01/2027 nunca é publicada pela automação.
+- Sem o secret `LASTFM_API_KEY`, os workflows falham de forma visível e não publicam nada.
+- Dado inválido (JSON quebrado, ranks fora de sequência, chart vazio, manifesto sem a semana) bloqueia o commit.
+- Se o gerador tocar em arquivo fora de `data/charts/`, o workflow recusa o commit.
+
+O momento combinado para ativar é o início da contagem da primeira semana automática, sexta 25/12/2026, para o building já acompanhar a semana que fecha em 31/12/2026 e publica em 02/01/2027.
+
+## Corrigir um release
+
+O cadastro de releases é dinâmico: uma faixa lançada como single pode depois ser vinculada a um álbum anunciado, e os streams dela passam a contar para o chart de álbuns, incluindo os feitos antes do lançamento do álbum como pré-venda na primeira semana dele.
+
+Para corrigir um release (tipo errado, álbum vinculado errado, data errada):
+
+1. Edite o cadastro de releases do gerador em `tools/chart-automation/` (o arquivo de cadastro que o CLI lê, por exemplo `releases.json`), ajustando tipo (`single`, `album` ou `ep`), álbum vinculado e datas. Não edite os JSONs gerados em `data/charts/` na mão, porque a próxima geração sobrescreve.
+2. Rode o workflow **Chart Building** manualmente em dry-run e confira no log se a faixa passou a contar no chart certo.
+3. Se a correção afeta uma semana oficial já publicada, reproduza a semana como na seção seguinte, primeiro em dry-run, conferindo a diferença antes de publicar.
+
+## Reproduzir uma semana
+
+Para regenerar uma semana oficial, por exemplo depois de corrigir um release:
+
+1. Aba **Actions**, workflow **Chart Weekly Close (official)**, **Run workflow**.
+2. Informe `chart_date` no formato `AAAA-MM-DD`, sempre um sábado a partir de 02/01/2027, e mantenha **Dry run** marcado na primeira tentativa.
+3. Confira o log de validação. Se estiver certo, rode de novo desmarcando **Dry run** para commitar os dados regenerados em `data/charts/` e pedir o rebuild do Pages.
+
+Localmente, com a chave na variável de ambiente do seu terminal (nunca em arquivo do repositório):
+
+```bash
+export LASTFM_API_KEY="sua-chave"
+python tools/chart-automation/chart_automation.py close \
+  --chart-date 2027-01-02 --output-dir data/charts --dry-run
+```
+
+Se uma publicação sair errada, o caminho de volta é reverter o commit de dados no GitHub. Os charts oficiais anteriores continuam intactos nos arquivos das semanas anteriores.
+
+## Radio provisório
+
+Os spins do Radio estão **provisórios** nesta etapa. A fonte original dos spins é o Apps Script que alimentava a planilha, e ele ainda precisa ser reconectado ao gerador. Enquanto isso:
+
+- O componente de radio no building e nas primeiras semanas automáticas usa a aproximação provisória definida no gerador, e a página `/building/` avisa que o radio é provisório.
+- Quando o Apps Script original voltar, o gerador passa a ler os spins reais e as semanas afetadas podem ser reproduzidas pela seção acima, se você quiser corrigir o histórico automático.
+
+Não trate posição decidida por margem pequena de radio como definitiva até essa reconexão.
+
+## O que falta para 02/01/2027
+
+- [ ] Secret `LASTFM_API_KEY` cadastrado no GitHub por você.
+- [ ] Gerador e coletor em `tools/chart-automation/` finalizados na interface acima, com histórico congelado em `data/charts/` e calibração conferida contra as últimas semanas de planilha, incluindo a de 26/12/2026.
+- [ ] Cadastro de releases semeado e dinâmico, cobrindo singles que depois viram faixa de álbum e a regra de pré-venda na primeira semana do álbum.
+- [ ] Teste manual dos dois workflows em dry-run, com log e validação conferidos.
+- [ ] Variável `CHART_AUTOMATION_ENABLED` criada com valor `true` no início da contagem, sexta 25/12/2026.
+- [ ] Conferência visual da página `/building/` com dados reais do primeiro building, e decisão sobre quando ela entra na navegação do site (nesta etapa ela existe sem link no menu).
+- [ ] Reconexão dos spins reais do Radio a partir do Apps Script original, ou aceite explícito de publicar as primeiras semanas com radio provisório.
+- [ ] Acompanhamento do primeiro fechamento, sábado 02/01/2027 de madrugada, conferindo a semana publicada e o rebuild do Pages.
