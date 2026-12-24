@@ -190,7 +190,7 @@ def _seed_state_entries(history, chart_name, entries, as_of,
         totals = entry.get("totals") if isinstance(
             entry.get("totals"), dict) else {}
         total_units = _pick(entry, "total_units", "totalUnits",
-                            default=totals.get("units", 0))
+                            default=totals.get("points", totals.get("units", 0)))
         last_date = parse_date(_pick(entry, "last_date", "lastDate",
                                      default=as_of))
         history.state[chart_name].seed(
@@ -287,8 +287,12 @@ def _load_export_layout(history, history_dir):
         file_as_of = parse_date(payload.get("as_of"))
         as_of = max(as_of, file_as_of) if as_of and file_as_of \
             else (as_of or file_as_of)
+        # Artist 50 totals are Artist Points (0-100/week), not sheet
+        # scale; song/album totals are x1000 and convert to millions.
         _seed_state_entries(history, chart_name, payload.get("items"),
-                            file_as_of, totals_scale=0.001)
+                            file_as_of,
+                            totals_scale=1.0 if chart_name == "artist_50"
+                            else 0.001)
         loaded = True
     radio_dir = history_dir / "history" / "radio-songs"
     if radio_dir.is_dir():

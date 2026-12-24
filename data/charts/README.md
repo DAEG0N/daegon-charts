@@ -88,10 +88,10 @@ Entrada (campos ausentes quando não se aplicam ao chart ou não há valor):
 | `peak` | int | melhor posição até aquela semana, como publicado |
 | `weeks` | int | semanas acumuladas até aquela semana, como publicado |
 | `weeks_at_1` | int | semanas no nº 1 até ali; ausente significa 0 |
-| `metrics` | objeto | componentes da semana: `sales`, `streams`, `airplay`, `spins`, `audience` conforme o chart |
-| `points` | número | só Daegon 100 |
-| `units` | número | Daegon 100, Top 100 Albums e Artist 50 |
-| `totals` | objeto | acumulados publicados até ali: `units`, `sales` e/ou `streams` conforme o chart |
+| `metrics` | objeto | componentes da semana: `sales`, `streams`, `airplay`, `spins`, `audience` conforme o chart; no Artist 50, `songs_points`/`albums_points`/`radio_points` |
+| `points` | número | Daegon 100 e Artist 50 (Artist Points 0-100) |
+| `units` | número | Daegon 100 e Top 100 Albums |
+| `totals` | objeto | acumulados publicados até ali: `units`, `sales`, `streams` ou `points` (Artist 50) conforme o chart |
 | `certification` | string | certificação publicada (símbolos de disco/diamante); ausente quando não há |
 
 Números já vêm convertidos do formato pt-BR da planilha (`28.000` vira
@@ -129,7 +129,7 @@ bytes e `as_of` por chart). Cada `state/<slug>.json` tem `as_of`,
 
 Itens por chart: daegon-100 6.900; digital-songs-sales 7.196;
 streaming-songs 4.116; top-100-albums 3.345; top-album-sales 3.244;
-top-streaming-albums 1.557; artist-50 1.264; radio-songs 1.034.
+top-streaming-albums 1.557; artist-50 1.294; radio-songs 1.034.
 
 Como rolar: ao fechar uma semana nova, para cada entrada o gerador procura o
 item por título+artista (só artista no Artist 50), soma 1 em `weeks` (e em

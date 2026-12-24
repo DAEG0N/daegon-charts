@@ -82,9 +82,18 @@ class OfficialWeekTest(unittest.TestCase):
         self.assertTrue(all(row["spins_provisional"]
                             for row in self.charts["radio_songs"]))
 
-    def test_artist_gets_no_presale_bonus(self):
+    def test_artist_points_derive_from_charts(self):
         ariana = by_key(self.charts["artist_50"], "ariana grande")
-        self.assertEqual(ariana["sales"], 16)  # pure 7-day scrobbles
+        # Artist Points 0-100 from Daegon 100 + Top 100 Albums + Radio,
+        # no raw sales/streaming fields and no pre-sale bonus of its own.
+        self.assertNotIn("sales", ariana)
+        self.assertNotIn("units", ariana)
+        self.assertTrue(0 < ariana["points"] <= 100)
+        self.assertAlmostEqual(
+            sum(ariana["components"].values()), ariana["points"],
+            delta=0.3)
+        self.assertEqual(self.charts["artist_50"][0]["artist"],
+                         "Ariana Grande")
 
     def test_presale_not_applied_twice(self):
         history = History()

@@ -21,6 +21,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta
 
 from . import radio as radio_module
+from .credits import artist_points, credit_norm
 from .rules import (SALES_DAYS, STREAMING_DAYS, TZ, album_artist_units,
                     cert_album, cert_song, close_datetime, norm, song_points,
                     song_units, streaming_window, tracking_window,
@@ -182,33 +183,55 @@ def _build_charts(aggregates, registry, history, chart_date,
                   for rank, (key, values) in enumerate(
                       album_pool[:CHART_SIZES["top_100_albums"]], 1)]
 
-    def artist_entry(rank, key, sales, streaming):
-        units = album_artist_units(sales, streaming)
-        artist = aggregates.display_artist.get(key, key)
+    radio_rows = []
+    for rank, (key, aud, spins) in enumerate(radio_ranked, 1):
+        title, artist, _ = aggregates.display_track.get(key, (key[0], key[1], ""))
+        artist = registry.canonical_artist(title, artist)
+        title = registry.canonical_track(title, artist.split(' & ')[0])
+        radio_rows.append({"rank": rank, "key": "%s|%s" % key, "song": title,
+                           "artist": artist, "spins": spins,
+                           "audience": round(aud, 3),
+                           "spins_provisional": True})
+
+
+    # Artist 50 (Artist Points 55/35/10) derives from the three charts
+    # above, never from raw artist consumption: songs weight 55 by
+    # Daegon 100 points, albums 35 by Top 100 Albums units, radio 10 by
+    # Radio Songs audience, each normalized by the week's largest artist
+    # total, featured credits at half. Only artists present in at least
+    # one of the three charts can rank. Radio audience here is in
+    # millions, matching the frozen history scale ratio.
+    def artist_entry(rank, row):
+        key = credit_norm(row["artist"])
+        points = round(row["points"], 1)
         if provisional:
             lw, state = history.state["artist_50"].peek(key, chart_date)
             peak = min(state["peak"], rank) if state and state["peak"] else rank
             weeks = state["weeks"] if state else 0
             weeks1 = state["weeks1"] if state else 0
-            total = (state["total_units"] if state else 0.0) + units
+            total = (state["total_units"] if state else 0.0) + points
         else:
             lw, state = history.state["artist_50"].apply(
-                key, rank, chart_date, units)
+                key, rank, chart_date, points)
             peak, weeks, weeks1, total = (state["peak"], state["weeks"],
                                           state["weeks1"],
                                           state["total_units"])
-        return {"rank": rank, "key": key, "artist": artist, "lw": lw,
-                "peak": peak, "weeks": weeks, "weeks_at_1": weeks1,
-                "sales": sales, "streaming": streaming, "units": units,
-                "total_units": round(total, 3)}
+        return {"rank": rank, "key": key, "artist": row["artist"],
+                "lw": lw, "peak": peak, "weeks": weeks,
+                "weeks_at_1": weeks1, "points": points,
+                "components": {
+                    "songs_points": round(row["songs_points"], 1),
+                    "albums_points": round(row["albums_points"], 1),
+                    "radio_points": round(row["radio_points"], 1)},
+                "total_points": round(total, 1)}
 
-    artist_pool = sorted(
-        ((key, sales, streaming) for key, (sales, streaming)
-         in artists.items() if sales or streaming),
-        key=lambda item: (-album_artist_units(item[1], item[2]),
-                          -item[2], -item[1], item[0]))
-    artist_50 = [artist_entry(rank, key, sales, streaming)
-                 for rank, (key, sales, streaming) in enumerate(
+    artist_pool = artist_points(
+        [(row["song"], row["artist"], row["points"]) for row in daegon_100],
+        [(row["album"], row["artist"], row["units"]) for row in top_albums],
+        [(row["song"], row["artist"], row["audience"])
+         for row in radio_rows])
+    artist_50 = [artist_entry(rank, row)
+                 for rank, row in enumerate(
                      artist_pool[:CHART_SIZES["artist_50"]], 1)]
 
     def component_songs(pool, metric_index, field):
@@ -242,16 +265,6 @@ def _build_charts(aggregates, registry, history, chart_date,
                          field: (values["sales"] + values["presale"])
                          if field == "sales" else values["streaming"]})
         return rows
-
-    radio_rows = []
-    for rank, (key, aud, spins) in enumerate(radio_ranked, 1):
-        title, artist, _ = aggregates.display_track.get(key, (key[0], key[1], ""))
-        artist = registry.canonical_artist(title, artist)
-        title = registry.canonical_track(title, artist.split(' & ')[0])
-        radio_rows.append({"rank": rank, "key": "%s|%s" % key, "song": title,
-                           "artist": artist, "spins": spins,
-                           "audience": round(aud, 3),
-                           "spins_provisional": True})
 
     charts = {
         "daegon_100": daegon_100,
@@ -300,11 +313,31 @@ def validate_charts(charts, provisional=False):
             raise GenerationError("units mismatch for %r" % row["song"])
         if row["sales"] < 0 or row["streams"] < 0 or row["airplay"] < 0:
             raise GenerationError("negative metric for %r" % row["song"])
-    for row in charts["top_100_albums"] + charts["artist_50"]:
+    for row in charts["top_100_albums"]:
         if row["units"] != album_artist_units(row["sales"],
                                               row["streaming"]):
-            raise GenerationError("album/artist units mismatch for %r"
-                                  % row.get("album", row.get("artist")))
+            raise GenerationError("album units mismatch for %r"
+                                  % row.get("album"))
+    credited = set()
+    for name in ("daegon_100", "top_100_albums", "radio_songs"):
+        for row in charts[name]:
+            from .credits import entry_credit_roles
+            title = row.get("song") or row.get("album") or ""
+            kind = "album" if name == "top_100_albums" else "song"
+            credited.update(credit_norm(n) for n, _ in
+                            entry_credit_roles(title, row["artist"], kind))
+    for row in charts["artist_50"]:
+        if not 0 <= row["points"] <= 100:
+            raise GenerationError("artist points out of range for %r"
+                                  % row["artist"])
+        component_sum = sum(row["components"].values())
+        if abs(component_sum - row["points"]) > 0.3:
+            raise GenerationError("artist components mismatch for %r"
+                                  % row["artist"])
+        if credit_norm(row["artist"]) not in credited:
+            raise GenerationError(
+                "artist %r ranks without presence in Daegon 100, "
+                "Top 100 Albums or Radio Songs" % row["artist"])
     for row in charts["radio_songs"]:
         if row["audience"] > 100.0 or row["spins"] < 0:
             raise GenerationError("radio audience/spins out of range for %r"
@@ -362,7 +395,10 @@ def generate_official_week(chart_date, aggregates, registry, history,
         def display(key):
             state = history.state[chart_name].items[key]
             if chart_name == "artist_50":
-                return aggregates.display_artist.get(key, key), None
+                names = {row["key"]: row["artist"]
+                         for row in charts["artist_50"]}
+                return (names.get(key)
+                        or aggregates.display_artist.get(key, key)), None
             if chart_name == "top_100_albums":
                 album, artist = aggregates.display_album.get(
                     key, (key[0], key[1]))

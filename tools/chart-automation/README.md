@@ -14,7 +14,7 @@ comandos escrevem arquivos locais e o workflow decide o que commitar.
   semanas). 1 scrobble = 1M nas unidades do chart.
 - Points da música = `3·Sales + 2·Streaming + Airplay`;
   Units da música = `Sales + Streaming`;
-  Units de álbum/artista = `Sales + Streaming/2`.
+  Units de álbum = `Sales + Streaming/2`. Artist 50 = Artist Points 0-100 derivados dos charts gerados: músicas peso 55 (pontos do Daegon 100), álbuns peso 35 (units do Top 100 Albums), rádio peso 10 (audiência do Radio Songs), cada componente normalizado pelo maior da semana, featured com metade, só quem está em pelo menos um dos três charts. Histórico inteiro recalculado em 24/12/2026 (`recalculate_artist_50.py`), legado em `data/charts/legacy/`.
 - Single sem álbum vinculado fica fora dos charts de álbum (conta nos
   charts de música e no artista). EP conta como álbum.
 - **Cadastro dinâmico:** uma faixa lançada como single pode depois ser
@@ -24,8 +24,7 @@ comandos escrevem arquivos locais e o workflow decide o que commitar.
 - **Pré-venda:** todos os scrobbles das faixas do álbum feitos antes da
   data de lançamento entram no Sales da **primeira semana** do álbum no
   chart, uma única vez. O streaming do álbum conta só scrobbles a partir
-  do lançamento dentro da janela de 28 dias. O Artist 50 não recebe o
-  bônus. A pré-venda só dispara para álbum genuinamente novo (lançamento
+  do lançamento dentro da janela de 28 dias. A pré-venda entra no Artist 50 só via units do álbum na estreia, sem bônus próprio. A pré-venda só dispara para álbum genuinamente novo (lançamento
   até 21 dias antes do fechamento e álbum ainda não visto no histórico);
   fora disso o caso vai para a fila de revisão em vez de inflar o Sales.
 - **Radio:** `audience = anterior × 0,90 + spins × 10`, teto 100M
