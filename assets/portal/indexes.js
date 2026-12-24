@@ -417,7 +417,7 @@ async function renderStats(){
         if(!pos||!e.name)continue;
         current.set(k,pos);
         let s=stats.get(k);
-        if(!s){s={name:e.name,artist:e.artist||e.name,firstDate:date,peak:pos,weeks:0,at1:0,top5:0,top10:0,top50:0,debutPosition:pos,debutMetric:statsDebutMetric(e,id)};stats.set(k,s)}
+        if(!s){s={name:e.name,artist:e.artist||e.name,credits:entryCreditRoles(e,kind),firstDate:date,peak:pos,weeks:0,at1:0,top5:0,top10:0,top50:0,debutPosition:pos,debutMetric:statsDebutMetric(e,id)};stats.set(k,s)}
         // Strict weekly streaks: any absence, ineligible rank, or missing calendar week breaks a run.
         // Only the longest continuous run for each entry is retained.
         if(!s.streaks)s.streaks={at1:0,top5:0,top10:0,bestAt1:0,bestTop5:0,bestTop10:0,lastDate:''};
@@ -438,26 +438,29 @@ async function renderStats(){
         if(pos<=10)s.top10++;
         if(pos<=50)s.top50++;
         if(s.firstDate===date){s.debutPosition=pos;s.debutMetric=statsDebutMetric(e,id)}
-        if(!artistEntries.has(art))artistEntries.set(art,new Set());
-        artistEntries.get(art).add(e.name);
-        if(!artistTop.has(art))artistTop.set(art,{at1:new Set(),top5:new Set(),top10:new Set()});
-        if(pos===1)artistTop.get(art).at1.add(e.name);
-        if(pos<=5)artistTop.get(art).top5.add(e.name);
-        if(pos<=10)artistTop.get(art).top10.add(e.name);
         const newly=String(e.diff||e.dif||'').trim().toUpperCase()==='NEW'||(s.weeks===1&&!previous.has(k));
-        if(newly){
-          if(!artistDebuts.has(art))artistDebuts.set(art,{at1:new Set(),top5:new Set(),top10:new Set()});
-          if(pos===1)artistDebuts.get(art).at1.add(e.name);
-          if(pos<=5)artistDebuts.get(art).top5.add(e.name);
-          if(pos<=10)artistDebuts.get(art).top10.add(e.name);
+        for(const credit of entryCreditRoles(e,kind)){
+          const art=credit.name;
+          if(!artistEntries.has(art))artistEntries.set(art,new Set());
+          artistEntries.get(art).add(e.name);
+          if(!artistTop.has(art))artistTop.set(art,{at1:new Set(),top5:new Set(),top10:new Set()});
+          if(pos===1)artistTop.get(art).at1.add(e.name);
+          if(pos<=5)artistTop.get(art).top5.add(e.name);
+          if(pos<=10)artistTop.get(art).top10.add(e.name);
+          if(newly){
+            if(!artistDebuts.has(art))artistDebuts.set(art,{at1:new Set(),top5:new Set(),top10:new Set()});
+            if(pos===1)artistDebuts.get(art).at1.add(e.name);
+            if(pos<=5)artistDebuts.get(art).top5.add(e.name);
+            if(pos<=10)artistDebuts.get(art).top10.add(e.name);
+          }
+          if(!counts.has(art))counts.set(art,[]);
+          counts.get(art).push({name:e.name,position:pos});
         }
         if(previous.has(k)){
           const delta=previous.get(k)-pos;
           if(delta>=5)changesUp.push({name:e.name,artist:e.artist||e.name,peak:s.peak,firstDate:date,value:delta,details:'#'+previous.get(k)+' → #'+pos+' · '+date});
           if(delta<=-5)changesDown.push({name:e.name,artist:e.artist||e.name,peak:s.peak,firstDate:date,value:-delta,details:'#'+previous.get(k)+' → #'+pos+' · '+date});
         }
-        if(!counts.has(art))counts.set(art,[]);
-        counts.get(art).push({name:e.name,position:pos});
       }
       for(const [art,names] of counts){
         const p=simul.get(art);if(names.length>=2&&(!p||names.length>p.value))simul.set(art,{name:art,artist:art,value:names.length,firstDate:date,details:names.map(x=>x.name).join(', ')});
@@ -478,18 +481,19 @@ async function renderStats(){
     // Example: three songs charting for 100 weeks each = 300 artist-weeks.
     const artistWeeksMap=new Map();
     for(const entry of raw){
-      const name=String(kind==='artist'?entry.name:entry.artist||'').trim();
-      if(!name)continue;
-      const normalized=name.toLocaleLowerCase();
-      if(!artistWeeksMap.has(normalized))artistWeeksMap.set(normalized,{name,artist:name,weeksTotal:0,at1:0,top5:0,top10:0,top50:0,itemCount:0,firstDate:entry.firstDate});
-      const group=artistWeeksMap.get(normalized);
-      group.weeksTotal+=entry.weeks;
-      for(const field of ['at1','top5','top10','top50'])group[field]+=entry[field]||0;
-      group.itemCount++;
-      if(entry.firstDate&&(!group.firstDate||entry.firstDate<group.firstDate))group.firstDate=entry.firstDate;
+      for(const credit of (entry.credits||entryCreditRoles(entry,kind))){
+        const name=credit.name,normalized=name.toLocaleLowerCase();
+        if(!artistWeeksMap.has(normalized))artistWeeksMap.set(normalized,{name,artist:name,weeksTotal:0,leadWeeks:0,featuredWeeks:0,at1:0,top5:0,top10:0,top50:0,itemCount:0,leadItems:0,featuredItems:0,firstDate:entry.firstDate});
+        const group=artistWeeksMap.get(normalized);
+        group.weeksTotal+=entry.weeks;
+        if(credit.role==='featured'){group.featuredWeeks+=entry.weeks;group.featuredItems++}else{group.leadWeeks+=entry.weeks;group.leadItems++}
+        for(const field of ['at1','top5','top10','top50'])group[field]+=entry[field]||0;
+        group.itemCount++;
+        if(entry.firstDate&&(!group.firstDate||entry.firstDate<group.firstDate))group.firstDate=entry.firstDate;
+      }
     }
     const artistWeeks=number([...artistWeeksMap.values()],x=>x.weeksTotal,v=>v+' weeks','fa-calendar-days','Artists with Most Weeks on Chart');
-    artistWeeks.records.forEach(x=>{x.details=x.itemCount+' chart '+(x.itemCount===1?'entry':'entries')+' · summed weeks';});
+    artistWeeks.records.forEach(x=>{x.details=x.itemCount+' chart '+(x.itemCount===1?'entry':'entries')+' · '+x.leadItems+' lead · '+x.featuredItems+' featured · summed weeks';});
     // Biggest Debuts: actual debut-week metric, descending, exactly formatted with separators.
     // Do not substitute chart position or extrapolated values for missing spreadsheet data.
     const debuts=number(raw.filter(x=>x.debutMetric>0),x=>x.debutMetric,v=>v.toLocaleString('en-US',{maximumFractionDigits:20}),'fa-rocket','Biggest Debuts');

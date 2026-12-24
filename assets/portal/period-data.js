@@ -60,15 +60,16 @@ async function computeArtistAggregateExact(weeklyId,title,metricField,limit=20){
   for(const date of chartData.dates){
     const year=yecYear(date);if(!years[year])years[year]={};
     for(const e of chartData.entriesByDate[date]||[]){
-      const artist=weeklyId==='artists'?e.name:e.artist;if(!artist)continue;
-      const key=artist.toLowerCase();
-      if(!years[year][key])years[year][key]={position:0,name:artist,artist,peak:100,weeks:0,weeksAt1:0,totalUnits:0,chartPerformance:0,datesSet:new Set(),entriesSet:new Set(),kind:'artist'};
-      const x=years[year][key];x.weeks++;x.datesSet.add(date);x.chartPerformance+=goatHistoricalPerformance(e.position,chartData.kind);x.entriesSet.add(e.name.toLowerCase());x.peak=Math.min(x.peak,e.position||100);x.weeksAt1+=(Number(e.position)===1?1:0);x.totalUnits+=metricNumber(e[metricField]??e.units??0);
+      for(const credit of entryCreditRoles(e,chartData.kind)){
+        const artist=credit.name,key=artist.toLowerCase();
+        if(!years[year][key])years[year][key]={position:0,name:artist,artist,peak:100,weeks:0,leadWeeks:0,featuredWeeks:0,weeksAt1:0,totalUnits:0,chartPerformance:0,datesSet:new Set(),entriesSet:new Set(),kind:'artist'};
+        const x=years[year][key];x.weeks++;if(credit.role==='featured')x.featuredWeeks++;else x.leadWeeks++;x.datesSet.add(date);x.chartPerformance+=goatHistoricalPerformance(e.position,chartData.kind);x.entriesSet.add(e.name.toLowerCase());x.peak=Math.min(x.peak,e.position||100);x.weeksAt1+=(Number(e.position)===1?1:0);x.totalUnits+=metricNumber(e[metricField]??e.units??0);
+      }
     }
   }
   const entriesByYear={};
   for(const [year,obj] of Object.entries(years)){
-    entriesByYear[year]=Object.values(obj).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,limit).map((e,i)=>({position:i+1,name:e.name,artist:e.artist,peak:e.peak,weeks:e.weeks,uniqueWeeks:e.datesSet.size,chartPerformance:e.chartPerformance,weeksAt1:e.weeksAt1,totalUnits:e.totalUnits,entries:e.entriesSet.size,kind:'artist'}));
+    entriesByYear[year]=Object.values(obj).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,limit).map((e,i)=>({position:i+1,name:e.name,artist:e.artist,peak:e.peak,weeks:e.weeks,leadWeeks:e.leadWeeks,featuredWeeks:e.featuredWeeks,uniqueWeeks:e.datesSet.size,chartPerformance:e.chartPerformance,weeksAt1:e.weeksAt1,totalUnits:e.totalUnits,entries:e.entriesSet.size,kind:'artist'}));
   }
   return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:'artist',title};
 }
@@ -189,13 +190,14 @@ async function combinedArtistPeriods(metric,period='all'){
     if(!weekly.has(date))weekly.set(date,new Map());
     const group=weekly.get(date);
     for(const e of data.entriesByDate[date]||[]){
-      const name=String(e.artist||'').trim();
-      if(!name)continue;
       const value=metricNumber(e[metric]);
       if(!(value>0))continue;
-      const key=name.toLowerCase();
-      if(!group.has(key))group.set(key,{name,artist:name,value:0});
-      group.get(key).value+=value;
+      for(const credit of entryCreditRoles(e,data.kind)){
+        const name=credit.name,key=name.toLowerCase();
+        if(!group.has(key))group.set(key,{name,artist:name,value:0,leadValue:0,featuredValue:0});
+        const row=group.get(key);row.value+=value;
+        if(credit.role==='featured')row.featuredValue+=value;else row.leadValue+=value;
+      }
     }
   }
   const periods=new Map();
@@ -290,14 +292,16 @@ async function computeGoatExact(chartId){
     for(const date of data.dates){
       if(date<GOAT_SHEET_START)continue;
       for(const e of data.entriesByDate[date]||[]){
-        const name=cfg.kind==='artist'?(cfg.weeklyId==='artists'?e.name:e.artist):e.name;
+       const creditList=cfg.kind==='artist'?entryCreditRoles(e,data.kind):[{name:e.name,role:'lead'}];
+       for(const credit of creditList){
+        const name=credit.name;
         if(!name)continue;
         if(cfg.category&&confirmedArtistCategory(meta,name)!==cfg.category)continue;
         const artist=cfg.kind==='artist'?name:e.artist;
         const key=(name+'||'+artist).toLowerCase();
         if(!aggregated[key])aggregated[key]={
           position:0,name,artist,peak:e.position,weeks:0,weeksAt1:0,
-          chartPerformance:0,totalUnits:0,totalStreams:0,totalSales:0,totalAudience:0,totalPoints:0,kind:cfg.kind
+          chartPerformance:0,totalUnits:0,totalStreams:0,totalSales:0,totalAudience:0,totalPoints:0,leadWeeks:0,featuredWeeks:0,kind:cfg.kind
         };
         const x=aggregated[key];
         const pos=Number(e.position)||999;
@@ -313,6 +317,8 @@ async function computeGoatExact(chartId){
         x.totalSales+=metricNumber(e.sales);
         x.totalAudience+=metricNumber(e.audience);
         x.totalPoints+=weeklyPoints;
+        if(credit.role==='featured')x.featuredWeeks++;else x.leadWeeks++;
+       }
       }
     }
     const entries=Object.values(aggregated)

@@ -165,24 +165,24 @@ async function aggregateDecadeArtists(sourceId,metricField,predicate,category){
   for(const d of data.dates){
     if(!predicate(d))continue;
     for(const e of data.entriesByDate[d]||[]){
-      const artist=sourceId==='artists'?e.name:e.artist;
-      if(!artist)continue;
-      if(category){
-        if(confirmedArtistCategory(meta,artist)!==category)continue;
+      for(const credit of entryCreditRoles(e,data.kind)){
+        const artist=credit.name;
+        if(category&&confirmedArtistCategory(meta,artist)!==category)continue;
+        const key=String(artist).trim().toLowerCase();
+        let x=m.get(key);
+        if(!x){
+          x={name:artist,artist,score:0,totalMetric:0,weeks:0,leadWeeks:0,featuredWeeks:0,peak:Number(e.position)||100,weeksAt1:0,lastEntry:e,kind:'artist'};
+          m.set(key,x);
+        }
+        const value=metricNumber(e[metricField]??0);
+        x.score+=value;
+        x.totalMetric+=value;
+        x.weeks++;
+        if(credit.role==='featured')x.featuredWeeks++;else x.leadWeeks++;
+        x.peak=Math.min(x.peak,Number(e.position)||100);
+        if(Number(e.position)===1)x.weeksAt1++;
+        x.lastEntry=e;
       }
-      const key=String(artist).trim().toLowerCase();
-      let x=m.get(key);
-      if(!x){
-        x={name:artist,artist,score:0,totalMetric:0,weeks:0,peak:Number(e.position)||100,weeksAt1:0,lastEntry:e,kind:'artist'};
-        m.set(key,x);
-      }
-      const value=metricNumber(e[metricField]??0);
-      x.score+=value;
-      x.totalMetric+=value;
-      x.weeks++;
-      x.peak=Math.min(x.peak,Number(e.position)||100);
-      if(Number(e.position)===1)x.weeksAt1++;
-      x.lastEntry=e;
     }
   }
   return [...m.values()].sort((a,b)=>b.totalMetric-a.totalMetric||b.weeks-a.weeks||a.peak-b.peak);

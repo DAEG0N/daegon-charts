@@ -376,6 +376,17 @@ function isMainCredit(entry,artistName){
   const target=creditNorm(artistName);
   return !!target&&creditedArtists(entry?.artist).some(name=>creditNorm(name)===target);
 }
+function entryCreditRoles(entry,kind){
+  if(kind==='artist')return entry?.name?[{name:entry.name,role:'lead'}]:[];
+  const roles=[],seen=new Set();
+  for(const name of creditedArtists(entry?.artist)){
+    const key=creditNorm(name);if(!key||seen.has(key))continue;seen.add(key);roles.push({name,role:'lead'});
+  }
+  if(kind==='song')for(const name of featuredArtistsFromTitle(entry?.name)){
+    const key=creditNorm(name);if(!key||seen.has(key))continue;seen.add(key);roles.push({name,role:'featured'});
+  }
+  return roles;
+}
 function isFeaturedOn(entry,artistName){
   const target=creditNorm(artistName);
   return !!target&&featuredArtistsFromTitle(entry?.name).some(name=>creditNorm(name)===target);
