@@ -49,11 +49,12 @@ async function renderYearEndIndex(){
     const sortRows=rows=>[...rows].sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position);
     async function splitArtists(title,base,metric,manual=null){
       const meta=await loadExactArtistMetadata();
-      const list=manual?await genreYearEntries(year,'artist'):null;
-      const slices=definitions.map(([label,classification,key])=>{
-        const rows=manual&&Object.prototype.hasOwnProperty.call(manual,key)
-          ?curatedGenreRows(list,'artist',manual[key])
-          :sortRows(base.filter(e=>confirmedArtistCategory(meta,e.name)===classification));
+      const manualClass=new Map();
+      if(manual)for(const [,classification,key] of definitions){
+        for(const item of manual[key]||[])manualClass.set(genreIdentity('artist',{name:Array.isArray(item)?item[0]:item}),classification);
+      }
+      const slices=definitions.map(([label,classification])=>{
+        const rows=sortRows(base.filter(e=>(manualClass.get(genreIdentity('artist',{name:e.name}))||confirmedArtistCategory(meta,e.name))===classification));
         return {kind:'artist',title:title+' - '+label,rows:limitRows(rows),metric};
       }).filter(c=>c.rows.length);
       return slices.length>=2?slices:[];
@@ -73,38 +74,20 @@ async function renderYearEndIndex(){
     }
     const undefinedFullLimit=Infinity;
     async function newGenreArtistCard(){
-      const curated=CURATED_YEC_GENRES[year]||{},newCandidates=CURATED_NEW_ARTISTS_EXACT[year]||[];
+      const newCandidates=CURATED_NEW_ARTISTS_EXACT[year]||[];
       const norm=name=>genreIdentity('artist',{name});
       const eligibleKeys=new Set(newCandidates.map(norm));
-      const [base,metadata]=await Promise.all([genreYearEntries(year,'artist'),loadGenreMetadata().catch(()=>({entries:{}}))]);
-      // Prefer the user's classifications for the selected year (including gender-specific lists).
-      // Use verified historical artist genre classifications only when no editorial category exists.
-      function artistGenres(e){
-        const key=norm(e.name);
-        const fromYear=Object.entries(curated).filter(([,v])=>['artist','artistMale','artistFemale','artistGroup'].some(k=>(v[k]||[]).some(n=>norm(Array.isArray(n)?n[0]:n)===key))).map(([g])=>g);
-        if(fromYear.length)return fromYear;
-        const historical=new Set();
-        for(const data of Object.values(CURATED_YEC_GENRES))for(const [g,v] of Object.entries(data)){
-          if((v.artist||[]).some(n=>norm(Array.isArray(n)?n[0]:n)===key))historical.add(g);
-        }
-        if(historical.size)return [...historical];
-        const entry=metadata.entries?.[key];
-        if(!entry?.genre||entry.source==='unresolved')return [];
-        const g=String(entry.genre);
-        return genreCategories(g).concat(/alternativo/i.test(g)?['Rock & Alternative']:[]);
-      }
-      const seen=new Set();
-      const matches=base.filter(e=>eligibleKeys.has(norm(e.name))&&e.totalUnits>0&&artistGenres(e).includes(category)).filter(e=>{const k=norm(e.name);if(seen.has(k))return false;seen.add(k);return true});
-      const rows=limitRows(sortRows(matches));
+      const base=await yecGenreBrowserRows(year,category,'artist','',100);
+      const rows=limitRows(sortRows(base.filter(e=>eligibleKeys.has(norm(e.name))&&e.totalUnits>0)));
       const display=category==='Dance/Eletronic'?'Dance/Electronic':category;
-      return [{kind:'artist',title:'Top New '+display+' '+(rows.length===1?'Artist':'Artists'),rows,metric:'TOTAL ARTIST POINTS'}];
+      return [{kind:'artist',title:'Top New '+display+' '+(rows.length===1?'Artist':'Artists'),rows,metric:'TOTAL GENRE POINTS'}];
     }
     const cards=await Promise.allSettled(genre?[...kinds.map(async kind=>{
       const title='Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]);
-      const rows=await yecGenreBrowserRows(year,category,kind);
-      const card={kind,title,rows};
+      const rows=await yecGenreBrowserRows(year,category,kind,'',kind==='artist'?50:10);
+      const card={kind,title,rows:kind==='artist'?rows.slice(0,10):rows,metric:kind==='artist'?'TOTAL GENRE POINTS':undefined};
       if(kind!=='artist'||!rows.length)return [card];
-      try{return [card,...await splitArtists(title,rows,'TOTAL ARTIST POINTS',curatedGender)]}
+      try{return [card,...await splitArtists(title,rows,'TOTAL GENRE POINTS',curatedGender)]}
       catch(e){console.warn('Genre artist subdivisions unavailable',e);return [card]}
     }),newGenreArtistCard()]:(groups[category]||groups.Overall).filter(id=>!excluded.has(id)).map(async id=>{
       const data=await chartData(id);

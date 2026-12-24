@@ -294,7 +294,7 @@ async function render(ctx){
  function genreItem(e,id,label,unavailable){
   const def=DEFINITIONS[id];
   if(!e||e.totalUnits==null||!Number.isFinite(e.totalUnits))return '<div class="ym-genre-entry ym-genre-empty"><div><span class="ym-small">'+label+'</span><p>'+esc(unavailable?'Data unavailable':e?'No published result for the curated leader':'No eligible entry')+'</p></div></div>';
-  return '<div class="ym-genre-entry">'+art(e,def.kind)+'<div><span class="ym-small">'+label+' <b>#1'+(complete?'':' TO DATE')+'</b></span><h4>'+titleLink(e,def.kind)+'</h4>'+sub(e,id)+'<span class="ym-genre-value"><strong'+countAttr(e.totalUnits)+'>'+fmtNum(e.totalUnits)+'</strong> '+def.metricLabel+'</span></div></div>';
+  return '<div class="ym-genre-entry">'+art(e,def.kind)+'<div><span class="ym-small">'+label+' <b>#1'+(complete?'':' TO DATE')+'</b></span><h4>'+titleLink(e,def.kind)+'</h4>'+sub(e,id)+'<span class="ym-genre-value"><strong'+countAttr(e.totalUnits)+'>'+fmtNum(e.totalUnits)+'</strong> '+(id==='artists'?'Genre points':def.metricLabel)+'</span></div></div>';
  }
  function genreRanking(rows,id,label){
   const def=DEFINITIONS[id];
