@@ -22,7 +22,15 @@
 <noscript>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </noscript>
-<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v2">
+<script>
+    (function(){
+      try{
+        var t=localStorage.getItem('theme');
+        if(t!=='light') document.documentElement.classList.add('dark');
+      }catch(e){}
+    })();
+  </script>
+<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v3">
   <style id="about-page-extra">.orig-about{max-width:768px;margin:0 auto;padding:48px 16px 64px}
 .orig-about-hero{text-align:center;margin-bottom:48px}
 .orig-about-hero h1{margin:0 0 12px;padding:0;font-size:48px;line-height:1.05;font-weight:900;letter-spacing:-.03em}
@@ -197,11 +205,17 @@
     window.addEventListener('popstate',closeMenu);
   }
   if(theme){
+    var syncThemeBtn=function(){
+      var dark=document.documentElement.classList.contains('dark');
+      var i=theme.querySelector('i');
+      if(i)i.className='fas '+(dark?'fa-sun':'fa-moon');
+      theme.setAttribute('aria-pressed',String(dark));
+    };
+    syncThemeBtn();
     theme.addEventListener('click',function(){
       const dark=document.documentElement.classList.toggle('dark');
       try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}
-      const i=theme.querySelector('i');
-      if(i)i.className='fas '+(dark?'fa-sun':'fa-moon');
+      syncThemeBtn();
     });
   }
 })();
