@@ -1,0 +1,432 @@
+/* Daegon portal module: Portal shell: layout, skeletons, metadata, sidebar, images, credits and aggregates.
+   Classic script, loaded in order after chart-app.js; top-level names are
+   shared across portal modules. See assets/portal/README.md. */
+'use strict';
+function ensureShell(){
+  weeklyEl=document.querySelector('.layout');
+  if(weeklyEl&&!weeklyEl.id)weeklyEl.id='weeklyView';
+  if(!portalEl){
+    portalEl=document.createElement('div');
+    portalEl.id='portalPage';
+    portalEl.className='portal-page';
+    const page=document.querySelector('.page');
+    page.insertBefore(portalEl,weeklyEl);
+  }
+  const head=document.querySelector('.header-inner');
+  if(head&&!document.getElementById('portalTopNav')){
+    navEl=document.createElement('nav');
+    navEl.id='portalTopNav';
+    navEl.className='portal-topnav';
+    navEl.innerHTML=[
+      ['DAEGON 100','/chart/daegon-100'],['CHART BEAT','/chart-beat'],['YEAR-END CHARTS','/year-end'],
+      ['DECADE-END','/decade-end'],['GREATEST OF ALL TIME','/goat'],['STATS','/stats'],
+      ['AWARDS','/awards'],["#1'S",'/number-ones'],['ABOUT','/about']
+    ].map(([l,p])=>'<a href="'+appHref(p)+'" data-portal-link="'+p+'">'+l+'</a>').join('');
+    const theme=document.getElementById('themeToggle');
+    head.insertBefore(navEl,theme);
+    const brand=document.querySelector('.brand');
+    if(brand){
+      brand.style.cursor='pointer';
+      brand.setAttribute('role','link');
+      brand.setAttribute('tabindex','0');
+      brand.onclick=()=>go('/');
+      brand.setAttribute('aria-label','Daegon Charts home');brand.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go('/')}};
+    }
+    const mobileBtn=document.createElement('button');
+    mobileBtn.id='portalMenuToggle';
+    mobileBtn.className='portal-menu-toggle';
+    mobileBtn.setAttribute('aria-label','Menu');
+    mobileBtn.innerHTML='<span class="portal-hamb"><span></span><span></span><span></span></span>';
+    const mobileMenu=document.createElement('div');
+    mobileMenu.id='portalMobileMenu';
+    mobileMenu.className='portal-mobile-drawer';
+    mobileMenu.innerHTML=[
+      ['DAEGON 100','/chart/daegon-100'],['CHART BEAT','/chart-beat'],['YEAR-END CHARTS','/year-end'],
+      ['DECADE-END','/decade-end'],['GREATEST OF ALL TIME','/goat'],['STATS','/stats'],
+      ['AWARDS','/awards'],["#1'S",'/number-ones'],['ABOUT','/about']
+    ].map(([l,p])=>'<a href="'+appHref(p)+'" data-portal-link="'+p+'">'+l+'</a>').join('');
+    mobileBtn.setAttribute('aria-expanded','false');
+    mobileMenu.setAttribute('aria-hidden','true');
+    mobileMenu.style.display='none';
+    mobileBtn.onclick=()=>{
+      const willOpen=!mobileMenu.classList.contains('open');
+      if(willOpen){
+        mobileMenu.style.display='';
+        mobileMenu.setAttribute('aria-hidden','false');
+        mobileMenu.classList.add('open');
+      }else{
+        closePortalMenu();
+      }
+      mobileBtn.setAttribute('aria-expanded',willOpen?'true':'false');
+    };
+    mobileMenu.addEventListener('click',e=>{
+      const link=e.target.closest('a[data-portal-link]');
+      if(!link)return;
+      e.preventDefault();
+      e.stopPropagation();
+      closePortalMenu();
+      go(link.dataset.portalLink);
+    });
+    head.insertBefore(mobileBtn,theme);
+    const searchBtn=document.createElement('button');
+    searchBtn.id='portalSearchBtn';
+    searchBtn.className='portal-search-btn';
+    searchBtn.setAttribute('aria-label','Search');
+    searchBtn.innerHTML='<i class="fas fa-search" aria-hidden="true"></i>';
+    searchBtn.onclick=()=>go('/search');
+    head.insertBefore(searchBtn,theme);
+    document.querySelector('.site-header').appendChild(mobileMenu);
+  }
+}
+
+function setMode(portal){
+  ensureShell();
+  document.body.classList.toggle('portal-mode',!!portal);
+  document.body.classList.add('global-site-shell');
+  document.body.classList.add('global-bars-weekly');
+  document.body.classList.add('global-header-canonical');
+
+  // Keep Weekly branding untouched, but mirror the daegoncharts header on portal routes.
+  const brand=document.querySelector('.brand');
+  if(brand){
+    brand.innerHTML='<span class="brand-mark" aria-hidden="true">D</span><span class="brand-word">aegon charts</span>';
+  }
+
+  if(portal){
+    weeklyEl.classList.add('route-hidden');
+    weeklyEl.setAttribute('hidden','');
+    weeklyEl.style.setProperty('display','none','important');
+    portalEl.classList.add('active');
+    portalEl.removeAttribute('hidden');
+  }else{
+    weeklyEl.classList.remove('route-hidden');
+    weeklyEl.removeAttribute('hidden');
+    weeklyEl.style.removeProperty('display');
+    portalEl.classList.remove('active');
+    portalEl.setAttribute('hidden','');
+  }
+}
+function portalSkeleton(title='Loading',kind=''){
+  const isArtist=kind==='artist'||/artist/i.test(title);
+  const cards=Array.from({length:7},(_,i)=>'<div class="portal-sk-card">'+
+    '<div class="portal-sk-rank sk"></div>'+
+    '<div class="portal-sk-art sk '+(isArtist?'circle':'')+'"></div>'+
+    '<div class="portal-sk-copy"><div class="portal-sk-title sk"></div><div class="portal-sk-sub sk"></div></div>'+
+    '<div class="portal-sk-action sk"></div>'+
+  '</div>').join('');
+  return '<div class="portal-skeleton-wrap" aria-hidden="true">'+
+    '<div class="portal-sk-heading sk"></div>'+
+    '<div class="portal-sk-control sk"></div>'+
+    '<div class="portal-sk-list">'+cards+'</div>'+
+  '</div>';
+}
+function loading(title='Loading',kind=''){
+  setMode(true);
+  portalEl.innerHTML=portalSkeleton(title,kind);
+}
+function routeSkeletonMeta(parts){
+  const p=parts||[];
+  const first=p[0]||'';
+  const second=p[1]||'';
+  let kind='';
+  if(first==='artist'||first==='artists')kind='artist';
+  else if(first==='album'||first==='albums')kind='album';
+  else if(first==='song'||first==='songs')kind='song';
+  else if(first==='decade-end'){
+    if(second==='artists')kind='artist';
+    else if(second==='albums')kind='album';
+    else if(second==='songs')kind='song';
+  }else if(first==='goat'){
+    if(/artist/i.test(second))kind='artist';
+    else if(/album/i.test(second))kind='album';
+    else if(second)kind='song';
+  }else if(first==='year-end'){
+    if(/artist/i.test(second))kind='artist';
+    else if(/album/i.test(second))kind='album';
+    else if(second)kind='song';
+  }
+  const title=
+    first==='decade-end'?'Decade-End Charts':
+    first==='year-end'?'Year-End Charts':
+    first==='goat'?'Greatest of All Time':
+    first==='artist'||first==='artists'?'Artists':
+    first==='album'||first==='albums'?'Albums':
+    first==='song'||first==='songs'?'Songs':
+    first==='number-ones'?'Number Ones':
+    first==='chart-beat'?'Chart Beat':
+    first==='stats'?'Stats':
+    first==='search'?'Search':
+    first==='chart-battle'?'Chart Battle':
+    first==='awards'?'Awards':
+    'Daegon Charts';
+  return {title,kind};
+}
+function setMeta(title,desc,path,exactTitle=false){
+  document.title=exactTitle?title:title+' | Daegon Charts';
+  const d=document.querySelector('meta[name="description"]');if(d)d.content=desc;
+  let robots=document.querySelector('meta[name="robots"]');
+  if(!robots){robots=document.createElement('meta');robots.name='robots';document.head.appendChild(robots)}
+  const noindexPaths=new Set(['/search','/chart-battle','/awards']);
+  robots.content=noindexPaths.has(path)?'noindex,follow':'index,follow,max-image-preview:large';
+  const c=document.querySelector('link[rel="canonical"]');if(c)c.href='https://daegoncharts.com.br'+path;
+  const u=document.querySelector('meta[property="og:url"]');if(u)u.content='https://daegoncharts.com.br'+path;
+  const t=document.querySelector('meta[property="og:title"]');if(t)t.content=document.title;
+  const od=document.querySelector('meta[property="og:description"]');if(od)od.content=desc;
+}
+function sideHtml(){
+  return '<aside class="ref-home-side">'+
+    '<div class="ref-side-section"><div class="ref-side-title">Search Artists</div><div class="ref-side-search"><input id="refSideSearch" placeholder="Search Artists"><i class="fas fa-chevron-down"></i></div><div id="refSideResults" class="ref-side-results"></div></div>'+
+    '<div class="ref-side-section"><div class="ref-side-title">Weekly Charts</div><div class="ref-side-links">'+
+      ['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','digitalSongsSales'].map(id=>'<a href="'+appHref(chartPath(id))+'">'+esc(charts[id].title)+'</a>').join('')+
+    '</div></div>'+
+    '<div class="ref-side-section"><button class="ref-side-toggle" data-side-toggle="goat"><span>Greatest of All Time</span><i class="fas fa-chevron-down"></i></button><div class="ref-side-links ref-side-collapsible" data-side-panel="goat">'+
+      '<a href="'+appHref('/goat/songs')+'" data-portal-link="/goat/songs">Songs</a><a href="'+appHref('/goat/artists')+'" data-portal-link="/goat/artists">Artists</a><a href="'+appHref('/goat/albums')+'" data-portal-link="/goat/albums">Albums</a>'+
+    '</div></div>'+
+    '<div class="ref-side-section"><button class="ref-side-toggle" data-side-toggle="yec"><span>Year-End Charts</span><i class="fas fa-chevron-down"></i></button><div class="ref-side-links ref-side-collapsible" data-side-panel="yec">'+
+      '<a href="'+appHref('/year-end/songs')+'" data-portal-link="/year-end/songs">Daegon 100</a><a href="'+appHref('/year-end/artists')+'" data-portal-link="/year-end/artists">Top Artists</a><a href="'+appHref('/year-end/albums')+'" data-portal-link="/year-end/albums">Top 100 Albums</a>'+
+    '</div></div>'+
+    '<a href="'+appHref('/stats')+'" data-portal-link="/stats" class="ref-side-section ref-side-stat"><div class="ref-side-title">Stats</div></a>'+
+    '<div id="refOnThisWeek"></div>'+
+  '</aside>';
+}
+function shellHtml(main,withSidebar=false){
+  return withSidebar
+    ? '<div class="portal-shell ref-home-shell">'+sideHtml()+'<div class="portal-main">'+main+'</div></div>'
+    : '<div class="portal-main ref-standalone">'+main+'</div>';
+}
+function bindHomeSidebar(){
+  const search=document.getElementById('refSideSearch'),results=document.getElementById('refSideResults');
+  if(search&&results){
+    const draw=async()=>{
+      const q=search.value.trim().toLowerCase();
+      if(!q){results.innerHTML='';return}
+      const data=await loadWeekly('artists'),items=aggregateCatalog(data,'artist').filter(x=>x.name.toLowerCase().includes(q)).slice(0,8);
+      results.innerHTML=items.map(x=>'<a href="'+appHref(entityPath(x,'artist'))+'" data-portal-link="'+entityPath(x,'artist')+'">'+esc(portalText(x.name))+'</a>').join('');
+      bindLinks();
+    };
+    search.oninput=draw;
+  }
+  portalEl.querySelectorAll('[data-side-toggle]').forEach(btn=>{
+    const key=btn.dataset.sideToggle,p=portalEl.querySelector('[data-side-panel="'+key+'"]');
+    btn.setAttribute('aria-expanded',String(!!p?.classList.contains('open')));
+    btn.onclick=()=>{
+      const i=btn.querySelector('i');
+      p.classList.toggle('open');i.className='fas fa-chevron-'+(p.classList.contains('open')?'up':'down');
+      i.setAttribute('aria-hidden','true');btn.setAttribute('aria-expanded',String(p.classList.contains('open')));
+    };
+  });
+}
+
+// Chart Beat uses only Deezer for artist photography; never the site's Apple Music resolver.
+function chartBeatDeezerImage(artist,context='article'){
+  const name=String(artist||'').trim();
+  if(!name)return '';
+  return '<div class="beat-deezer-image beat-deezer-'+context+'" data-beat-deezer-artist="'+escAttr(name)+'" aria-label="'+escAttr(name)+'"><i class="fas fa-user" aria-hidden="true"></i></div>';
+}
+async function hydrateChartBeatDeezer(root=portalEl){
+  const nodes=[...(root?.querySelectorAll('[data-beat-deezer-artist]')||[])];
+  const imageFn=window.DaegonDeezerArtist;
+  if(!nodes.length||typeof imageFn!=='function')return;
+  const names=[...new Set(nodes.map(node=>node.dataset.beatDeezerArtist).filter(Boolean))];
+  await Promise.all(names.map(async name=>{
+    let url='';
+    try{url=await imageFn(name)}catch{}
+    if(!/^https:\/\//i.test(url))return;
+    for(const node of nodes){
+      if(node.dataset.beatDeezerArtist!==name||!node.isConnected)continue;
+      const img=document.createElement('img');
+      img.src=url;img.alt=name;img.loading='lazy';img.decoding='async';
+      node.replaceChildren(img);
+      node.classList.add('beat-deezer-loaded');
+    }
+  }));
+}
+function hydratePortalImages(){
+  for(const node of portalEl.querySelectorAll('[data-portal-image]')){
+    const kind=node.dataset.kind,name=node.dataset.name,artist=node.dataset.artist||name;
+    const artwork=window.DaegonArtwork||{observe:(el,fn)=>fn(),resolve:(entry,cfg,resolver)=>resolver(entry,cfg)};
+    artwork.observe(node,async()=>{
+      const cfg={kind};
+      const entry={name,artist,album:node.dataset.album||''};
+      const url=await artwork.resolve(entry,cfg,resolveImage);
+      if(url&&node.isConnected)node.innerHTML='<img class="dc-art-reveal" src="'+escAttr(url)+'" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">';
+    });
+  }
+}
+
+function thumb(e,kind,size=54){
+  return '<div data-portal-image data-kind="'+kind+'" data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist||e.name)+'" style="width:'+size+'px;height:'+size+'px;background:var(--muted);display:flex;align-items:center;justify-content:center;flex-shrink:0"><i class="fas '+iconFor(kind)+'" style="opacity:.28"></i></div>';
+}
+function portalText(value){return typeof smartDisplayCase==='function'?smartDisplayCase(value):String(value??'')}
+function portalArtist(value){return typeof displayArtist==='function'?displayArtist(value):portalText(value)}
+const appleArtistCreditCatalogCache=new Map();
+function creditNorm(v){
+  return String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+}
+function creditBaseTitle(v){
+  return typeof artworkSearchTitle==='function'?artworkSearchTitle('song',v):String(v||'')
+    .replace(/\s*[\(\[]\s*(?:with|feat\.?|ft\.?|featuring)\b[^\)\]]*[\)\]]/gi,'')
+    .replace(/\s+/g,' ').trim();
+}
+async function loadAppleArtistCreditCatalog(artist){
+  // Temporarily disable public Supabase enrichment while archive is suspended.
+  if(typeof PUBLIC_HISTORICAL_SUPABASE_ENABLED!=='undefined'&&!PUBLIC_HISTORICAL_SUPABASE_ENABLED)return [];
+  const key=creditNorm(artist);
+  if(appleArtistCreditCatalogCache.has(key))return appleArtistCreditCatalogCache.get(key);
+  const job=(async()=>{
+    try{
+      const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),16000);
+      const r=await fetch(SUPABASE_URL+'/functions/v1/apple-song-credits',{
+        method:'POST',
+        headers:{
+          'Content-Type':'application/json',
+          'apikey':SUPABASE_ANON_JWT,
+          'Authorization':'Bearer '+SUPABASE_ANON_JWT
+        },
+        body:JSON.stringify({mode:'artist',artist}),
+        signal:ctrl.signal
+      });
+      clearTimeout(timer);
+      if(!r.ok)return [];
+      const d=await r.json();
+      return Array.isArray(d?.items)?d.items:[];
+    }catch{return []}
+  })();
+  appleArtistCreditCatalogCache.set(key,job);
+  return job;
+}
+function appleCreditDateOkay(releaseDate,chartDate){
+  if(!releaseDate||!chartDate)return true;
+  const r=new Date(releaseDate).getTime(),c=new Date(chartDate+'T00:00:00Z').getTime();
+  if(!Number.isFinite(r)||!Number.isFinite(c))return true;
+  return r<=c+370*86400000;
+}
+function appleCreditForEntry(entry,targetArtist,catalog,chartDate=''){
+  const target=creditNorm(targetArtist),title=creditNorm(creditBaseTitle(entry?.name||'')),primary=creditNorm(entry?.artist||'');
+  if(!title||!target)return null;
+  const matches=(catalog||[]).filter(x=>{
+    const xt=creditNorm(creditBaseTitle(x.title||x.appleTrackName||''));
+    if(xt!==title)return false;
+    if(!appleCreditDateOkay(x.releaseDate,chartDate))return false;
+    const xp=creditNorm(x.primaryArtist||'');
+    const collabs=(x.collaborators||[]).map(creditNorm);
+    const targetParticipates=xp===target||collabs.includes(target);
+    if(!targetParticipates)return false;
+    return !xp||xp===primary;
+  });
+  return matches[0]||null;
+}
+function appleCreditText(primary,credit){
+  const collabs=Array.isArray(credit?.collaborators)?credit.collaborators.filter(Boolean):[];
+  if(!collabs.length)return portalArtist(primary);
+  return portalArtist(primary)+(String(credit?.joiner||' feat. ').trim()==='&'?' & ':' feat. ')+collabs.map(portalArtist).join(String(credit?.joiner||'').trim()==='&'?' & ':', ');
+}
+function portalEntityName(e,kind,text){
+  const value=text??e.name;
+  return kind==='artist'?portalArtist(value):(typeof displayTitle==='function'?displayTitle(value):portalText(value));
+}
+function entityLink(e,kind,text){
+  const p=entityPath(e,kind);
+  return '<a class="portal-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(portalEntityName(e,kind,text))+'</a>';
+}
+function artistLink(name,text){
+  const artist=String(name||'').trim();
+  if(!artist)return '';
+  const p='/artist/'+slugify(artist);
+  return '<a class="portal-link portal-artist-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(text??portalArtist(artist))+'</a>';
+}
+function refThumb(e,kind,period=false){
+  const round=kind==='artist'?' period-deezer-square':'';
+  return '<div class="ref-thumb'+round+'" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist||e.name)+'"><i class="fas '+iconFor(kind)+'"></i></div>';
+}
+function refHero(word,title,sub){
+  return '<div class="ref-hero"><div class="ref-hero-bg">'+esc(word)+'</div><h1>'+esc(title)+'</h1><p>'+esc(sub)+'</p></div>';
+}
+
+function aggregateCatalog(data,kind){
+  const m=new Map();
+  for(const d of data.dates){
+    for(const e of data.entriesByDate[d]||[]){
+      const key=kind==='artist'?String(e.name).toLowerCase():itemKey(e);
+      let x=m.get(key);
+      if(!x){x={name:e.name,artist:e.artist,peak:e.position,weeks:0,weeksAt1:0,first:d,last:d,lastEntry:e};m.set(key,x)}
+      x.weeks++;x.peak=Math.min(x.peak,e.position);if(e.position===1)x.weeksAt1++;x.last=d;x.lastEntry=e;
+    }
+  }
+  return [...m.values()].sort((a,b)=>b.weeks-a.weeks||a.peak-b.peak||a.name.localeCompare(b.name));
+}
+function aggregatePeriod(data,chartId,predicate){
+  const kind=charts[chartId].kind,m=new Map();
+  for(const d of data.dates){
+    if(!predicate(d))continue;
+    for(const e of data.entriesByDate[d]||[]){
+      const key=kind==='artist'?String(e.name).toLowerCase():itemKey(e);
+      let x=m.get(key);
+      if(!x){x={name:e.name,artist:e.artist,score:0,weeks:0,peak:e.position,weeksAt1:0,lastEntry:e};m.set(key,x)}
+      x.score+=rankPoints(e.position,chartId);x.weeks++;x.peak=Math.min(x.peak,e.position);if(e.position===1)x.weeksAt1++;x.lastEntry=e;
+    }
+  }
+  return [...m.values()].sort((a,b)=>b.score-a.score||b.weeks-a.weeks||a.peak-b.peak);
+}
+function aggregateDecadePeriod(data,chartId,predicate){
+  const kind=charts[chartId].kind;
+  const metricField=chartId==='songs'?'points':'units';
+  const m=new Map();
+  for(const d of data.dates){
+    if(!predicate(d))continue;
+    for(const e of data.entriesByDate[d]||[]){
+      const key=kind==='artist'?String(e.name).toLowerCase():itemKey(e);
+      let x=m.get(key);
+      if(!x){
+        x={name:e.name,artist:e.artist,score:0,totalMetric:0,weeks:0,peak:e.position,weeksAt1:0,lastEntry:e,metricField};
+        m.set(key,x);
+      }
+      const value=metricNumber(e[metricField]??0);
+      x.score+=value;
+      x.totalMetric+=value;
+      x.weeks++;
+      x.peak=Math.min(x.peak,e.position);
+      if(e.position===1)x.weeksAt1++;
+      x.lastEntry=e;
+    }
+  }
+  return [...m.values()].sort((a,b)=>b.totalMetric-a.totalMetric||b.weeks-a.weeks||a.peak-b.peak);
+}
+function latestEntry(data){const d=data.dates[data.dates.length-1]||'';return {date:d,entries:data.entriesByDate[d]||[]}}
+
+function editorialBlock(title,paragraphs,links=[]){
+  return '<section class="editorial-block">'+
+    '<div class="editorial-kicker">About this section</div>'+
+    '<h2>'+esc(title)+'</h2>'+
+    paragraphs.map(p=>'<p>'+p+'</p>').join('')+
+    (links.length?'<div class="editorial-links">'+links.map(x=>'<a href="'+appHref(x[0])+'">'+esc(x[1])+' <i class="fas fa-arrow-right"></i></a>').join('')+'</div>':'')+
+  '</section>';
+}
+
+function catalogEditorial(kind){
+  if(kind==='song')return editorialBlock(
+    'Explore every song in the Daegon chart archive',
+    [
+      'This directory brings together songs that have appeared on the Daegon 100 across the project’s weekly history. It is designed as an index into the archive rather than a popularity list: each entry links to its own chart history, peak position and week-by-week run.',
+      'The archive preserves the same title and artist identity rules used by the weekly chart so historical runs stay connected instead of being split across spelling variants or duplicated credits.'
+    ],
+    [['/methodology','How the rankings are built'],['/chart/daegon-100','Open the current Daegon 100']]
+  );
+  if(kind==='album')return editorialBlock(
+    'Explore the Daegon Albums archive',
+    [
+      'This directory collects albums that have charted in Top 100 Albums. Each album page links its historical performance back to the weekly archive, including peak, weeks charted and available charting tracks.',
+      'Album rankings are kept separate from song performance so catalog titles are not automatically boosted simply because an artist has a successful single. The project methodology explains how album performance and historical continuity are handled.'
+    ],
+    [['/methodology','Read the album methodology'],['/chart/daegon-albums-100','Open the current albums chart']]
+  );
+  return editorialBlock(
+    'Explore artists across the Daegon archive',
+    [
+      'The artist directory indexes performers who have appeared in Artist 50. Artist pages consolidate weekly chart history and connect an artist to charting songs and albums, making the directory a navigation layer for the wider archive.',
+      'Artist credits are normalized so the archive follows the project’s main-artist rules and avoids splitting the same performer across aliases, capitalization differences or secondary featuring credits.'
+    ],
+    [['/methodology','Read the crediting methodology'],['/chart/daegon-artists-50','Open the current artists chart']]
+  );
+}
+

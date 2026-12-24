@@ -3,12 +3,12 @@
 The chart application used to be copied inline into 49 HTML pages (about
 230 KB each). It now lives here, once:
 
-- `chart-app-base.css` — shared styles that must load **before** `/portal.css`.
-- `chart-app.css` — shared styles that must load **after** `/portal.css`
+- `chart-app-base.css` — shared styles that must load **before** the portal styles in `portal/`.
+- `chart-app.css` — shared styles that must load **after** the portal styles in `portal/`
   (original cascade order preserved; the two files exist because the inline
   blocks sat on both sides of the portal stylesheet).
 - `chart-app.js` — the shared chart application. Classic synchronous script,
-  loaded at the end of `<body>` right before `/portal.js`, which depends on
+  loaded at the end of `<body>` right before the portal modules in `portal/`, which depend on
   its top-level globals. Do not convert it to a module, `defer` or `async`,
   and do not include it twice on a page.
 - `static-pages.css` — shared styles for about/contact/methodology/privacy/terms.
@@ -60,3 +60,12 @@ inline originals remain in Git history before the extraction commits.
   44px touch targets on coarse pointers live in the shared CSS/JS.
   Keep new controls on the same pattern.
 - Reference counts after the Awards pages: 63 app pages, 5 static pages.
+
+## Portal modules (2026-12-24)
+
+`/portal.js` and `/portal.css` were split into area modules under
+`portal/` (core, shell, home, entity, period, chart-beat, awards,
+discover, router, motion), loaded as classic scripts and stylesheets in
+the original order. See `portal/README.md` for the map, the reasoning,
+how to change a module and how to revert. The old monolith files remain
+only for cached pages during the transition; do not edit them.

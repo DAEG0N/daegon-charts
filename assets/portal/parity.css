@@ -1,0 +1,780 @@
+/* Daegon portal styles: Route isolation and parity overrides (portraits, detail, skeleton, nav).
+   Load order is cascade order; see assets/portal/README.md. */
+/* Route isolation: portal pages and weekly charts must never render together */
+body.portal-mode #weeklyView,
+body.portal-mode .page > #weeklyView{
+  display:none!important;
+  visibility:hidden!important;
+  pointer-events:none!important;
+}
+body:not(.portal-mode) #portalPage{
+  display:none!important;
+}
+
+
+/* === GLOBAL ARTIST PORTRAIT PARITY v44 ===
+   Match the proven Weekly Artists crop everywhere in the portal. */
+[data-portal-image][data-kind="artist"]{
+  position:relative!important;
+  overflow:hidden!important;
+  border-radius:50%!important;
+  background:transparent!important;
+  box-sizing:border-box!important;
+}
+[data-portal-image][data-kind="artist"] > img{
+  position:absolute!important;
+  left:50%!important;
+  top:50%!important;
+  width:134%!important;
+  height:134%!important;
+  min-width:0!important;
+  min-height:0!important;
+  max-width:none!important;
+  max-height:none!important;
+  transform:translate(-50%,-50%)!important;
+  object-fit:cover!important;
+  object-position:center center!important;
+  border-radius:0!important;
+}
+
+/* refThumb has a global 56px flex-basis; inside dedicated artist frames
+   it must fill the frame instead of becoming a narrow capsule. */
+.exact-art.exact-artist-art > [data-portal-image][data-kind="artist"],
+.exact-mobile-art.exact-artist-art > [data-portal-image][data-kind="artist"],
+.ref-first-art > [data-portal-image][data-kind="artist"],
+.ref-beat-art > [data-portal-image][data-kind="artist"]{
+  width:100%!important;
+  height:100%!important;
+  min-width:100%!important;
+  min-height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  flex:0 0 100%!important;
+}
+
+/* Every artist-specific avatar frame stays circular, regardless of section. */
+.ref-thumb.ref-thumb-round,
+.ref-battle-avatar[data-kind="artist"]{
+  border-radius:50%!important;
+}
+
+
+/* === ORIGINAL DETAIL ROUTES PARITY v46 === */
+.orig-detail-page,
+.orig-artist-detail-page{
+  width:100%;
+  max-width:1280px;
+  margin:0 auto;
+  padding:0 24px 64px;
+}
+.orig-detail-back{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:24px;
+  color:var(--muted-foreground);
+  text-decoration:none;
+  font-size:14px;
+  transition:color .15s ease;
+}
+.orig-detail-back:hover{color:var(--accent)}
+.orig-detail-hero-card{
+  display:flex;
+  gap:24px;
+  align-items:flex-start;
+  padding:24px;
+  border:1px solid var(--border);
+  border-radius:24px;
+  background:var(--card);
+  box-shadow:0 12px 28px rgba(0,0,0,.08);
+}
+.orig-detail-cover{
+  position:relative;
+  width:224px;
+  height:224px;
+  flex:0 0 224px;
+  overflow:hidden;
+  border-radius:16px;
+  background:var(--muted);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--muted-foreground);
+  font-size:42px;
+}
+.orig-detail-cover img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+}
+.orig-detail-hero-copy{flex:1;min-width:0;text-align:left}
+.orig-detail-artist-link{
+  display:inline-block;
+  margin-bottom:4px;
+  color:var(--muted-foreground);
+  text-decoration:none;
+  font-size:14px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.3em;
+}
+.orig-detail-artist-link:hover{color:var(--accent)}
+.orig-detail-hero-copy h1{
+  margin:0 0 14px;
+  font-size:38px;
+  line-height:1.08;
+  font-weight:900;
+  color:var(--foreground);
+  overflow-wrap:anywhere;
+}
+.orig-detail-actions{display:flex;gap:10px;margin-bottom:16px}
+.orig-detail-action{
+  width:38px;height:38px;border-radius:10px;
+  border:1px solid var(--border);
+  background:var(--muted);
+  color:var(--foreground);
+  display:flex;align-items:center;justify-content:center;
+}
+.orig-detail-action.active{background:var(--accent);color:#000;border-color:var(--accent)}
+.orig-detail-stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+}
+.orig-detail-stat{
+  min-width:0;
+  padding:14px 12px;
+  border:1px solid var(--border);
+  border-radius:16px;
+  background:var(--muted);
+  text-align:center;
+}
+.orig-detail-stat.accent{border-color:var(--accent)}
+.orig-detail-stat-label{
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--muted-foreground);
+}
+.orig-detail-stat-value{
+  margin-top:5px;
+  font-size:22px;
+  line-height:1.1;
+  font-weight:900;
+  color:var(--foreground);
+  overflow-wrap:anywhere;
+}
+.orig-detail-stat.accent .orig-detail-stat-value{color:var(--accent)}
+.orig-detail-runs{margin-top:32px}
+.orig-detail-section-head{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:16px;
+}
+.orig-detail-section-head h2{
+  margin:0;font-size:22px;font-weight:900;color:var(--foreground)
+}
+.orig-run-card{
+  margin-bottom:24px;
+  padding:20px;
+  border:1px solid var(--border);
+  border-radius:24px;
+  background:var(--card);
+  box-shadow:0 10px 24px rgba(0,0,0,.06);
+}
+.orig-run-title{
+  margin-bottom:10px;
+  font-size:14px;font-weight:800;
+  color:var(--muted-foreground);
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+.orig-run-chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.orig-run-chips span{
+  display:inline-flex;align-items:center;
+  min-height:28px;padding:4px 10px;
+  border:1px solid var(--border);
+  border-radius:999px;background:var(--muted);
+  color:var(--foreground);font-size:12px;font-weight:700;
+}
+.orig-run-chips span.no1{
+  border-color:rgba(245,158,11,.35);
+  background:rgba(245,158,11,.1);
+  color:#d97706;
+}
+.orig-run-grid{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.orig-run-cell,
+.orig-run-out{
+  width:36px;height:36px;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:12px;font-weight:800;
+}
+.orig-run-cell{
+  border:1px solid var(--border);
+  background:var(--muted);
+  color:var(--muted-foreground);
+}
+.orig-run-cell.top50{background:rgba(16,185,129,.14);color:#047857;border-color:rgba(16,185,129,.2)}
+.orig-run-cell.top25{background:rgba(16,185,129,.55);color:white;border-color:transparent}
+.orig-run-cell.top10{background:#10b981;color:white;border-color:#10b981}
+.orig-run-cell:hover{transform:scale(1.08)}
+.orig-run-out{
+  width:auto;min-width:42px;padding:0 8px;
+  background:rgba(239,68,68,.1);
+  color:#dc2626;border:1px solid rgba(239,68,68,.2);
+  font-size:10px;
+}
+.orig-detail-empty{padding:42px;text-align:center;color:var(--muted-foreground)}
+
+/* Artist detail */
+.orig-artist-name-hero{
+  position:relative;
+  text-align:center;
+  padding:40px 0 52px;
+  margin-bottom:26px;
+  overflow:hidden;
+}
+.orig-artist-name-hero h1{
+  margin:0;
+  color:var(--accent);
+  font-size:clamp(48px,7vw,96px);
+  line-height:.95;
+  font-weight:950;
+  letter-spacing:-.035em;
+  text-transform:uppercase;
+}
+.orig-artist-name-hero .orig-detail-actions{
+  justify-content:center;
+  margin:18px 0 0;
+}
+.orig-artist-main-stats{
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:12px;
+  margin-bottom:30px;
+}
+.orig-artist-profile{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:22px;
+  margin-bottom:36px;
+  text-align:center;
+}
+.orig-artist-profile-image{
+  position:relative;
+  width:320px;
+  height:320px;
+  overflow:hidden;
+  border-radius:20px;
+  border:1px solid var(--border);
+  background:var(--muted);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:var(--muted-foreground);
+  font-size:48px;
+}
+.orig-artist-profile-image img{
+  position:absolute!important;
+  left:50%!important;
+  top:50%!important;
+  width:134%!important;
+  height:134%!important;
+  max-width:none!important;
+  max-height:none!important;
+  transform:translate(-50%,-50%)!important;
+  object-fit:cover!important;
+  object-position:center!important;
+}
+.orig-artist-profile p{
+  max-width:680px;
+  margin:0;
+  color:var(--muted-foreground);
+  font-size:14px;
+  line-height:1.7;
+}
+.orig-artist-tabs{
+  display:flex;
+  gap:4px;
+  margin-bottom:24px;
+  border-bottom:1px solid var(--border);
+}
+.orig-artist-tabs button{
+  padding:12px 18px;
+  border:0;
+  border-bottom:2px solid transparent;
+  background:transparent;
+  color:var(--muted-foreground);
+  font-size:13px;font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.06em;
+}
+.orig-artist-tabs button.active{
+  color:var(--accent);
+  border-bottom-color:var(--accent);
+}
+.orig-artist-chart-area{margin-bottom:32px}
+.orig-artist-summary{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px;
+  margin-bottom:22px;
+}
+.orig-artist-summary>div{
+  min-height:94px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:14px;
+  border:1px solid var(--accent);
+  border-radius:14px;
+}
+.orig-artist-summary .chart-name{
+  background:var(--accent);
+  color:#000;
+  font-size:14px;
+  line-height:1.2;
+  font-weight:900;
+  text-transform:uppercase;
+}
+.orig-artist-summary strong{
+  font-size:30px;
+  line-height:1;
+  color:var(--foreground);
+}
+.orig-artist-summary span{
+  margin-top:6px;
+  color:var(--muted-foreground);
+  font-size:10px;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+#origArtistChartSelect{
+  min-width:220px;
+  margin-bottom:16px;
+  padding:11px 14px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:var(--muted);
+  color:var(--foreground);
+  font-size:14px;
+  font-weight:800;
+}
+.orig-artist-table-wrap{
+  overflow-x:auto;
+  border:1px solid var(--border);
+  border-radius:18px;
+  background:var(--card);
+}
+.orig-artist-table{width:100%;border-collapse:collapse;font-size:14px}
+.orig-artist-table thead tr{border-bottom:1px solid var(--border)}
+.orig-artist-table th{
+  padding:12px 14px;
+  text-align:left;
+  color:var(--foreground);
+  font-size:10px;font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+.orig-artist-table th:not(:first-child),
+.orig-artist-table td:not(:first-child){text-align:center}
+.orig-artist-table td{
+  padding:16px 14px;
+  border-bottom:1px solid var(--border);
+  color:var(--foreground);
+}
+.orig-artist-table tr:last-child td{border-bottom:0}
+.orig-artist-table tr:hover{background:rgba(255,109,0,.05)}
+.orig-artist-table td strong{display:block;font-size:15px}
+.orig-artist-table td strong a{color:inherit;text-decoration:none}
+.orig-artist-table td strong a:hover{color:var(--accent);text-decoration:underline}
+.orig-artist-table td small{display:block;margin-top:3px;color:var(--muted-foreground);font-size:11px}
+.orig-artist-table td b{font-size:20px}
+.orig-artist-table td em{
+  display:block;
+  width:max-content;
+  margin:4px auto 0;
+  padding:2px 7px;
+  border-radius:5px;
+  background:var(--accent);
+  color:#000;
+  font-size:9px;
+  font-style:normal;
+  font-weight:800;
+}
+.orig-artist-expand{
+  padding:12px;
+  text-align:center;
+  border-top:1px solid var(--border);
+}
+.orig-artist-expand button{
+  border:0;background:none;color:var(--accent);font-size:13px;font-weight:700
+}
+.orig-detail-bottom-back{
+  margin-top:46px;
+  text-align:center;
+}
+.orig-detail-bottom-back a{
+  color:var(--muted-foreground);
+  text-decoration:none;
+  font-size:13px;
+}
+.orig-detail-bottom-back a:hover{color:var(--accent)}
+
+@media(max-width:767px){
+  .orig-detail-page,.orig-artist-detail-page{padding:0 12px 48px}
+  .orig-detail-back{margin-bottom:16px}
+  .orig-detail-hero-card{
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+    padding:18px;
+    border-radius:20px;
+  }
+  .orig-detail-cover{
+    width:192px;height:192px;flex-basis:192px;
+    margin:0 auto;
+  }
+  .orig-detail-hero-copy{text-align:center;width:100%}
+  .orig-detail-artist-link{font-size:12px}
+  .orig-detail-hero-copy h1{font-size:30px}
+  .orig-detail-actions{justify-content:center}
+  .orig-detail-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .orig-detail-stat{padding:12px 8px}
+  .orig-detail-stat-value{font-size:19px}
+  .orig-run-card{padding:15px;border-radius:18px}
+  .orig-run-cell{width:32px;height:32px;font-size:11px}
+  .orig-run-out{height:32px}
+  .orig-artist-name-hero{padding:24px 0 34px;margin-bottom:16px}
+  .orig-artist-name-hero h1{font-size:clamp(40px,14vw,62px)}
+  .orig-artist-main-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .orig-artist-profile-image{width:240px;height:240px;border-radius:18px}
+  .orig-artist-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .orig-artist-summary>div{min-height:82px;padding:10px}
+  .orig-artist-summary .chart-name{grid-column:span 2}
+  #origArtistChartSelect{width:100%;min-width:0}
+  .orig-artist-detail-page{max-width:100%;overflow-x:hidden}
+  .orig-artist-chart-area{min-width:0;max-width:100%}
+  .orig-artist-table-wrap{
+    overflow:visible;
+    border:0;
+    background:transparent;
+  }
+  .orig-artist-table{
+    min-width:0;
+    width:100%;
+    display:block;
+    table-layout:auto;
+  }
+  .orig-artist-table thead{display:none}
+  .orig-artist-table tbody{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    width:100%;
+  }
+  .orig-artist-table tr{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:0;
+    width:100%;
+    border:1px solid var(--border);
+    border-radius:14px;
+    background:var(--card);
+    overflow:hidden;
+  }
+  .orig-artist-table td,
+  .orig-artist-table td:not(:first-child){
+    display:block;
+    width:auto;
+    min-width:0;
+    padding:10px 12px;
+    border:0;
+    border-top:1px solid var(--border);
+    text-align:left;
+    overflow-wrap:anywhere;
+  }
+  .orig-artist-table td:first-child{
+    grid-column:1/-1;
+    border-top:0;
+    padding:13px 12px 11px;
+  }
+  .orig-artist-table td::before{
+    content:attr(data-label);
+    display:block;
+    margin-bottom:4px;
+    color:var(--muted-foreground);
+    font-size:9px;
+    font-weight:800;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+  }
+  .orig-artist-table td:first-child::before{display:none}
+  .orig-artist-table td strong{font-size:14px}
+  .orig-artist-table td b{font-size:18px}
+  .orig-artist-table td em{
+    margin:4px 0 0;
+  }
+  .orig-artist-profile-image{
+    width:min(240px,72vw);
+    height:min(240px,72vw);
+  }
+}
+
+
+/* === GLOBAL PORTAL SKELETON PARITY v49 === */
+.portal-skeleton-wrap{
+  width:100%;
+  max-width:960px;
+  margin:0 auto;
+}
+.portal-sk-card{
+  content-visibility:visible!important;
+}
+.portal-sk-art.circle{
+  border-radius:50%!important;
+}
+@media(max-width:767px){
+  .portal-skeleton-wrap{
+    padding:12px 12px 48px!important;
+  }
+  .portal-sk-card{
+    grid-template-columns:34px 72px minmax(0,1fr) 32px!important;
+    min-height:96px!important;
+    padding:10px!important;
+    gap:9px!important;
+  }
+  .portal-sk-art{
+    width:72px!important;
+    height:72px!important;
+  }
+}
+
+/* === DECADE GRID LABEL CENTER v52 === */
+.orig-chart-grid a{
+  text-align:center!important;
+  justify-content:center!important;
+}
+
+/* BILLBOARD_MOBILE_GLOBAL_HEADING_SCALE_V39 */
+@media(max-width:767px){
+  .portal-title,
+  .portal-mode .portal-title,
+  .ref-hero h1{
+    font-size:38px!important;
+    line-height:.96!important;
+    letter-spacing:-.035em!important;
+  }
+  .ref-hero p,
+  .portal-subtitle{
+    font-size:13px!important;
+    line-height:1.35!important;
+  }
+  .portal-kicker{
+    font-size:12px!important;
+  }
+  .ref-home-hero h1{
+    font-size:42px!important;
+    line-height:.96!important;
+  }
+  .ref-home-hero p{
+    font-size:13px!important;
+  }
+}
+@media(max-width:430px){
+  .portal-title,
+  .portal-mode .portal-title,
+  .ref-hero h1{
+    font-size:36px!important;
+  }
+  .ref-home-hero h1{
+    font-size:40px!important;
+  }
+}
+
+/* DAEGON_GROTESK_SITEWIDE_V41 */
+.portal-mode .portal-page,
+.portal-mode .portal-page button,
+.portal-mode .portal-page input,
+.portal-mode .portal-page select,
+.portal-mode .portal-page textarea,
+.portal-mode .portal-mobile-drawer,
+.portal-mode .portal-topnav,
+.ref-home-shell,
+.ref-standalone{
+  font-family:"Daegon Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif!important;
+}
+
+/* ENTITY_LINKS_SITEWIDE_V43 */
+.portal-link,
+.portal-artist-link{
+  color:inherit!important;
+  text-decoration:none!important;
+}
+.portal-link:hover,
+.portal-artist-link:hover{
+  text-decoration:underline!important;
+  text-underline-offset:2px;
+}
+
+/* GLOBAL_DESKTOP_NAV_TYPE_V2 — restore the larger desktop navigation scale */
+@media (min-width:768px){
+  .portal-topnav,
+  .portal-mode .portal-topnav,
+  body.global-bars-weekly .portal-topnav,
+  body.global-site-shell .portal-topnav{
+    gap:20px!important;
+  }
+  .portal-topnav a,
+  .portal-mode .portal-topnav a,
+  body.global-bars-weekly .portal-topnav a,
+  body.global-site-shell .portal-topnav a{
+    font-size:13px!important;
+    line-height:1!important;
+    font-weight:800!important;
+    letter-spacing:.045em!important;
+  }
+}
+
+/* WEEKLY_DESKTOP_FIXED_HEADER_OFFSET_V3
+   The canonical header is fixed on weekly routes; keep the chart heading fully below it. */
+@media (min-width:768px){
+  body:not(.portal-mode).global-header-canonical.global-bars-weekly.global-site-shell .page{
+    padding-top:96px!important;
+  }
+}
+
+
+/* Album detail — track summary and song chart history */
+.orig-album-track-summary{
+  margin-top:28px;
+}
+.orig-album-summary-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+  margin-top:12px;
+}
+.orig-album-tracks-list{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  margin-top:14px;
+}
+.orig-album-track-card{
+  border:1px solid var(--border);
+  background:var(--card);
+  padding:16px;
+}
+.orig-album-track-head{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:12px;
+}
+.orig-album-track-index{
+  width:34px;
+  height:34px;
+  flex:0 0 34px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--accent);
+  color:#000;
+  font-weight:900;
+  font-size:13px;
+}
+.orig-album-track-title-wrap{
+  min-width:0;
+}
+.orig-album-track-title{
+  color:var(--foreground);
+  font-size:16px;
+  line-height:1.2;
+  font-weight:800;
+  text-decoration:none;
+}
+.orig-album-track-title:hover{
+  color:var(--accent);
+}
+.orig-album-track-meta{
+  margin-top:3px;
+  color:var(--muted-foreground);
+  font-size:12px;
+  line-height:1.35;
+}
+.orig-album-track-card .orig-run-card{
+  margin:0;
+  border:0;
+  border-top:1px solid var(--border);
+  padding:12px 0 0;
+  background:transparent;
+}
+.orig-album-track-card .orig-run-title{
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  color:var(--muted-foreground);
+}
+@media(max-width:767px){
+  .orig-album-track-summary{
+    margin-top:20px;
+  }
+  .orig-album-summary-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:7px;
+  }
+  .orig-album-summary-grid .orig-detail-stat{
+    padding:10px 6px;
+  }
+  .orig-album-summary-grid .orig-detail-stat-label{
+    font-size:8px;
+  }
+  .orig-album-summary-grid .orig-detail-stat-value{
+    font-size:20px;
+  }
+  .orig-album-track-card{
+    padding:12px;
+  }
+  .orig-album-track-head{
+    gap:9px;
+    margin-bottom:10px;
+  }
+  .orig-album-track-index{
+    width:30px;
+    height:30px;
+    flex-basis:30px;
+    font-size:12px;
+  }
+  .orig-album-track-title{
+    font-size:14px;
+  }
+  .orig-album-track-meta{
+    font-size:10px;
+  }
+}
+
+/* Keep the moon icon white without changing the transparent toggle. */
+html body .site-header .theme-btn .fa-moon,
+html body .global-static-header .theme-btn .fa-moon{
+  color:#fff!important;
+}
+
+/* Explicitly color the Font Awesome moon glyph (including its pseudo-element). */
+#themeToggle .fa-moon,
+#themeToggle .fa-moon::before,
+#globalThemeToggle .fa-moon,
+#globalThemeToggle .fa-moon::before,
+.theme-btn .fa-moon,
+.theme-btn .fa-moon::before {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+

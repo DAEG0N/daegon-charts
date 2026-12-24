@@ -1,0 +1,303 @@
+/* Daegon portal module: Daegon Awards routes and data.
+   Classic script, loaded in order after chart-app.js; top-level names are
+   shared across portal modules. See assets/portal/README.md. */
+'use strict';
+const AWARD_SHEET='1DNb6uYi6K231-fhrSt3XPlaag8eG9ZFVHhvSXyjWCuk';
+const AWARD_GIDS={2017:'0',2018:'912023648',2019:'221365296',2020:'1123138246',2021:'919977085',2022:'2065423547',2023:'1803569858',2024:'1350904783',2025:'1189047483'};
+const AWARD_YEARS=Object.keys(AWARD_GIDS).map(Number).sort((a,b)=>b-a);
+const awardCache=new Map(),awardInflight=new Map();
+let awardsAllPromise=null,awardsArtistsCache=null;
+const awardsPath=()=>cleanPath().replace(/\/+$/,'');
+const awardLink=(to,label,cls='')=>'<a class="'+cls+'" data-portal-link="'+to+'" href="'+appHref(to)+'">'+label+'</a>';
+const awardSlug=name=>String(name||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const awardArtistLink=name=>awardLink('/artist/'+awardSlug(name),esc(name||'Unknown'));
+const awardLoading='<div class="aw-loading" role="status"><span class="aw-spinner"></span>Loading awards...</div>';
+const awardBack=()=>awardLink('/awards','<i class="fas fa-arrow-left"></i> Back to Home','aw-back');
+const awardHeading=(title)=>'<div class="aw-heading"><h2>'+esc(title)+'</h2>'+awardBack()+'</div>';
+const awCell=c=>String(c?.v??c?.f??'').trim();
+async function awardFetchText(url){
+  const endpoints=[url,'https://api.allorigins.win/raw?url='+encodeURIComponent(url),'https://corsproxy.io/?'+encodeURIComponent(url)];
+  let error;
+  for(const endpoint of endpoints){
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),8000);
+    try{
+      const res=await fetch(endpoint,{signal:controller.signal});
+      if(!res.ok)throw Error('HTTP '+res.status);
+      const body=await res.text();
+      if(!body.includes('"table"'))throw Error('Invalid awards response');
+      return body;
+    }catch(e){error=e}finally{clearTimeout(timer)}
+  }
+  throw error||Error('Awards unavailable');
+}
+async function awardEdition(year){
+  year=Number(year);
+  if(awardCache.has(year))return awardCache.get(year);
+  if(awardInflight.has(year))return awardInflight.get(year);
+  if(!AWARD_GIDS[year])throw Error('Edition unavailable');
+  const p=(async()=>{
+    const url='https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'/gviz/tq?tq=select%20*&tqx=out:json&gid='+AWARD_GIDS[year];
+    const raw=await awardFetchText(url),json=JSON.parse(raw.slice(raw.indexOf('{'),raw.lastIndexOf('}')+1));
+    const categories={},order=[];
+    for(const r of (json.table?.rows||[]).slice(1)){
+      const c=r.c||[],category=awCell(c[0]),item=awCell(c[1]),artist=awCell(c[2]),feature=awCell(c[3]),status=awCell(c[4]);
+      if(!category)continue;
+      if(!categories[category]){categories[category]=[];order.push(category)}
+      categories[category].push({category,item,artist,feature,status:/win/i.test(status)?'Winner':'Nominated',year});
+    }
+    const result={year,categories,order};awardCache.set(year,result);return result;
+  })();
+  awardInflight.set(year,p);
+  try{return await p}finally{awardInflight.delete(year)}
+}
+async function awardAll(){
+  if(!awardsAllPromise){
+    awardsAllPromise=(async()=>{
+      // Limit concurrent Google Sheets requests to avoid flooding slow mobile connections.
+      let next=0;const results=[];
+      await Promise.all(Array.from({length:3},async()=>{
+        while(next<AWARD_YEARS.length){
+          const year=AWARD_YEARS[next++];
+          try{results.push(await awardEdition(year))}catch(e){console.warn('Awards edition '+year,e)}
+        }
+      }));
+      return results.sort((a,b)=>b.year-a.year);
+    })().finally(()=>{awardsAllPromise=null});
+  }
+  return awardsAllPromise;
+}
+function awardArtists(editions){
+  if(awardsArtistsCache&&awardsArtistsCache.key===editions.map(x=>x.year).join(','))return awardsArtistsCache.list;
+  const artists=new Map();
+  for(const ed of editions)for(const [category,nominees] of Object.entries(ed.categories))
+    for(const n of nominees){
+      if(!n.artist)continue;
+      const add=(name,role)=>{
+        name=name.trim();if(!name)return;
+        const key=name.toLocaleLowerCase();let a=artists.get(key);
+        if(!a){a={name,wins:0,nominations:0,entries:[],seen:new Set()};artists.set(key,a)}
+        const unique=[n.year,category,n.item,role].join('|');
+        if(a.seen.has(unique))return;
+        a.seen.add(unique);a.nominations++;if(n.status==='Winner')a.wins++;
+        a.entries.push({...n,role});
+      };
+      add(n.artist,'Main Artist');
+      if(n.feature)n.feature.split(',').forEach(x=>add(x,'Featured Artist'));
+    }
+  const list=[...artists.values()].sort((a,b)=>b.nominations-a.nominations||b.wins-a.wins||a.name.localeCompare(b.name));
+  awardsArtistsCache={key:editions.map(x=>x.year).join(','),list};
+  return list;
+}
+function awardHeader(active){
+  const nav=[['Home','/awards'],['Categories','/awards/categories'],['Artists','/awards/artists'],['Stats','/awards/stats'],['About','/awards/about']];
+  return '<div class="orig-awards-bar">'+awardLink('/awards','<i class="fas fa-trophy"></i><span>DAEGON AWARDS</span>','orig-awards-logo')+
+    '<nav aria-label="Awards navigation">'+nav.map(([label,url])=>awardLink(url,label,url===active?'active':'')).join('')+'</nav>'+
+    '<div class="orig-awards-search"><i class="fas fa-search"></i><input id="awSearch" type="search" autocomplete="off" aria-label="Search awards" placeholder="Search artists, songs..."><div class="aw-search-results" id="awResults" hidden></div></div></div>';
+}
+function awardFrame(active,content){
+  return '<div class="orig-awards">'+awardHeader(active)+'<div class="orig-awards-body"><div id="awContent">'+content+'</div></div></div>';
+}
+const aw2Ordinal=n=>{const s=['TH','ST','ND','RD'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
+const aw2WindowStart=year=>{const i=Math.max(0,AWARD_YEARS.indexOf(year));return Math.min(Math.max(i-2,0),Math.max(0,AWARD_YEARS.length-5))};
+function aw2Hero(year){
+  const edition=year-2016;
+  return '<div class="aw2-hero"><h1>DAEGON CHARTS AWARDS</h1><p>'+aw2Ordinal(edition)+' ANNUAL DAEGON CHARTS AWARDS</p></div>';
+}
+function aw2YearSelector(year,start){
+  const max=Math.max(0,AWARD_YEARS.length-5);
+  start=Math.min(Math.max(start,0),max);
+  const years=AWARD_YEARS.slice(start,start+5);
+  return '<div class="aw2-years" data-aw2-year="'+year+'" data-aw2-start="'+start+'">'+
+    '<button type="button" class="aw2-arrow" data-aw2-dir="-1" aria-label="Newer years" '+(start<=0?'disabled':'')+'>&larr;</button>'+
+    years.map(y=>awardLink('/awards/'+y,String(y),'aw2-year'+(y===year?' selected':''))).join('')+
+    '<button type="button" class="aw2-arrow" data-aw2-dir="1" aria-label="Older years" '+(start>=max?'disabled':'')+'>&rarr;</button></div>';
+}
+const aw2Frame=(year,content)=>aw2Hero(year)+'<div class="aw2-years-wrap">'+aw2YearSelector(year,aw2WindowStart(year))+'</div>'+content;
+function aw2Kind(cat,n){
+  if(!n.item)return 'artist';
+  if(/album/i.test(cat))return 'album';
+  return 'song';
+}
+const aw2ArtistLine=n=>awardArtistLink(n.artist)+(n.feature?' feat. '+n.feature.split(',').map(x=>awardArtistLink(x.trim())).join(', '):'');
+function aw2Card(cat,n){
+  const kind=aw2Kind(cat,n),winner=n.status==='Winner';
+  return '<article class="aw2-card"><div class="aw2-media"><div class="aw2-img" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(n.item||n.artist)+'" data-artist="'+escAttr(n.artist)+'"><i class="fas '+(kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music')+'" aria-hidden="true"></i></div>'+
+    (winner?'<div class="aw2-winner">WINNER</div>':'')+'</div>'+
+    (n.item?'<div class="aw2-title">&quot;'+esc(n.item)+'&quot;</div><div class="aw2-artist">'+aw2ArtistLine(n)+'</div>'
+           :'<div class="aw2-title aw2-title-artist">'+aw2ArtistLine(n)+'</div>')+'</article>';
+}
+function aw2Edition(data){
+  const cats=(data.order.length?data.order:Object.keys(data.categories)).filter(cat=>(data.categories[cat]||[]).length);
+  const sections=cats.map(cat=>'<section class="aw2-category" id="aw2-cat-'+awardSlug(cat)+'"><h2>'+esc(cat)+'</h2><div class="aw2-grid">'+
+    data.categories[cat].map(n=>aw2Card(cat,n)).join('')+'</div></section>').join('');
+  const rows=cats.map(cat=>{
+    const w=data.categories[cat].find(n=>n.status==='Winner')||data.categories[cat][0];
+    return '<div class="aw2-winner-row"><div class="aw2-winner-cat">'+esc(cat)+'</div><div class="aw2-winner-artist">'+aw2ArtistLine(w)+'</div>'+
+      '<div class="aw2-winner-work">'+(w.item?'&quot;'+esc(w.item)+'&quot;':esc(w.artist))+'</div>'+
+      '<button type="button" class="aw2-all-nominees" data-aw2-target="aw2-cat-'+awardSlug(cat)+'">ALL NOMINEES &rarr;</button></div>';
+  }).join('');
+  return sections+'<section class="aw2-category aw2-winners"><h2>WINNERS</h2><div class="aw2-winner-list">'+rows+'</div></section>';
+}
+function aw2Bind(){
+  const wrap=portalEl.querySelector('.aw2-years-wrap');
+  if(wrap){
+    const bindArrows=()=>{
+      wrap.querySelectorAll('.aw2-arrow').forEach(btn=>btn.onclick=()=>{
+        const box=wrap.querySelector('.aw2-years');if(!box)return;
+        const year=Number(box.dataset.aw2Year),start=Number(box.dataset.aw2Start)+Number(btn.dataset.aw2Dir);
+        wrap.innerHTML=aw2YearSelector(year,start);bindLinks();bindArrows();
+      });
+    };
+    bindArrows();
+  }
+  portalEl.querySelectorAll('.aw2-all-nominees').forEach(btn=>btn.onclick=()=>{
+    const target=document.getElementById(btn.dataset.aw2Target);
+    if(target)target.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+}
+function awardHome(){
+  return '<div class="orig-awards-intro"><h2>Daegon Music Awards</h2><p>Celebrating excellence in music across multiple genres and categories. Explore past editions, winners, and nominees.</p></div>'+
+    '<div class="orig-editions">'+AWARD_YEARS.map(y=>awardLink('/awards/'+y,'<strong>'+y+'</strong><span>EDITION</span>','aw-edition')).join('')+'</div>';
+}
+function awardCategories(all){
+  return awardHeading('All Categories')+all.map(ed=>
+    '<section class="aw-category"><button type="button" class="aw-category-toggle" aria-expanded="true"><span>'+ed.year+' Edition</span><span class="aw-plus">−</span></button><div class="aw-category-grid">'+Object.keys(ed.categories).sort().map(cat=>
+    awardLink('/awards/'+ed.year,esc(cat),'aw-category-link')).join('')+'</div></section>').join('');
+}
+function awardArtistsView(all){
+  return awardHeading('All Artists')+'<div class="aw-artist-grid">'+awardArtists(all).map(a=>
+    awardLink('/artist/'+awardSlug(a.name),'<span class="aw-artist-photo" data-portal-image data-kind="artist" data-name="'+escAttr(a.name)+'" data-artist="'+escAttr(a.name)+'"><i class="fas fa-user"></i></span><span class="aw-artist-name">'+esc(a.name)+'</span><span class="aw-artist-totals"><span><b>'+a.wins+'</b> wins</span><span><b>'+a.nominations+'</b> noms</span></span>','aw-artist-card')
+  ).join('')+'</div>';
+}
+function awardStatsView(all){
+  const artists=awardArtists(all);
+  const mostWins=[...artists].sort((a,b)=>b.wins-a.wins||b.nominations-a.nominations).slice(0,10);
+  const mostNoms=[...artists].slice(0,10);
+  const totalWins=artists.reduce((sum,a)=>sum+a.wins,0),totalNoms=artists.reduce((sum,a)=>sum+a.nominations,0);
+  const ranked=(arr)=>'<div class="aw-rank-list">'+arr.map((a,i)=>
+    awardLink('/artist/'+awardSlug(a.name),'<b class="aw-rank-number">'+(i+1)+'</b><span class="aw-rank-name">'+esc(a.name)+'</span><small>'+a.wins+' wins · '+a.nominations+' noms</small>','aw-rank-row')).join('')+'</div>';
+  return awardHeading('Award Statistics')+'<div class="aw-stat-cards">'+[[artists.length,'Total Artists'],[totalWins,'Total Wins'],[totalNoms,'Total Nominations']].map(x=>
+    '<div><strong>'+x[0].toLocaleString('en-US')+'</strong><span>'+x[1]+'</span></div>').join('')+'</div><div class="aw-stat-lists"><section><h3><i class="fas fa-trophy"></i> Most Wins</h3>'+ranked(mostWins)+'</section><section><h3><i class="fas fa-list"></i> Most Nominations</h3>'+ranked(mostNoms)+'</section></div>';
+}
+function awardAbout(){
+  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2025.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
+}
+const awardArtistArtCache=new Map();
+function awardArtistArtwork(artistName){
+  const name=String(artistName||'').trim();
+  if(!name)return Promise.resolve('');
+  const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const key=norm(name);
+  if(awardArtistArtCache.has(key))return awardArtistArtCache.get(key);
+  const promise=(async()=>{
+    try{
+      const r=await fetch('https://itunes.apple.com/search?term='+encodeURIComponent(name)+'&entity=album&limit=25&country=br');
+      if(!r.ok)return '';
+      const d=await r.json();
+      const results=d.results||[];
+      const match=results.find(x=>norm(x.artistName)===key)||results.find(x=>norm(x.artistName).startsWith(key));
+      return (match?.artworkUrl100||'').replace('100x100','600x600');
+    }catch{return '';}
+  })();
+  awardArtistArtCache.set(key,promise);
+  return promise;
+}
+function awardHydrateImages(){
+  const nodes=[...portalEl.querySelectorAll('.orig-awards [data-portal-image]')];
+  let active=0,index=0;
+  const queue=[];
+  function drain(){
+    while(active<4&&queue.length){
+      const node=queue.shift();if(!node.isConnected)continue;
+      active++;
+      const kind=node.dataset.kind||'artist';
+      const load=kind==='artist'||typeof window.DaegonAppleReleaseArtwork!=='function'
+        ?window.DaegonDeezerArtist(node.dataset.artist||node.dataset.name)
+          .then(url=>url||awardArtistArtwork(node.dataset.artist||node.dataset.name))
+        :window.DaegonAppleReleaseArtwork({name:node.dataset.name,artist:node.dataset.artist},kind)
+          .then(url=>url||window.DaegonDeezerArtist(node.dataset.artist));
+      load.then(url=>{if(url&&node.isConnected)node.innerHTML='<img src="'+escAttr(url)+'" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">'})
+        .catch(()=>{}).finally(()=>{active--;drain()});
+    }
+  }
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>{
+      for(const entry of entries)if(entry.isIntersecting){observer.unobserve(entry.target);queue.push(entry.target)}
+      drain();
+    },{rootMargin:'320px'});
+    nodes.forEach(node=>observer.observe(node));
+  }else{
+    queue.push(...nodes.slice(0,60));drain();
+  }
+}
+function awardBindInteractions(){
+  portalEl.querySelectorAll('.aw-category-toggle').forEach(button=>button.onclick=()=>{
+    const content=button.nextElementSibling,open=button.getAttribute('aria-expanded')==='true';
+    button.setAttribute('aria-expanded',String(!open));content.hidden=open;
+    button.querySelector('.aw-plus').textContent=open?'+':'−';
+  });
+}
+function awardEnableSearch(){
+  const input=portalEl.querySelector('#awSearch'),results=portalEl.querySelector('#awResults');
+  if(!input||!results)return;
+  let timer=0;
+  input.oninput=()=>{
+    clearTimeout(timer);const q=input.value.trim().toLowerCase();
+    if(q.length<2){results.hidden=true;return}
+    timer=setTimeout(async()=>{
+      const all=await awardAll();
+      if(!input.isConnected||input.value.trim().toLowerCase()!==q)return;
+      const found=[],seen=new Set();
+      for(const a of awardArtists(all))if(a.name.toLowerCase().includes(q)){
+        found.push({name:a.name,sub:a.wins+' wins · '+a.nominations+' nominations',to:'/artist/'+awardSlug(a.name)});
+      }
+      for(const ed of all)for(const nominees of Object.values(ed.categories))for(const n of nominees){
+        const key=n.item+'|'+n.artist;if(!n.item||!n.item.toLowerCase().includes(q)||seen.has(key))continue;
+        seen.add(key);found.push({name:n.item,sub:n.artist+' · '+ed.year,to:'/artist/'+awardSlug(n.artist)});
+      }
+      results.innerHTML=found.slice(0,20).map(r=>awardLink(r.to,'<strong>'+esc(r.name)+'</strong><small>'+esc(r.sub)+'</small>','aw-search-result')).join('')||'<div class="aw-search-empty">No results found</div>';
+      results.hidden=false;bindLinks();
+    },180);
+  };
+  input.onkeydown=e=>{if(e.key==='Escape')results.hidden=true};
+  document.addEventListener('click',e=>{if(input.isConnected&&!e.target.closest('.orig-awards-search'))results.hidden=true},{signal:awardSearchSignal.signal});
+}
+let awardSearchSignal=new AbortController();
+async function renderAwards(){
+  const routeStamp=routeEpoch;
+  awardSearchSignal.abort();awardSearchSignal=new AbortController();
+  const parts=routeParts(),section=parts[1]||'';
+  const queryYear=Number(new URLSearchParams(location.search).get('year'));
+  const subpage=['categories','artists','stats','about'].includes(section);
+  const year=/^\d{4}$/.test(section)?Number(section):(!section&&queryYear?queryYear:null);
+  const main=!subpage&&(!section||year!==null);
+  const editionYear=year||AWARD_YEARS[0];
+  const active=subpage?'/awards/'+section:'/awards';
+  const title=main?(year?'Daegon Awards '+year:'Daegon Charts Awards'):section==='categories'?'All Categories':section==='artists'?'All Artists':section==='stats'?'Award Statistics':section==='about'?'About Daegon Awards':'Daegon Music Awards';
+  let initial;
+  if(main)initial=aw2Frame(editionYear,AWARD_GIDS[editionYear]?awardLoading:'<p class="aw2-empty">Edition not available.</p>');
+  else initial=section==='about'?awardAbout():awardHeading(title)+awardLoading;
+  if(routeStamp!==routeEpoch)return;
+  const frame=main?'<div class="orig-awards aw2"><div class="orig-awards-body aw2-body"><div id="awContent">'+initial+'</div></div></div>':awardFrame(active,initial);
+  setMode(true);portalEl.innerHTML=shellHtml(frame);setMeta(title,'Daegon Music Awards.',main?(year?'/awards/'+year:'/awards'):'/awards/'+section);
+  awardEnableSearch();awardBindInteractions();aw2Bind();bindLinks();
+  if(section==='about'||(main&&!AWARD_GIDS[editionYear]))return;
+  const route=awardsPath();
+  try{
+    const data=main?await awardEdition(editionYear):await awardAll();
+    if(route!==awardsPath())return;
+    const content=portalEl.querySelector('#awContent');if(!content)return;
+    content.innerHTML=main?aw2Frame(editionYear,aw2Edition(data)):
+      section==='categories'?awardCategories(data):section==='artists'?awardArtistsView(data):
+      section==='stats'?awardStatsView(data):awardHeading(title)+'<p>Page not found.</p>';
+    awardBindInteractions();aw2Bind();bindLinks();awardHydrateImages();
+  }catch(err){
+    if(route!==awardsPath())return;
+    const content=portalEl.querySelector('#awContent');
+    const error='<div class="aw-error">Unable to load awards data. <button type="button" id="awRetry">Try again</button></div>';
+    if(content)content.innerHTML=main?aw2Frame(editionYear,error):awardHeading(title)+error;
+    aw2Bind();bindLinks();
+    const retry=portalEl.querySelector('#awRetry');if(retry)retry.onclick=renderAwards;
+  }
+}
+

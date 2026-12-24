@@ -1,0 +1,228 @@
+/* Daegon portal styles: Chart Beat editorial, GOAT cards and date picker overrides.
+   Load order is cascade order; see assets/portal/README.md. */
+/* Chart Beat: editorial layout from daegoncharts, adapted to this site's shell. */
+.beat-ref-page{max-width:1240px;margin:0 auto;padding:0 16px 64px}
+.beat-ref-page .ref-hero{padding:38px 0 46px;margin-bottom:20px}
+.beat-ref-page .ref-hero h1{font-size:clamp(38px,6vw,72px)}
+.beat-ref-page .ref-hero-bg{font-size:clamp(90px,16vw,160px)}
+.beat-ref-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 30px}
+.beat-ref-tabs a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:9px 15px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--foreground);font-size:13px;font-weight:800;text-decoration:none;transition:background .15s,border-color .15s}
+.beat-ref-tabs a:hover{border-color:var(--accent)}
+.beat-ref-tabs a.active{background:var(--accent);border-color:var(--accent);color:#000}
+.beat-ref-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start}
+.beat-ref-archive{position:sticky;top:94px;max-height:calc(100vh - 120px);overflow-y:auto;border:1px solid var(--border);background:var(--card);border-radius:12px;padding:16px}
+.beat-ref-archive h2{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-foreground);margin:0 0 10px}
+.beat-ref-archive button{font:inherit;font-size:13px;text-align:left;color:var(--foreground);background:transparent;border:0;border-radius:6px;cursor:pointer;padding:8px;width:100%}
+.beat-ref-archive button:hover{color:var(--accent);background:var(--muted)}
+.beat-ref-archive button.active{color:var(--accent);font-weight:800;background:var(--muted)}
+.beat-ref-archive-year>button{display:flex;justify-content:space-between;align-items:center;font-weight:750}
+.beat-ref-archive-year i{font-size:10px;color:var(--muted-foreground)}
+.beat-ref-months{padding-left:10px}
+.beat-ref-months button{font-size:12px;padding:6px 8px}
+.beat-ref-months span{color:var(--muted-foreground)}
+.beat-ref-articles{display:flex;flex-direction:column;gap:24px;min-width:0}
+.beat-ref-article{padding:26px;background:var(--card);border:1px solid var(--border);border-radius:12px;box-shadow:0 1px 3px rgba(0,0,0,.09);min-width:0}
+.beat-ref-cover{display:block;width:100%;height:280px;object-fit:cover;border-radius:10px;border:1px solid var(--border);margin:0 0 20px;overflow:hidden}
+.beat-ref-artist{background:var(--muted)}
+.beat-ref-artist img{width:100%;height:100%;object-fit:cover}
+.beat-ref-date{color:var(--muted-foreground);font-size:12px;margin:0 0 8px}
+.beat-ref-article h2{color:var(--accent);font-size:clamp(20px,2.6vw,28px);font-weight:900;line-height:1.25;margin:0 0 14px}
+.beat-ref-artist-credit{display:flex;gap:8px;align-items:center;color:var(--accent);font-size:13px;font-weight:750;margin:0 0 20px}
+.beat-ref-artist-credit a{color:inherit}
+.beat-ref-text{font-size:15px;line-height:1.8;white-space:normal;overflow-wrap:anywhere;text-align:justify;color:var(--foreground)}
+.beat-ref-text em{font-style:italic}
+.beat-ref-related{display:inline-flex;gap:9px;align-items:center;margin-top:26px;color:var(--accent);font-weight:750;font-size:13px;text-decoration:none}
+.beat-ref-related:hover{text-decoration:underline}
+.beat-ref-loading{padding:50px 16px;text-align:center;color:var(--muted-foreground)}
+@media(max-width:900px){.beat-ref-layout{grid-template-columns:1fr;gap:20px}.beat-ref-archive{position:static;max-height:280px}.beat-ref-page{padding:0 14px 50px}}
+@media(max-width:600px){.beat-ref-page{padding:0 10px 40px}.beat-ref-page .ref-hero{padding:28px 0 30px}.beat-ref-tabs{display:grid;grid-template-columns:1fr;gap:7px;margin-bottom:18px}.beat-ref-tabs a{width:100%}.beat-ref-archive{padding:12px;max-height:200px}.beat-ref-article{padding:16px}.beat-ref-cover{height:200px}.beat-ref-text{font-size:14px;line-height:1.75}.beat-ref-article h2{font-size:22px}}
+
+/* Chart Beat: preserve the complete image, regardless of portrait or landscape orientation. */
+.beat-ref-article img.beat-ref-cover{
+  width:100%;height:auto;max-height:440px;object-fit:contain;
+  object-position:center;background:var(--muted);border-radius:10px;
+}
+.beat-ref-article .beat-ref-cover.beat-ref-artist{
+  width:100%;height:auto;min-height:170px;max-height:440px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--muted);overflow:hidden;
+}
+.beat-ref-article .beat-ref-artist img{
+  display:block;width:100%;height:auto;max-height:440px;
+  object-fit:contain;object-position:center;
+}
+.beat-ref-text{max-width:76ch;text-align:left;line-height:1.85}
+.beat-ref-text p{margin:0 0 1.15em;overflow-wrap:break-word}
+.beat-ref-text p:first-child{font-size:1.06em;line-height:1.75}
+.beat-ref-text p:last-child{margin-bottom:0}
+.beat-ref-more{
+  border:1px solid var(--border);background:var(--card);color:var(--foreground);
+  border-radius:10px;padding:13px 20px;min-height:44px;
+  cursor:pointer;font-weight:800;font-size:13px;
+}
+.beat-ref-more:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:600px){
+ .beat-ref-article img.beat-ref-cover,.beat-ref-article .beat-ref-artist img{max-height:340px}
+ .beat-ref-article .beat-ref-cover.beat-ref-artist{max-height:340px}
+ .beat-ref-text{text-align:left}
+}
+
+/* Chart Beat decks: distinguish the editorial story from the facts in its body. */
+.beat-ref-article .beat-ref-deck{
+  margin:-4px 0 18px;max-width:75ch;
+  font-size:clamp(15px,1.65vw,18px);
+  line-height:1.5;font-weight:500;color:var(--muted-foreground);
+}
+.beat-ref-article .beat-ref-text{max-width:76ch}
+
+/* Home Chart Beat: genuine editorial headlines from each of the three primary charts. */
+.ref-beat-card{min-width:0;overflow:hidden;border-radius:10px}
+.ref-beat-art{min-height:124px;overflow:hidden;background:var(--muted);display:flex;align-items:center;justify-content:center}
+.ref-beat-art img{width:100%;height:100%;max-height:180px;object-fit:contain}
+.ref-beat-copy{flex:1;min-width:0;gap:5px}
+.ref-beat-title{line-height:1.35;overflow-wrap:break-word}
+.ref-beat-deck{font-size:12px;color:var(--muted-foreground);line-height:1.5;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+@media(max-width:767px){
+  .ref-beat-art{min-height:100px}
+  .ref-beat-deck{-webkit-line-clamp:2;font-size:11px}
+  .ref-beat-title{font-size:13px;line-height:1.4}
+}
+
+/* Deezer-only artwork for Chart Beat cards and editorial articles. */
+.beat-deezer-image{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;min-width:0;overflow:hidden;
+  background:var(--muted);color:var(--muted-foreground);
+}
+.beat-deezer-image img{
+  display:block;width:100%;height:100%;
+  object-fit:contain;object-position:center;
+}
+.beat-deezer-home{height:100%;min-height:124px}
+.beat-deezer-article{
+  height:clamp(220px,35vw,440px);margin:0 0 20px;
+  border:1px solid var(--border);border-radius:10px;
+}
+.beat-deezer-article img{max-height:100%}
+.beat-deezer-image>i{font-size:30px;opacity:.22}
+@media(max-width:767px){
+  .beat-deezer-home{min-height:100px}
+  .beat-deezer-article{height:260px}
+}
+
+/* Fill the entire image column on home Chart Beat cards.
+   Only home previews crop; full articles retain their uncropped Deezer images. */
+.ref-beat-card .ref-beat-art{
+  position:relative;
+  align-self:stretch;
+  overflow:hidden;
+}
+.ref-beat-card .ref-beat-art .beat-deezer-home{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  min-height:0;
+}
+.ref-beat-card .ref-beat-art .beat-deezer-home img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-height:none;
+  object-fit:cover;
+  object-position:center;
+}
+.beat-deezer-article img{
+  object-fit:contain;
+}
+
+/* GOAT rankings reuse the same card structure and visual hierarchy as Weekly Charts. */
+.exact-goat-page .exact-chart-list{
+  display:flex;flex-direction:column;gap:12px;max-width:896px;margin:0 auto;
+}
+.exact-goat-page .goat-weekly-card{
+  width:100%;min-width:0;overflow-anchor:none;
+  padding:14px 16px;
+  border:1px solid var(--border);
+  background:var(--card);color:var(--card-foreground);
+  box-shadow:0 1px 3px rgba(0,0,0,.08),0 1px 2px rgba(0,0,0,.06);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.exact-goat-page .goat-weekly-card:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.exact-goat-page .goat-weekly-card .desktop-row{
+  grid-template-columns:auto auto minmax(0,1fr) auto;
+  gap:12px;align-items:center;
+}
+.exact-goat-page .goat-weekly-spacer{display:none}
+.exact-goat-page .goat-weekly-card .cover,
+.exact-goat-page .goat-weekly-card .m-cover{padding:0;overflow:hidden}
+.exact-goat-page .goat-weekly-card .cover .ref-thumb,
+.exact-goat-page .goat-weekly-card .m-cover .ref-thumb{
+  width:100%;height:100%;min-width:0;flex:auto;
+  border:0!important;border-radius:0!important;
+}
+.exact-goat-page .goat-weekly-card .cover .ref-thumb-round,
+.exact-goat-page .goat-weekly-card .m-cover .ref-thumb-round{border-radius:50%!important}
+.exact-goat-page .goat-weekly-card .cover img,
+.exact-goat-page .goat-weekly-card .m-cover img{width:100%;height:100%;object-fit:cover}
+.exact-goat-page .goat-weekly-card .right{display:flex;align-items:center;gap:14px}
+.exact-goat-page .goat-weekly-card .metrics{
+  display:grid;grid-template-columns:auto minmax(34px,auto);
+  row-gap:7px;column-gap:12px;min-width:176px;
+}
+.exact-goat-page .goat-weekly-card .metrics .metric-label{font-size:10px;white-space:nowrap}
+.exact-goat-page .goat-weekly-card .metrics .metric-v{font-size:13px;white-space:nowrap}
+.exact-goat-page .goat-weekly-card .details-btn{cursor:pointer}
+.exact-goat-page .goat-weekly-details{display:none;margin-top:12px;width:100%}
+.exact-goat-page .goat-weekly-details.open{display:block}
+.exact-goat-page .goat-weekly-details .details-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;
+}
+.exact-goat-page .goat-weekly-details .detail-box{
+  padding:12px 8px;min-width:0;text-align:center;overflow-wrap:anywhere;
+}
+.exact-goat-page .goat-weekly-details .detail-box span{
+  display:block;font-size:10px;font-weight:700;color:var(--muted-foreground);text-transform:uppercase;
+}
+.exact-goat-page .goat-weekly-details .detail-box strong{
+  display:block;font-size:14px;margin-top:4px;color:var(--foreground);
+}
+.exact-goat-page .goat-mobile-points{display:none}
+@media(max-width:900px){
+  .exact-goat-page .exact-goat-flex{gap:16px}
+  .exact-goat-page .exact-goat-sidebar{width:220px;flex-basis:220px}
+  .exact-goat-page .goat-weekly-card .metrics{min-width:145px;column-gap:8px}
+}
+@media(max-width:767px){
+  .exact-goat-page{padding-left:10px;padding-right:10px}
+  .exact-goat-page .exact-chart-list{gap:8px}
+  .exact-goat-page .goat-weekly-card{padding:10px 9px}
+  .exact-goat-page .goat-weekly-card .desktop-row{display:none!important}
+  .exact-goat-page .goat-weekly-card .mobile-row{display:flex!important;gap:8px;align-items:flex-start}
+  .exact-goat-page .goat-weekly-card .m-entry{min-width:0;flex:1}
+  .exact-goat-page .goat-weekly-card .m-title{overflow-wrap:anywhere}
+  .exact-goat-page .goat-weekly-card .m-artist{white-space:normal;overflow-wrap:anywhere}
+  .exact-goat-page .goat-mobile-points{
+    display:block;margin-top:4px;font-size:10px;line-height:1.3;
+    color:var(--muted-foreground);overflow-wrap:anywhere;
+  }
+  .exact-goat-page .goat-mobile-points strong{color:var(--foreground)}
+  .exact-goat-page .goat-weekly-details .details-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Weekly chart date picker: override the desktop light-only background in dark mode. */
+html.dark .week-picker-button{
+  background:var(--muted);
+  color:var(--foreground);
+  border-color:var(--border-dark);
+}
+html.dark .week-picker-button:hover,
+html.dark .week-picker-button:focus-visible,
+html.dark .week-picker.open .week-picker-button{
+  border-color:var(--accent);
+}
+html.dark .week-picker-button:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
+}
+
