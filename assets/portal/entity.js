@@ -34,10 +34,10 @@ function detailSummarize(runs,id,dates){
 function detailValue(v){const s=String(v??'').trim();return s&&s!=='-'&&s!=='—'&&/\d/.test(s)?metricNumber(s):null}
 function detailSum(runs,field){const valid=runs.map(r=>detailValue(r[field])).filter(v=>v!==null);return valid.length?valid.reduce((n,v)=>n+v,0):null}
 function detailTotal(runs,totalField,weeklyField){for(let i=runs.length-1;i>=0;i--){const n=detailValue(runs[i][totalField]);if(n!==null)return n}return detailSum(runs,weeklyField)}
-function detailNumber(n,streams=false){return n===null||n===undefined?'—':streams?fmtYecStreams(n):fmtNum(n)}
-function detailMetric(label,value,note='',accent=false){
+function detailNumber(n,type='salesUnits'){if(n===null||n===undefined)return '—';if(type===true||type==='streams')return fmtStreams(n);if(type==='points'||type==='audience')return fmtNum(n);return fmtSalesUnits(n)}
+function detailMetric(label,value,note='',accent=false,full=''){
   const str=String(value??'—');
-  return '<div class="dc-detail-metric'+(accent?' accent':'')+'"><span class="dc-detail-metric-label">'+esc(label)+'</span><strong class="'+(str.length>7?'dc-detail-compact-value':'')+'">'+esc(str)+'</strong>'+(note?'<small>'+esc(note)+'</small>':'')+'</div>';
+  return '<div class="dc-detail-metric'+(accent?' accent':'')+'"><span class="dc-detail-metric-label">'+esc(label)+'</span><strong class="'+(str.length>7?'dc-detail-compact-value':'')+'"'+(full?' aria-label="'+escAttr(full)+'" title="'+escAttr(full)+'"':'')+'>'+esc(str)+'</strong>'+(note?'<small>'+esc(note)+'</small>':'')+'</div>';
 }
 function detailLink(path,label,cls=''){return '<a class="'+escAttr(cls)+'" href="'+appHref(path)+'" data-portal-link="'+escAttr(path)+'">'+label+'</a>'}
 function detailStatus(info){
@@ -113,7 +113,7 @@ function detailSetCert(page,cert,units){
   const name=String(cert);box.classList.remove('gold','platinum','diamond','silver');
   box.classList.add(/diamond/i.test(name)?'diamond':/platinum/i.test(name)?'platinum':/silver/i.test(name)?'silver':'gold');
   box.querySelector('[data-cert-title]').textContent=name;
-  box.querySelector('[data-cert-units]').textContent=units===null?'Daegon certification':fmtNum(units)+' total units';
+  box.querySelector('[data-cert-units]').textContent=units===null?'Daegon certification':fmtSalesUnits(units)+' total units';
   box.hidden=false;
 }
 function detailTotalsPanel(kind){
@@ -192,7 +192,7 @@ function detailMove(r,i,runs,dates){
 function detailHistoryRows(info,limit){
   const def=DC_DETAIL_CHARTS[info.id],dates=new Set(info.dates||[]),rows=info.runs.map((r,i)=>({r,i})).reverse().slice(0,limit);
   return '<table class="dc-detail-history"><thead><tr><th>Chart week</th><th>Rank</th><th>Move</th><th>'+esc(def.metric)+'</th></tr></thead><tbody>'+rows.map(({r,i})=>{
-    const move=detailMove(r,i,info.runs,dates),value=info.officialPending?null:detailValue(r[def.field]),streams=['streams','audience'].includes(def.field);
+    const move=detailMove(r,i,info.runs,dates),value=info.officialPending?null:detailValue(r[def.field]),streams=def.field==='streams'?'streams':def.field==='points'?'points':def.field==='audience'?'audience':'salesUnits';
     return '<tr><td>'+detailLink(chartPath(info.id,r.date),esc(fmtShort(r.date))+' <i class="fas fa-chevron-right" aria-hidden="true"></i>')+'</td><td class="rank'+(Number(r.position)===1?' no1':'')+'">#'+Number(r.position)+'</td><td class="dc-detail-move'+move.cls+'">'+esc(move.text)+'</td><td>'+esc(detailNumber(value,streams))+'</td></tr>';
   }).join('')+'</tbody></table>';
 }
@@ -293,21 +293,21 @@ async function renderItemDetailExact(kind,slug,found,primaryData){
   const rawTotal=primary.runs.some(r=>detailValue(r.totalUnits)!==null);
   if(rawTotal){const initial=detailOfficialTotals(primary.runs,kind);detailSetCert(page,initial.cert,initial.units)}
   const live=()=>routeStamp===routeEpoch&&page.isConnected;
-  const pendingValue=(id,field,streams=false)=>{
+  const pendingValue=(id,field,streams='salesUnits')=>{
     const result=results.get(id);if(!result||result.status==='loading')return '…';
     if(result.status!=='ready')return '—';
     return detailNumber(detailSum(result.info.runs,field),streams);
   };
   const updateTotals=()=>{
     if(!live())return;
-    const v=official,units=officialDone?detailNumber(v?.units):'…',points=officialDone?detailNumber(v?.points):'…';
+    const v=official,units=officialDone?detailNumber(v?.units):'…',points=officialDone?detailNumber(v?.points,'points'):'…';
     const required=kind==='song'?['streamingSongs','digitalSongsSales','radioSongs']:['topStreamingAlbums','topAlbumSales'];
     const status=required.some(id=>results.get(id)?.status==='error')||officialDone&&!official;
     page.querySelector('[data-detail-totals]').innerHTML=(kind==='song'?detailMetric('Total points',points,'Sum of published weekly points',true):'')+
       detailMetric('Total units',units,'Published cumulative units',kind==='album')+
       detailMetric('Sales',pendingValue(kind==='song'?'digitalSongsSales':'topAlbumSales','sales'),'Charted weeks only')+
-      detailMetric('Streams',pendingValue(kind==='song'?'streamingSongs':'topStreamingAlbums','streams',true),'Charted weeks only')+
-      (kind==='song'?detailMetric('Radio audience',pendingValue('radioSongs','audience',true),'Sum of weekly audience'):'');
+      detailMetric('Streams',pendingValue(kind==='song'?'streamingSongs':'topStreamingAlbums','streams','streams'),'Charted weeks only')+
+      (kind==='song'?detailMetric('Radio audience',pendingValue('radioSongs','audience','audience'),'Sum of weekly audience'):'');
     page.querySelector('[data-detail-total-note]').textContent=status?'Some totals could not be loaded. Select the affected chart in Trajectory to retry.':'Sales, streams and radio audience use the component chart records; totals reflect charted weeks, not global consumption.';
     if(official)detailSetCert(page,official.cert,official.units);
   };
@@ -441,7 +441,7 @@ async function renderArtistDetailExact(slug,found,primaryData){
       const c=detailArtistConsumptionTotals(songsData,albumsData,artistName);
       const byDate=new Map(officialRuns.map(r=>[r.date,r]));for(const r of primary.runs){r.units=byDate.get(r.date)?.units??'';r.points=byDate.get(r.date)?.points??''}
       primary.officialPending=false;refreshTrajectory();
-      page.querySelector('[data-detail-totals]').innerHTML=detailMetric('Units',detailNumber(c.units),'Songs + albums',true)+detailMetric('Sales',detailNumber(c.sales),'Songs + albums')+detailMetric('Streaming',detailNumber(c.streams,true),'Songs + albums')+detailMetric('Total Artist Points',detailNumber(v.units),'Artist 50 only');
+      page.querySelector('[data-detail-totals]').innerHTML=detailMetric('Units',detailNumber(c.units),'Songs + albums',true,fmtMetricFull('units',c.units)+' units')+detailMetric('Sales',detailNumber(c.sales),'Songs + albums',false,fmtMetricFull('sales',c.sales)+' sales')+detailMetric('Streaming',detailNumber(c.streams,'streams'),'Songs + albums',false,fmtMetricFull('streams',c.streams)+' streams')+detailMetric('Total Artist Points',detailNumber(v.units,'points'),'Artist 50 only');
       page.querySelector('[data-detail-total-note]').textContent='Sales, Streaming and Units sum every credited song and album (lead, duet and featured), each distinct work counted once per charted week: '+c.songs+' songs + '+c.albums+' albums. Artist Points are separate and come only from the Artist 50.';
     }).catch(()=>{if(live())page.querySelector('[data-detail-totals]').innerHTML=detailMetric('Units','—','Could not load totals')+detailMetric('Sales','—')+detailMetric('Streaming','—')+detailMetric('Total Artist Points','—')});
   }));

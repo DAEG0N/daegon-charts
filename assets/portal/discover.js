@@ -70,7 +70,7 @@ async function renderBattle(){
       '<h2>'+esc(name)+'</h2><div class="ref-battle-score">'+score+'</div></div>';
     const statRows=[
       ["#1's",'totalNo1s'],["Top 10's",'totalTop10s'],['Weeks','totalWeeks'],['Entries','totalEntries'],[selectedChart==='artists'?'Artist Points':'Units','totalUnits']
-    ].map(([label,k])=>'<div class="ref-battle-stat"><div class="ref-battle-stat-label">'+label+'</div><div class="ref-battle-stat-values"><strong class="'+(s1[k]>s2[k]?'better':'')+'">'+(k==='totalUnits'?fmtNum(s1[k]):s1[k])+'</strong><i class="fas fa-arrows-alt-h"></i><strong class="'+(s2[k]>s1[k]?'better':'')+'">'+(k==='totalUnits'?fmtNum(s2[k]):s2[k])+'</strong></div></div>').join('');
+    ].map(([label,k])=>'<div class="ref-battle-stat"><div class="ref-battle-stat-label">'+label+'</div><div class="ref-battle-stat-values"><strong class="'+(s1[k]>s2[k]?'better':'')+'">'+(k==='totalUnits'?(selectedChart==='artists'?fmtNum(s1[k]):fmtSalesUnits(s1[k])):s1[k])+'</strong><i class="fas fa-arrows-alt-h"></i><strong class="'+(s2[k]>s1[k]?'better':'')+'">'+(k==='totalUnits'?(selectedChart==='artists'?fmtNum(s2[k]):fmtSalesUnits(s2[k])):s2[k])+'</strong></div></div>').join('');
     if(routeStamp!==routeEpoch)return;
     portalEl.innerHTML=shellHtml('<div class="ref-battle-page">'+
       refHero('BATTLE','Chart Battle','Select two artists and a chart to see who dominates').replace('<h1>','<h1><i class="fas fa-bolt"></i> ')+

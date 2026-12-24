@@ -363,13 +363,25 @@ function fmtDate(d){try{return new Date(d+'T00:00:00').toLocaleDateString('en-US
 function fmtShort(d){try{return new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'})}catch{return d}}
 function itemKey(e){return (e.name||'').toLowerCase()+'|'+(e.artist||'').toLowerCase()}
 function computeChartPoints(position,chartId){const n=['songs','streamingSongs','radioSongs','digitalSongsSales'].includes(chartId)?100:50;return Math.round(1000*Math.pow(Math.max(0,(n-position+1))/n,1.5))}
+// Chart-app values are actual thousands from the sheet: sales/units
+// 1,000 = 1,000 and 1,000,000 = 1M; streams 1,000 = 1M and 1,000,000 = 1B.
+function fmtAbbreviated(actual){
+  const v=Number(actual||0),a=Math.abs(v);
+  const trim=(x,d=3)=>x.toLocaleString('en-US',{maximumFractionDigits:d});
+  if(a>=1e12)return trim(v/1e12)+'T';
+  if(a>=1e9)return trim(v/1e9)+'B';
+  if(a>=1e6)return trim(v/1e6)+'M';
+  return trim(v,1);
+}
 function formatValue(v,chartId,isStream=false){
-  const num=toInt(v);if(!num)return String(v??'-')||'-';
-  if((isStream||['radioSongs','topStreamingAlbums','streamingSongs'].includes(chartId))){
-    if(num>=1000000)return (num/1000000).toFixed(1).replace(/\.0$/,'')+'B';
-    if(num>=1000)return Math.round(num/1000)+'M';
+  const num=parseDecimal(v);if(!num)return String(v??'-')||'-';
+  if(isStream==='audience'||chartId==='radioSongs'){
+    if(Math.abs(num)>=1000000)return (num/1000000).toFixed(1).replace(/\.0$/,'')+'B';
+    if(Math.abs(num)>=1000)return (num/1000).toLocaleString('en-US',{maximumFractionDigits:1})+'M';
+    return num.toLocaleString('en-US');
   }
-  return num.toLocaleString('en-US');
+  if(isStream===true||['topStreamingAlbums','streamingSongs'].includes(chartId))return fmtAbbreviated(num*1000);
+  return fmtAbbreviated(num);
 }
 function parseDecimal(v){let x=String(v??'').trim().replace(/\s/g,'');if(!x||x==='-')return 0;if(/^[-+]?\d{1,3}(?:\.\d{3})+,\d+$/.test(x))x=x.replace(/\./g,'').replace(',','.');else if(/^[-+]?\d+,\d+$/.test(x))x=x.replace(',','.');const n=Number(x);return Number.isFinite(n)?n:0}
 function formatPoints(v){const n=parseDecimal(v);return n?n.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1}):''}
@@ -652,7 +664,7 @@ function detailFields(e,cfg){
   }else if(cfg.id==='songs'){
     if(e.points)out.push(['Points',formatValue(e.points,cfg.id)]);
     out.push(['Streams',formatValue(e.streams,cfg.id,true)]);
-    if(e.airplay)out.push(['Airplay',formatValue(e.airplay,cfg.id,true)]);
+    if(e.airplay)out.push(['Airplay',formatValue(e.airplay,cfg.id,'audience')]);
     out.push(['Sales',formatValue(e.sales,cfg.id)],['Units',formatValue(e.units,cfg.id)]);
     if(e.totalUnits)out.push(['Total Units',formatValue(e.totalUnits,cfg.id)]);
   }else if(cfg.id==='albums'){
@@ -660,7 +672,7 @@ function detailFields(e,cfg){
     if(e.totalUnits)out.push(['Total Units',formatValue(e.totalUnits,cfg.id)]);
     out.push(['Pure Sales',formatValue(e.sales,cfg.id)],['SEA',formatValue(e.streams,cfg.id,true)]);
   }else if(cfg.id==='radioSongs'){
-    out.push(['Audience',formatValue(e.audience||e.units,cfg.id,true)]);
+    out.push(['Audience',formatValue(e.audience||e.units,cfg.id,'audience')]);
   }else if(cfg.id==='topStreamingAlbums'||cfg.id==='streamingSongs'){
     out.push(['Streams',formatValue(e.streams||e.units,cfg.id,true)]);
     if(e.totalStreams)out.push(['Total Streams',formatValue(e.totalStreams,cfg.id,true)]);
@@ -688,9 +700,9 @@ function copyText(e,cfg,date,data,run=runEntries(e,data,date)){
   let detail='';
   if(cfg.kind==='album'&&isNew){
     const units=toInt(e.units),streams=toInt(e.streams),sales=toInt(e.sales),parts=[];
-    if(streams)parts.push((streams/1000).toLocaleString('en-US')+' million on-demand streams');
-    if(sales)parts.push(sales.toLocaleString('en-US')+' pure sales');
-    detail=(units?units.toLocaleString('en-US'):'')+(parts.length?' ['+parts.join(' | ')+'].':'.');
+    if(streams)parts.push(formatValue(streams,cfg.id,true)+' on-demand streams');
+    if(sales)parts.push(formatValue(sales,cfg.id)+' pure sales');
+    detail=(units?formatValue(units,cfg.id):'')+(parts.length?' ['+parts.join(' | ')+'].':'.');
   }else if(cfg.id==='artists'&&e.points){
     detail=formatPoints(e.points)+' Artist Points';
   }else if(cfg.kind==='album'&&e.units){
@@ -2186,9 +2198,9 @@ async function generateDaegon100FullImage(entries,cfg,date){
 
   // Component charts for the same week (or the latest available up to it).
   const compDefs=[
-    {id:'streamingSongs',label:'Streaming Songs',icon:svgStream,metric:e=>num(e?.streams),metricText:v=>v?(v/1000).toFixed(v%1000?1:0).replace(/\.0$/,'')+' million':'',songsField:'streams'},
+    {id:'streamingSongs',label:'Streaming Songs',icon:svgStream,metric:e=>num(e?.streams),metricText:v=>v?formatValue(v,'streamingSongs',true):'',songsField:'streams'},
     {id:'radioSongs',label:'Radio Songs',icon:svgRadio,metric:e=>num(e?.audience||e?.units),metricText:v=>v?(v/1000).toFixed(1).replace(/\.0$/,'')+' million':'',songsField:'airplay'},
-    {id:'digitalSongsSales',label:'Digital Song Sales',icon:'$$',metric:e=>num(e?.sales),metricText:v=>v?v.toLocaleString('en-US'):'',songsField:'sales'}
+    {id:'digitalSongsSales',label:'Digital Song Sales',icon:'$$',metric:e=>num(e?.sales),metricText:v=>v?formatValue(v,'digitalSongsSales'):'',songsField:'sales'}
   ];
   const comps=await Promise.all(compDefs.map(async def=>{
     try{
@@ -2368,9 +2380,9 @@ async function generateDaegon100FullImage(entries,cfg,date){
   if(top.album&&top.album!=='-')creditCells.push(['ALBUM',top.album]);
   if(num(top.points))creditCells.push(['POINTS',num(top.points).toLocaleString('en-US')]);
   if(certText(top))creditCells.push(['CERTIFICATION',certText(top)]);
-  if(num(top.totalUnits))creditCells.push(['TOTAL UNITS',num(top.totalUnits).toLocaleString('en-US')]);
+  if(num(top.totalUnits))creditCells.push(['TOTAL UNITS',formatValue(top.totalUnits,'albums')]);
   if(top.peak)creditCells.push(['PEAK','No. '+top.peak]);
-  if(num(top.units))creditCells.push(['UNITS',num(top.units).toLocaleString('en-US')]);
+  if(num(top.units))creditCells.push(['UNITS',formatValue(top.units,'albums')]);
   const credits=creditCells.slice(0,4);
   while(credits.length<4)credits.push(['','']);
   const creditsHtml='<div style="display:grid;grid-template-columns:1fr 1fr;border:1px solid #d4d4d4;box-sizing:border-box;height:82px;flex-shrink:0">'

@@ -329,6 +329,21 @@ function fmtNumber(v) {
   if (v === null || v === undefined || v === "" || isNaN(+v)) return "—";
   return new Intl.NumberFormat("en-US", { maximumFractionDigits: 1 }).format(+v);
 }
+function fmtAbbreviated(actual) {
+  var v = +actual || 0, a = Math.abs(v);
+  function trim(x) { return new Intl.NumberFormat("en-US", { maximumFractionDigits: 3 }).format(x); }
+  if (a >= 1e12) return trim(v / 1e12) + "T";
+  if (a >= 1e9) return trim(v / 1e9) + "B";
+  if (a >= 1e6) return trim(v / 1e6) + "M";
+  return fmtNumber(v);
+}
+function fmtComponent(key, value, isArtist) {
+  if (value === null || value === undefined || value === "" || isNaN(+value)) return "—";
+  if (isArtist || key === "points" || key === "radio") return fmtNumber(value);
+  if (key === "streaming") return fmtAbbreviated(+value * 1000);
+  if (key === "sales") return fmtAbbreviated(+value);
+  return fmtNumber(value);
+}
 function pick(obj, keys) {
   for (var i = 0; i < keys.length; i++) {
     if (obj && obj[keys[i]] !== undefined && obj[keys[i]] !== null && obj[keys[i]] !== "") {
@@ -504,7 +519,7 @@ function renderRows(chart) {
           : key === "sales" ? entry.albumsPoints
           : key === "radio" ? entry.radioPoints : entry.points)
         : entry[key];
-      td.textContent = fmtNumber(value);
+      td.textContent = fmtComponent(key, value, isArtist);
       tr.appendChild(td);
     });
 

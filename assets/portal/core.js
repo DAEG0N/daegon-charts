@@ -264,12 +264,30 @@ function rankPoints(pos,chartId){
   return Math.round(1000*Math.pow(Math.max(0,(n-pos+1))/n,1.5));
 }
 function fmtNum(n){return Number(n||0).toLocaleString('en-US',{maximumFractionDigits:1})}
-// Streaming sheet values represent thousands of streams; format only for display.
-function fmtYecStreams(n){
-  const v=Number(n||0);
-  const scale=v>=1000000?1000000:v>=1000?1000:1;
-  const suffix=scale===1000000?'B':scale===1000?'M':'K';
-  return (v/scale).toLocaleString('en-US',{maximumFractionDigits:3})+suffix;
+// Display nomenclature (values in the portal are internal units):
+// sales/units 1 = 1,000 and 1,000 = 1M; streams 1 = 1M and 1,000 = 1B.
+function fmtAbbreviated(actual){
+  const v=Number(actual||0),a=Math.abs(v);
+  const trim=(x,d=3)=>x.toLocaleString('en-US',{maximumFractionDigits:d});
+  if(a>=1e12)return trim(v/1e12)+'T';
+  if(a>=1e9)return trim(v/1e9)+'B';
+  if(a>=1e6)return trim(v/1e6)+'M';
+  return trim(v,1);
+}
+function fmtSalesUnits(n){return fmtAbbreviated(Number(n||0)*1000)}
+function fmtStreams(n){return fmtAbbreviated(Number(n||0)*1000000)}
+function fmtYecStreams(n){return fmtStreams(n)}
+function fmtMetricValue(label,n){
+  const l=String(label||'').toLowerCase();
+  if(l.includes('stream'))return fmtStreams(n);
+  if(l.includes('sales')||l.includes('units'))return fmtSalesUnits(n);
+  return fmtNum(n);
+}
+function fmtMetricFull(label,n){
+  const l=String(label||'').toLowerCase();
+  if(l.includes('stream'))return (Number(n||0)*1000000).toLocaleString('en-US',{maximumFractionDigits:0});
+  if(l.includes('sales')||l.includes('units'))return (Number(n||0)*1000).toLocaleString('en-US',{maximumFractionDigits:0});
+  return fmtNum(n);
 }
 function escAttr(v){return esc(String(v??''))}
 function iconFor(kind){return kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music'}

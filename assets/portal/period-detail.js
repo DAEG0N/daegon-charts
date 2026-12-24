@@ -35,7 +35,7 @@ async function renderPeriod(type,chartSeg){
       const isFirst=e.position===1;
       const expanded=openDetails.has(key);
       const mainMetric=metricLabel;
-      const mainNumber=metricLabel==='TOTAL STREAMS'?fmtYecStreams(e.totalUnits):fmtNum(e.totalUnits||0);
+      const mainNumber=fmtMetricValue(metricLabel,e.totalUnits||0);
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle Year-End details" aria-expanded="'+expanded+'" data-yec-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
@@ -236,7 +236,7 @@ async function renderDecadeDetailExact(chartSeg){
       const isFirst=e.position===1;
       const expanded=false;
       const mainMetric='TOTAL '+(artistView?.metric|| (weeklyId==='songs'?'points':'units')).toUpperCase();
-      const mainNumber=fmtNum(e.totalMetric);
+      const mainNumber=fmtMetricValue(mainMetric,e.totalMetric);
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle decade-end details" aria-expanded="'+expanded+'" data-decade-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
@@ -343,7 +343,7 @@ async function renderGoat(chartSeg){
   const metricValue=e=>{
     if(sort==='performance'){
       const n=Number(chartSeg==='goatSongs'?e.totalPoints:e.chartPerformance)||0;
-      return n.toLocaleString('en-US',{maximumFractionDigits:1})+(chartSeg==='goatSongs'?' points':' performance');
+      return cfg.metric?fmtMetricValue(cfg.metricLabel,n):n.toLocaleString('en-US',{maximumFractionDigits:1})+(chartSeg==='goatSongs'?' points':' performance');
     }
     return (e.weeks||0)+' weeks';
   };
@@ -391,7 +391,7 @@ async function renderGoat(chartSeg){
       const isFirst=e.position===1;
       const expanded=openDetails.has(key);
       const mainMetric=sort==='chartPerformance'?'CHART PERFORMANCE':sort==='units'?(chartSeg==='goatArtists'?'TOTAL ARTIST POINTS':'TOTAL UNITS'):(sort==='weeks'?'WEEKS ON CHART':(cfg.metricLabel?cfg.metricLabel.toUpperCase():chartSeg==='goatSongs'?'TOTAL POINTS':'CHART PERFORMANCE'));
-      const mainNumber=sort==='chartPerformance'?fmtNum(e.chartPerformance):sort==='units'?fmtNum(e.totalUnits):(sort==='weeks'?fmtNum(e.weeks):(chartSeg==='goatSongs'?fmtNum(e.totalPoints):Number(e.chartPerformance||0).toLocaleString('en-US',{maximumFractionDigits:1})));
+      const mainNumber=sort==='chartPerformance'?fmtNum(e.chartPerformance):sort==='units'?(chartSeg==='goatArtists'?fmtNum(e.totalUnits):fmtSalesUnits(e.totalUnits)):sort==='weeks'?fmtNum(e.weeks):chartSeg==='goatSongs'?fmtNum(e.totalPoints):cfg.metric?fmtMetricValue(cfg.metricLabel,e.chartPerformance):fmtNum(e.chartPerformance);
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle GOAT details" aria-expanded="'+expanded+'" data-goat-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
