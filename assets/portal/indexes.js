@@ -119,7 +119,7 @@ async function renderYearEndIndex(){
     const entries=cards.filter(x=>x.status==='fulfilled').flatMap(x=>x.value).filter(x=>x.rows.length);
     root.innerHTML=entries.length?'<div class="yec-browser-grid">'+entries.map((c,i)=>{
       const e=c.rows[0],art='<div class="yec-browser-art">'+refThumb(e,c.kind,true)+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
-      const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(e.artist):'')+'</span>';
+      const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(formatArtistCredit(e.artist)):'')+'</span>';
       if(c.id){const path='/year-end/'+c.id+'?year='+encodeURIComponent(year);return '<a class="yec-browser-card" href="'+escAttr(appHref(path))+'" data-portal-link="'+escAttr(path)+'">'+art+copy+'</a>'}
       return '<button type="button" class="yec-browser-card" data-yec-browser-card="'+i+'" aria-expanded="false">'+art+copy+'</button>';
     }).join('')+'</div>':'<p>No rankings available for this year and category.</p>';
@@ -338,7 +338,7 @@ async function renderNumberOnes(){
     const cards=datasets.map((data,i)=>{
       const id=ids[i],cfg=charts[id],entry=(data.entriesByDate[selected]||[]).find(e=>e.position===1);
       if(!entry)return '<div class="ref-no1-card"><div class="ref-no1-empty">No data</div></div>';
-      return '<div class="ref-no1-card"><div class="ref-no1-body">'+refThumb(entry,cfg.kind)+'<div class="ref-no1-copy"><div class="ref-no1-chart">'+esc(cfg.title)+'</div><div class="ref-no1-title">'+entityLink(entry,cfg.kind)+'</div>'+(cfg.kind!=='artist'?'<div class="ref-no1-artist">'+esc(portalArtist(entry.artist))+'</div>':'')+'</div></div><a class="ref-no1-view" href="'+appHref(chartPath(id,selected))+'">View Chart →</a></div>';
+      return '<div class="ref-no1-card"><div class="ref-no1-body">'+refThumb(entry,cfg.kind)+'<div class="ref-no1-copy"><div class="ref-no1-chart">'+esc(cfg.title)+'</div><div class="ref-no1-title">'+entityLink(entry,cfg.kind)+'</div>'+(cfg.kind!=='artist'?'<div class="ref-no1-artist">'+artistLink(entry.artist)+'</div>':'')+'</div></div><a class="ref-no1-view" href="'+appHref(chartPath(id,selected))+'">View Chart →</a></div>';
     }).join('');
     if(routeStamp!==routeEpoch)return;
     portalEl.innerHTML=shellHtml(

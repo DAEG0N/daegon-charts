@@ -701,7 +701,7 @@ function copyText(e,cfg,date,data,run=runEntries(e,data,date)){
   else annotation='*peak: #'+e.peak+'*';
   const weeksPart=isNew?'':'['+e.weeks+' weeks].';
   const copyTitle=cfg.id==='songs'?'100 Songs':cfg.title;
-  const artistPart=cfg.kind==='artist'?'':(cfg.kind==='song'&&DC_CREDIT!=='apple'?chartSongCredit(e).text:e.artist)+(isNew?'.':'');
+  const artistPart=cfg.kind==='artist'?'':(cfg.kind==='song'&&DC_CREDIT!=='apple'?chartSongCredit(e).text:formatWeeklyCredit(e.artist))+(isNew?'.':'');
   return ['Daegon\'s '+copyTitle+':',pos,(cfg.kind==='song'&&DC_CREDIT!=='apple'?visibleChartTitle(e.name):e.name)+(cfg.kind==='artist'?(isNew?'.':'') : ','),artistPart,detail,weeksPart,isNew?'':annotation].filter(Boolean).join(' ')+'\n\nChart dated '+fmtDate(date)+'.';
 }
 
@@ -1191,6 +1191,7 @@ function weeklyEntityHref(e,kind){
   return '/'+kind+'/'+weeklyEntitySlug(e,kind);
 }
 function weeklyEntityLink(e,kind,text){
+  if(kind==='artist')return weeklyArtistLink(e.name||e.artist||'');
   return '<a class="weekly-entity-link" href="'+weeklyEntityHref(e,kind)+'">'+esc(text)+'</a>';
 }
 function weeklyAlbumLink(album,artist){
@@ -1198,9 +1199,34 @@ function weeklyAlbumLink(album,artist){
   if(!name)return '';
   return weeklyEntityLink({name,artist:artist||''},'album',name);
 }
+// Ampersand separates credited artists: each one links to their own page
+// and counts on their own. Protected group names stay one entity.
+const WEEKLY_CREDIT_PROTECTED=['Christine and the Queens','Elvira, Mistress of the Dark','Tyler, The Creator','Tyler, the Creator','Secos & Molhados','Selena Gomez & the Scene','Macklemore & Ryan Lewis','Jorge & Mateus','Maiara & Maraisa','Zé Neto & Cristiano','Chitãozinho & Xororó','Simon & Garfunkel','Mumford & Sons','Years & Years','Jesse & Joy','Thaeme & Thiago','Maria Cecília & Rodolfo','João Bosco & Vinícius','Chico Science & Nação Zumbi','Francisco, el Hombre','Earth, Wind & Fire','Pasek & Paul'];
+function splitWeeklyCreditNames(segment){
+  let text=String(segment||'');
+  const saved=[];
+  for(const name of WEEKLY_CREDIT_PROTECTED){
+    const at=text.toLowerCase().indexOf(name.toLowerCase());
+    if(at>=0){saved.push(text.slice(at,at+name.length));text=text.slice(0,at)+'\u0001'+(saved.length-1)+'\u0002'+text.slice(at+name.length)}
+  }
+  return text.split(/\s*(?:,|&|\band\b)\s*/i)
+    .map(part=>part.replace(/\u0001(\d+)\u0002/g,(m,i)=>saved[Number(i)]).trim())
+    .filter(Boolean);
+}
+function joinCreditNames(names){
+  const list=(names||[]).filter(Boolean);
+  if(list.length<2)return list.join('');
+  return list.slice(0,-1).join(', ')+' & '+list[list.length-1];
+}
+function formatWeeklyCredit(artist){
+  const names=splitWeeklyCreditNames(artist);
+  return names.length?joinCreditNames(names.map(displayArtist)):displayArtist(artist);
+}
 function weeklyArtistLink(artist){
-  const name=displayArtist(artist);
-  return '<a class="weekly-entity-link weekly-artist-link" href="/artist/'+weeklyEntitySlug({name:artist},'artist')+'">'+esc(name)+'</a>';
+  const names=splitWeeklyCreditNames(artist);
+  const one=value=>'<a class="weekly-entity-link weekly-artist-link" href="/artist/'+weeklyEntitySlug({name:value},'artist')+'">'+esc(displayArtist(value))+'</a>';
+  if(names.length<2)return one(String(artist||'').trim());
+  return joinCreditNames(names.map(one));
 }
 
 function metricsHtml(e){
@@ -1300,17 +1326,23 @@ function displayArtist(name){return smartDisplayCase(name,{artist:true})}
 function chartTitleCollaboration(name){
   const match=String(name||'').match(/\s*[\(\[]\s*(with|feat\.?|ft\.?|featuring)\s+([^\)\]]+)[\)\]]\s*$/i);
   if(!match)return null;
-  const collaborators=match[2].split(/\s*(?:,|\s+&\s+|\s+and\s+)\s*/i).map(x=>x.trim()).filter(Boolean);
+  const collaborators=splitWeeklyCreditNames(match[2]);
   return collaborators.length?{joiner:/^with$/i.test(match[1])?' & ':' feat. ',collaborators}:null;
 }
 function chartSongCredit(e){
   const primary=String(e.artist||'');
   const credit=chartTitleCollaboration(e.name);
-  if(!credit)return {text:primary,html:weeklyArtistLink(primary)};
-  const collaborators=credit.collaborators.filter(name=>!primary.split(/\s*(?:,|&| feat\.? | and )\s*/i).some(x=>x.trim().toLowerCase()===name.toLowerCase()));
+  if(!credit)return {text:formatWeeklyCredit(primary),html:weeklyArtistLink(primary)};
+  const primaryNames=splitWeeklyCreditNames(primary);
+  const collaborators=credit.collaborators.flatMap(x=>splitWeeklyCreditNames(x))
+    .filter(name=>!primaryNames.some(x=>x.toLowerCase()===name.toLowerCase()));
+  if(credit.joiner===' & '){
+    const all=[...primaryNames,...collaborators];
+    return {text:joinCreditNames(all.map(displayArtist)),html:joinCreditNames(all.map(x=>weeklyArtistLink(x)))};
+  }
   return {
-    text:primary+collaborators.map(x=>credit.joiner+x).join(''),
-    html:weeklyArtistLink(primary)+collaborators.map(x=>credit.joiner+weeklyArtistLink(x)).join('')
+    text:formatWeeklyCredit(primary)+(collaborators.length?' feat. '+joinCreditNames(collaborators.map(displayArtist)):''),
+    html:weeklyArtistLink(primary)+(collaborators.length?' feat. '+joinCreditNames(collaborators.map(x=>weeklyArtistLink(x))):'')
   };
 }
 function chartRowArtistHtml(e,kind){return kind==='song'&&DC_CREDIT!=='apple'?chartSongCredit(e).html:weeklyArtistLink(e.artist)}
@@ -1533,7 +1565,7 @@ function renderDropouts(data,date){
             '</div>'+
             '<div class="dropout-info">'+
               '<div class="dropout-name">'+esc(e.name)+'</div>'+
-              (cfg.kind!=='artist'?'<div class="dropout-artist">'+esc(e.artist)+'</div>':'')+
+              (cfg.kind!=='artist'?'<div class="dropout-artist">'+weeklyArtistLink(e.artist)+'</div>':'')+
               '<div class="dropout-meta">'+
                 '<span>LW: <strong>#'+esc(e.position)+'</strong></span>'+
                 (e.peak?'<span>Peak: <strong>#'+esc(e.peak)+'</strong></span>':'')+
@@ -1860,7 +1892,7 @@ async function generateDaegon100Top10Image(entries,cfg,date,model){
     return lower.charAt(0).toUpperCase()+lower.slice(1);
   });
   const creditText=entry=>{
-    let artist=displayArtist(entry.artist);
+    let artist=formatWeeklyCredit(entry.artist);
     let extra=chartImageFeatText(entry);
     if(!extra){
       const m=String(entry.name||'').match(/\s*[\(\[]\s*(with|feat\.?|ft\.?|featuring)\s+([^\]\)]+)[\]\)]\s*$/i);
@@ -2027,7 +2059,7 @@ async function generateTop10ChartImage(entries,cfg,date){
       artistWrap.style.cssText='flex:0 0 30%;min-width:0;text-align:right;margin-left:12px;margin-right:12px;position:relative;z-index:1';
       const artist=document.createElement('div');
       artist.style.cssText='font-size:'+(no1?'27px':'24px')+';color:#f1f1f1;line-height:1.16;white-space:normal;overflow-wrap:anywhere;word-break:normal';
-      artist.textContent=displayArtist(entry.artist);
+      artist.textContent=formatWeeklyCredit(entry.artist);
       artistWrap.appendChild(artist);
 
       const feat=chartImageFeatText(entry);
@@ -2092,7 +2124,7 @@ async function generateDaegon100FullImage(entries,cfg,date){
   const fmtPct=p=>p==null?'':(p>0?svgTri('up','currentColor',10)+' ':p<0?svgTri('down','currentColor',10)+' ':'')+Math.abs(p).toFixed(Math.abs(p)%1?1:0)+'%';
   const ordinal=n=>{const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
   const titleOf=e=>displayTitle(e?.name||'');
-  const artistOf=e=>displayArtist(e?.artist||'');
+  const artistOf=e=>formatWeeklyCredit(e?.artist||'');
   const certText=e=>{
     const c=String(e?.certification||'').trim();
     if(!c||c==='-')return'';
@@ -2509,7 +2541,7 @@ async function generateFullChartImage(entries,cfg,date){
 
     if(!isArtist){
       ctx.fillStyle='#555';ctx.font='400 24px '+F;
-      let artistStr=displayArtist(top.artist);
+      let artistStr=formatWeeklyCredit(top.artist);
       const feat=chartImageFeatText(top); if(feat)artistStr+=' '+feat;
       ctx.fillText(chartImageTrunc(ctx,artistStr,detW),detX,artY+48);
     }
@@ -2570,7 +2602,7 @@ async function generateFullChartImage(entries,cfg,date){
 
       if(!isArtist){
         ctx.fillStyle='#999';ctx.font='400 13px '+F;
-        ctx.fillText(chartImageTrunc(ctx,displayArtist(entry.artist),colArtW-8),cx+4,cy+7);
+        ctx.fillText(chartImageTrunc(ctx,formatWeeklyCredit(entry.artist),colArtW-8),cx+4,cy+7);
       }
       cx+=colArtW;
 

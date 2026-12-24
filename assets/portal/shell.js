@@ -311,16 +311,33 @@ function appleCreditForEntry(entry,targetArtist,catalog,chartDate=''){
   });
   return matches[0]||null;
 }
+function joinCreditNames(names){
+  const list=(names||[]).filter(Boolean);
+  if(list.length<2)return list.join('');
+  return list.slice(0,-1).join(', ')+' & '+list[list.length-1];
+}
+function formatArtistCredit(name){
+  const names=typeof creditedArtists==='function'?creditedArtists(name):[String(name||'').trim()].filter(Boolean);
+  return names.length?joinCreditNames(names.map(portalArtist)):portalArtist(name);
+}
 function appleCreditText(primary,credit){
   const collabs=Array.isArray(credit?.collaborators)?credit.collaborators.filter(Boolean):[];
-  if(!collabs.length)return portalArtist(primary);
-  return portalArtist(primary)+(String(credit?.joiner||' feat. ').trim()==='&'?' & ':' feat. ')+collabs.map(portalArtist).join(String(credit?.joiner||'').trim()==='&'?' & ':', ');
+  if(!collabs.length)return formatArtistCredit(primary);
+  if(String(credit?.joiner||'').trim()==='&')return joinCreditNames([...creditedArtists(primary),...collabs.flatMap(x=>creditedArtists(x))].map(portalArtist));
+  return formatArtistCredit(primary)+' feat. '+joinCreditNames(collabs.flatMap(x=>creditedArtists(x)).map(portalArtist));
+}
+function appleCreditHtml(primary,credit){
+  const collabs=Array.isArray(credit?.collaborators)?credit.collaborators.filter(Boolean):[];
+  if(!collabs.length)return artistLink(primary);
+  if(String(credit?.joiner||'').trim()==='&')return joinCreditNames([...creditedArtists(primary),...collabs.flatMap(x=>creditedArtists(x))].map(x=>artistLink(x)));
+  return artistLink(primary)+' feat. '+joinCreditNames(collabs.flatMap(x=>creditedArtists(x)).map(x=>artistLink(x)));
 }
 function portalEntityName(e,kind,text){
   const value=text??e.name;
   return kind==='artist'?portalArtist(value):(typeof displayTitle==='function'?displayTitle(value):portalText(value));
 }
 function entityLink(e,kind,text){
+  if(kind==='artist'&&text===undefined)return artistLink(e.name||e.artist||'');
   const p=entityPath(e,kind);
   return '<a class="portal-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(portalEntityName(e,kind,text))+'</a>';
 }
@@ -339,7 +356,7 @@ function artistLink(name,text){
   // artist to their own page; protected group names stay one entity.
   const names=typeof creditedArtists==='function'?creditedArtists(artist):[artist];
   if(names.length<2)return one(artist);
-  return names.map(one).join(names.length===2?' & ':', ').replace(/, ([^,]*)$/,' & $1');
+  return joinCreditNames(names.map(one));
 }
 // Featured credits live in the song title in the archive data, in a few
 // real formats: "(feat. X)", "[feat. X]", "(ft. X)", "(featuring X)",

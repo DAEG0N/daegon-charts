@@ -360,7 +360,7 @@ function editorialLeaderCards(cards){
   if(!entries.length)return '<p>No rankings available for this category.</p>';
   return '<div class="yec-browser-grid">'+entries.map(c=>{
     const e=c.entry,art='<div class="yec-browser-art">'+refThumb(e,c.kind,true)+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
-    const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(e.artist):'')+'</span>';
+    const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(formatArtistCredit(e.artist)):'')+'</span>';
     return '<a class="yec-browser-card" href="'+escAttr(appHref(c.path))+'" data-portal-link="'+escAttr(c.path)+'">'+art+copy+'</a>';
   }).join('')+'</div>';
 }

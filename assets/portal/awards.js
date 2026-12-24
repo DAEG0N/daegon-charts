@@ -10,7 +10,7 @@ let awardsAllPromise=null,awardsArtistsCache=null;
 const awardsPath=()=>cleanPath().replace(/\/+$/,'');
 const awardLink=(to,label,cls='')=>'<a class="'+cls+'" data-portal-link="'+to+'" href="'+appHref(to)+'">'+label+'</a>';
 const awardSlug=name=>String(name||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const awardArtistLink=name=>awardLink('/artist/'+awardSlug(name),esc(name||'Unknown'));
+const awardArtistLink=name=>joinCreditNames(creditedArtists(name||'Unknown').map(x=>awardLink('/artist/'+awardSlug(x),esc(x))));
 const awardLoading='<div class="aw-loading" role="status"><span class="aw-spinner"></span>Loading awards...</div>';
 const awardBack=()=>awardLink('/awards','<i class="fas fa-arrow-left"></i> Back to Home','aw-back');
 const awardHeading=(title)=>'<div class="aw-heading"><h2>'+esc(title)+'</h2>'+awardBack()+'</div>';
@@ -81,8 +81,8 @@ function awardArtists(editions){
         a.seen.add(unique);a.nominations++;if(n.status==='Winner')a.wins++;
         a.entries.push({...n,role});
       };
-      add(n.artist,'Main Artist');
-      if(n.feature)n.feature.split(',').forEach(x=>add(x,'Featured Artist'));
+      creditedArtists(n.artist).forEach(x=>add(x,'Main Artist'));
+      if(n.feature)splitCreditNames(n.feature).forEach(x=>add(x,'Featured Artist'));
     }
   const list=[...artists.values()].sort((a,b)=>b.nominations-a.nominations||b.wins-a.wins||a.name.localeCompare(b.name));
   awardsArtistsCache={key:editions.map(x=>x.year).join(','),list};
@@ -100,8 +100,8 @@ function awardForArtist(editions,name){
   for(const ed of editions||[])for(const [category,nominees] of Object.entries(ed.categories||{}))
     for(const n of nominees){
       const roles=[];
-      if(creditNorm(n.artist)===target)roles.push('Main Artist');
-      else if(n.feature&&n.feature.split(',').some(x=>creditNorm(x)===target))roles.push('Featured Artist');
+      if(creditedArtists(n.artist).some(x=>creditNorm(x)===target))roles.push('Main Artist');
+      else if(n.feature&&splitCreditNames(n.feature).some(x=>creditNorm(x)===target))roles.push('Featured Artist');
       for(const role of roles){
         const unique=[n.year,category,n.item,role].join('|');
         if(seen.has(unique))continue;
@@ -141,11 +141,11 @@ function aw2Kind(cat,n){
   if(/album/i.test(cat))return 'album';
   return 'song';
 }
-const aw2ArtistLine=n=>awardArtistLink(n.artist)+(n.feature?' feat. '+n.feature.split(',').map(x=>awardArtistLink(x.trim())).join(', '):'');
+const aw2ArtistLine=n=>awardArtistLink(n.artist)+(n.feature?' feat. '+joinCreditNames(splitCreditNames(n.feature).map(x=>awardArtistLink(x))):'');
 /* Credited artists of a nomination: main artist plus featured artists,
    deduplicated, capped at four slices for the split image. */
 function awardCreditedArtists(n){
-  const names=[n.artist,...String(n.feature||'').split(',')].map(x=>String(x||'').trim()).filter(Boolean);
+  const names=[...creditedArtists(n.artist),...splitCreditNames(n.feature||'')];
   const seen=new Set(),out=[];
   for(const name of names){const key=creditNorm(name);if(seen.has(key))continue;seen.add(key);out.push(name)}
   return out.slice(0,4);
@@ -175,7 +175,7 @@ function aw2Edition(data){
   const rows=cats.map(cat=>{
     const w=data.categories[cat].find(n=>n.status==='Winner')||data.categories[cat][0];
     return '<div class="aw2-winner-row"><div class="aw2-winner-cat">'+esc(cat)+'</div><div class="aw2-winner-artist">'+aw2ArtistLine(w)+'</div>'+
-      '<div class="aw2-winner-work">'+(w.item?'&quot;'+esc(w.item)+'&quot;':esc(w.artist))+'</div>'+
+      '<div class="aw2-winner-work">'+(w.item?'&quot;'+esc(w.item)+'&quot;':esc(formatArtistCredit(w.artist)))+'</div>'+
       '<button type="button" class="aw2-all-nominees" data-aw2-target="aw2-cat-'+awardSlug(cat)+'">ALL NOMINEES &rarr;</button></div>';
   }).join('');
   return sections+'<section class="aw2-category aw2-winners"><h2>WINNERS</h2><div class="aw2-winner-list">'+rows+'</div></section>';

@@ -309,7 +309,7 @@ function detailAwardsHtml(record,artistName){
   const first=Math.min(...years),last=Math.max(...years);
   const rows=record.entries.map(e=>{
     const winner=e.status==='Winner';
-    const artists=esc(e.artist)+(e.feature?' feat. '+esc(e.feature):'');
+    const artists=artistLink(e.artist)+(e.feature?' feat. '+joinCreditNames(splitCreditNames(e.feature).map(x=>artistLink(x))):'');
     const item=String(e.item??'').trim();
     const hasTitle=!!item&&item!=='-'&&item!=='\u2014';
     return '<tr>'+
@@ -382,7 +382,7 @@ async function renderArtistDetailExact(slug,found,primaryData){
         const kind=e.kind,featured=e.role==='featured';
         const credit=featured
           ?'<span class="dc-feat-badge">FEAT.</span> '+artistLink(e.artist)
-          :(kind==='song'?esc(appleCreditText(e.artist,e.apple)):esc(portalArtist(e.artist)));
+          :(kind==='song'?appleCreditHtml(e.artist,e.apple):artistLink(e.artist));
         return '<div class="dc-detail-artist-row"><div class="dc-detail-track-art" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist)+'" data-album="'+escAttr(e.album||'')+'"><i class="fas '+iconFor(kind)+'" aria-hidden="true"></i></div>'+
           '<div class="dc-detail-track-copy">'+detailLink(entityPath(e,kind),esc(e.name),'dc-detail-track-title')+'<small>'+credit+' · Debut '+esc(fmtShort(e.first))+'<br>Peak '+esc(fmtShort(e.peakDate))+(e.no1?' · '+e.no1+' weeks at No. 1':'')+'</small></div>'+
           '<div class="dc-detail-track-stat"><b>#'+e.peak+'</b>Peak</div><div class="dc-detail-track-stat"><b>'+e.weeks+'</b>Weeks</div></div>';
