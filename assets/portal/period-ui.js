@@ -3,7 +3,7 @@
    shared across portal modules. See assets/portal/README.md. */
 'use strict';
 function originalHero(bg,title,subtitle){
-  return '<div class="orig-hero"><div class="orig-hero-bg">'+esc(bg)+'</div><h1>'+esc(title)+'</h1><p>'+esc(subtitle)+'</p></div>';
+  var ghost='';for(var i=0;i<6;i++)ghost+='<span>'+esc(bg)+'</span>';return '<div class="orig-hero"><div class="orig-hero-bg" aria-hidden="true"><div class="orig-hero-track">'+ghost+'</div></div><h1>'+esc(title)+'</h1><p>'+esc(subtitle)+'</p></div>';
 }
 function originalTop5(title,entries,kind,path){
   if(!entries||!entries.length)return '';
