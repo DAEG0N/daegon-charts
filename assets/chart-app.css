@@ -1800,3 +1800,17 @@ body.dc-chart-toolbar .color-legend{display:none!important}
 @media(max-width:340px){
   .m-metrics{flex-wrap:wrap!important;white-space:normal!important}
 }
+
+/* compact-row-proportion-v51 2026-12-24: user diagnosis. Remove the
+   gap between title and artist and let LW / PEAK / WEEKS ON CHART run
+   full width on one line; star and plus sit at the base right and do
+   not need a reserved column. Descenders stay whole via line-height. */
+@media(max-width:767px){
+  .m-title{padding-bottom:0!important}
+  .m-artist{margin-top:0!important;padding-bottom:0!important}
+  .m-metrics,.m-weeks-no1{width:100%!important;max-width:100%!important}
+  .m-metrics{margin-top:5px!important}
+}
+@media(max-width:430px){
+  .m-metrics{margin-top:4px!important}
+}
