@@ -39,15 +39,15 @@
 }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5838624736955714" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/assets/portal/core.css?v=20261224-portal-modules-v2">
-<link rel="stylesheet" href="/assets/portal/responsive.css?v=20261224-portal-modules-v2">
-<link rel="stylesheet" href="/assets/portal/period.css?v=20261224-portal-modules-v2">
-<link rel="stylesheet" href="/assets/portal/detail.css?v=20261224-portal-modules-v2">
-<link rel="stylesheet" href="/assets/portal/parity.css?v=20261224-portal-modules-v2">
-<link rel="stylesheet" href="/assets/portal/awards.css?v=20261224-portal-modules-v2">
-<link rel="stylesheet" href="/assets/portal/chart-beat.css?v=20261224-portal-modules-v2">
-<link rel="stylesheet" href="/assets/portal/awards-edition.css?v=20261224-portal-modules-v2">
-<link rel="stylesheet" href="/assets/portal/motion.css?v=20261224-portal-modules-v2">
+<link rel="stylesheet" href="/assets/portal/core.css?v=20261224-portal-modules-v3">
+<link rel="stylesheet" href="/assets/portal/responsive.css?v=20261224-portal-modules-v3">
+<link rel="stylesheet" href="/assets/portal/period.css?v=20261224-portal-modules-v3">
+<link rel="stylesheet" href="/assets/portal/detail.css?v=20261224-portal-modules-v3">
+<link rel="stylesheet" href="/assets/portal/parity.css?v=20261224-portal-modules-v3">
+<link rel="stylesheet" href="/assets/portal/awards.css?v=20261224-portal-modules-v3">
+<link rel="stylesheet" href="/assets/portal/chart-beat.css?v=20261224-portal-modules-v3">
+<link rel="stylesheet" href="/assets/portal/awards-edition.css?v=20261224-portal-modules-v3">
+<link rel="stylesheet" href="/assets/portal/motion.css?v=20261224-portal-modules-v3">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -96,6 +96,7 @@
     if(drawer){
       drawer.classList.remove('open');
       drawer.setAttribute('aria-hidden','true');
+      if('inert' in drawer)drawer.inert=true;
     }
     if(menu)menu.setAttribute('aria-expanded','false');
     document.documentElement.classList.remove('menu-open');
@@ -104,13 +105,19 @@
   };
   if(menu&&drawer){
     drawer.setAttribute('aria-hidden','true');
+    if('inert' in drawer)drawer.inert=true;
     menu.addEventListener('click',function(){
       const open=!drawer.classList.contains('open');
       closeMenu();
       if(open){
-        drawer.classList.add('open');
+        if('inert' in drawer)drawer.inert=false;
         drawer.setAttribute('aria-hidden','false');
+        void drawer.offsetWidth;
+        drawer.classList.add('open');
         menu.setAttribute('aria-expanded','true');
+        document.documentElement.classList.add('menu-open');
+        document.body.classList.add('menu-open');
+        document.body.style.overflow='hidden';
       }
     });
     drawer.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
@@ -174,6 +181,6 @@ document.querySelectorAll('main .card,main .orig-about-section,main .orig-about-
   }
 });
 })();
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer&&drawer.classList.contains('open')){drawer.classList.remove('open');if(menu){menu.setAttribute('aria-expanded','false');menu.focus()}}});
+document.addEventListener('keydown',function(e){var d=document.getElementById('globalMobileDrawer'),m=document.getElementById('globalMenuToggle');if(e.key==='Escape'&&d&&d.classList.contains('open')){d.classList.remove('open');d.setAttribute('aria-hidden','true');if('inert' in d)d.inert=true;document.documentElement.classList.remove('menu-open');document.body.classList.remove('menu-open');if(document.body.style.overflow==='hidden')document.body.style.removeProperty('overflow');if(m){m.setAttribute('aria-expanded','false');m.focus()}}});
 </script>
 </body></html>
