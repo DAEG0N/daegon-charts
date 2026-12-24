@@ -100,15 +100,15 @@ const weekPicker=document.getElementById('weekPicker'), weekPickerButton=documen
 
 /* Chart control bars (Billboard-style layout, Daegon identity):
    black strip with ALL CHARTS at the right, centered title and week,
-   orange strip with calendar / movements / colored / share icons.
-   Both strips stick under the header; panels open over the page.
+   gray strip with calendar / movements / colored / share icons.
+   Both strips freeze under the header while scrolling; panels open over the page.
    Existing controls are moved into the bars, so bindings keep working. */
 const allChartsBtn=document.createElement('button');
 const allChartsPanel=document.createElement('div');
 const movementsBtn=document.createElement('button');
 const movementsPanel=document.createElement('div');
 const calendarPanel=document.createElement('div');
-let chartToolbar=null,blackBar=null,orangeBar=null;
+let chartToolbar=null,blackBar=null,grayBar=null;
 function positionToolbarPanel(panel,anchor){
   const a=anchor.getBoundingClientRect();
   const width=Math.min(panel===allChartsPanel?420:340,window.innerWidth-24);
@@ -172,11 +172,11 @@ function initChartToolbar(){
   main.insertBefore(blackBar,titleRow);
   main.appendChild(allChartsPanel);
 
-  /* Orange strip: calendar, movements, colored, share icons centered. */
-  orangeBar=document.createElement('div');
-  orangeBar.id='chartToolbar';orangeBar.className='ct-orangebar';
-  orangeBar.setAttribute('role','region');orangeBar.setAttribute('aria-label','Chart controls');
-  chartToolbar=orangeBar;
+  /* Gray strip: calendar, movements, colored, share icons centered. */
+  grayBar=document.createElement('div');
+  grayBar.id='chartToolbar';grayBar.className='ct-graybar';
+  grayBar.setAttribute('role','region');grayBar.setAttribute('aria-label','Chart controls');
+  chartToolbar=grayBar;
 
   /* Calendar icon button opens a panel with Prev / current / Next + weeks. */
   weekPickerButton.innerHTML='<i class="far fa-calendar" aria-hidden="true"></i>';
@@ -226,10 +226,10 @@ function initChartToolbar(){
     imageBtn.setAttribute('aria-label','Generate image');
   }
 
-  orangeBar.append(weekPicker,movementsBtn);
-  if(colorToggle)orangeBar.appendChild(colorToggle);
-  if(imageTools)orangeBar.appendChild(imageTools);
-  titleRow.after(orangeBar);
+  grayBar.append(weekPicker,movementsBtn);
+  if(colorToggle)grayBar.appendChild(colorToggle);
+  if(imageTools)grayBar.appendChild(imageTools);
+  titleRow.after(grayBar);
   main.append(calendarPanel,movementsPanel);
   document.body.classList.add('dc-chart-toolbar');
 
@@ -255,6 +255,38 @@ function initChartToolbar(){
     if(closeAllCharts(true)){e.stopPropagation();return}
     if(movementsPanel.classList.contains('open')){setPanel(movementsPanel,movementsBtn,false);movementsBtn.focus();e.stopPropagation()}
   },true);
+  /* Freeze both strips under the header while scrolling. Placeholders
+     keep the layout height, so freezing never makes the page jump and
+     the strips never disappear, on any browser. */
+  const blackPlaceholder=document.createElement('div');
+  blackPlaceholder.className='ct-bar-placeholder';blackPlaceholder.style.height='46px';
+  blackPlaceholder.setAttribute('aria-hidden','true');
+  blackBar.before(blackPlaceholder);
+  const grayPlaceholder=document.createElement('div');
+  grayPlaceholder.className='ct-bar-placeholder';grayPlaceholder.style.height='72px';
+  grayPlaceholder.setAttribute('aria-hidden','true');
+  grayBar.before(grayPlaceholder);
+  let blackNaturalTop=null,grayNaturalTop=null;
+  function measureBars(){
+    blackNaturalTop=(blackBar.classList.contains('ct-frozen')?blackPlaceholder:blackBar).getBoundingClientRect().top+window.scrollY;
+    grayNaturalTop=(grayBar.classList.contains('ct-frozen')?grayPlaceholder:grayBar).getBoundingClientRect().top+window.scrollY;
+  }
+  function freezeBars(){
+    syncHeaderHeight();
+    const header=document.querySelector('.site-header');
+    const headerH=header?header.offsetHeight:62;
+    if(blackNaturalTop===null||grayNaturalTop===null)measureBars();
+    const freezeBlack=window.scrollY+headerH>=blackNaturalTop;
+    const freezeGray=window.scrollY+headerH+46>=grayNaturalTop;
+    blackBar.classList.toggle('ct-frozen',freezeBlack);
+    blackPlaceholder.style.display=freezeBlack?'block':'none';
+    grayBar.classList.toggle('ct-frozen',freezeGray);
+    grayPlaceholder.style.display=freezeGray?'block':'none';
+  }
+  window.addEventListener('scroll',freezeBars,{passive:true});
+  window.addEventListener('resize',()=>{measureBars();freezeBars()},{passive:true});
+  measureBars();freezeBars();
+
   const reposition=()=>{
     syncHeaderHeight();
     if(allChartsPanel.classList.contains('open'))positionToolbarPanel(allChartsPanel,allChartsBtn);

@@ -1552,8 +1552,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 /* Chart control bars (2026-12-24, Billboard-style layout, Daegon identity):
    black strip with ALL CHARTS outlined at the right, centered title and
-   week, orange strip with black icons. Both strips stick under the
-   header; panels open over the page. No horizontal scroll strip. */
+   week, gray strip with calendar / movements / colored / share icons.
+   Both strips freeze under the header while scrolling (JS adds
+   .ct-frozen with placeholders, so they never disappear and the page
+   never jumps); panels open over the page. Icon slots are fixed-width
+   so nothing is pushed off-screen on narrow phones. */
 body.dc-chart-toolbar .layout{grid-template-columns:minmax(0,1fr)}
 body.dc-chart-toolbar .sidebar{display:none!important}
 body.dc-chart-toolbar .main{max-width:920px;width:100%;margin:0 auto}
@@ -1568,9 +1571,9 @@ body.dc-chart-toolbar .date-label{
   text-transform:uppercase;color:var(--foreground);
 }
 .ct-blackbar{
-  position:sticky;top:var(--dc-header-h,62px);z-index:910;
+  position:relative;z-index:910;
   height:46px;background:#0f0f0f;display:flex;align-items:center;justify-content:flex-end;
-  padding:0 14px;
+  padding:0 14px;box-sizing:border-box;
 }
 .ct-all-charts{
   min-height:34px;padding:0 16px;background:transparent;color:var(--accent);
@@ -1578,24 +1581,37 @@ body.dc-chart-toolbar .date-label{
   letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;
   transition:background .18s,color .18s;
 }
-.ct-all-charts:hover,.ct-all-charts[aria-expanded="true"]{background:var(--accent);color:#000}
-.ct-orangebar{
-  position:sticky;top:calc(var(--dc-header-h,62px) + 46px);z-index:905;
-  height:56px;background:var(--accent);
-  display:flex;align-items:center;justify-content:center;gap:clamp(28px,10vw,84px);
+@media(hover:hover) and (pointer:fine){
+  .ct-all-charts:hover{background:var(--accent);color:#000}
+}
+.ct-all-charts[aria-expanded="true"]{background:var(--accent);color:#000}
+.ct-graybar{
+  position:relative;z-index:905;
+  height:56px;background:#d9d9d9;color:#111;
+  display:flex;align-items:center;justify-content:center;
+  gap:clamp(12px,7vw,72px);padding:0 8px;box-sizing:border-box;
   margin-bottom:16px;box-shadow:0 8px 20px rgba(0,0,0,.14);
 }
+html.dark .ct-graybar{background:#2b2b2b;color:#f5f5f5}
+.ct-graybar>*{flex:0 0 48px;width:48px;min-width:0!important;max-width:48px}
+.ct-graybar .week-picker{position:static;min-width:0!important}
+.ct-graybar .chart-image-tools{position:static;margin:0!important}
 .ct-icon-btn{
   width:48px;height:48px;min-width:48px;padding:0;border:0;background:transparent;
-  color:#000;font-size:24px;display:inline-flex;align-items:center;justify-content:center;
+  color:inherit;font-size:24px;display:inline-flex;align-items:center;justify-content:center;
   transition:transform .15s,background .15s,color .15s;
 }
 .ct-icon-btn:hover{background:rgba(0,0,0,.10)}
+html.dark .ct-icon-btn:hover{background:rgba(255,255,255,.12)}
 .ct-icon-btn:active{transform:scale(.94)}
 .ct-icon-btn[aria-expanded="true"]{background:#000;color:var(--accent)}
 .ct-colored.active{background:#000;color:var(--accent)}
-.ct-orangebar .week-picker{position:static}
-.ct-orangebar .chart-image-tools{position:static;margin:0}
+.ct-bar-placeholder{display:none}
+.ct-blackbar.ct-frozen,.ct-graybar.ct-frozen{
+  position:fixed;left:0;right:0;width:100%;margin-left:0;margin-right:0;
+}
+.ct-blackbar.ct-frozen{top:var(--dc-header-h,62px)}
+.ct-graybar.ct-frozen{top:calc(var(--dc-header-h,62px) + 46px);margin-bottom:0}
 .ct-panel{
   position:fixed;z-index:950;max-height:min(70vh,560px);overflow-y:auto;
   background:var(--card);color:var(--card-foreground);border:1px solid var(--border);
@@ -1645,7 +1661,8 @@ body.dc-chart-toolbar .chart-image-menu{
 }
 body.dc-chart-toolbar .color-legend{display:none!important}
 @media(max-width:767px){
-  .ct-blackbar,.ct-orangebar,body.dc-chart-toolbar .title-row{margin-left:-12px;margin-right:-12px}
+  .ct-blackbar,.ct-graybar,body.dc-chart-toolbar .title-row{margin-left:-12px;margin-right:-12px}
+  .ct-blackbar.ct-frozen,.ct-graybar.ct-frozen{margin-left:0;margin-right:0}
   .ct-all-charts{font-size:12px;padding:0 13px}
   .ct-panel>button{min-height:52px}
 }
