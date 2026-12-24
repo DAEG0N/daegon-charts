@@ -336,7 +336,7 @@ function artistLink(name,text){
 // separated by commas, "&" or "and", with a nested ", feat." possible
 // inside a "(with ...)" segment. A small protection list keeps stage
 // names that contain those separators intact.
-const CREDIT_PROTECTED_NAMES=['Christine and the Queens','Elvira, Mistress of the Dark','Tyler, The Creator','Tyler, the Creator'];
+const CREDIT_PROTECTED_NAMES=['Christine and the Queens','Elvira, Mistress of the Dark','Tyler, The Creator','Tyler, the Creator','Secos & Molhados','Selena Gomez & the Scene','Macklemore & Ryan Lewis','Jorge & Mateus','Maiara & Maraisa','Zé Neto & Cristiano','Chitãozinho & Xororó','Simon & Garfunkel','Mumford & Sons','Years & Years','Jesse & Joy','Thaeme & Thiago','Maria Cecília & Rodolfo','João Bosco & Vinícius','Chico Science & Nação Zumbi','Francisco, el Hombre','Earth, Wind & Fire','Pasek & Paul'];
 const featuredTitleCache=new Map();
 function splitCreditNames(segment){
   let text=String(segment||'').replace(/,?\s*\bfeat\.?\s+/gi,', ');
@@ -366,6 +366,16 @@ function featuredArtistsFromTitle(title){
   featuredTitleCache.set(raw,names);
   return names;
 }
+function creditedArtists(artist){
+  const raw=String(artist||'').trim();
+  if(!raw)return [];
+  const names=splitCreditNames(raw);
+  return names.length?names:[raw];
+}
+function isMainCredit(entry,artistName){
+  const target=creditNorm(artistName);
+  return !!target&&creditedArtists(entry?.artist).some(name=>creditNorm(name)===target);
+}
 function isFeaturedOn(entry,artistName){
   const target=creditNorm(artistName);
   return !!target&&featuredArtistsFromTitle(entry?.name).some(name=>creditNorm(name)===target);
@@ -376,7 +386,7 @@ function isFeaturedOn(entry,artistName){
 function aggregateFeaturedArtists(songsData){
   const map=new Map();
   for(const date of songsData?.dates||[])for(const e of songsData.entriesByDate[date]||[]){
-    for(const name of featuredArtistsFromTitle(e.name)){
+    for(const name of [...featuredArtistsFromTitle(e.name),...creditedArtists(e.artist).slice(1)]){
       const key=creditNorm(name);
       if(!key||key===creditNorm(e.artist))continue;
       let x=map.get(key);

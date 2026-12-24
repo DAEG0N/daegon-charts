@@ -116,7 +116,8 @@ def _build_charts(aggregates, registry, history, chart_date,
         units = song_units(sales, streaming)
         title, artist, album = aggregates.display_track.get(
             key, (key[0], key[1], ""))
-        title = registry.canonical_track(title, artist)
+        artist = registry.canonical_artist(title, artist)
+        title = registry.canonical_track(title, artist.split(' & ')[0])
         if provisional:
             lw, state = history.state["daegon_100"].peek(key, chart_date)
             peak = min(state["peak"], rank) if state and state["peak"] else rank
@@ -152,6 +153,7 @@ def _build_charts(aggregates, registry, history, chart_date,
         streaming = values["streaming"]
         units = album_artist_units(sales, streaming)
         album, artist = aggregates.display_album.get(key, (key[0], key[1]))
+        artist = registry.canonical_album_artist(album, artist)
         if provisional:
             lw, state = history.state["top_100_albums"].peek(key, chart_date)
             peak = min(state["peak"], rank) if state and state["peak"] else rank
@@ -219,7 +221,8 @@ def _build_charts(aggregates, registry, history, chart_date,
                 ranked[:CHART_SIZES["streaming_songs"]], 1):
             title, artist, _ = aggregates.display_track.get(
                 key, (key[0], key[1], ""))
-            title = registry.canonical_track(title, artist)
+            artist = registry.canonical_artist(title, artist)
+            title = registry.canonical_track(title, artist.split(' & ')[0])
             rows.append({"rank": rank, "key": "%s|%s" % key, "song": title,
                          "artist": artist,
                          field: sales if field == "sales" else streaming})
@@ -233,6 +236,7 @@ def _build_charts(aggregates, registry, history, chart_date,
         for rank, (key, values) in enumerate(
                 ranked[:CHART_SIZES["top_streaming_albums"]], 1):
             album, artist = aggregates.display_album.get(key, (key[0], key[1]))
+            artist = registry.canonical_album_artist(album, artist)
             rows.append({"rank": rank, "key": "%s|%s" % key, "album": album,
                          "artist": artist,
                          field: (values["sales"] + values["presale"])
@@ -242,7 +246,8 @@ def _build_charts(aggregates, registry, history, chart_date,
     radio_rows = []
     for rank, (key, aud, spins) in enumerate(radio_ranked, 1):
         title, artist, _ = aggregates.display_track.get(key, (key[0], key[1], ""))
-        title = registry.canonical_track(title, artist)
+        artist = registry.canonical_artist(title, artist)
+        title = registry.canonical_track(title, artist.split(' & ')[0])
         radio_rows.append({"rank": rank, "key": "%s|%s" % key, "song": title,
                            "artist": artist, "spins": spins,
                            "audience": round(aud, 3),

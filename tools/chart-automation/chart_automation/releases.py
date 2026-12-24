@@ -46,6 +46,8 @@ class ReleaseRegistry:
         self.albums = {}      # (album_norm, artist_norm) -> dict
         self.track_link = {}  # (track_norm, artist_norm) -> album key
         self.track_display = {}  # (track_norm, artist_norm) -> display title
+        self.artist_display = {}  # (track_norm, artist_norm) -> duet credit
+        self.album_artist_display = {}  # (album_norm, artist_norm) -> credit
         self.review_queue = []
         self._review_seen = set()
 
@@ -97,6 +99,10 @@ class ReleaseRegistry:
                             release_date=item.get("release_date"))
         for item in data.get("canonical_track", []):
             self.track_display[(norm(item["track"]), norm(item["artist"]))] = item["display"]
+        for item in data.get("canonical_artist", []):
+            self.artist_display[(norm(item["track"]), norm(item["artist"]))] = item["display"]
+        for item in data.get("canonical_album_artist", []):
+            self.album_artist_display[(norm(item["album"]), norm(item["artist"]))] = item["display"]
         for item in data.get("unlink_track", []):
             self.track_link.pop((norm(item["track"]), norm(item["artist"])),
                                 None)
@@ -125,6 +131,15 @@ class ReleaseRegistry:
         Identity keys keep using the scrobbled title, so chart history,
         peaks, weeks and totals continue without splitting the song."""
         return self.track_display.get((norm(track), norm(artist)), track)
+
+    def canonical_artist(self, track, artist):
+        """Duet/co-lead credit for a track scrobbled under one artist."""
+        return self.artist_display.get((norm(track), norm(artist)), artist)
+
+    def canonical_album_artist(self, album, artist):
+        """Full album credit (duet, cast, soundtrack) for an album whose
+        scrobbles carry a single track artist."""
+        return self.album_artist_display.get((norm(album), norm(artist)), artist)
 
     # -- queries ---------------------------------------------------------
     def info(self, album_key):

@@ -355,7 +355,7 @@ async function renderArtistDetailExact(slug,found,primaryData){
   function build(data,chartId,catalog){
     const kind=defs.find(x=>x[0]===chartId)[1],map=new Map(),target=creditNorm(artistName);
     for(const date of data.dates||[])for(const e of data.entriesByDate[date]||[]){
-      const main=creditNorm(e.artist||'')===target,apple=kind==='song'&&catalog?appleCreditForEntry(e,artistName,catalog,date):null;
+      const main=isMainCredit(e,artistName),apple=kind==='song'&&catalog?appleCreditForEntry(e,artistName,catalog,date):null;
       const collaborator=!!apple&&!main&&(apple.collaborators||[]).some(n=>creditNorm(n)===target);
       // Featured credits from the title count as chart entries for the
       // featured artist, alongside their lead songs.
@@ -432,7 +432,7 @@ async function renderDetail(kind,slug){
         variants.set(name,(variants.get(name)||0)+1);
       };
       for(const chartData of [songs,albums])for(const date of chartData.dates||[])for(const e of chartData.entriesByDate[date]||[]){
-        consider(e.artist);
+        for(const name of creditedArtists(e.artist))consider(name);
         if(chartData===songs)for(const name of featuredArtistsFromTitle(e.name))consider(name);
       }
       const best=[...variants.entries()].sort((a,b)=>b[1]-a[1])[0];
