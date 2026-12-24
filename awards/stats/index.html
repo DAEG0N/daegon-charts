@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://docs.google.com" crossorigin>
   <link rel="preconnect" href="https://kvnzhuwmgadqicixbzvb.supabase.co" crossorigin>
   <link rel="dns-prefetch" href="//itunes.apple.com">
-  <link rel="dns-prefetch" href="//raw.githubusercontent.com">
+  <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
   <noscript>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -77,9 +77,9 @@
       };
     })();
   </script>
-  <link rel="stylesheet" href="/assets/chart-app-base.css?v=20261224-shared-v1">
-  <link rel="stylesheet" href="/portal.css?v=20261224-motion-v3">
-  <link rel="stylesheet" href="/assets/chart-app.css?v=20261224-shared-v1">
+  <link rel="stylesheet" href="/assets/chart-app-base.css?v=20261224-shared-v2">
+  <link rel="stylesheet" href="/portal.css?v=20261224-motion-v4">
+  <link rel="stylesheet" href="/assets/chart-app.css?v=20261224-shared-v2">
   <style id="exact-chart-card-override">.exact-chart-card{border:1px solid var(--border);background:var(--card)}</style>
 
 <!-- YEC_GOAT_MOBILE_CRITICAL_V17 -->
@@ -131,17 +131,16 @@
 <!-- PERFORMANCE_RENDERING_V34 -->
 
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script>
   let chartImageLibraryPromise;
   function ensureChartImageLibrary(){
-    if(window.htmlToImage?.toPng)return Promise.resolve();
+    if(!document.getElementById('dc-inter-font')){const l=document.createElement('link');l.id='dc-inter-font';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap';document.head.appendChild(l)}
+    const fontsReady=document.fonts?.load?Promise.allSettled([400,600,700,800,900].map(w=>document.fonts.load(w+' 32px Inter'))):Promise.resolve();
+    if(window.htmlToImage?.toPng)return fontsReady.then(()=>undefined);
     if(!chartImageLibraryPromise)chartImageLibraryPromise=new Promise((resolve,reject)=>{
       const script=document.createElement('script');
       script.src='https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.min.js';
-      script.onload=()=>window.htmlToImage?.toPng?resolve():reject(new Error('Image export unavailable'));
+      script.onload=()=>window.htmlToImage?.toPng?fontsReady.then(resolve,resolve):reject(new Error('Image export unavailable'));
       script.onerror=()=>{script.remove();reject(new Error('Image export unavailable'))};
       document.head.appendChild(script);
     }).catch(err=>{chartImageLibraryPromise=null;throw err});
@@ -151,23 +150,24 @@
 
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="shell">
   <header class="site-header">
     <div class="header-inner">
       <div class="weekly-label">WEEKLY CHARTS</div>
       <div class="brand"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-word">aegon charts</span></div>
-      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle theme" aria-pressed="false"><i class="fas fa-sun" aria-hidden="true"></i></button>
     </div>
   </header>
 
-  <div class="page">
+  <div class="page" id="main-content" tabindex="-1">
     <div class="layout" id="weeklyView" hidden>
       <aside class="sidebar">
     <div id="desktopChartNav" class="chart-nav desktop-chart-nav"></div>
     <div class="mobile-chart-nav">
-      <button id="mobileActiveChart" class="mobile-active-chart"></button>
-      <button id="mobileMoreCharts" class="mobile-more-charts">+ More Charts</button>
-      <div id="mobileChartMenu" class="mobile-chart-menu"></div>
+      <button id="mobileActiveChart" class="mobile-active-chart" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mobileChartMenu"></button>
+      <button id="mobileMoreCharts" class="mobile-more-charts" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mobileChartMenu">+ More Charts</button>
+      <div id="mobileChartMenu" class="mobile-chart-menu" role="menu" aria-label="Charts"></div>
     </div>
   </aside>
       <main class="main">
@@ -177,14 +177,14 @@
             <div id="dateLabel" class="date-label"></div>
           </div>
           <div id="chartImageTools" class="chart-image-tools">
-            <button id="chartImageBtn" class="chart-image-btn" type="button" aria-expanded="false">
-              <i class="fas fa-image"></i>
+            <button id="chartImageBtn" class="chart-image-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="chartImageMenu">
+              <i class="fas fa-image" aria-hidden="true"></i>
               <span>Generate Image</span>
-              <i class="fas fa-chevron-down image-chevron"></i>
+              <i class="fas fa-chevron-down image-chevron" aria-hidden="true"></i>
             </button>
-            <div id="chartImageMenu" class="chart-image-menu">
-              <button type="button" data-image-mode="top10"><i class="fas fa-list-ol"></i><span>Top 10</span></button>
-              <button type="button" data-image-mode="full"><i class="fas fa-table-list"></i><span>Full Chart</span></button>
+            <div id="chartImageMenu" class="chart-image-menu" role="menu" aria-label="Generate chart image">
+              <button type="button" data-image-mode="top10"><i class="fas fa-list-ol" aria-hidden="true"></i><span>Top 10</span></button>
+              <button type="button" data-image-mode="full"><i class="fas fa-table-list" aria-hidden="true"></i><span>Full Chart</span></button>
             </div>
           </div>
         </div>
@@ -192,27 +192,27 @@
         <div class="week-nav">
           <div class="week-label">Chart Week</div>
           <div class="week-controls">
-            <button id="prevBtn" class="gold-btn"><i class="fas fa-chevron-left"></i> Prev</button>
+            <button id="prevBtn" class="gold-btn" type="button" aria-label="Previous chart week"><i class="fas fa-chevron-left" aria-hidden="true"></i> Prev</button>
             <div id="weekPicker" class="week-picker">
-              <button id="weekPickerButton" class="week-picker-button" type="button">
+              <button id="weekPickerButton" class="week-picker-button" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="weekPickerMenu">
                 <span id="weekPickerLabel">Select week</span>
                 <i id="weekPickerChevron" class="fas fa-chevron-down"></i>
               </button>
-              <div id="weekPickerMenu" class="week-picker-menu"></div>
+              <div id="weekPickerMenu" class="week-picker-menu" role="group" aria-label="Chart weeks"></div>
             </div>
-            <button id="nextBtn" class="gold-btn">Next <i class="fas fa-chevron-right"></i></button>
+            <button id="nextBtn" class="gold-btn" type="button" aria-label="Next chart week">Next <i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           </div>
         </div>
 
         <div id="filters" class="filters">
-          <button class="filter active" data-filter="all">ALL</button>
-          <button class="filter" data-filter="debut">NEW</button>
-          <button class="filter" data-filter="re">RE</button>
-          <button class="filter" data-filter="rising"><i class="fas fa-arrow-up"></i></button>
-          <button class="filter" data-filter="falling"><i class="fas fa-arrow-down"></i></button>
-          <button class="filter" data-filter="static"><i class="fas fa-arrow-right"></i></button>
+          <button class="filter active" type="button" data-filter="all" aria-pressed="true">ALL</button>
+          <button class="filter" type="button" data-filter="debut" aria-pressed="false">NEW</button>
+          <button class="filter" type="button" data-filter="re" aria-pressed="false">RE</button>
+          <button class="filter" type="button" data-filter="rising" aria-label="Show rising entries" aria-pressed="false"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+          <button class="filter" type="button" data-filter="falling" aria-label="Show falling entries" aria-pressed="false"><i class="fas fa-arrow-down" aria-hidden="true"></i></button>
+          <button class="filter" type="button" data-filter="static" aria-label="Show entries with no movement" aria-pressed="false"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
           <div class="color-control">
-            <button id="colorToggle" class="filter" title="Color movements" aria-label="Color movements"><i class="fas fa-palette"></i></button>
+            <button id="colorToggle" class="filter" type="button" title="Color movements" aria-label="Color movements" aria-pressed="false"><i class="fas fa-palette" aria-hidden="true"></i></button>
             <div class="color-legend" role="tooltip">
               <div class="color-legend-title">Color Legend</div>
               <div class="color-legend-row"><span class="color-swatch legend-new"></span><span>New entry</span></div>
@@ -225,13 +225,13 @@
           </div>
         </div>
 
-        <div id="content" class="chart-list"><div class="loader-wrap"><div class="loader"></div></div></div>
+        <div id="content" class="chart-list"><div class="loader-wrap" role="status" aria-label="Loading chart"><div class="loader" aria-hidden="true"></div></div></div>
         <div id="dropouts"></div>
 
         <div class="week-nav bottom-week-nav">
           <div class="week-controls">
-            <button id="prevBtnBottom" class="gold-btn bottom-nav-btn"><i class="fas fa-chevron-left"></i> Prev</button>
-            <button id="nextBtnBottom" class="gold-btn bottom-nav-btn">Next <i class="fas fa-chevron-right"></i></button>
+            <button id="prevBtnBottom" class="gold-btn bottom-nav-btn" type="button" aria-label="Previous chart week"><i class="fas fa-chevron-left" aria-hidden="true"></i> Prev</button>
+            <button id="nextBtnBottom" class="gold-btn bottom-nav-btn" type="button" aria-label="Next chart week">Next <i class="fas fa-chevron-right" aria-hidden="true"></i></button>
           </div>
         </div>
 
@@ -255,11 +255,11 @@
     </nav>
     <div class="footer-copy">Daegon Charts — independent weekly music charts and historical archive.</div>
   </footer>
-  <button id="backTop" class="back-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <button id="backTop" class="back-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
 </div>
 
-<script src="/assets/chart-app.js?v=20261224-shared-v1" data-profile="modern" data-credit-mode="explicit-only" data-artist-art="square-deezer" data-chart-image-ghost="wide"></script>
-<script src="/portal.js?v=20261224-motion-v3"></script>
+<script src="/assets/chart-app.js?v=20261224-shared-v2" data-profile="modern" data-credit-mode="explicit-only" data-artist-art="square-deezer" data-chart-image-ghost="wide"></script>
+<script src="/portal.js?v=20261224-motion-v4"></script>
 </body>
 </html>
 
