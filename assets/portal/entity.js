@@ -310,12 +310,13 @@ function detailAwardsHtml(record,artistName){
   const rows=record.entries.map(e=>{
     const winner=e.status==='Winner';
     const artists=esc(e.artist)+(e.feature?' feat. '+esc(e.feature):'');
-    const title=e.item?'\u201C'+esc(e.item)+'\u201D':'\u2014';
+    const item=String(e.item??'').trim();
+    const hasTitle=!!item&&item!=='-'&&item!=='\u2014';
     return '<tr>'+
       '<td class="dc-awards-year-cell">'+detailLink('/awards/'+e.year,e.year+' <i class="fas fa-chevron-right" aria-hidden="true"></i>')+'</td>'+
       '<td class="dc-awards-cat">'+esc(e.category)+'</td>'+
-      '<td class="dc-awards-artists">'+artists+'</td>'+
-      '<td class="dc-awards-title">'+title+'</td>'+
+      '<td class="dc-awards-artists"'+(hasTitle?'':' colspan="2"')+'>'+artists+'</td>'+
+      (hasTitle?'<td class="dc-awards-title">\u201C'+esc(item)+'\u201D</td>':'')+
       '<td class="dc-awards-result'+(winner?' winner':'')+'">'+(winner?'Winner':'Nominated')+'</td></tr>';
   }).join('');
   return '<div class="dc-awards-head"><div class="dc-awards-eyebrow">Daegon Awards</div>'+
