@@ -3666,3 +3666,163 @@ if(!activateWeeklyIfNeeded())renderRoute();
 })();
 
 
+
+/* ============================================================
+   Daegon Motion v2 — revelação ao rolar, progresso de leitura,
+   header reativo, troca de tema suave e barra de carregamento
+   nas páginas que ainda não tinham DaegonMotion.
+   Sem JS ou sem IntersectionObserver, nada fica escondido.
+   ============================================================ */
+(function(){
+'use strict';
+var root=document.documentElement;
+var reduced=false;
+try{reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+root.classList.add('dc-motion');
+
+/* Barra de progresso de leitura */
+var progressBar=document.createElement('div');
+progressBar.id='dcScrollProgress';
+progressBar.setAttribute('aria-hidden','true');
+document.body.appendChild(progressBar);
+var scrollTicking=false;
+function onScroll(){
+  if(scrollTicking)return;
+  scrollTicking=true;
+  requestAnimationFrame(function(){
+    scrollTicking=false;
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    var ratio=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;
+    progressBar.style.transform='scaleX('+ratio+')';
+    root.classList.toggle('dc-scrolled',window.scrollY>8);
+  });
+}
+window.addEventListener('scroll',onScroll,{passive:true});
+window.addEventListener('resize',onScroll,{passive:true});
+onScroll();
+
+/* Revelação ao rolar: só esconde o que está abaixo da dobra */
+var REVEAL_SELECTOR=[
+  '.portal-hero','.portal-section','.portal-card','.portal-row','.portal-panel','.portal-no1',
+  '.ref-home-section','.ref-side-section','.ref-top-card','.ref-first-card','.ref-beat-card',
+  '.ref-home-no1','.aw2-card','.aw2-category','.aw-artist-card','.battle-card','.yec-browser-card',
+  '.orig-period-card','.orig-record-row','.orig-top5','.dc-detail-panel','.dc-detail-hero',
+  '.dc-detail-highlight','.beat-ref-article','.editorial-block','.dropouts',
+  'main .card','main .orig-about-section','main .orig-about-card'
+].join(',');
+var observer=null;
+if(!reduced&&typeof IntersectionObserver!=='undefined'){
+  observer=new IntersectionObserver(function(entries){
+    var batch=0;
+    entries.forEach(function(entry){
+      if(!entry.isIntersecting)return;
+      observer.unobserve(entry.target);
+      var el=entry.target;
+      el.style.transitionDelay=Math.min(batch*55,275)+'ms';
+      batch++;
+      requestAnimationFrame(function(){el.classList.add('dc-in')});
+      setTimeout(function(){
+        el.classList.remove('dc-reveal','dc-in');
+        el.style.transitionDelay='';
+      },950);
+    });
+  },{rootMargin:'0px 0px -6% 0px',threshold:0.04});
+}
+function scanReveal(scope,animateVisible){
+  if(!scope||!scope.querySelectorAll)return;
+  var nodes=[];
+  if(scope.matches&&scope.matches(REVEAL_SELECTOR))nodes.push(scope);
+  scope.querySelectorAll(REVEAL_SELECTOR).forEach(function(el){nodes.push(el)});
+  var visibleBatch=0;
+  nodes.forEach(function(el){
+    if(el.dataset.dcRevealSeen)return;
+    el.dataset.dcRevealSeen='1';
+    if(reduced||!observer)return;
+    var rect=el.getBoundingClientRect();
+    if(rect.top>window.innerHeight*0.94){
+      el.classList.add('dc-reveal');
+      observer.observe(el);
+    }else if(animateVisible&&el.animate){
+      el.animate(
+        [{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'translateY(0)'}],
+        {duration:440,delay:Math.min(visibleBatch*60,300),easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'}
+      );
+      visibleBatch++;
+    }
+  });
+}
+/* Conteúdo que entra depois (home, Awards, detalhes, artigos) */
+if(typeof MutationObserver!=='undefined'){
+  var pendingRoots=[],scanQueued=false;
+  var queueScan=function(node){
+    pendingRoots.push(node);
+    if(scanQueued)return;
+    scanQueued=true;
+    requestAnimationFrame(function(){
+      scanQueued=false;
+      var roots=pendingRoots;pendingRoots=[];
+      roots.forEach(function(r){if(r.isConnected)scanReveal(r,true)});
+    });
+  };
+  new MutationObserver(function(mutations){
+    mutations.forEach(function(m){
+      m.addedNodes.forEach(function(node){
+        if(node.nodeType!==1)return;
+        /* Fora da UI do site (ex.: DOM oculto do gerador de imagens) não anima */
+        if(node.closest&&!node.closest('.page,.portal-page,main'))return;
+        queueScan(node);
+      });
+    });
+  }).observe(document.body,{childList:true,subtree:true});
+}
+
+/* Troca de tema com transição suave de cores */
+document.addEventListener('click',function(e){
+  if(e.target.closest&&e.target.closest('#themeToggle,.theme-btn')){
+    root.classList.add('dc-theme-anim');
+    setTimeout(function(){root.classList.remove('dc-theme-anim')},420);
+  }
+},true);
+
+/* DaegonMotion: completa nas páginas sem a v1 e amplia a existente */
+var existing=window.DaegonMotion;
+if(existing&&existing.begin&&existing.reveal){
+  var originalReveal=existing.reveal;
+  existing.reveal=function(el){
+    originalReveal(el);
+    scanReveal(el||document.body,true);
+  };
+}else{
+  var serial=0,timers=[];
+  var loadBar=document.createElement('div');
+  loadBar.id='dcLoadBar';
+  loadBar.setAttribute('aria-hidden','true');
+  document.body.appendChild(loadBar);
+  var clearTimers=function(){timers.forEach(clearTimeout);timers=[]};
+  var setWidth=function(n){loadBar.style.transform='scaleX('+n+')'};
+  window.DaegonMotion={
+    begin:function(){
+      var id=++serial;clearTimers();
+      root.classList.add('dc-loading');setWidth(.09);
+      [[200,.35],[650,.62],[1600,.82],[5000,.92]].forEach(function(step){
+        timers.push(setTimeout(function(){if(id===serial)setWidth(step[1])},step[0]));
+      });
+      return id;
+    },
+    current:function(id){return id===serial},
+    finish:function(id){
+      if(id!==serial)return;
+      clearTimers();setWidth(1);
+      timers.push(setTimeout(function(){
+        if(id!==serial)return;
+        root.classList.remove('dc-loading');
+        timers.push(setTimeout(function(){if(id===serial)setWidth(0)},220));
+      },180));
+    },
+    reveal:function(el){scanReveal(el||document.body,true)}
+  };
+}
+
+/* Primeira varredura: visível não some, abaixo da dobra revela ao rolar */
+scanReveal(document.body,false);
+})();

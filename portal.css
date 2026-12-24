@@ -4836,3 +4836,254 @@ html body .aw2-media>.aw2-img[data-kind="artist"]{position:absolute!important;in
   .aw2-all-nominees{grid-row:1;grid-column:2}
   .aw2-category{scroll-margin-top:110px}
 }
+
+/* ============================================================
+   Daegon Motion v2 — animações modernas e leves em todo o site.
+   Só transform/opacity, durações curtas, identidade Daegon.
+   Escopo restrito à UI (.page, .portal-page, main, header):
+   o DOM oculto do gerador de imagens fica fora de tudo isto.
+   ============================================================ */
+:root{
+  --dc-ease:cubic-bezier(.22,1,.36,1);
+  --dc-ease-out:cubic-bezier(.16,1,.3,1);
+  --dc-dur-1:160ms;
+  --dc-dur-2:240ms;
+  --dc-dur-3:380ms;
+  --dc-dur-4:480ms;
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+::selection{background:#FF6D00;color:#000}
+
+/* Transição entre páginas (melhoria progressiva) */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:dc-vt-out 180ms var(--dc-ease) both}
+::view-transition-new(root){animation:dc-vt-in 300ms var(--dc-ease) both}
+@keyframes dc-vt-out{to{opacity:0;transform:translateY(-6px)}}
+@keyframes dc-vt-in{from{opacity:0;transform:translateY(10px)}}
+
+@keyframes dc-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes dc-rise-sm{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes dc-menu-in{from{opacity:0;transform:translateY(-6px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes dc-menu-in-center{from{opacity:0;transform:translate(-50%,-6px) scale(.985)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
+@keyframes dc-img-in{from{opacity:0}to{opacity:1}}
+@keyframes dc-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+
+/* Barra de progresso de leitura + barra de carregamento (JS) */
+#dcScrollProgress{
+  position:fixed;top:0;left:0;right:0;height:3px;z-index:1001;pointer-events:none;
+  background:linear-gradient(90deg,#FF6D00,#FFB54A);
+  transform:scaleX(0);transform-origin:left;opacity:0;
+  transition:opacity var(--dc-dur-2) var(--dc-ease);
+}
+html.dc-scrolled #dcScrollProgress{opacity:1}
+#dcLoadBar{
+  position:fixed;top:0;left:0;right:0;height:3px;z-index:1002;pointer-events:none;
+  background:linear-gradient(90deg,#FF6D00,#FFB54A);box-shadow:0 0 7px rgba(255,109,0,.45);
+  transform:scaleX(0);transform-origin:left;opacity:0;
+  transition:transform 220ms var(--dc-ease),opacity 180ms var(--dc-ease);
+}
+html.dc-loading #dcLoadBar{opacity:1}
+
+/* Header reage à rolagem */
+.site-header,.global-static-header{transition:box-shadow var(--dc-dur-3) var(--dc-ease)}
+html.dc-scrolled .site-header,html.dc-scrolled .global-static-header{
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.brand .brand-mark{transition:transform var(--dc-dur-2) var(--dc-ease),box-shadow var(--dc-dur-2) var(--dc-ease)}
+@media(hover:hover) and (pointer:fine){
+  .brand:hover .brand-mark{transform:skewX(-7deg) translateY(-1px);box-shadow:4px 4px 0 #ffd54a}
+}
+
+/* Entrada de página: título, navegação e conteúdo em cascata curta */
+.page .title-row{animation:dc-rise var(--dc-dur-4) var(--dc-ease) backwards}
+.page .sidebar{animation:dc-rise var(--dc-dur-4) var(--dc-ease) 60ms backwards}
+.page .week-nav{animation:dc-rise var(--dc-dur-4) var(--dc-ease) 90ms backwards}
+.page .filters{animation:dc-rise var(--dc-dur-4) var(--dc-ease) 130ms backwards}
+.portal-page.active>*{animation:dc-rise var(--dc-dur-4) var(--dc-ease) backwards}
+.portal-page.active>*:nth-child(2){animation-delay:70ms}
+.portal-page.active>*:nth-child(3){animation-delay:140ms}
+.portal-page.active>*:nth-child(n+4){animation-delay:200ms}
+main>.orig-about-hero,main>.eyebrow,main>h1{animation:dc-rise var(--dc-dur-4) var(--dc-ease) backwards}
+
+/* Revelação ao rolar (classes aplicadas pelo JS; sem JS, nada some) */
+html.dc-motion .dc-reveal{opacity:0;transform:translateY(16px)}
+html.dc-motion .dc-reveal.dc-in{
+  opacity:1;transform:translateY(0);
+  transition:opacity var(--dc-dur-4) var(--dc-ease),transform var(--dc-dur-4) var(--dc-ease);
+}
+
+/* Linhas do chart em cascata ao carregar/trocar de semana */
+.chart-list>.chart-card:not(.skeleton-card){
+  animation:dc-rise-sm var(--dc-dur-3) var(--dc-ease) backwards;
+  transition:transform var(--dc-dur-2) var(--dc-ease),box-shadow var(--dc-dur-2) var(--dc-ease),border-color var(--dc-dur-2) var(--dc-ease);
+}
+.chart-list>.chart-card:nth-child(2){animation-delay:30ms}
+.chart-list>.chart-card:nth-child(3){animation-delay:60ms}
+.chart-list>.chart-card:nth-child(4){animation-delay:90ms}
+.chart-list>.chart-card:nth-child(5){animation-delay:120ms}
+.chart-list>.chart-card:nth-child(6){animation-delay:150ms}
+.chart-list>.chart-card:nth-child(7){animation-delay:180ms}
+.chart-list>.chart-card:nth-child(8){animation-delay:210ms}
+.chart-list>.chart-card:nth-child(9){animation-delay:240ms}
+.chart-list>.chart-card:nth-child(10){animation-delay:270ms}
+.chart-list>.chart-card:nth-child(11){animation-delay:300ms}
+.chart-list>.chart-card:nth-child(12){animation-delay:330ms}
+.chart-list>.chart-card:nth-child(n+13){animation-delay:360ms}
+.exact-chart-list>*{animation:dc-rise-sm var(--dc-dur-3) var(--dc-ease) backwards}
+.exact-chart-list>*:nth-child(2){animation-delay:30ms}
+.exact-chart-list>*:nth-child(3){animation-delay:60ms}
+.exact-chart-list>*:nth-child(4){animation-delay:90ms}
+.exact-chart-list>*:nth-child(5){animation-delay:120ms}
+.exact-chart-list>*:nth-child(6){animation-delay:150ms}
+.exact-chart-list>*:nth-child(7){animation-delay:180ms}
+.exact-chart-list>*:nth-child(8){animation-delay:210ms}
+.exact-chart-list>*:nth-child(9){animation-delay:240ms}
+.exact-chart-list>*:nth-child(10){animation-delay:270ms}
+.exact-chart-list>*:nth-child(n+11){animation-delay:300ms}
+.dropouts .dropout{animation:dc-rise-sm var(--dc-dur-3) var(--dc-ease) backwards}
+.dropouts .dropout:nth-child(3){animation-delay:50ms}
+.dropouts .dropout:nth-child(4){animation-delay:100ms}
+.dropouts .dropout:nth-child(n+5){animation-delay:150ms}
+
+/* Capas: fade-in ao carregar + zoom leve no hover */
+.page img,.portal-page img,main img{animation:dc-img-in var(--dc-dur-4) var(--dc-ease) backwards}
+.page .dc-detail-art-img,.page .dc-detail-backdrop img,
+.portal-page .dc-detail-art-img,.portal-page .dc-detail-backdrop img{animation:none}
+.cover,.m-cover,.ref-thumb,.aw2-img,.aw2-media,.beat-ref-cover,.beat-deezer-image,
+.dc-detail-art,.dc-detail-track-art,.orig-detail-cover,.orig-period-art{overflow:hidden}
+.cover img,.m-cover img,.ref-thumb img,.aw2-img img,.beat-ref-cover img,
+.beat-deezer-image img,.dc-detail-art img,.orig-detail-cover img,.orig-period-art img{
+  transition:transform var(--dc-dur-4) var(--dc-ease);
+}
+.rank-num,.m-rank-num,.portal-rank,.exact-rank,.orig-rank{transition:transform var(--dc-dur-2) var(--dc-ease),color var(--dc-dur-2) var(--dc-ease)}
+
+/* Cards e linhas clicáveis */
+.portal-card,.portal-row,.ref-top-card,.ref-first-card,.ref-beat-card,.ref-home-no1,
+.aw2-card,.battle-card,.yec-browser-card,.orig-period-card,.orig-record-row,
+.dc-detail-highlight,.dc-detail-track-row,.dc-detail-artist-row,.dropout,
+main .card,.orig-about-card,.portal-no1,.aw-artist-card,.aw-item{
+  transition:transform var(--dc-dur-2) var(--dc-ease),box-shadow var(--dc-dur-2) var(--dc-ease),border-color var(--dc-dur-2) var(--dc-ease),background-color var(--dc-dur-2) var(--dc-ease);
+}
+@media(hover:hover) and (pointer:fine){
+  .chart-card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.13);border-color:var(--accent,#FF6D00)}
+  .chart-card:hover .cover img,.chart-card:hover .m-cover img{transform:scale(1.06)}
+  .chart-card:hover .rank-num,.chart-card:hover .m-rank-num{transform:scale(1.1);color:var(--accent,#FF6D00)}
+  .chart-card:hover .rank-num.one{color:#000}
+  .portal-card.clickable:hover,.ref-top-card:hover,.ref-first-card:hover,.ref-beat-card:hover,
+  .ref-home-no1:hover,.aw2-card:hover,.battle-card:hover,.yec-browser-card:hover,
+  .orig-period-card:hover,.aw-artist-card:hover,main .card:hover,.orig-about-card:hover{
+    transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.14);border-color:var(--accent,#FF6D00);
+  }
+  .portal-row:hover,.orig-record-row:hover,.dc-detail-track-row:hover,.dropout:hover,.portal-no1:hover{
+    transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.10);border-color:var(--accent,#FF6D00);
+  }
+  .ref-top-card:hover .ref-thumb img,.aw2-card:hover .aw2-img img,
+  .ref-beat-card:hover .beat-ref-cover img,.yec-browser-card:hover img{transform:scale(1.05)}
+}
+
+/* Botões, navegação e microinterações */
+.gold-btn,.filter,.action,.week-picker-button,.week-picker-option,.chart-nav button,
+.mobile-more-charts,.mobile-active-chart,.mobile-chart-menu button,.portal-btn,
+.portal-menu-toggle,.portal-search-btn,.theme-btn,.chart-image-btn,.chart-image-menu button,
+.ref-home-tabs button,.beat-ref-tabs a,.dc-detail-tab,.dc-detail-action,.aw2-year,
+.orig-select-btn,.orig-editions button,.orig-editions a,.aw2-all-nominees,.back-top,
+.portal-topnav a,.global-topnav a,.ref-side-links a,.exact-goat-chart-links a,
+.portal-link,.portal-more,.ref-no1-view,.ref-first-see{
+  transition:background-color var(--dc-dur-1) var(--dc-ease),color var(--dc-dur-1) var(--dc-ease),
+    border-color var(--dc-dur-1) var(--dc-ease),opacity var(--dc-dur-1) var(--dc-ease),
+    transform var(--dc-dur-1) var(--dc-ease),box-shadow var(--dc-dur-2) var(--dc-ease);
+}
+.gold-btn:not(:disabled):active,.filter:active,.action:active,.week-picker-button:active,
+.chart-nav button:active,.portal-btn:active,.theme-btn:active,.chart-image-btn:active,
+.ref-home-tabs button:active,.dc-detail-tab:active,.aw2-year:active,.back-top:active{
+  transform:scale(.96);
+}
+@media(hover:hover) and (pointer:fine){
+  .chart-nav button:hover{transform:translateX(3px)}
+  .gold-btn:not(:disabled):hover,.portal-btn:hover{box-shadow:0 6px 16px rgba(255,109,0,.30)}
+  .action:hover{transform:scale(1.08)}
+  .back-top:hover{transform:translateY(-3px)}
+}
+/* Sublinhado que desliza na navegação principal */
+.portal-topnav a,.global-topnav a{position:relative}
+.portal-topnav a::after,.global-topnav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;background:#FF6D00;
+  transform:scaleX(0);transform-origin:left;transition:transform var(--dc-dur-2) var(--dc-ease);
+}
+.portal-topnav a:hover::after,.portal-topnav a.active::after,
+.global-topnav a:hover::after{transform:scaleX(1)}
+.back-top{animation:dc-pop var(--dc-dur-3) var(--dc-ease) backwards}
+
+/* Menus, dropdowns e painéis abrindo sem salto */
+.week-picker.open .week-picker-menu,
+.chart-image-tools.open .chart-image-menu,
+.orig-select-menu.open,
+.portal-mobile-drawer.open,
+.mobile-chart-menu.open,
+.mobile-drawer.open,
+.ref-side-collapsible.open,
+.portal-search-results{
+  animation:dc-menu-in var(--dc-dur-2) var(--dc-ease) backwards;
+  transform-origin:top center;
+}
+@media(max-width:767px){
+  .chart-image-tools.open .chart-image-menu{animation-name:dc-menu-in-center}
+}
+.week-picker-button i,.chart-image-btn .image-chevron,.ref-side-toggle i,.aw2-arrow{
+  transition:transform var(--dc-dur-2) var(--dc-ease);
+}
+.details,.details-panel,.dc-detail-track-body{
+  animation:dc-rise-sm var(--dc-dur-3) var(--dc-ease) backwards;
+}
+.ref-side-results a,.portal-search-item,.week-picker-option,.orig-select-menu button{
+  transition:background-color var(--dc-dur-1) var(--dc-ease),color var(--dc-dur-1) var(--dc-ease),padding-left var(--dc-dur-2) var(--dc-ease);
+}
+@media(hover:hover) and (pointer:fine){
+  .ref-side-results a:hover,.portal-search-item:hover{padding-left:16px}
+}
+
+/* Inputs com foco suave */
+.portal-input,.portal-select,.ref-side-search input,.orig-stats-tools input,
+.orig-stats-tools select,.dc-detail-chart-select,.date-select{
+  transition:border-color var(--dc-dur-1) var(--dc-ease),box-shadow var(--dc-dur-2) var(--dc-ease),background-color var(--dc-dur-1) var(--dc-ease);
+}
+.portal-input:focus,.portal-select:focus,.ref-side-search input:focus,
+.orig-stats-tools input:focus,.orig-stats-tools select:focus,.date-select:focus{
+  outline:none;border-color:var(--accent,#FF6D00);box-shadow:0 0 0 3px rgba(255,109,0,.22);
+}
+a,button,[role="button"]{touch-action:manipulation}
+a:focus-visible,button:focus-visible,[role="button"]:focus-visible{
+  outline:2px solid var(--accent,#FF6D00);outline-offset:2px;
+}
+
+/* Skeleton e loading no mesmo ritmo */
+.sk{animation-duration:1.4s;animation-timing-function:ease-in-out}
+.loader,.aw-spinner{animation-duration:.8s}
+
+/* Troca de tema suave (classe temporária aplicada pelo JS) */
+html.dc-theme-anim body,html.dc-theme-anim .site-header,html.dc-theme-anim .global-static-header,
+html.dc-theme-anim .chart-card,html.dc-theme-anim .portal-card,html.dc-theme-anim .portal-hero,
+html.dc-theme-anim .portal-panel,html.dc-theme-anim .sidebar,html.dc-theme-anim .dropouts,
+html.dc-theme-anim main .card,html.dc-theme-anim .dc-detail-panel{
+  transition:background-color 320ms var(--dc-ease),color 320ms var(--dc-ease),border-color 320ms var(--dc-ease)!important;
+}
+
+/* Menos movimento para quem prefere */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  @view-transition{navigation:none}
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+  .page .title-row,.page .sidebar,.page .week-nav,.page .filters,
+  .portal-page.active>*,main>.orig-about-hero,main>.eyebrow,main>h1,
+  .chart-list>.chart-card,.exact-chart-list>*,.dropouts .dropout,
+  .page img,.portal-page img,main img,.back-top,
+  .week-picker.open .week-picker-menu,.chart-image-tools.open .chart-image-menu,
+  .orig-select-menu.open,.portal-mobile-drawer.open,.mobile-chart-menu.open,
+  .mobile-drawer.open,.ref-side-collapsible.open,.portal-search-results,
+  .details,.details-panel,.dc-detail-track-body{
+    animation:none!important;
+  }
+  html.dc-motion .dc-reveal{opacity:1;transform:none;transition:none}
+  #dcScrollProgress,#dcLoadBar{transition:none}
+  .portal-topnav a::after,.global-topnav a::after{transition:none}
+}
