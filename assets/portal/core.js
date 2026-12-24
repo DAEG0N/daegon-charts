@@ -239,13 +239,20 @@ function keepViewportPosition(y){
   setTimeout(restore,80);
   setTimeout(restore,180);
 }
-function scrollPageTop(){window.scrollTo({top:0,left:0,behavior:'auto'});}
+// A fresh portal route must start at the top. The global smooth
+// scroll-behavior turned behavior:'auto' into a long animated scroll from
+// deep in a chart; while it ran, the async detail render replaced the short
+// skeleton with a tall page and scroll anchoring left the reader near the
+// footer. Scroll instantly, and re-assert the top after the route renders.
+let pendingRouteScrollTop=false;
+function scrollPageTop(){window.scrollTo({top:0,left:0,behavior:'instant'});}
 function go(path,replace=false){
   closePortalMenu();
   // Static pages are not portal routes: full navigation, never the 404.
   if(isStaticRoute(path)){location.assign(appHref(path));return}
   const target=appHref(path);
   history[replace?'replaceState':'pushState']({},'',target);
+  pendingRouteScrollTop=true;
   scrollPageTop();
   // Weekly charts are rendered by the chart router, not the portal router.
   // Without this branch, the global Daegon 100 link shows the portal 404 until refresh.

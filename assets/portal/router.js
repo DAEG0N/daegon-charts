@@ -11,6 +11,9 @@ function bindLinks(){
 }
 async function renderRoute(){
   const stamp=++routeEpoch,motion=window.DaegonMotion||{begin:()=>0,reveal:()=>{},finish:()=>{}},progress=motion.begin();
+  // Only a fresh navigation (go() or a direct entity load) forces the top.
+  // Back/forward keeps the browser's own scroll restoration for the list.
+  const forceTop=pendingRouteScrollTop;pendingRouteScrollTop=false;
   closePortalMenu();
   ensureShell();
   const p=routeParts();
@@ -37,6 +40,14 @@ async function renderRoute(){
     else renderNotFound();
     if(stamp!==routeEpoch)return;
     bindLinks();motion.reveal(portalEl);
+    if(forceTop){
+      scrollPageTop();
+      requestAnimationFrame(()=>{if(stamp===routeEpoch)scrollPageTop()});
+      if(['song','album','artist'].includes(p[0])){
+        const heading=portalEl.querySelector('h1');
+        if(heading){heading.setAttribute('tabindex','-1');heading.focus({preventScroll:true})}
+      }
+    }
   }catch(err){
     if(stamp!==routeEpoch)return;
     console.error(err);
@@ -45,6 +56,7 @@ async function renderRoute(){
 }
 function activateWeeklyIfNeeded(){
   if(cleanPath().startsWith('/chart/')){
+    pendingRouteScrollTop=false;
     ++routeEpoch;
     setMode(false);
     const route=parseRoute();
@@ -93,7 +105,10 @@ try{
 }catch{}
 document.addEventListener('click',closeMenuOnNavigationIntent,true);
 document.addEventListener('click',onDocumentClick);
-window.addEventListener('popstate',()=>{closePortalMenu();if(!activateWeeklyIfNeeded())renderRoute()});
+window.addEventListener('popstate',()=>{closePortalMenu();pendingRouteScrollTop=false;if(!activateWeeklyIfNeeded())renderRoute()});
 window.addEventListener('pageshow',closePortalMenu);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)closePortalMenu()});
+// A direct load or refresh of an individual page also starts at the hero,
+// even if the browser restored a deep scroll position for the URL.
+if(['song','album','artist'].includes(routeParts()[0]))pendingRouteScrollTop=true;
 if(!activateWeeklyIfNeeded())renderRoute();
