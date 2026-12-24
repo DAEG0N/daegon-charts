@@ -1551,7 +1551,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 }
 
 /* Chart control bars (2026-12-24, Billboard-style layout, Daegon identity):
-   black strip with ALL CHARTS outlined at the right, centered title and
+   white strip with ALL CHARTS outlined at the right, centered title and
    week, gray strip with calendar / movements / colored / share icons.
    Both strips freeze under the header while scrolling (JS adds
    .ct-frozen with placeholders, so they never disappear and the page
@@ -1572,12 +1572,13 @@ body.dc-chart-toolbar .date-label{
 }
 .ct-blackbar{
   position:relative;z-index:910;
-  height:46px;background:#0f0f0f;display:flex;align-items:center;justify-content:flex-end;
-  padding:0 14px;box-sizing:border-box;
+  height:46px;background:#fff;display:flex;align-items:center;justify-content:flex-end;
+  padding:0 14px;box-sizing:border-box;border-bottom:1px solid #d9d9d9;
 }
+html.dark .ct-blackbar{background:#ececec;border-bottom-color:#c9c9c9}
 .ct-all-charts{
-  min-height:34px;padding:0 16px;background:transparent;color:var(--accent);
-  border:1px solid var(--accent);font-size:13px;font-weight:800;
+  min-height:34px;padding:0 16px;background:transparent;color:#b34700;
+  border:1px solid #b34700;font-size:13px;font-weight:800;
   letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;
   transition:background .18s,color .18s;
 }
