@@ -22,7 +22,7 @@
 <noscript>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </noscript>
-<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v1">
+<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v2">
   <style id="about-page-extra">.orig-about{max-width:768px;margin:0 auto;padding:48px 16px 64px}
 .orig-about-hero{text-align:center;margin-bottom:48px}
 .orig-about-hero h1{margin:0 0 12px;padding:0;font-size:48px;line-height:1.05;font-weight:900;letter-spacing:-.03em}
@@ -62,12 +62,13 @@
 }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5838624736955714" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/portal.css?v=20261224-motion-v3">
+<link rel="stylesheet" href="/portal.css?v=20261224-motion-v4">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="global-static-header">
 <div class="head">
-  <button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false"><span class="hamb"><span></span><span></span><span></span></span></button>
+  <button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="globalMobileDrawer"><span class="hamb"><span></span><span></span><span></span></span></button>
   <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-word">aegon charts</span></a>
   <nav class="global-topnav" aria-label="Primary">
   <a href="/chart/daegon-100">DAEGON 100</a>
@@ -80,9 +81,9 @@
   <a href="/number-ones">#1'S</a>
   <a href="/about">ABOUT</a>
 </nav>
-  <button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+  <button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
 </div>
-<nav class="mobile-drawer" id="globalMobileDrawer">
+<nav class="mobile-drawer" id="globalMobileDrawer" aria-label="Mobile">
   <a href="/chart/daegon-100">DAEGON 100</a>
   <a href="/chart-beat">CHART BEAT</a>
   <a href="/year-end">YEAR-END CHARTS</a>
@@ -94,7 +95,7 @@
   <a href="/about">ABOUT</a>
 </nav>
 </header>
-<main class="orig-about">
+<main id="main-content" tabindex="-1" class="orig-about">
   <div class="orig-about-hero">
     <h1>About Daegon Charts</h1>
     <p>Independent weekly music charts powered by publicly available data. No label influence, no editorial bias — just numbers.</p>
@@ -237,5 +238,6 @@ document.querySelectorAll('main .card,main .orig-about-section,main .orig-about-
   }
 });
 })();
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer&&drawer.classList.contains('open')){drawer.classList.remove('open');if(menu){menu.setAttribute('aria-expanded','false');menu.focus()}}});
 </script>
 </body></html>

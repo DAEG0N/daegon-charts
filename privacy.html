@@ -22,7 +22,7 @@
 <noscript>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </noscript>
-<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v1">
+<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Daegon Charts Privacy Policy","url":"https://daegoncharts.com.br/privacy","description":"Privacy, cookies, advertising and third-party services at Daegon Charts.","isPartOf":{"@type":"WebSite","name":"Daegon Charts","url":"https://daegoncharts.com.br/"}}
 </script>
@@ -39,12 +39,13 @@
 }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5838624736955714" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/portal.css?v=20261224-motion-v3">
+<link rel="stylesheet" href="/portal.css?v=20261224-motion-v4">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="global-static-header">
 <div class="head">
-  <button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false"><span class="hamb"><span></span><span></span><span></span></span></button>
+  <button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="globalMobileDrawer"><span class="hamb"><span></span><span></span><span></span></span></button>
   <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-word">aegon charts</span></a>
   <nav class="global-topnav" aria-label="Primary">
   <a href="/chart/daegon-100">DAEGON 100</a>
@@ -57,9 +58,9 @@
   <a href="/number-ones">#1'S</a>
   <a href="/about">ABOUT</a>
 </nav>
-  <button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+  <button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
 </div>
-<nav class="mobile-drawer" id="globalMobileDrawer">
+<nav class="mobile-drawer" id="globalMobileDrawer" aria-label="Mobile">
   <a href="/chart/daegon-100">DAEGON 100</a>
   <a href="/chart-beat">CHART BEAT</a>
   <a href="/year-end">YEAR-END CHARTS</a>
@@ -71,7 +72,7 @@
   <a href="/about">ABOUT</a>
 </nav>
 </header>
-<main><div class="eyebrow">Site policy</div><h1>Privacy Policy</h1><p class="muted">Last updated: September 27, 2026.</p>
+<main id="main-content" tabindex="-1"><div class="eyebrow">Site policy</div><h1>Privacy Policy</h1><p class="muted">Last updated: September 27, 2026.</p>
 <p>Daegon Charts is an independent music-chart website. This policy explains what information may be processed when you use the site and how third-party services may be involved.</p>
 <h2>Information stored by the site</h2><p>The site may use browser storage for functional preferences such as theme choice and cached artwork references. This information is stored in your browser to improve repeat visits and is not intended to identify you personally.</p>
 <h2>Technical data</h2><p>Like most websites, the hosting platform and connected infrastructure may process technical information needed to deliver the site, such as IP address, browser type, device information, request time and error logs. These records may be used for security, reliability and performance.</p>
@@ -169,5 +170,6 @@ document.querySelectorAll('main .card,main .orig-about-section,main .orig-about-
   }
 });
 })();
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer&&drawer.classList.contains('open')){drawer.classList.remove('open');if(menu){menu.setAttribute('aria-expanded','false');menu.focus()}}});
 </script>
 </body></html>

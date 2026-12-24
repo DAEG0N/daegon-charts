@@ -22,7 +22,7 @@
 <noscript>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </noscript>
-<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v1">
+<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Contact Daegon Charts","url":"https://daegoncharts.com.br/contact","description":"Contact Daegon Charts about corrections, site feedback and privacy questions.","isPartOf":{"@type":"WebSite","name":"Daegon Charts","url":"https://daegoncharts.com.br/"}}
 </script>
@@ -39,12 +39,13 @@
 }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5838624736955714" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/portal.css?v=20261224-motion-v3">
+<link rel="stylesheet" href="/portal.css?v=20261224-motion-v4">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="global-static-header">
 <div class="head">
-  <button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false"><span class="hamb"><span></span><span></span><span></span></span></button>
+  <button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="globalMobileDrawer"><span class="hamb"><span></span><span></span><span></span></span></button>
   <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-word">aegon charts</span></a>
   <nav class="global-topnav" aria-label="Primary">
   <a href="/chart/daegon-100">DAEGON 100</a>
@@ -57,9 +58,9 @@
   <a href="/number-ones">#1'S</a>
   <a href="/about">ABOUT</a>
 </nav>
-  <button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+  <button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
 </div>
-<nav class="mobile-drawer" id="globalMobileDrawer">
+<nav class="mobile-drawer" id="globalMobileDrawer" aria-label="Mobile">
   <a href="/chart/daegon-100">DAEGON 100</a>
   <a href="/chart-beat">CHART BEAT</a>
   <a href="/year-end">YEAR-END CHARTS</a>
@@ -71,7 +72,7 @@
   <a href="/about">ABOUT</a>
 </nav>
 </header>
-<main><div class="eyebrow">Get in touch</div><h1>Contact</h1>
+<main id="main-content" tabindex="-1"><div class="eyebrow">Get in touch</div><h1>Contact</h1>
 <p>Daegon Charts welcomes corrections, source suggestions, technical reports and questions about the archive. Because historical chart work is continuously reviewed, specific reports about duplicated entries, incorrect artist credits, broken chart runs or missing artwork are especially useful.</p>
 <div class="card"><h2>Project contact</h2><p>The current public contact channel is the project's GitHub repository. You can open an issue with enough detail to reproduce the problem.</p><p><a href="https://github.com/dantaswt/daegon-charts/issues" rel="noopener noreferrer">Open an issue on GitHub</a></p></div>
 <h2>What to include</h2><ul><li>The chart name and chart week.</li><li>The song, album or artist involved.</li><li>What appears to be incorrect.</li><li>A source or reference when reporting historical data.</li><li>Device and browser details for technical problems.</li></ul>
@@ -162,5 +163,6 @@ document.querySelectorAll('main .card,main .orig-about-section,main .orig-about-
   }
 });
 })();
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer&&drawer.classList.contains('open')){drawer.classList.remove('open');if(menu){menu.setAttribute('aria-expanded','false');menu.focus()}}});
 </script>
 </body></html>

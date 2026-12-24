@@ -22,7 +22,7 @@
 <noscript>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </noscript>
-<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v1">
+<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v2">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Daegon Charts Methodology","url":"https://daegoncharts.com.br/methodology","description":"How Daegon Charts builds weekly rankings and historical reconstructions.","isPartOf":{"@type":"WebSite","name":"Daegon Charts","url":"https://daegoncharts.com.br/"}}
 </script>
@@ -39,12 +39,13 @@
 }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5838624736955714" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="/portal.css?v=20261224-motion-v3">
+<link rel="stylesheet" href="/portal.css?v=20261224-motion-v4">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="global-static-header">
 <div class="head">
-  <button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false"><span class="hamb"><span></span><span></span><span></span></span></button>
+  <button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="globalMobileDrawer"><span class="hamb"><span></span><span></span><span></span></span></button>
   <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-word">aegon charts</span></a>
   <nav class="global-topnav" aria-label="Primary">
   <a href="/chart/daegon-100">DAEGON 100</a>
@@ -57,9 +58,9 @@
   <a href="/number-ones">#1'S</a>
   <a href="/about">ABOUT</a>
 </nav>
-  <button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+  <button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>
 </div>
-<nav class="mobile-drawer" id="globalMobileDrawer">
+<nav class="mobile-drawer" id="globalMobileDrawer" aria-label="Mobile">
   <a href="/chart/daegon-100">DAEGON 100</a>
   <a href="/chart-beat">CHART BEAT</a>
   <a href="/year-end">YEAR-END CHARTS</a>
@@ -71,7 +72,7 @@
   <a href="/about">ABOUT</a>
 </nav>
 </header>
-<main><div class="eyebrow">How the rankings are built</div><h1>Methodology</h1>
+<main id="main-content" tabindex="-1"><div class="eyebrow">How the rankings are built</div><h1>Methodology</h1>
 <p>Daegon Charts uses a consistent editorial framework to turn music-performance information into weekly rankings. The exact source mix can vary by chart and period, because the music industry itself has changed: physical sales dominated some eras, downloads mattered greatly in others, and streaming became increasingly important later. The objective is therefore consistency of interpretation rather than pretending that every year can be measured with the same raw inputs.</p>
 <h2>Weekly continuity</h2><p>Each chart week is treated as part of one continuous history. Entries retain their prior peak, accumulated weeks and weeks at number one when they continue from an earlier week. A title is considered a new entry only when it has not appeared previously in that chart history; a returning title can be identified as a re-entry instead of being reset as new.</p>
 <p>Last-week position is derived from the immediately preceding chart week when continuity exists. Drop-outs are likewise determined by comparing the current chart with the previous week.</p>
@@ -169,5 +170,6 @@ document.querySelectorAll('main .card,main .orig-about-section,main .orig-about-
   }
 });
 })();
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer&&drawer.classList.contains('open')){drawer.classList.remove('open');if(menu){menu.setAttribute('aria-expanded','false');menu.focus()}}});
 </script>
 </body></html>
