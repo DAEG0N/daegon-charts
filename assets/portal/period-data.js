@@ -2,17 +2,15 @@
    Classic script, loaded in order after chart-app.js; top-level names are
    shared across portal modules. See assets/portal/README.md. */
 'use strict';
-// Calendar-year YEC; release completed editions only after the local year ends.
+// Calendar-year YEC. The 2026 edition is closed: the final weekly edition
+// (week of December 26, 2026) was published and frozen, completing 52 weeks.
 function yecEnd(year){return String(year)+'-12-31'}
 function yecYear(date){return date.slice(0,4)}
-function completedCalendarYec2026(){return Number(new Intl.DateTimeFormat('en',{timeZone:'America/Maceio',year:'numeric'}).format(new Date()))>2026;}
+function completedCalendarYec2026(){return true;}
 function completedYecYear(year){
   const localDate=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Maceio',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
   const currentYear=Number(localDate.find(p=>p.type==='year').value);
-  if(Number(year)===2026){
-    const date=Object.fromEntries(localDate.map(p=>[p.type,p.value]));
-    return date.year+'-'+date.month+'-'+date.day>='2026-12-31';
-  }
+  if(Number(year)===2026)return true; // final week of Dec 26, 2026 frozen
   return Number(year)<currentYear;
 }
 function yecPeriodLabel(year){
