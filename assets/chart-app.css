@@ -2087,3 +2087,55 @@ html.dark .chart-card.diff-colors-active .details-panel .details-run-cell.rank-t
   .details-run-cell{transition:none!important}
   .details-run-cell:hover{transform:none}
 }
+
+/* generate-spinner-v55 2026-12-24: elegant generating state inside the
+   generate panel, orange spinner with a soft track, stable panel,
+   disabled buttons, clear error and a save link when sharing loses
+   the tap gesture. Full Chart only exists on Daegon 100 and Top 100
+   Albums; the hidden button never shows on the other charts. */
+.chart-image-menu button[hidden]{display:none!important}
+.chart-image-menu button:disabled{opacity:.45;cursor:wait}
+.chart-image-status{
+  display:none;
+  align-items:center;
+  gap:10px;
+  min-height:52px;
+  padding:12px 14px;
+  border-top:1px solid var(--border);
+  background:var(--card);
+  color:var(--foreground);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.02em;
+  box-sizing:border-box;
+}
+.chart-image-status.is-generating,
+.chart-image-status.is-error,
+.chart-image-status.is-ready{display:flex}
+.chart-image-status.is-error{color:#c2410c;line-height:1.35}
+html.dark .chart-image-status.is-error{color:#ffb27a}
+.chart-image-spinner{
+  flex:0 0 auto;
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  border:3px solid rgba(255,109,0,.22);
+  border-top-color:#ff6d00;
+  animation:chartImageSpin .8s linear infinite;
+}
+@keyframes chartImageSpin{to{transform:rotate(360deg)}}
+.chart-image-save{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  color:#ff6d00;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+  text-decoration:none;
+}
+.chart-image-save:focus-visible{outline:3px solid #ff6d00;outline-offset:3px}
+.chart-image-btn.generating{opacity:1;pointer-events:none}
+@media(prefers-reduced-motion:reduce){
+  .chart-image-spinner{animation-duration:2.4s}
+}

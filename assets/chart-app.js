@@ -1758,31 +1758,50 @@ function chartImageLoad(url){
   return new Promise(resolve=>{
     if(!url){resolve(null);return}
     const img=new Image();
+    const timer=setTimeout(()=>resolve(null),8000);
     img.crossOrigin='anonymous';
-    img.onload=()=>resolve(img);
-    img.onerror=()=>resolve(null);
+    img.onload=()=>{clearTimeout(timer);resolve(img)};
+    img.onerror=()=>{clearTimeout(timer);resolve(null)};
     img.src=url;
   });
 }
+function chartImageTimeout(promise,ms,label){
+  return Promise.race([promise,new Promise((_,reject)=>setTimeout(()=>reject(new Error(label||'Timed out')),ms))]);
+}
+async function chartImageLibrary(){
+  if(typeof ensureChartImageLibrary==='function')await chartImageTimeout(ensureChartImageLibrary(),15000,'Image library timed out');
+  if(!window.htmlToImage?.toPng)throw new Error('html-to-image did not load');
+}
+async function chartImageToCanvas(dataUrl){
+  const img=new Image();
+  await chartImageTimeout(new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=dataUrl}),15000,'Image decode timed out');
+  const canvas=document.createElement('canvas');
+  canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+  canvas.getContext('2d').drawImage(img,0,0);
+  return canvas;
+}
 async function chartImageDownload(canvas,filename){
-  const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png',1));
-  if(!blob)return;
+  const blob=await chartImageTimeout(new Promise(resolve=>canvas.toBlob(resolve,'image/png',1)),20000,'Image export timed out');
+  if(!blob)throw new Error('Image export failed');
   try{
     const file=new File([blob],filename,{type:'image/png'});
     if(navigator.share&&navigator.canShare?.({files:[file]})){
-      try{await navigator.share({files:[file],title:filename});return}catch{}
+      await navigator.share({files:[file],title:filename});
+      return{delivered:true};
     }
-  }catch{}
-  const url=URL.createObjectURL(blob);
-  if(/iPad|iPhone|iPod/.test(navigator.userAgent)){
-    window.open(url,'_blank');
-    setTimeout(()=>URL.revokeObjectURL(url),10000);
-    return;
+  }catch(err){
+    if(err&&err.name==='AbortError')return{delivered:true};
+    /* Sharing after a long generation can lose the tap gesture on iOS.
+       Hand back a save link the reader taps, instead of a blocked popup. */
+    return{delivered:false,url:URL.createObjectURL(blob),filename};
   }
+  const url=URL.createObjectURL(blob);
+  if(/iPad|iPhone|iPod/.test(navigator.userAgent))return{delivered:false,url,filename};
   const a=document.createElement('a');
-  a.href=url;a.download=filename;a.rel='noopener';a.target='_blank';
+  a.href=url;a.download=filename;a.rel='noopener';
   document.body.appendChild(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),1500);
+  return{delivered:true};
 }
 
 const CHART_IMAGE_THEMES={
@@ -1899,22 +1918,14 @@ async function generateDaegon100Top10Image(entries,cfg,date,model){
       const min=Number(el.dataset.min);
       while(size>min&&el.scrollWidth>el.clientWidth){size-=1;el.style.fontSize=size+'px';}
     });
-    if(typeof ensureChartImageLibrary==='function')await ensureChartImageLibrary();
-    if(!window.htmlToImage?.toPng) throw new Error('html-to-image did not load');
-    else if(!window.htmlToImage?.toPng)throw new Error('html-to-image did not load');
-    const dataUrl=await window.htmlToImage.toPng(root,{
-      width:1080,
-      height:1350,
-      pixelRatio:2,
-      backgroundColor:CREAM,
-      cacheBust:true
-    });
-    const img=new Image();
-    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=dataUrl});
-    const canvas=document.createElement('canvas');
-    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
-    canvas.getContext('2d').drawImage(img,0,0);
-    return canvas;
+    await chartImageLibrary();
+    let dataUrl;
+    try{
+      dataUrl=await chartImageTimeout(window.htmlToImage.toPng(root,{width:1080,height:1350,pixelRatio:2,backgroundColor:CREAM}),30000,'Top 10 generation timed out');
+    }catch{
+      dataUrl=await chartImageTimeout(window.htmlToImage.toPng(root,{width:1080,height:1350,pixelRatio:1,backgroundColor:CREAM}),30000,'Top 10 generation timed out');
+    }
+    return await chartImageToCanvas(dataUrl);
   }finally{
     host.remove();
   }
@@ -2046,20 +2057,14 @@ async function generateTop10ChartImage(entries,cfg,date){
   try{
     await document.fonts.ready;
     await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
-    if(typeof ensureChartImageLibrary==='function')await ensureChartImageLibrary();
-    if(!window.htmlToImage?.toPng) throw new Error('html-to-image did not load');
-    const dataUrl=await window.htmlToImage.toPng(root,{
-      width:1080,
-      pixelRatio:2,
-      backgroundColor:'#0b0b0b',
-      cacheBust:true
-    });
-    const img=new Image();
-    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=dataUrl});
-    const canvas=document.createElement('canvas');
-    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
-    canvas.getContext('2d').drawImage(img,0,0);
-    return canvas;
+    await chartImageLibrary();
+    let dataUrl;
+    try{
+      dataUrl=await chartImageTimeout(window.htmlToImage.toPng(root,{width:1080,pixelRatio:2,backgroundColor:'#0b0b0b'}),30000,'Top 10 generation timed out');
+    }catch{
+      dataUrl=await chartImageTimeout(window.htmlToImage.toPng(root,{width:1080,pixelRatio:1,backgroundColor:'#0b0b0b'}),30000,'Top 10 generation timed out');
+    }
+    return await chartImageToCanvas(dataUrl);
   }finally{
     host.remove();
   }
@@ -2426,22 +2431,16 @@ async function generateDaegon100FullImage(entries,cfg,date){
       const min=Number(el.dataset.min);
       while(size>min&&el.scrollWidth>el.clientWidth){size-=1;el.style.fontSize=size+'px';}
     });
-    if(typeof ensureChartImageLibrary==='function')await ensureChartImageLibrary();
-    else if(!window.htmlToImage?.toPng)throw new Error('html-to-image did not load');
+    await chartImageLibrary();
     let fontEmbedCSS;
     try{if(window.htmlToImage?.getFontEmbedCSS)fontEmbedCSS=await withTimeout(window.htmlToImage.getFontEmbedCSS(root),8000)||undefined}catch{}
     let dataUrl;
     try{
-      dataUrl=await window.htmlToImage.toPng(root,{width:1600,height:1600,pixelRatio:1.5,backgroundColor:'#ffffff',cacheBust:true,...(fontEmbedCSS?{fontEmbedCSS}:{})});
+      dataUrl=await chartImageTimeout(window.htmlToImage.toPng(root,{width:1600,height:1600,pixelRatio:1.5,backgroundColor:'#ffffff',...(fontEmbedCSS?{fontEmbedCSS}:{})}),35000,'Full Chart generation timed out');
     }catch{
-      dataUrl=await window.htmlToImage.toPng(root,{width:1600,height:1600,pixelRatio:1,backgroundColor:'#ffffff',cacheBust:true,...(fontEmbedCSS?{fontEmbedCSS}:{})});
+      dataUrl=await chartImageTimeout(window.htmlToImage.toPng(root,{width:1600,height:1600,pixelRatio:1,backgroundColor:'#ffffff',...(fontEmbedCSS?{fontEmbedCSS}:{})}),35000,'Full Chart generation timed out');
     }
-    const img=new Image();
-    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=dataUrl});
-    const canvas=document.createElement('canvas');
-    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
-    canvas.getContext('2d').drawImage(img,0,0);
-    return canvas;
+    return await chartImageToCanvas(dataUrl);
   }finally{
     host.remove();
   }
@@ -2490,7 +2489,7 @@ async function generateFullChartImage(entries,cfg,date){
   if(top){
     const artSize=140,artX=PAD,artY=160;
     let artUrl='';
-    try{artUrl=await resolveImage(top,cfg)}catch{}
+    try{artUrl=await chartImageTimeout(resolveImage(top,cfg),7000,'Cover lookup timed out')}catch{}
     const art=await chartImageLoad(artUrl);
     if(art){
       ctx.save();chartImageRoundRect(ctx,artX,artY,artSize,artSize,8);ctx.clip();
@@ -2595,34 +2594,85 @@ async function generateFullChartImage(entries,cfg,date){
 
   return canvas;
 }
+const CHART_IMAGE_FULL_CHARTS=new Set(['songs','albums']);
+let chartImageGenerating=false;
+function syncChartImageMenu(){
+  const full=document.querySelector('#chartImageMenu [data-image-mode="full"]');
+  if(full)full.hidden=!CHART_IMAGE_FULL_CHARTS.has(state.active);
+}
+function chartImageStatus(){
+  const menu=document.getElementById('chartImageMenu');
+  let el=menu.querySelector('.chart-image-status');
+  if(!el){
+    el=document.createElement('div');
+    el.className='chart-image-status';
+    el.setAttribute('role','status');
+    el.setAttribute('aria-live','polite');
+    menu.appendChild(el);
+  }
+  return el;
+}
 async function runChartImage(mode){
+  if(chartImageGenerating)return;
+  if(mode==='full'&&!CHART_IMAGE_FULL_CHARTS.has(state.active))return;
   const tools=document.getElementById('chartImageTools');
   const btn=document.getElementById('chartImageBtn');
+  const menu=document.getElementById('chartImageMenu');
   const data=state.cache.get(state.active);
   if(!data||!state.date)return;
   const entries=data.entriesByDate[state.date]||[];
   if(!entries.length)return;
   const cfg=charts[state.active];
-  tools.classList.remove('open');
+  const label=mode==='full'?'Full Chart':'Top 10';
+  const status=chartImageStatus();
+  const buttons=[...menu.querySelectorAll('[data-image-mode]')];
+  chartImageGenerating=true;
+  tools.classList.add('open','generating');
   btn.classList.add('generating');
-  const old=btn.innerHTML;
-  btn.innerHTML='<i class="fas fa-spinner fa-spin"></i><span>Generating...</span>';
+  btn.setAttribute('aria-expanded','true');
+  btn.setAttribute('aria-busy','true');
+  buttons.forEach(b=>{b.disabled=true;b.setAttribute('aria-disabled','true')});
+  status.className='chart-image-status is-generating';
+  status.innerHTML='<span class="chart-image-spinner" aria-hidden="true"></span><span>Generating '+label+'…</span>';
+  positionToolbarPanel(menu,btn);
   try{
-    await document.fonts?.ready;
-    const canvas=mode==='full'
-      ? await generateFullChartImage(entries,cfg,state.date)
-      : await generateTop10ChartImage(entries,cfg,state.date);
-    await chartImageDownload(canvas,'daegon-'+state.active+'-'+state.date+'-'+mode+'.png');
+    await chartImageTimeout(document.fonts?.ready||Promise.resolve(),8000,'Fonts timed out').catch(()=>{});
+    const canvas=await chartImageTimeout(mode==='full'
+      ? generateFullChartImage(entries,cfg,state.date)
+      : generateTop10ChartImage(entries,cfg,state.date),90000,label+' generation timed out');
+    const result=await chartImageDownload(canvas,'daegon-'+state.active+'-'+state.date+'-'+mode+'.png');
+    if(result&&!result.delivered&&result.url){
+      status.className='chart-image-status is-ready';
+      status.innerHTML='';
+      const save=document.createElement('a');
+      save.className='chart-image-save';
+      save.href=result.url;save.download=result.filename;save.target='_blank';save.rel='noopener';
+      save.innerHTML='<i class="fas fa-download" aria-hidden="true"></i><span>Save '+label+' image</span>';
+      save.addEventListener('click',()=>setTimeout(()=>URL.revokeObjectURL(result.url),60000));
+      status.appendChild(save);
+      save.focus();
+    }else{
+      status.className='chart-image-status';
+      status.textContent='';
+      tools.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+      btn.focus();
+    }
   }catch(err){
     console.error('Failed to generate chart image',err);
-    alert('Could not generate this chart image.');
+    status.className='chart-image-status is-error';
+    status.setAttribute('role','alert');
+    status.textContent='Could not generate the '+label+' image. Tap again to retry.';
   }finally{
-    btn.innerHTML=old;
+    chartImageGenerating=false;
+    tools.classList.remove('generating');
     btn.classList.remove('generating');
+    btn.removeAttribute('aria-busy');
+    buttons.forEach(b=>{b.disabled=false;b.removeAttribute('aria-disabled')});
   }
 }
 async function loadChartLegacy(id,requestedDate=null,{routeMode='push',scroll=true}={}){
-  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;updateChartInfo();content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';
+  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;updateChartInfo();syncChartImageMenu();content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';
   try{
     const data=await loadWeekly(id);if(!data.dates.length)throw new Error('No dates');
     let date=requestedDate&&data.entriesByDate[requestedDate]?requestedDate:data.dates[data.dates.length-1];state.date=date;
@@ -2634,7 +2684,7 @@ async function loadChartLegacy(id,requestedDate=null,{routeMode='push',scroll=tr
 async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}){
   if(!DC_MODERN)return loadChartLegacy(id,requestedDate,{routeMode,scroll});
   const motion=window.DaegonMotion,progress=motion.begin();
-  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;updateChartInfo();renderNav();
+  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;updateChartInfo();syncChartImageMenu();renderNav();
   // Avoid showing a skeleton for an already-cached chart.
   if(!state.cache.has(id)){content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';}
   for(const buttonId of ['prevBtn','prevBtnBottom','nextBtn','nextBtnBottom'])document.getElementById(buttonId).disabled=true;
@@ -2661,6 +2711,8 @@ const chartImageBtn=document.getElementById('chartImageBtn');
 const chartImageMenu=document.getElementById('chartImageMenu');
 chartImageBtn.onclick=e=>{
   e.preventDefault();e.stopPropagation();
+  if(chartImageGenerating)return;
+  syncChartImageMenu();
   const open=!chartImageTools.classList.contains('open');
   closeToolbarPanels(open?chartImageTools:null);
   chartImageTools.classList.toggle('open',open);
