@@ -1552,11 +1552,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 /* Chart control bars (2026-12-24, Billboard-style layout, Daegon identity):
    white strip with ALL CHARTS outlined at the right, centered title and
-   week, gray strip with calendar / movements / colored / share icons.
-   Both strips freeze under the header while scrolling (JS adds
-   .ct-frozen with placeholders, so they never disappear and the page
-   never jumps); panels open over the page. Icon slots are fixed-width
-   so nothing is pushed off-screen on narrow phones. */
+   week, thin orange strip with calendar / movements / colored / share
+   icons. Only the ALL CHARTS strip freezes under the header while
+   scrolling (JS adds .ct-frozen with a placeholder, so it never
+   disappears and the page never jumps); the orange icon line scrolls
+   away with the page, like the reference. Panels open over the page.
+   Icon slots are fixed-width so nothing is pushed off-screen. */
 body.dc-chart-toolbar .layout{grid-template-columns:minmax(0,1fr)}
 body.dc-chart-toolbar .sidebar{display:none!important}
 body.dc-chart-toolbar .main{max-width:920px;width:100%;margin:0 auto}
@@ -1588,31 +1589,29 @@ html.dark .ct-blackbar{background:#ececec;border-bottom-color:#c9c9c9}
 .ct-all-charts[aria-expanded="true"]{background:var(--accent);color:#000}
 .ct-graybar{
   position:relative;z-index:905;
-  height:56px;background:#d9d9d9;color:#111;
+  height:44px;background:#ff6d00;color:#111;
   display:flex;align-items:center;justify-content:center;
-  gap:clamp(12px,7vw,72px);padding:0 8px;box-sizing:border-box;
-  margin-bottom:16px;box-shadow:0 8px 20px rgba(0,0,0,.14);
+  gap:clamp(18px,8vw,64px);padding:0 8px;box-sizing:border-box;
+  margin-bottom:16px;
 }
-html.dark .ct-graybar{background:#2b2b2b;color:#f5f5f5}
-.ct-graybar>*{flex:0 0 48px;width:48px;min-width:0!important;max-width:48px}
+html.dark .ct-graybar{background:#ff6d00;color:#111}
+.ct-graybar>*{flex:0 0 44px;width:44px;min-width:0!important;max-width:44px}
 .ct-graybar .week-picker{position:static;min-width:0!important}
 .ct-graybar .chart-image-tools{position:static;margin:0!important}
 .ct-icon-btn{
-  width:48px;height:48px;min-width:48px;padding:0;border:0;background:transparent;
-  color:inherit;font-size:24px;display:inline-flex;align-items:center;justify-content:center;
+  width:44px;height:44px;min-width:44px;padding:0;border:0;background:transparent;
+  color:inherit;font-size:19px;display:inline-flex;align-items:center;justify-content:center;
   transition:transform .15s,background .15s,color .15s;
 }
-.ct-icon-btn:hover{background:rgba(0,0,0,.10)}
-html.dark .ct-icon-btn:hover{background:rgba(255,255,255,.12)}
+.ct-icon-btn:hover{background:rgba(0,0,0,.12)}
 .ct-icon-btn:active{transform:scale(.94)}
 .ct-icon-btn[aria-expanded="true"]{background:#000;color:var(--accent)}
 .ct-colored.active{background:#000;color:var(--accent)}
 .ct-bar-placeholder{display:none}
-.ct-blackbar.ct-frozen,.ct-graybar.ct-frozen{
+.ct-blackbar.ct-frozen{
   position:fixed;left:0;right:0;width:100%;margin-left:0;margin-right:0;
+  top:var(--dc-header-h,62px);
 }
-.ct-blackbar.ct-frozen{top:var(--dc-header-h,62px)}
-.ct-graybar.ct-frozen{top:calc(var(--dc-header-h,62px) + 46px);margin-bottom:0}
 .ct-panel{
   position:fixed;z-index:950;max-height:min(70vh,560px);overflow-y:auto;
   background:var(--card);color:var(--card-foreground);border:1px solid var(--border);
@@ -1663,7 +1662,7 @@ body.dc-chart-toolbar .chart-image-menu{
 body.dc-chart-toolbar .color-legend{display:none!important}
 @media(max-width:767px){
   .ct-blackbar,.ct-graybar,body.dc-chart-toolbar .title-row{margin-left:-12px;margin-right:-12px}
-  .ct-blackbar.ct-frozen,.ct-graybar.ct-frozen{margin-left:0;margin-right:0}
+  .ct-blackbar.ct-frozen{margin-left:0;margin-right:0}
   .ct-all-charts{font-size:12px;padding:0 13px}
   .ct-panel>button{min-height:52px}
 }

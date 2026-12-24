@@ -172,7 +172,7 @@ function initChartToolbar(){
   main.insertBefore(blackBar,titleRow);
   main.appendChild(allChartsPanel);
 
-  /* Gray strip: calendar, movements, colored, share icons centered. */
+  /* Thin orange strip: calendar, movements, colored, share icons. */
   grayBar=document.createElement('div');
   grayBar.id='chartToolbar';grayBar.className='ct-graybar';
   grayBar.setAttribute('role','region');grayBar.setAttribute('aria-label','Chart controls');
@@ -255,33 +255,25 @@ function initChartToolbar(){
     if(closeAllCharts(true)){e.stopPropagation();return}
     if(movementsPanel.classList.contains('open')){setPanel(movementsPanel,movementsBtn,false);movementsBtn.focus();e.stopPropagation()}
   },true);
-  /* Freeze both strips under the header while scrolling. Placeholders
-     keep the layout height, so freezing never makes the page jump and
-     the strips never disappear, on any browser. */
+  /* Freeze only the ALL CHARTS strip under the header while scrolling.
+     A placeholder keeps its layout height, so freezing never makes the
+     page jump. The orange icon line scrolls away with the page. */
   const blackPlaceholder=document.createElement('div');
   blackPlaceholder.className='ct-bar-placeholder';blackPlaceholder.style.height='46px';
   blackPlaceholder.setAttribute('aria-hidden','true');
   blackBar.before(blackPlaceholder);
-  const grayPlaceholder=document.createElement('div');
-  grayPlaceholder.className='ct-bar-placeholder';grayPlaceholder.style.height='72px';
-  grayPlaceholder.setAttribute('aria-hidden','true');
-  grayBar.before(grayPlaceholder);
-  let blackNaturalTop=null,grayNaturalTop=null;
+  let blackNaturalTop=null;
   function measureBars(){
     blackNaturalTop=(blackBar.classList.contains('ct-frozen')?blackPlaceholder:blackBar).getBoundingClientRect().top+window.scrollY;
-    grayNaturalTop=(grayBar.classList.contains('ct-frozen')?grayPlaceholder:grayBar).getBoundingClientRect().top+window.scrollY;
   }
   function freezeBars(){
     syncHeaderHeight();
     const header=document.querySelector('.site-header');
     const headerH=header?header.offsetHeight:62;
-    if(blackNaturalTop===null||grayNaturalTop===null)measureBars();
+    if(blackNaturalTop===null)measureBars();
     const freezeBlack=window.scrollY+headerH>=blackNaturalTop;
-    const freezeGray=window.scrollY+headerH+46>=grayNaturalTop;
     blackBar.classList.toggle('ct-frozen',freezeBlack);
     blackPlaceholder.style.display=freezeBlack?'block':'none';
-    grayBar.classList.toggle('ct-frozen',freezeGray);
-    grayPlaceholder.style.display=freezeGray?'block':'none';
   }
   window.addEventListener('scroll',freezeBars,{passive:true});
   window.addEventListener('resize',()=>{measureBars();freezeBars()},{passive:true});
