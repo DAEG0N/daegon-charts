@@ -1698,3 +1698,36 @@ body.dc-chart-toolbar .color-legend{display:none!important}
   line-height:1.25!important;
   padding-bottom:.08em;
 }
+
+/* award-star-row 2026-12-24: star gets its own row below the stats,
+   right-aligned beside the details button, Billboard-style. It must
+   never sit on top of the weeks number. */
+.desktop-row .right{
+  display:grid!important;
+  grid-template-columns:auto auto!important;
+  grid-template-areas:"metrics metrics" "award actions"!important;
+  justify-content:end!important;
+  justify-items:end!important;
+  align-items:center!important;
+  column-gap:10px!important;
+  row-gap:8px!important;
+}
+.desktop-row .right .metrics{grid-area:metrics!important}
+.desktop-row .right .award{grid-area:award!important;justify-self:end!important}
+.desktop-row .right .actions{grid-area:actions!important;justify-self:end!important}
+@media(max-width:767px){
+  .mobile-row{padding-bottom:42px!important}
+  .m-metrics,.m-weeks-no1{
+    width:100%!important;
+    max-width:100%!important;
+  }
+  .m-metrics{
+    flex-wrap:wrap!important;
+    overflow:visible!important;
+  }
+  .m-actions{
+    right:0!important;
+    bottom:2px!important;
+    gap:10px!important;
+  }
+}
