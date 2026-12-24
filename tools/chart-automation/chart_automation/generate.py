@@ -230,12 +230,20 @@ def _build_charts(aggregates, registry, history, chart_date,
             return info["album"]
         return aggregates.display_album.get(akey, (akey[0], akey[1]))[0]
 
+    def album_tie_key(name):
+        # Approximate JS localeCompare: accents collate with base letters.
+        import unicodedata
+        decomposed = unicodedata.normalize("NFKD", name)
+        stripped = "".join(c for c in decomposed
+                           if not unicodedata.combining(c))
+        return stripped.casefold()
+
     # Original tie-break: units, then album name (localeCompare).
     album_pool = sorted(
         albums.items(),
         key=lambda kv: (-album_artist_units(
             kv[1]["sales"] + kv[1]["presale"], kv[1]["streaming"]),
-            album_display_name(kv[0]).casefold(), kv[0][1]))
+            album_tie_key(album_display_name(kv[0])), kv[0][1]))
     top_albums = [album_entry(rank, key, values)
                   for rank, (key, values) in enumerate(
                       album_pool[:CHART_SIZES["top_100_albums"]], 1)]
