@@ -116,6 +116,7 @@ def _build_charts(aggregates, registry, history, chart_date,
         units = song_units(sales, streaming)
         title, artist, album = aggregates.display_track.get(
             key, (key[0], key[1], ""))
+        title = registry.canonical_track(title, artist)
         if provisional:
             lw, state = history.state["daegon_100"].peek(key, chart_date)
             peak = min(state["peak"], rank) if state and state["peak"] else rank
@@ -218,6 +219,7 @@ def _build_charts(aggregates, registry, history, chart_date,
                 ranked[:CHART_SIZES["streaming_songs"]], 1):
             title, artist, _ = aggregates.display_track.get(
                 key, (key[0], key[1], ""))
+            title = registry.canonical_track(title, artist)
             rows.append({"rank": rank, "key": "%s|%s" % key, "song": title,
                          "artist": artist,
                          field: sales if field == "sales" else streaming})
@@ -240,6 +242,7 @@ def _build_charts(aggregates, registry, history, chart_date,
     radio_rows = []
     for rank, (key, aud, spins) in enumerate(radio_ranked, 1):
         title, artist, _ = aggregates.display_track.get(key, (key[0], key[1], ""))
+        title = registry.canonical_track(title, artist)
         radio_rows.append({"rank": rank, "key": "%s|%s" % key, "song": title,
                            "artist": artist, "spins": spins,
                            "audience": round(aud, 3),
@@ -361,7 +364,7 @@ def generate_official_week(chart_date, aggregates, registry, history,
                 return album, artist
             title, artist, _ = aggregates.display_track.get(
                 key, (key[0], key[1], ""))
-            return title, artist
+            return registry.canonical_track(title, artist), artist
         return display
 
     radio_state = [{"song": row["song"], "artist": row["artist"],

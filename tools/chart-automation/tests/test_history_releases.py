@@ -181,6 +181,25 @@ class ReleasesTest(unittest.TestCase):
         self.assertEqual(registry.release_date(("petal", "ariana grande")),
                          date(2026, 7, 31))
 
+    def test_canonical_track_display_credit(self):
+        registry = registry_with(
+            [("PEDRO SAMPAIO", "JETSKI", "Single", None)])
+        registry.apply_overrides({"canonical_track": [{
+            "track": "JETSKI", "artist": "PEDRO SAMPAIO",
+            "display": "JETSKI (feat. MC Meno K & Melody)"}]})
+        self.assertEqual(
+            registry.canonical_track("JETSKI", "PEDRO SAMPAIO"),
+            "JETSKI (feat. MC Meno K & Melody)")
+        self.assertEqual(
+            registry.canonical_track("Other", "PEDRO SAMPAIO"), "Other")
+        # The shipped overrides carry the same mapping for 2027.
+        data = Path(__file__).resolve().parent.parent / "data"
+        shipped = ReleaseRegistry.from_files(
+            data / "releases.json", data / "releases_overrides.json")
+        self.assertEqual(
+            shipped.canonical_track("JETSKI", "PEDRO SAMPAIO"),
+            "JETSKI (feat. MC Meno K & Melody)")
+
 
 if __name__ == "__main__":
     unittest.main()

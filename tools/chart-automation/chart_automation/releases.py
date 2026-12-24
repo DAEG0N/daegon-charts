@@ -10,7 +10,8 @@ aggregate.py). Already published weeks are never rewritten.
 
 Detection, in order of trust:
 1. Manual overrides (data/releases_overrides.json, versioned): link_track,
-   unlink_track, rename_album, set_type, add_release, set_release_date.
+   unlink_track, rename_album, set_type, add_release, set_release_date,
+   canonical_track (display title with full featuring credit).
 2. Last.fm metadata: the Album field of a track stops being the single
    title (or a known Single release) and becomes a known Album/EP name.
    That auto-links the track. An unknown album name is NOT auto-linked:
@@ -44,6 +45,7 @@ class ReleaseRegistry:
     def __init__(self):
         self.albums = {}      # (album_norm, artist_norm) -> dict
         self.track_link = {}  # (track_norm, artist_norm) -> album key
+        self.track_display = {}  # (track_norm, artist_norm) -> display title
         self.review_queue = []
         self._review_seen = set()
 
@@ -93,6 +95,8 @@ class ReleaseRegistry:
             self.link_track(item["track"], item["artist"], item["album"],
                             source="override",
                             release_date=item.get("release_date"))
+        for item in data.get("canonical_track", []):
+            self.track_display[(norm(item["track"]), norm(item["artist"]))] = item["display"]
         for item in data.get("unlink_track", []):
             self.track_link.pop((norm(item["track"]), norm(item["artist"])),
                                 None)
@@ -114,6 +118,13 @@ class ReleaseRegistry:
             if key in self.albums:
                 self.albums[key]["release_date"] = parse_date(
                     item["release_date"])
+
+    def canonical_track(self, track, artist):
+        """Display title with full credit for a track scrobbled under a
+        shorter title (e.g. JETSKI -> JETSKI (feat. MC Meno K & Melody)).
+        Identity keys keep using the scrobbled title, so chart history,
+        peaks, weeks and totals continue without splitting the song."""
+        return self.track_display.get((norm(track), norm(artist)), track)
 
     # -- queries ---------------------------------------------------------
     def info(self, album_key):
