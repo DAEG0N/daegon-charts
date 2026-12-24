@@ -4838,7 +4838,9 @@ html body .aw2-media>.aw2-img[data-kind="artist"]{position:absolute!important;in
 }
 
 /* ============================================================
-   Daegon Motion v2 — animações modernas e leves em todo o site.
+   Daegon Motion v3 — animações modernas e leves em todo o site,
+   com continuidade entre estados (FLIP, indicador deslizante,
+   números vivos). Refinamento da v2, mesmos tokens centrais.
    Só transform/opacity, durações curtas, identidade Daegon.
    Escopo restrito à UI (.page, .portal-page, main, header):
    o DOM oculto do gerador de imagens fica fora de tudo isto.
@@ -4846,32 +4848,41 @@ html body .aw2-media>.aw2-img[data-kind="artist"]{position:absolute!important;in
 :root{
   --dc-ease:cubic-bezier(.22,1,.36,1);
   --dc-ease-out:cubic-bezier(.16,1,.3,1);
-  --dc-dur-1:160ms;
-  --dc-dur-2:240ms;
-  --dc-dur-3:380ms;
-  --dc-dur-4:480ms;
+  --dc-ease-spring:cubic-bezier(.34,1.35,.64,1);
+  --dc-dur-1:180ms;
+  --dc-dur-2:260ms;
+  --dc-dur-3:420ms;
+  --dc-dur-4:560ms;
+  --dc-dur-flip:480ms;
 }
 html{scroll-behavior:smooth;scroll-padding-top:88px}
 ::selection{background:#FF6D00;color:#000}
 
 /* Transição entre páginas (melhoria progressiva) */
 @view-transition{navigation:auto}
-::view-transition-old(root){animation:dc-vt-out 180ms var(--dc-ease) both}
-::view-transition-new(root){animation:dc-vt-in 300ms var(--dc-ease) both}
-@keyframes dc-vt-out{to{opacity:0;transform:translateY(-6px)}}
-@keyframes dc-vt-in{from{opacity:0;transform:translateY(10px)}}
+::view-transition-old(root){animation:dc-vt-out 220ms var(--dc-ease) both}
+::view-transition-new(root){animation:dc-vt-in 380ms var(--dc-ease) both}
+@keyframes dc-vt-out{to{opacity:0;transform:translateY(-8px) scale(.998)}}
+@keyframes dc-vt-in{from{opacity:0;transform:translateY(14px) scale(.998)}}
+/* Marca e título como elementos compartilhados entre páginas */
+.site-header .brand,.global-static-header .brand{view-transition-name:dc-brand}
+#chartTitle,.portal-title{view-transition-name:dc-title}
+::view-transition-old(dc-brand),::view-transition-new(dc-brand),
+::view-transition-old(dc-title),::view-transition-new(dc-title){
+  animation-duration:380ms;animation-timing-function:var(--dc-ease);
+}
 
-@keyframes dc-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes dc-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes dc-rise-sm{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
-@keyframes dc-menu-in{from{opacity:0;transform:translateY(-6px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
-@keyframes dc-menu-in-center{from{opacity:0;transform:translate(-50%,-6px) scale(.985)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
-@keyframes dc-img-in{from{opacity:0}to{opacity:1}}
+@keyframes dc-menu-in{from{opacity:0;transform:translateY(-8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes dc-menu-in-center{from{opacity:0;transform:translate(-50%,-8px) scale(.97)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
+@keyframes dc-img-in{from{opacity:0;transform:scale(1.015)}to{opacity:1;transform:scale(1)}}
 @keyframes dc-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
 
 /* Barra de progresso de leitura + barra de carregamento (JS) */
 #dcScrollProgress{
   position:fixed;top:0;left:0;right:0;height:3px;z-index:1001;pointer-events:none;
-  background:linear-gradient(90deg,#FF6D00,#FFB54A);
+  background:linear-gradient(90deg,#FF6D00,#FFB54A);box-shadow:0 0 10px rgba(255,109,0,.55),0 1px 0 rgba(255,213,74,.6);
   transform:scaleX(0);transform-origin:left;opacity:0;
   transition:opacity var(--dc-dur-2) var(--dc-ease);
 }
@@ -4885,9 +4896,23 @@ html.dc-scrolled #dcScrollProgress{opacity:1}
 html.dc-loading #dcLoadBar{opacity:1}
 
 /* Header reage à rolagem */
-.site-header,.global-static-header{transition:box-shadow var(--dc-dur-3) var(--dc-ease)}
+.site-header,.global-static-header{
+  transition:box-shadow var(--dc-dur-3) var(--dc-ease),background-color var(--dc-dur-3) var(--dc-ease);
+}
+.site-header .header-inner,.global-static-header .head{
+  transition:padding var(--dc-dur-3) var(--dc-ease);
+}
 html.dc-scrolled .site-header,html.dc-scrolled .global-static-header{
-  box-shadow:0 10px 30px rgba(0,0,0,.28);
+  background:rgba(15,15,15,.86);
+  -webkit-backdrop-filter:blur(14px) saturate(1.25);
+  backdrop-filter:blur(14px) saturate(1.25);
+  box-shadow:0 12px 34px rgba(0,0,0,.32),inset 0 -1px 0 rgba(255,109,0,.25);
+}
+html.dc-scrolled .site-header .header-inner{padding-top:7px;padding-bottom:7px}
+html.dc-scrolled .global-static-header .head{padding-top:7px;padding-bottom:7px}
+.site-header .brand,.global-static-header .brand{transition:transform var(--dc-dur-3) var(--dc-ease)}
+@media(min-width:768px){
+  html.dc-scrolled .site-header .brand{transform:scale(.96)}
 }
 .brand .brand-mark{transition:transform var(--dc-dur-2) var(--dc-ease),box-shadow var(--dc-dur-2) var(--dc-ease)}
 @media(hover:hover) and (pointer:fine){
@@ -4906,10 +4931,11 @@ html.dc-scrolled .site-header,html.dc-scrolled .global-static-header{
 main>.orig-about-hero,main>.eyebrow,main>h1{animation:dc-rise var(--dc-dur-4) var(--dc-ease) backwards}
 
 /* Revelação ao rolar (classes aplicadas pelo JS; sem JS, nada some) */
-html.dc-motion .dc-reveal{opacity:0;transform:translateY(16px)}
+html.dc-motion .dc-reveal{opacity:0;transform:translateY(18px) scale(.995);clip-path:inset(0 0 10% 0)}
 html.dc-motion .dc-reveal.dc-in{
-  opacity:1;transform:translateY(0);
-  transition:opacity var(--dc-dur-4) var(--dc-ease),transform var(--dc-dur-4) var(--dc-ease);
+  opacity:1;transform:translateY(0) scale(1);clip-path:inset(0 0 0 0);
+  transition:opacity var(--dc-dur-4) var(--dc-ease),transform var(--dc-dur-4) var(--dc-ease),
+    clip-path var(--dc-dur-4) var(--dc-ease);
 }
 
 /* Linhas do chart em cascata ao carregar/trocar de semana */
@@ -4917,33 +4943,33 @@ html.dc-motion .dc-reveal.dc-in{
   animation:dc-rise-sm var(--dc-dur-3) var(--dc-ease) backwards;
   transition:transform var(--dc-dur-2) var(--dc-ease),box-shadow var(--dc-dur-2) var(--dc-ease),border-color var(--dc-dur-2) var(--dc-ease);
 }
-.chart-list>.chart-card:nth-child(2){animation-delay:30ms}
-.chart-list>.chart-card:nth-child(3){animation-delay:60ms}
-.chart-list>.chart-card:nth-child(4){animation-delay:90ms}
-.chart-list>.chart-card:nth-child(5){animation-delay:120ms}
-.chart-list>.chart-card:nth-child(6){animation-delay:150ms}
-.chart-list>.chart-card:nth-child(7){animation-delay:180ms}
-.chart-list>.chart-card:nth-child(8){animation-delay:210ms}
-.chart-list>.chart-card:nth-child(9){animation-delay:240ms}
-.chart-list>.chart-card:nth-child(10){animation-delay:270ms}
-.chart-list>.chart-card:nth-child(11){animation-delay:300ms}
-.chart-list>.chart-card:nth-child(12){animation-delay:330ms}
-.chart-list>.chart-card:nth-child(n+13){animation-delay:360ms}
+.chart-list>.chart-card:nth-child(2){animation-delay:24ms}
+.chart-list>.chart-card:nth-child(3){animation-delay:48ms}
+.chart-list>.chart-card:nth-child(4){animation-delay:72ms}
+.chart-list>.chart-card:nth-child(5){animation-delay:96ms}
+.chart-list>.chart-card:nth-child(6){animation-delay:120ms}
+.chart-list>.chart-card:nth-child(7){animation-delay:144ms}
+.chart-list>.chart-card:nth-child(8){animation-delay:168ms}
+.chart-list>.chart-card:nth-child(9){animation-delay:192ms}
+.chart-list>.chart-card:nth-child(10){animation-delay:216ms}
+.chart-list>.chart-card:nth-child(11){animation-delay:240ms}
+.chart-list>.chart-card:nth-child(12){animation-delay:264ms}
+.chart-list>.chart-card:nth-child(n+13){animation-delay:288ms}
 .exact-chart-list>*{animation:dc-rise-sm var(--dc-dur-3) var(--dc-ease) backwards}
-.exact-chart-list>*:nth-child(2){animation-delay:30ms}
-.exact-chart-list>*:nth-child(3){animation-delay:60ms}
-.exact-chart-list>*:nth-child(4){animation-delay:90ms}
-.exact-chart-list>*:nth-child(5){animation-delay:120ms}
-.exact-chart-list>*:nth-child(6){animation-delay:150ms}
-.exact-chart-list>*:nth-child(7){animation-delay:180ms}
-.exact-chart-list>*:nth-child(8){animation-delay:210ms}
-.exact-chart-list>*:nth-child(9){animation-delay:240ms}
-.exact-chart-list>*:nth-child(10){animation-delay:270ms}
-.exact-chart-list>*:nth-child(n+11){animation-delay:300ms}
+.exact-chart-list>*:nth-child(2){animation-delay:24ms}
+.exact-chart-list>*:nth-child(3){animation-delay:48ms}
+.exact-chart-list>*:nth-child(4){animation-delay:72ms}
+.exact-chart-list>*:nth-child(5){animation-delay:96ms}
+.exact-chart-list>*:nth-child(6){animation-delay:120ms}
+.exact-chart-list>*:nth-child(7){animation-delay:144ms}
+.exact-chart-list>*:nth-child(8){animation-delay:168ms}
+.exact-chart-list>*:nth-child(9){animation-delay:192ms}
+.exact-chart-list>*:nth-child(10){animation-delay:216ms}
+.exact-chart-list>*:nth-child(n+11){animation-delay:240ms}
 .dropouts .dropout{animation:dc-rise-sm var(--dc-dur-3) var(--dc-ease) backwards}
 .dropouts .dropout:nth-child(3){animation-delay:50ms}
 .dropouts .dropout:nth-child(4){animation-delay:100ms}
-.dropouts .dropout:nth-child(n+5){animation-delay:150ms}
+.dropouts .dropout:nth-child(n+5){animation-delay:120ms}
 
 /* Capas: fade-in ao carregar + zoom leve no hover */
 .page img,.portal-page img,main img{animation:dc-img-in var(--dc-dur-4) var(--dc-ease) backwards}
@@ -5023,8 +5049,8 @@ main .card,.orig-about-card,.portal-no1,.aw-artist-card,.aw-item{
 .mobile-drawer.open,
 .ref-side-collapsible.open,
 .portal-search-results{
-  animation:dc-menu-in var(--dc-dur-2) var(--dc-ease) backwards;
-  transform-origin:top center;
+  animation:dc-menu-in 320ms var(--dc-ease-spring) backwards;
+  transform-origin:top right;
 }
 @media(max-width:767px){
   .chart-image-tools.open .chart-image-menu{animation-name:dc-menu-in-center}
@@ -5065,7 +5091,112 @@ html.dc-theme-anim body,html.dc-theme-anim .site-header,html.dc-theme-anim .glob
 html.dc-theme-anim .chart-card,html.dc-theme-anim .portal-card,html.dc-theme-anim .portal-hero,
 html.dc-theme-anim .portal-panel,html.dc-theme-anim .sidebar,html.dc-theme-anim .dropouts,
 html.dc-theme-anim main .card,html.dc-theme-anim .dc-detail-panel{
-  transition:background-color 320ms var(--dc-ease),color 320ms var(--dc-ease),border-color 320ms var(--dc-ease)!important;
+  transition:background-color 420ms var(--dc-ease),color 420ms var(--dc-ease),border-color 420ms var(--dc-ease),box-shadow 420ms var(--dc-ease)!important;
+}
+
+
+/* ---- Daegon Motion v3: continuidade e superfícies ---- */
+
+/* Indicador deslizante do item ativo (JS posiciona; sem JS, fundo normal) */
+.dc-slide-host{position:relative;isolation:isolate}
+.dc-slide-indicator{
+  position:absolute;left:0;top:0;z-index:0;pointer-events:none;opacity:0;
+  background:linear-gradient(135deg,#FF6D00,#ff8f00);
+  box-shadow:0 6px 18px rgba(255,109,0,.35);
+  transition:transform var(--dc-dur-flip) var(--dc-ease),width var(--dc-dur-flip) var(--dc-ease),
+    height var(--dc-dur-flip) var(--dc-ease),opacity var(--dc-dur-2) var(--dc-ease);
+}
+.dc-slide-host.dc-indicator-ready .dc-slide-indicator{opacity:1}
+.dc-slide-host.dc-indicator-instant .dc-slide-indicator{transition:none}
+.dc-slide-host>*:not(.dc-slide-indicator){position:relative;z-index:1}
+.dc-slide-host>button.active,.dc-slide-host>a.active{background:transparent!important}
+.dc-slide-host>button.active:hover{transform:none}
+.dc-detail-tabs .dc-slide-indicator{
+  background:var(--card,#fff);border:1px solid var(--border,#d4d4d4);
+  box-shadow:0 3px 10px rgba(0,0,0,.10);border-radius:9px;
+}
+.beat-ref-tabs .dc-slide-indicator{border-radius:8px}
+
+/* Filtros (multi-seleção): fundo que expande a partir do centro */
+.filter{position:relative;isolation:isolate;overflow:hidden}
+.filter::before{
+  content:"";position:absolute;inset:0;z-index:-1;background:var(--accent,#FF6D00);
+  transform:scaleX(0);transform-origin:center;
+  transition:transform 320ms var(--dc-ease);
+}
+.filter.active{background:transparent}
+.filter.active::before{transform:scaleX(1)}
+
+/* Botões principais: varredura laranja sutil + pressão macia */
+.gold-btn,.portal-btn{position:relative;isolation:isolate;overflow:hidden}
+.gold-btn::after,.portal-btn::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);
+  transform:translateX(-130%);transition:transform 620ms var(--dc-ease);
+}
+@media(hover:hover) and (pointer:fine){
+  .gold-btn:not(:disabled):hover::after,.portal-btn:hover::after{transform:translateX(130%)}
+}
+.gold-btn:not(:disabled):active,.portal-btn:active{transform:scale(.97)}
+
+/* Linha do chart: barra laranja que cresce no hover, sombra refinada */
+.chart-card::before{
+  transform:scaleY(.35);transform-origin:center;
+  transition:transform var(--dc-dur-3) var(--dc-ease),opacity var(--dc-dur-2) var(--dc-ease);
+}
+@media(hover:hover) and (pointer:fine){
+  .chart-card:hover::before{transform:scaleY(1)}
+  .portal-card.clickable:hover,.ref-top-card:hover,.aw2-card:hover{
+    box-shadow:0 16px 36px rgba(0,0,0,.16),0 2px 0 rgba(255,109,0,.35);
+  }
+}
+/* Linha deslizando no FLIP fica acima das vizinhas */
+.chart-list>.chart-card.dc-flipping,.ref-top-grid>.ref-top-card.dc-flipping{
+  position:relative;z-index:3;box-shadow:0 18px 40px rgba(0,0,0,.18);
+}
+.dc-flip-ghost{position:fixed;z-index:5;pointer-events:none;margin:0}
+
+/* Nº 1: brilho sutil respirando + parallax mínimo da capa (desktop) */
+@keyframes dc-no1-glow{
+  from{box-shadow:5px 5px 0 rgba(255,213,74,.35)}
+  to{box-shadow:5px 5px 0 rgba(255,213,74,.65),0 0 22px rgba(255,109,0,.35)}
+}
+.rank-num.one{animation:dc-no1-glow 3.4s ease-in-out infinite alternate}
+@media(hover:hover) and (pointer:fine) and (min-width:768px){
+  .chart-list .cover.one .artwork-slot img,.chart-list .cover.artist-one .artwork-slot img{
+    transform:translateY(var(--dc-parallax,0px)) scale(1.07);
+  }
+  .chart-card:hover .cover.one .artwork-slot img,
+  .chart-card:hover .cover.artist-one .artwork-slot img{
+    transform:translateY(var(--dc-parallax,0px)) scale(1.11);
+  }
+}
+
+/* Menus: itens em cascata curta, origem correta por tipo */
+.week-picker.open .week-picker-menu,.chart-image-tools.open .chart-image-menu{
+  transform-origin:top right;
+}
+.portal-mobile-drawer.open,.mobile-drawer.open{transform-origin:top left}
+.week-picker.open .week-picker-option,.chart-image-tools.open .chart-image-menu button,
+.orig-select-menu.open button,.mobile-chart-menu.open button{
+  animation:dc-rise-sm 300ms var(--dc-ease) backwards;
+}
+.week-picker.open .week-picker-option:nth-child(2),
+.chart-image-tools.open .chart-image-menu button:nth-child(2),
+.orig-select-menu.open button:nth-child(2){animation-delay:35ms}
+.week-picker.open .week-picker-option:nth-child(3),
+.orig-select-menu.open button:nth-child(3){animation-delay:70ms}
+.week-picker.open .week-picker-option:nth-child(n+4),
+.orig-select-menu.open button:nth-child(n+4){animation-delay:100ms}
+
+/* Números vivos: largura estável enquanto contam */
+.dc-detail-metric strong,.dc-detail-highlight strong,.orig-summary-value,
+.dc-detail-track-stat b{font-variant-numeric:tabular-nums}
+
+/* Foco de teclado mais elegante */
+a:focus-visible,button:focus-visible,[role="button"]:focus-visible{
+  outline:2px solid var(--accent,#FF6D00);outline-offset:3px;
+  box-shadow:0 0 0 5px rgba(255,109,0,.18);
 }
 
 /* Menos movimento para quem prefere */
@@ -5083,7 +5214,19 @@ html.dc-theme-anim main .card,html.dc-theme-anim .dc-detail-panel{
   .details,.details-panel,.dc-detail-track-body{
     animation:none!important;
   }
-  html.dc-motion .dc-reveal{opacity:1;transform:none;transition:none}
+  html.dc-motion .dc-reveal{opacity:1;transform:none;clip-path:none;transition:none}
   #dcScrollProgress,#dcLoadBar{transition:none}
   .portal-topnav a::after,.global-topnav a::after{transition:none}
+  .dc-slide-indicator,.filter::before,.gold-btn::after,.portal-btn::after,
+  .chart-card::before{transition:none}
+  .rank-num.one{animation:none}
+  .chart-list .cover.one .artwork-slot img,
+  .chart-list .cover.artist-one .artwork-slot img{transform:none}
+  .week-picker.open .week-picker-option,.chart-image-tools.open .chart-image-menu button,
+  .orig-select-menu.open button,.mobile-chart-menu.open button{animation:none!important}
+  ::view-transition-old(dc-brand),::view-transition-new(dc-brand),
+  ::view-transition-old(dc-title),::view-transition-new(dc-title){animation:none}
+  html.dc-scrolled .site-header,html.dc-scrolled .global-static-header{
+    -webkit-backdrop-filter:none;backdrop-filter:none;
+  }
 }
