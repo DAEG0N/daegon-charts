@@ -21,7 +21,7 @@ function ensureShell(){
       ['DAEGON 100','/chart/daegon-100'],['CHART BEAT','/chart-beat'],['YEAR-END CHARTS','/year-end'],
       ['DECADE-END','/decade-end'],['GREATEST OF ALL TIME','/goat'],['STATS','/stats'],
       ['AWARDS','/awards'],["#1'S",'/number-ones'],['ABOUT','/about']
-    ].map(([l,p])=>'<a href="'+appHref(p)+'" data-portal-link="'+p+'">'+l+'</a>').join('');
+    ].map(([l,p])=>'<a href="'+appHref(p)+'"'+(isStaticRoute(p)?'':' data-portal-link="'+p+'"')+'>'+l+'</a>').join('');
     const theme=document.getElementById('themeToggle');
     head.insertBefore(navEl,theme);
     const brand=document.querySelector('.brand');
@@ -44,7 +44,7 @@ function ensureShell(){
       ['DAEGON 100','/chart/daegon-100'],['CHART BEAT','/chart-beat'],['YEAR-END CHARTS','/year-end'],
       ['DECADE-END','/decade-end'],['GREATEST OF ALL TIME','/goat'],['STATS','/stats'],
       ['AWARDS','/awards'],["#1'S",'/number-ones'],['ABOUT','/about']
-    ].map(([l,p])=>'<a href="'+appHref(p)+'" data-portal-link="'+p+'">'+l+'</a>').join('');
+    ].map(([l,p])=>'<a href="'+appHref(p)+'"'+(isStaticRoute(p)?'':' data-portal-link="'+p+'"')+'>'+l+'</a>').join('');
     mobileBtn.setAttribute('aria-expanded','false');
     mobileMenu.setAttribute('aria-hidden','true');
     mobileMenu.style.display='none';
@@ -61,7 +61,7 @@ function ensureShell(){
     };
     mobileMenu.addEventListener('click',e=>{
       const link=e.target.closest('a[data-portal-link]');
-      if(!link)return;
+      if(!link||isStaticRoute(link.dataset.portalLink)){closePortalMenu();return}
       e.preventDefault();
       e.stopPropagation();
       closePortalMenu();

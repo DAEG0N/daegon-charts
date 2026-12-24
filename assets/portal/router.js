@@ -6,7 +6,7 @@ function renderNotFound(){
   setMode(true);portalEl.innerHTML='<div class="portal-hero"><div class="portal-kicker">404</div><h1 class="portal-title">Page not found</h1><p class="portal-subtitle">This archive page does not exist.</p><button class="portal-btn" id="home404" style="margin-top:14px">Go home</button></div>';document.getElementById('home404').onclick=()=>go('/');
 }
 function bindLinks(){
-  portalEl.querySelectorAll('[data-portal-link]').forEach(a=>{a.onclick=e=>{if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();go(a.dataset.portalLink)}});
+  portalEl.querySelectorAll('[data-portal-link]').forEach(a=>{a.onclick=e=>{if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||isStaticRoute(a.dataset.portalLink))return;e.preventDefault();go(a.dataset.portalLink)}});
   portalEl.querySelectorAll('[data-go]').forEach(x=>x.onclick=()=>go(x.dataset.go));
 }
 async function renderRoute(){
@@ -68,7 +68,7 @@ function onDocumentClick(e){
   if(!href.startsWith('/')&&!href.startsWith(basePrefix()+'/'))return;
   const raw=basePrefix()&&href.startsWith(basePrefix())?href.slice(basePrefix().length):href;
   closePortalMenu();
-  if(raw.startsWith('/about')||raw.startsWith('/methodology')||raw.startsWith('/privacy')||raw.startsWith('/contact')||raw.startsWith('/terms'))return;
+  if(isStaticRoute(raw))return;
   if(raw.startsWith('/chart/')){
     e.preventDefault();
     history.pushState({},'',appHref(raw));

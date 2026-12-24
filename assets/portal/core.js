@@ -3,6 +3,13 @@
    shared across portal modules. See assets/portal/README.md. */
 'use strict';
 const PORTAL_ROUTES=new Set(['','songs','albums','artists','number-ones','stats','year-end','decade-end','goat','chart-beat','awards','chart-battle','search','song','album','artist']);
+// Physical pages outside the portal router. Links to these must navigate
+// normally; sending them through go() would render the portal 404.
+const STATIC_ROUTES=new Set(['about','methodology','privacy','contact','terms','building']);
+function isStaticRoute(path){
+  const first=String(path||'').split(/[?#]/)[0].split('/').filter(Boolean)[0]||'';
+  return STATIC_ROUTES.has(first);
+}
 // Square Deezer artist photography for missing song/album artwork only.
 const deezerArtistRequests=new Map();
 let deezerCallbackSerial=0;
@@ -203,6 +210,8 @@ function keepViewportPosition(y){
 function scrollPageTop(){window.scrollTo({top:0,left:0,behavior:'auto'});}
 function go(path,replace=false){
   closePortalMenu();
+  // Static pages are not portal routes: full navigation, never the 404.
+  if(isStaticRoute(path)){location.assign(appHref(path));return}
   const target=appHref(path);
   history[replace?'replaceState':'pushState']({},'',target);
   scrollPageTop();
