@@ -1814,3 +1814,40 @@ body.dc-chart-toolbar .color-legend{display:none!important}
 @media(max-width:430px){
   .m-metrics{margin-top:4px!important}
 }
+
+/* colored-movements-v52 2026-12-24: the mobile card rule above paints
+   .chart-card with var(--card) !important in this later stylesheet,
+   which beat the .color-* rules in chart-app-base.css at equal
+   specificity, so colored movements showed nothing in either theme.
+   These scoped rules win the cascade in light and dark, desktop and
+   mobile, keeping text, stats, star and plus readable on the color. */
+.chart-card.diff-colors-active.color-new{background:#bae6fd!important;color:#1a1a1a!important}
+.chart-card.diff-colors-active.color-re{background:#bfdbfe!important;color:#1a1a1a!important}
+.chart-card.diff-colors-active.color-up1{background:#d1fae5!important;color:#1a1a1a!important}
+.chart-card.diff-colors-active.color-up10{background:#6ee7b7!important;color:#1a1a1a!important}
+.chart-card.diff-colors-active.color-down1{background:#fee2e2!important;color:#1a1a1a!important}
+.chart-card.diff-colors-active.color-down10{background:#fca5a5!important;color:#1a1a1a!important}
+.chart-card.diff-colors-active.color-static{background:#e5e7eb!important;color:#1a1a1a!important}
+.chart-card.diff-colors-active .entry-title,.chart-card.diff-colors-active .entry-title a,
+.chart-card.diff-colors-active .m-title,.chart-card.diff-colors-active .m-title a,
+.chart-card.diff-colors-active .rank-num,.chart-card.diff-colors-active .m-rank-num,
+.chart-card.diff-colors-active .diff-wrap,.chart-card.diff-colors-active .m-diff{color:#1a1a1a!important}
+.chart-card.diff-colors-active .artist,.chart-card.diff-colors-active .artist a,
+.chart-card.diff-colors-active .m-artist,.chart-card.diff-colors-active .m-artist a,
+.chart-card.diff-colors-active .album-ref,.chart-card.diff-colors-active .album-ref a,
+.chart-card.diff-colors-active .m-album-ref,.chart-card.diff-colors-active .m-album-ref a,
+.chart-card.diff-colors-active .metrics,.chart-card.diff-colors-active .metrics *,
+.chart-card.diff-colors-active .m-metrics,.chart-card.diff-colors-active .m-metrics *,
+.chart-card.diff-colors-active .m-weeks-no1,.chart-card.diff-colors-active .m-weeks-no1 *{color:#3f3f46!important}
+.chart-card.diff-colors-active .metrics .metric-v,.chart-card.diff-colors-active .metrics b,.chart-card.diff-colors-active .m-metrics b,
+.chart-card.diff-colors-active .m-weeks-no1 b{color:#1a1a1a!important}
+.chart-card.diff-colors-active .award,.chart-card.diff-colors-active .award .award-star-svg{color:#1a1a1a!important;fill:#1a1a1a!important}
+.chart-card.diff-colors-active .award-gainer{border-color:#1a1a1a!important;background:transparent!important}
+.chart-card.diff-colors-active .details-btn,.chart-card.diff-colors-active .action{
+  color:#1a1a1a!important;background:transparent!important;border-color:rgba(26,26,26,.55)!important}
+.chart-card.diff-colors-active .details-panel{background:var(--card)!important;color:var(--foreground)!important}
+.chart-card.diff-colors-active .details-panel *{color:var(--foreground)!important}
+.chart-card.diff-colors-active .details-panel .details-copy,
+.chart-card.diff-colors-active .details-panel .details-run-card{background:var(--muted)!important}
+.chart-card.diff-colors-active .details-panel .details-copy-top,
+.chart-card.diff-colors-active .details-panel .details-run-meta{color:var(--muted-foreground)!important}

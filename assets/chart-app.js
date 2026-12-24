@@ -580,7 +580,7 @@ function colorClass(diff){
   if(d==='NEW')return'color-new';if(d==='RE')return'color-re';
   if(d.startsWith('▲'))return toInt(d.slice(1))>=10?'color-up10':'color-up1';
   if(d.startsWith('▼'))return toInt(d.slice(1))>=10?'color-down10':'color-down1';
-  return'';
+  return'color-static';
 }
 function rowName(e,cfg){return e.name||'Unknown'}
 
