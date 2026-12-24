@@ -480,7 +480,7 @@ async function renderStats(){
     artistWeeks.records.forEach(x=>{x.details=x.itemCount+' chart '+(x.itemCount===1?'entry':'entries')+' · '+x.leadItems+' lead · '+x.featuredItems+' featured · summed weeks';});
     // Biggest Debuts: actual debut-week metric, descending, exactly formatted with separators.
     // Do not substitute chart position or extrapolated values for missing spreadsheet data.
-    const debutLabel=v=>id==='streamingSongs'||id==='topStreamingAlbums'?fmtAbbreviated(v*1000):id==='digitalSongsSales'||id==='topAlbumSales'||id==='albums'?fmtAbbreviated(v):v.toLocaleString('en-US',{maximumFractionDigits:1});
+    const debutLabel=v=>id==='streamingSongs'||id==='topStreamingAlbums'||id==='radioSongs'?fmtAbbreviated(v*1000):id==='digitalSongsSales'||id==='topAlbumSales'||id==='albums'?fmtAbbreviated(v):v.toLocaleString('en-US',{maximumFractionDigits:1});
     const debuts=number(raw.filter(x=>x.debutMetric>0),x=>x.debutMetric,debutLabel,'fa-rocket','Biggest Debuts');
     debuts.records.forEach(x=>{x.valueLabel=debutLabel(x.debutMetric)});
     const change=(arr,title,icon,prefix)=>number(arr,x=>x.value,v=>prefix+v,icon,title);

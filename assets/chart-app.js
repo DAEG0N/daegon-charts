@@ -363,27 +363,34 @@ function fmtDate(d){try{return new Date(d+'T00:00:00').toLocaleDateString('en-US
 function fmtShort(d){try{return new Date(d+'T00:00:00').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric'})}catch{return d}}
 function itemKey(e){return (e.name||'').toLowerCase()+'|'+(e.artist||'').toLowerCase()}
 function computeChartPoints(position,chartId){const n=['songs','streamingSongs','radioSongs','digitalSongsSales'].includes(chartId)?100:50;return Math.round(1000*Math.pow(Math.max(0,(n-position+1))/n,1.5))}
-// Chart-app values are actual thousands from the sheet: sales/units
-// 1,000 = 1,000 and 1,000,000 = 1M; streams 1,000 = 1M and 1,000,000 = 1B.
+// Sheet values use the internal scale: sales/units 1 = 1,000, 100 = 100,000
+// and 1,000 = 1M; streams and audience 1 = 1M, 100 = 100M and 1,000 = 1B.
+// parseDecimal reads the Brazilian sheet spelling ("94.500", "2.126.500")
+// into that internal scale, so display multiplies back to actuals here.
 function fmtAbbreviated(actual){
   const v=Number(actual||0),a=Math.abs(v);
   const trim=(x,d=3)=>x.toLocaleString('en-US',{maximumFractionDigits:d});
   if(a>=1e12)return trim(v/1e12)+'T';
   if(a>=1e9)return trim(v/1e9)+'B';
   if(a>=1e6)return trim(v/1e6)+'M';
-  return trim(v,1);
+  return trim(v,0);
 }
 function formatValue(v,chartId,isStream=false){
   const num=parseDecimal(v);if(!num)return String(v??'-')||'-';
   if(isStream==='audience'||chartId==='radioSongs'){
-    if(Math.abs(num)>=1000000)return (num/1000000).toFixed(1).replace(/\.0$/,'')+'B';
-    if(Math.abs(num)>=1000)return (num/1000).toLocaleString('en-US',{maximumFractionDigits:1})+'M';
-    return num.toLocaleString('en-US');
+    if(Math.abs(num)>=1000)return (num/1000).toLocaleString('en-US',{maximumFractionDigits:1})+'B';
+    return num.toLocaleString('en-US',{maximumFractionDigits:1})+'M';
   }
-  if(isStream===true||['topStreamingAlbums','streamingSongs'].includes(chartId))return fmtAbbreviated(num*1000);
-  return fmtAbbreviated(num);
+  if(isStream===true||['topStreamingAlbums','streamingSongs'].includes(chartId))return fmtAbbreviated(num*1000000);
+  return fmtAbbreviated(num*1000);
 }
-function parseDecimal(v){let x=String(v??'').trim().replace(/\s/g,'');if(!x||x==='-')return 0;if(/^[-+]?\d{1,3}(?:\.\d{3})+,\d+$/.test(x))x=x.replace(/\./g,'').replace(',','.');else if(/^[-+]?\d+,\d+$/.test(x))x=x.replace(',','.');const n=Number(x);return Number.isFinite(n)?n:0}
+// Full total with comma thousands, for text that already carries the complete
+// number (copy chart text): internal 2126.5 -> "2,126,500", never abbreviated.
+function formatFullValue(v,isStream=false){
+  const num=parseDecimal(v);if(!num)return String(v??'-')||'-';
+  return (num*(isStream?1000000:1000)).toLocaleString('en-US',{maximumFractionDigits:0});
+}
+function parseDecimal(v){let x=String(v??'').trim().replace(/\s/g,'');if(!x||x==='-')return 0;if(/^[-+]?\d{1,3}(?:\.\d{3}){2,}$/.test(x))return Number(x.replace(/\./g,''))/1000;if(/^[-+]?\d{1,3}(?:\.\d{3})+,\d+$/.test(x))x=x.replace(/\./g,'').replace(',','.');else if(/^[-+]?\d+,\d+$/.test(x))x=x.replace(',','.');const n=Number(x);return Number.isFinite(n)?n:0}
 function formatPoints(v){const n=parseDecimal(v);return n?n.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1}):''}
 function certification(units,type){
   if(type==='song'){if(units>=12000000)return'2x Diamond';if(units>=6000000)return'Diamond';if(units>=600000){const x=Math.floor(units/600000);return x>=2?x+'x Platinum':'Platinum'}if(units>=400000)return'Gold';if(units>=200000)return'Silver'}
@@ -662,7 +669,7 @@ function detailFields(e,cfg){
   if(cfg.id==='artists'){
     out.push(['Artist Points',formatPoints(e.points)],['Songs (55)',formatPoints(e.songsPoints)],['Albums (35)',formatPoints(e.albumsPoints)],['Radio (10)',formatPoints(e.radioPoints)],['Total Artist Points',formatPoints(e.totalPoints)]);
   }else if(cfg.id==='songs'){
-    if(e.points)out.push(['Points',formatValue(e.points,cfg.id)]);
+    if(e.points)out.push(['Points',parseDecimal(e.points).toLocaleString('en-US',{maximumFractionDigits:1})]);
     out.push(['Streams',formatValue(e.streams,cfg.id,true)]);
     if(e.airplay)out.push(['Airplay',formatValue(e.airplay,cfg.id,'audience')]);
     out.push(['Sales',formatValue(e.sales,cfg.id)],['Units',formatValue(e.units,cfg.id)]);
@@ -699,14 +706,14 @@ function copyText(e,cfg,date,data,run=runEntries(e,data,date)){
   const pos=isNew?'#'+e.position+'(new)':'#'+e.position+'('+copyDiff+')';
   let detail='';
   if(cfg.kind==='album'&&isNew){
-    const units=toInt(e.units),streams=toInt(e.streams),sales=toInt(e.sales),parts=[];
+    const units=parseDecimal(e.units),streams=parseDecimal(e.streams),sales=parseDecimal(e.sales),parts=[];
     if(streams)parts.push(formatValue(streams,cfg.id,true)+' on-demand streams');
     if(sales)parts.push(formatValue(sales,cfg.id)+' pure sales');
     detail=(units?formatValue(units,cfg.id):'')+(parts.length?' ['+parts.join(' | ')+'].':'.');
   }else if(cfg.id==='artists'&&e.points){
     detail=formatPoints(e.points)+' Artist Points';
   }else if(cfg.kind==='album'&&e.units){
-    detail=formatValue(e.units,cfg.id)+(e.totalUnits?' ('+formatValue(e.totalUnits,cfg.id)+' units since release)':'');
+    detail=formatValue(e.units,cfg.id)+(e.totalUnits?' ('+formatFullValue(e.totalUnits)+' units since release)':'');
   }
   const weeksAtPeak=run.filter(x=>x.position===e.peak).length;
   let annotation='';
@@ -2198,9 +2205,9 @@ async function generateDaegon100FullImage(entries,cfg,date){
 
   // Component charts for the same week (or the latest available up to it).
   const compDefs=[
-    {id:'streamingSongs',label:'Streaming Songs',icon:svgStream,metric:e=>num(e?.streams),metricText:v=>v?formatValue(v,'streamingSongs',true):'',songsField:'streams'},
+    {id:'streamingSongs',label:'Streaming Songs',icon:svgStream,metric:e=>num(e?.streams),metricText:v=>v?formatValue(v/1000,'streamingSongs',true):'',songsField:'streams'},
     {id:'radioSongs',label:'Radio Songs',icon:svgRadio,metric:e=>num(e?.audience||e?.units),metricText:v=>v?(v/1000).toFixed(1).replace(/\.0$/,'')+' million':'',songsField:'airplay'},
-    {id:'digitalSongsSales',label:'Digital Song Sales',icon:'$$',metric:e=>num(e?.sales),metricText:v=>v?formatValue(v,'digitalSongsSales'):'',songsField:'sales'}
+    {id:'digitalSongsSales',label:'Digital Song Sales',icon:'$$',metric:e=>num(e?.sales),metricText:v=>v?formatValue(v/1000,'digitalSongsSales'):'',songsField:'sales'}
   ];
   const comps=await Promise.all(compDefs.map(async def=>{
     try{

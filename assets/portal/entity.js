@@ -34,7 +34,7 @@ function detailSummarize(runs,id,dates){
 function detailValue(v){const s=String(v??'').trim();return s&&s!=='-'&&s!=='—'&&/\d/.test(s)?metricNumber(s):null}
 function detailSum(runs,field){const valid=runs.map(r=>detailValue(r[field])).filter(v=>v!==null);return valid.length?valid.reduce((n,v)=>n+v,0):null}
 function detailTotal(runs,totalField,weeklyField){for(let i=runs.length-1;i>=0;i--){const n=detailValue(runs[i][totalField]);if(n!==null)return n}return detailSum(runs,weeklyField)}
-function detailNumber(n,type='salesUnits'){if(n===null||n===undefined)return '—';if(type===true||type==='streams')return fmtStreams(n);if(type==='points'||type==='audience')return fmtNum(n);return fmtSalesUnits(n)}
+function detailNumber(n,type='salesUnits'){if(n===null||n===undefined)return '—';if(type===true||type==='streams'||type==='audience')return fmtStreams(n);if(type==='points')return fmtNum(n);return fmtSalesUnits(n)}
 function detailMetric(label,value,note='',accent=false,full=''){
   const str=String(value??'—');
   return '<div class="dc-detail-metric'+(accent?' accent':'')+'"><span class="dc-detail-metric-label">'+esc(label)+'</span><strong class="'+(str.length>7?'dc-detail-compact-value':'')+'"'+(full?' aria-label="'+escAttr(full)+'" title="'+escAttr(full)+'"':'')+'>'+esc(str)+'</strong>'+(note?'<small>'+esc(note)+'</small>':'')+'</div>';
