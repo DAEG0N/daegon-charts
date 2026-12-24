@@ -1749,3 +1749,54 @@ body.dc-chart-toolbar .color-legend{display:none!important}
   .m-entry{min-height:82px!important}
   .m-metrics,.m-weeks-no1{width:calc(100% - 72px)!important;max-width:calc(100% - 72px)!important}
 }
+
+/* compact-row-proportion-v50 2026-12-24: real-device fix. v49 reserved
+   72px from the metrics line, leaving ~170px at 390px wide, so
+   LW / PEAK / WEEKS ON CHART wrapped onto three lines and stretched
+   the card. Metrics now run on one line at reference size, stopping
+   just before the compact star/plus at the base; card height tracks
+   the 82px cover. */
+@media(max-width:767px){
+  .chart-card{min-height:0!important;padding:8px 10px!important}
+  .mobile-row{min-height:96px!important;padding-bottom:0!important}
+  .m-entry{min-height:96px!important;height:auto!important;max-height:none!important}
+  .m-title{font-size:18px!important;line-height:1.14!important;max-height:calc(2.28em + .14em)!important}
+  .m-artist{font-size:16px!important;line-height:1.14!important;margin-top:2px!important;max-height:calc(1.14em + .14em)!important}
+  .m-metrics{
+    flex-wrap:nowrap!important;white-space:nowrap!important;overflow:visible!important;
+    width:calc(100% - 58px)!important;max-width:calc(100% - 58px)!important;
+    margin-top:7px!important;gap:7px!important;
+    font-size:12.5px!important;line-height:1.15!important;letter-spacing:-.01em!important;
+  }
+  .m-weeks-no1{
+    width:calc(100% - 58px)!important;max-width:calc(100% - 58px)!important;
+    margin-top:3px!important;font-size:12.5px!important;line-height:1.15!important;
+  }
+  .m-actions{right:0!important;bottom:2px!important;gap:6px!important}
+  .m-actions .award-performance{width:20px!important;height:28px!important;min-width:20px!important;min-height:28px!important}
+  .m-actions .award-performance .award-star-svg{width:16px!important;height:16px!important}
+  .m-actions .award-gainer,.m-actions .action{
+    width:28px!important;height:28px!important;min-width:28px!important;min-height:28px!important;flex-basis:28px!important;
+  }
+  .m-actions .award-gainer .award-star-svg{width:15px!important;height:15px!important}
+  .m-actions .action{font-size:20px!important}
+}
+@media(max-width:430px){
+  .chart-card{padding:8px 7px!important}
+  .mobile-row{min-height:82px!important}
+  .m-entry{min-height:82px!important}
+  .m-title{font-size:16px!important}
+  .m-artist{font-size:15px!important}
+  .m-metrics,.m-weeks-no1{
+    width:calc(100% - 54px)!important;max-width:calc(100% - 54px)!important;
+    font-size:11.5px!important;
+  }
+  .m-metrics{margin-top:6px!important;gap:6px!important}
+}
+@media(max-width:380px){
+  .m-metrics,.m-weeks-no1{font-size:10px!important}
+  .m-metrics{gap:4px!important}
+}
+@media(max-width:340px){
+  .m-metrics{flex-wrap:wrap!important;white-space:normal!important}
+}
