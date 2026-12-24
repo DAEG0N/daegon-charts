@@ -370,9 +370,9 @@ function diffHtml(diff){
   const d=String(diff||'');
   if(d==='NEW')return '<span class="diff-badge diff-new">NEW</span>';
   if(d==='RE')return '<span class="diff-badge diff-new diff-re">RE-ENTRY</span>';
-  if(d.startsWith('▲'))return '<svg class="diff-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3v10M4 7l4-4 4 4"/></svg>';
-  if(d.startsWith('▼'))return '<svg class="diff-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 13V3M4 9l4 4 4-4"/></svg>';
-  return '<svg class="diff-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+  if(d.startsWith('▲'))return '<span role="img" aria-label="Up '+esc(d.slice(1))+'"><svg class="diff-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3v10M4 7l4-4 4 4"/></svg></span>';
+  if(d.startsWith('▼'))return '<span role="img" aria-label="Down '+esc(d.slice(1))+'"><svg class="diff-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 13V3M4 9l4 4 4-4"/></svg></span>';
+  return '<span role="img" aria-label="No movement"><svg class="diff-arrow" aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>';
 }
 function colorClass(diff){
   if(!state.diffColors)return'';const d=String(diff||'');
@@ -888,8 +888,8 @@ async function hydrateImagesLegacy(cfg,rows){
       for(const node of byKey.get(key)||[]){
         if(node.isConnected){
           const slot=node.querySelector('.artwork-slot');
-          if(slot) slot.innerHTML='<img src="'+esc(url)+'" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
-          else node.innerHTML='<img src="'+esc(url)+'" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
+          if(slot) slot.innerHTML='<img src="'+esc(url)+'" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
+          else node.innerHTML='<img src="'+esc(url)+'" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
         }
       }
     }
@@ -905,17 +905,17 @@ async function hydrateImagesLegacy(cfg,rows){
       const url=await window.DaegonArtwork.resolve(entry,cfg,resolveImage);
       if(!url||!node.isConnected)return;
       const slot=node.querySelector('.artwork-slot')||node;
-      slot.innerHTML='<img class="dc-art-reveal" src="'+esc(url)+'" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
+      slot.innerHTML='<img class="dc-art-reveal" src="'+esc(url)+'" alt="" width="200" height="200" loading="lazy" decoding="async" onerror="this.onerror=null;this.remove();">';
     });
   }
 }
 
 async function playEntry(e,btn){
-  if(state.audio){state.audio.pause();state.audio=null;if(state.playingBtn)state.playingBtn.innerHTML='<i class="fas fa-play"></i>'}
+  if(state.audio){state.audio.pause();state.audio=null;if(state.playingBtn){state.playingBtn.innerHTML='<i class="fas fa-play" aria-hidden="true"></i>';state.playingBtn.setAttribute('aria-label','Play preview');state.playingBtn.setAttribute('aria-pressed','false')}}
   if(state.playingBtn===btn){state.playingBtn=null;return}
   const p=await resolvePreview(e);if(!p)return;
-  const a=new Audio(p);state.audio=a;state.playingBtn=btn;btn.innerHTML='<i class="fas fa-pause"></i>';a.play().catch(()=>{});
-  a.onended=()=>{btn.innerHTML='<i class="fas fa-play"></i>';state.audio=null;state.playingBtn=null};
+  const a=new Audio(p);state.audio=a;state.playingBtn=btn;btn.innerHTML='<i class="fas fa-pause" aria-hidden="true"></i>';btn.setAttribute('aria-label','Pause preview');btn.setAttribute('aria-pressed','true');a.play().catch(()=>{});
+  a.onended=()=>{btn.innerHTML='<i class="fas fa-play" aria-hidden="true"></i>';btn.setAttribute('aria-label','Play preview');btn.setAttribute('aria-pressed','false');state.audio=null;state.playingBtn=null};
 }
 
 function coverHtml(e,one,mobile=false){
@@ -926,7 +926,7 @@ function coverHtml(e,one,mobile=false){
     : 'cover'+((!isArtist&&one)?' one':'')+(isArtist?(DC_SQUARE_ART?' weekly-square-art':' weekly-artist-art'):'')+((isArtist&&one)?' artist-one':'');
   const icon=kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music';
   const play=(!mobile&&kind==='song')
-    ? '<button class="cover-play play" data-entry="'+esc(itemKey(e))+'" aria-label="Play preview"><i class="fas fa-play"></i></button>'
+    ? '<button class="cover-play play" data-entry="'+esc(itemKey(e))+'" aria-label="Play preview" aria-pressed="false"><i class="fas fa-play" aria-hidden="true"></i></button>'
     : '';
   return '<div class="'+cls+' artwork-cover" data-image-key="'+esc(itemKey(e))+'">'+
     '<div class="artwork-slot"><i class="fas '+icon+'" style="opacity:.3;font-size:24px"></i></div>'+
@@ -1129,7 +1129,7 @@ function weeklySkeleton(kind='song'){
 
 function renderRows(data,date){
   const cfg=charts[state.active],all=data.entriesByDate[date]||[],rows=all.filter(e=>state.filters.has('all')||state.filters.has(diffType(e.diff)));
-  if(!rows.length){content.innerHTML='<div class="error">No entries match these filters.</div>';return}
+  if(!rows.length){content.innerHTML='<div class="error" role="status">No entries match these filters.</div>';return}
   content.innerHTML=rows.map(e=>{
     const one=e.position===1,w1=e.weeksAt1||0,key=date+'|'+e.position+'|'+e.name+'|'+e.artist,open=state.details.has(key),award=awardsFor(e,all,state.active);
     const movementClass=colorClass(e.diff);
@@ -1142,14 +1142,14 @@ function renderRows(data,date){
         '<div class="right">'+(award.hasStar?'<span class="award '+(award.gainer?'award-gainer':'award-performance')+'" title="'+(award.gainer?'Greatest Gainer of the Week':'Gains In Performance')+'"><svg class="award-star-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.8l3.02 6.12 6.76.98-4.89 4.77 1.15 6.73L12 17.22 5.96 20.4l1.15-6.73L2.22 8.9l6.76-.98L12 1.8z"/></svg></span>':'')+
           metricsHtml(e)+
           '<div class="actions">'+
-          '<button class="action details-btn" aria-label="Toggle details" data-key="'+esc(key)+'">'+(open?'−':'+')+'</button></div>'+
+          '<button class="action details-btn" type="button" aria-expanded="'+(open?'true':'false')+'" aria-label="'+(open?'Hide':'Show')+' details for '+esc(e.name)+'" data-key="'+esc(key)+'">'+(open?'−':'+')+'</button></div>'+
         '</div>'+
       '</div>'+
       '<div class="mobile-row">'+
         '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div><div class="m-diff">'+diffHtml(e.diff)+'</div></div>'+
         coverHtml(e,one,true)+
         '<div class="m-entry"><div class="m-title">'+weeklyEntityLink(e,cfg.kind,cfg.kind==='song'?displayTitle(e.name):displayArtist(e.name))+'</div>'+(cfg.kind!=='artist'?'<div class="m-artist" '+(cfg.kind==='song'?'data-song-credit data-credit-key="'+esc(itemKey(e))+'"':'')+'>'+chartRowArtistHtml(e,cfg.kind)+'</div>':'')+(cfg.kind==='song'&&(!DC_MODERN||state.active!=='songs')&&e.album?'<div class="m-album-ref">'+weeklyAlbumLink(e.album,e.artist)+'</div>':'')+mobileMetricsHtml(e)+'</div>'+
-        '<div class="m-actions">'+(award.hasStar?'<span class="award '+(award.gainer?'award-gainer':'award-performance')+'"><svg class="award-star-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.8l3.02 6.12 6.76.98-4.89 4.77 1.15 6.73L12 17.22 5.96 20.4l1.15-6.73L2.22 8.9l6.76-.98L12 1.8z"/></svg></span>':'')+'<button class="action details-btn" data-key="'+esc(key)+'">'+(open?'−':'+')+'</button></div>'+
+        '<div class="m-actions">'+(award.hasStar?'<span class="award '+(award.gainer?'award-gainer':'award-performance')+'"><svg class="award-star-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.8l3.02 6.12 6.76.98-4.89 4.77 1.15 6.73L12 17.22 5.96 20.4l1.15-6.73L2.22 8.9l6.76-.98L12 1.8z"/></svg></span>':'')+'<button class="action details-btn" type="button" aria-expanded="'+(open?'true':'false')+'" aria-label="'+(open?'Hide':'Show')+' details for '+esc(e.name)+'" data-key="'+esc(key)+'">'+(open?'−':'+')+'</button></div>'+
       '</div>'+
       (open?detailHtml(e,cfg,data,date):'')+
     '</article>';
@@ -1179,8 +1179,7 @@ function renderRows(data,date){
     if(isOpen){
       state.details.delete(k);
       card.querySelector('.details-panel')?.remove();
-      card.querySelectorAll('.details-btn').forEach(btn=>btn.textContent='+');
-      b.blur();
+      card.querySelectorAll('.details-btn').forEach(btn=>{btn.textContent='+';btn.setAttribute('aria-expanded','false')});
       return;
     }
 
@@ -1190,7 +1189,7 @@ function renderRows(data,date){
     const panel=template.content.firstElementChild;
     if(panel){
       card.appendChild(panel);
-      card.querySelectorAll('.details-btn').forEach(btn=>btn.textContent='−');
+      card.querySelectorAll('.details-btn').forEach(btn=>{btn.textContent='−';btn.setAttribute('aria-expanded','true')});
 
       const copyBtn=panel.querySelector('.copy-detail');
       if(copyBtn)copyBtn.onclick=async()=>{
@@ -1288,10 +1287,10 @@ function centerSelectedWeekOption(){
 }
 function renderWeekPicker(data){
   weekPickerLabel.textContent=fmtShort(state.date);
-  weekPickerMenu.innerHTML=data.dates.map(d=>'<button class="week-picker-option '+(d===state.date?'selected':'')+'" data-date="'+d+'">'+fmtShort(d)+'</button>').join('');
+  weekPickerMenu.innerHTML=data.dates.map(d=>'<button type="button" class="week-picker-option '+(d===state.date?'selected':'')+'" data-date="'+d+'"'+(d===state.date?' aria-current="true"':'')+'>'+fmtShort(d)+'</button>').join('');
   weekPickerMenu.querySelectorAll('.week-picker-option').forEach(btn=>{
     btn.onclick=()=>{
-      weekPicker.classList.remove('open');
+      weekPicker.classList.remove('open');weekPickerButton.setAttribute('aria-expanded','false');
       if(btn.dataset.date!==state.date)setDate(btn.dataset.date,data);
     };
   });
@@ -2238,7 +2237,7 @@ async function loadChartLegacy(id,requestedDate=null,{routeMode='push',scroll=tr
     updateBrowserRoute(id,date,routeMode==='replace');
     renderWeekPicker(data);
     dateLabel.textContent='Chart week of '+fmtDate(date);renderNav();syncWeekButtons(data);renderRows(data,date);renderDropouts(data,date);
-  }catch(e){content.innerHTML='<div class="error">This chart did not load.<br><button class="gold-btn" style="margin-top:12px" id="retryChart">Try again</button></div>';document.getElementById('retryChart').onclick=()=>{state.cache.delete(state.active);loadChart(state.active,state.date,{routeMode:'replace'})}}
+  }catch(e){content.innerHTML='<div class="error" role="alert">This chart did not load.<br><button class="gold-btn" style="margin-top:12px" id="retryChart">Try again</button></div>';document.getElementById('retryChart').onclick=()=>{state.cache.delete(state.active);loadChart(state.active,state.date,{routeMode:'replace'})}}
 }
 async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}){
   if(!DC_MODERN)return loadChartLegacy(id,requestedDate,{routeMode,scroll});
@@ -2259,7 +2258,7 @@ async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}
     motion.reveal(content);
   }catch(e){
     if(!motion.current(progress))return;
-    content.innerHTML='<div class="error">This chart did not load.<br><button class="gold-btn" style="margin-top:12px" id="retryChart">Try again</button></div>';
+    content.innerHTML='<div class="error" role="alert">This chart did not load.<br><button class="gold-btn" style="margin-top:12px" id="retryChart">Try again</button></div>';
     document.getElementById('retryChart').onclick=()=>{state.cache.delete(id);loadChart(id,requestedDate,{routeMode:'replace'})}
   }finally{if(motion.current(progress)){weekPickerButton.disabled=false;motion.finish(progress)}}
 }
@@ -2286,17 +2285,19 @@ document.addEventListener('click',e=>{
 
 document.getElementById('filters').querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{
   const k=b.dataset.filter;if(k==='all')state.filters=new Set(['all']);else{state.filters.delete('all');if(state.filters.has(k))state.filters.delete(k);else state.filters.add(k);if(!state.filters.size)state.filters.add('all')}
-  document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',state.filters.has(x.dataset.filter)));
+  document.querySelectorAll('[data-filter]').forEach(x=>{const on=state.filters.has(x.dataset.filter);x.classList.toggle('active',on);x.setAttribute('aria-pressed',String(on))});
   const data=state.cache.get(state.active);if(data)renderRows(data,state.date);
 });
-document.getElementById('colorToggle').onclick=()=>{state.diffColors=!state.diffColors;document.getElementById('colorToggle').classList.toggle('active',state.diffColors);const data=state.cache.get(state.active);if(data)renderRows(data,state.date)};
-document.getElementById('themeToggle').onclick=()=>{const dark=document.documentElement.classList.toggle('dark');try{localStorage.setItem('theme',dark?'dark':'light')}catch{}document.querySelector('#themeToggle i').className='fas '+(dark?'fa-sun':'fa-moon')};
-document.querySelector('#themeToggle i').className='fas '+(document.documentElement.classList.contains('dark')?'fa-sun':'fa-moon');
-const backTop=document.getElementById('backTop');window.addEventListener('scroll',()=>backTop.style.display=window.scrollY>300?'flex':'none');backTop.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+document.getElementById('colorToggle').onclick=()=>{state.diffColors=!state.diffColors;const ct=document.getElementById('colorToggle');ct.classList.toggle('active',state.diffColors);ct.setAttribute('aria-pressed',String(state.diffColors));const data=state.cache.get(state.active);if(data)renderRows(data,state.date)};
+document.getElementById('themeToggle').onclick=()=>{const dark=document.documentElement.classList.toggle('dark');try{localStorage.setItem('theme',dark?'dark':'light')}catch{}document.querySelector('#themeToggle i').className='fas '+(dark?'fa-sun':'fa-moon');document.getElementById('themeToggle').setAttribute('aria-pressed',String(dark))};
+document.querySelector('#themeToggle i').className='fas '+(document.documentElement.classList.contains('dark')?'fa-sun':'fa-moon');document.getElementById('themeToggle').setAttribute('aria-pressed',String(document.documentElement.classList.contains('dark')));
+const backTop=document.getElementById('backTop');window.addEventListener('scroll',()=>backTop.style.display=window.scrollY>300?'flex':'none',{passive:true});backTop.onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 
 mobileMoreCharts.onclick=()=>{
   const open=mobileChartMenu.classList.toggle('open');
   mobileMoreCharts.textContent=open?'− Less':'+ More Charts';
+  mobileMoreCharts.setAttribute('aria-expanded',String(open));
+  mobileActiveChart.setAttribute('aria-expanded',String(open));
 };
 
 let lastWeekPickerTouch=0;
@@ -2304,7 +2305,7 @@ weekPickerButton.addEventListener('click',function(e){
   if(!DC_MODERN&&Date.now()-lastWeekPickerTouch<700)return;
   e.preventDefault();
   e.stopPropagation();
-  const open=weekPicker.classList.toggle('open');
+  const open=weekPicker.classList.toggle('open');weekPickerButton.setAttribute('aria-expanded',String(open));
   if(open){
     requestAnimationFrame(centerSelectedWeekOption);
   }
@@ -2314,14 +2315,22 @@ if(!DC_MODERN)weekPickerButton.addEventListener('touchend',function(e){
   lastWeekPickerTouch=Date.now();
   e.preventDefault();
   e.stopPropagation();
-  const open=weekPicker.classList.toggle('open');
+  const open=weekPicker.classList.toggle('open');weekPickerButton.setAttribute('aria-expanded',String(open));
   if(open){
     requestAnimationFrame(centerSelectedWeekOption);
   }
 },{passive:false});
 
 document.addEventListener('click',function(e){
-  if(!weekPicker.contains(e.target)) weekPicker.classList.remove('open');
+  if(!weekPicker.contains(e.target)){weekPicker.classList.remove('open');weekPickerButton.setAttribute('aria-expanded','false')}
+});
+document.addEventListener('keydown',function(e){
+  if(e.key!=='Escape')return;
+  let closed=null;
+  if(weekPicker.classList.contains('open')){weekPicker.classList.remove('open');weekPickerButton.setAttribute('aria-expanded','false');closed=weekPickerButton}
+  if(chartImageTools.classList.contains('open')){chartImageTools.classList.remove('open');chartImageBtn.setAttribute('aria-expanded','false');closed=chartImageBtn}
+  if(mobileChartMenu.classList.contains('open')){mobileChartMenu.classList.remove('open');mobileMoreCharts.textContent='+ More Charts';mobileMoreCharts.setAttribute('aria-expanded','false');mobileActiveChart.setAttribute('aria-expanded','false');closed=mobileMoreCharts}
+  if(closed)closed.focus();
 });
 
 window.addEventListener('popstate',()=>{

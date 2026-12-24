@@ -258,6 +258,14 @@ async function fetchCsv(url){
 }
 
 
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape')return;
+  const menu=document.getElementById('portalMobileMenu'),btn=document.getElementById('portalMenuToggle');
+  const drawer=document.getElementById('globalMobileDrawer'),gbtn=document.getElementById('globalMenuToggle');
+  if(menu?.classList.contains('open')){closePortalMenu();btn?.focus()}
+  else if(drawer?.classList.contains('open')){closePortalMenu();gbtn?.focus()}
+  document.querySelectorAll('.orig-select-menu.open').forEach(m=>m.classList.remove('open'));
+});
 function ensureShell(){
   weeklyEl=document.querySelector('.layout');
   if(weeklyEl&&!weeklyEl.id)weeklyEl.id='weeklyView';
@@ -286,7 +294,7 @@ function ensureShell(){
       brand.setAttribute('role','link');
       brand.setAttribute('tabindex','0');
       brand.onclick=()=>go('/');
-      brand.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')go('/')};
+      brand.setAttribute('aria-label','Daegon Charts home');brand.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go('/')}};
     }
     const mobileBtn=document.createElement('button');
     mobileBtn.id='portalMenuToggle';
@@ -328,7 +336,7 @@ function ensureShell(){
     searchBtn.id='portalSearchBtn';
     searchBtn.className='portal-search-btn';
     searchBtn.setAttribute('aria-label','Search');
-    searchBtn.innerHTML='<i class="fas fa-search"></i>';
+    searchBtn.innerHTML='<i class="fas fa-search" aria-hidden="true"></i>';
     searchBtn.onclick=()=>go('/search');
     head.insertBefore(searchBtn,theme);
     document.querySelector('.site-header').appendChild(mobileMenu);
@@ -462,9 +470,14 @@ function bindHomeSidebar(){
     };
     search.oninput=draw;
   }
-  portalEl.querySelectorAll('[data-side-toggle]').forEach(btn=>btn.onclick=()=>{
-    const key=btn.dataset.sideToggle,p=portalEl.querySelector('[data-side-panel="'+key+'"]'),i=btn.querySelector('i');
-    p.classList.toggle('open');i.className='fas fa-chevron-'+(p.classList.contains('open')?'up':'down');
+  portalEl.querySelectorAll('[data-side-toggle]').forEach(btn=>{
+    const key=btn.dataset.sideToggle,p=portalEl.querySelector('[data-side-panel="'+key+'"]');
+    btn.setAttribute('aria-expanded',String(!!p?.classList.contains('open')));
+    btn.onclick=()=>{
+      const i=btn.querySelector('i');
+      p.classList.toggle('open');i.className='fas fa-chevron-'+(p.classList.contains('open')?'up':'down');
+      i.setAttribute('aria-hidden','true');btn.setAttribute('aria-expanded',String(p.classList.contains('open')));
+    };
   });
 }
 
@@ -1714,7 +1727,7 @@ function originalYearControls(label,values,selected,onKey){
   const idx=values.indexOf(selected),prev=idx<values.length-1?values[idx+1]:null,next=idx>0?values[idx-1]:null;
   return '<div class="orig-period-control"><div class="orig-period-label">'+esc(label)+'</div><div class="orig-period-row">'+
     '<button class="ref-gold" data-'+onKey+'-prev '+(!prev?'disabled':'')+'><i class="fas fa-chevron-left"></i> Prev</button>'+
-    '<div class="orig-select-wrap"><button class="orig-select-btn" data-'+onKey+'-toggle>'+esc(selected)+' <i class="fas fa-chevron-down"></i></button><div class="orig-select-menu" data-'+onKey+'-menu>'+values.map(v=>'<button data-'+onKey+'-value="'+escAttr(v)+'" class="'+(v===selected?'active':'')+'">'+esc(v)+'</button>').join('')+'</div></div>'+
+    '<div class="orig-select-wrap"><button type="button" class="orig-select-btn" aria-haspopup="true" aria-expanded="false" data-'+onKey+'-toggle>'+esc(selected)+' <i class="fas fa-chevron-down"></i></button><div class="orig-select-menu" data-'+onKey+'-menu>'+values.map(v=>'<button data-'+onKey+'-value="'+escAttr(v)+'" class="'+(v===selected?'active':'')+'">'+esc(v)+'</button>').join('')+'</div></div>'+
     '<button class="ref-gold" data-'+onKey+'-next '+(!next?'disabled':'')+'>Next <i class="fas fa-chevron-right"></i></button>'+
   '</div></div>';
 }

@@ -1535,5 +1535,17 @@ html body .weekly-square-art .artwork-slot{position:absolute!important;inset:0!i
 html body .weekly-square-art .artwork-slot img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;transform:none!important;border-radius:0!important;object-fit:cover!important}
 html body .weekly-square-art::before,html body .weekly-square-art::after{display:none!important;content:none!important}
 
-/* final @font-face (deliberate duplicate without font-display, as in the original pages; last definition wins) */
-@font-face{font-family:"Daegon Grotesk";src:url("https://raw.githubusercontent.com/RandomMaerks/Overused-Grotesk/master/fonts/variable/OverusedGrotesk-VF.woff2") format("woff2-variations");font-style:normal;font-weight:300 900}
+/* Daegon Grotesk @font-face with font-display:swap lives in chart-app-base.css. */
+
+/* Performance & accessibility pass 2026-12-24 */
+:root{--muted-foreground:#5b6472}
+html.dark{--muted-foreground:#9ca3af}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:10000;background:#0f0f0f;color:#f5f5f5;padding:12px 16px;font-weight:800;text-decoration:none}
+.skip-link:focus{left:8px;top:8px;outline:3px solid #FF6D00;outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #FF6D00;outline-offset:2px}
+.artwork-slot img{width:100%;height:100%;object-fit:cover}
+@media(pointer:coarse){
+  .filter,.action,.details-btn,.cover-play,.chart-image-btn,.week-picker-button{min-height:44px}
+  .action,.details-btn,.cover-play{min-width:44px}
+  .weekly-entity-link{display:inline-flex;align-items:center;min-height:24px}
+}

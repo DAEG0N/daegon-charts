@@ -49,3 +49,14 @@ about-only rules in `about.html`.
 Each migration batch is a normal commit on `main`. Revert the page batches
 first, then the asset batch, or restore the previous `?v=` references; the
 inline originals remain in Git history before the extraction commits.
+
+## Performance & accessibility pass (2026-12-24)
+
+- Inter and html-to-image load on demand when generating a chart image,
+  not on first paint. Daegon Grotesk keeps `font-display: swap` from
+  `chart-app-base.css`; do not re-add a second `@font-face` without it.
+- Skip link, visible focus, pressed/expanded states, Escape closing menus
+  with focus return, labelled icon buttons and chart movement, and
+  44px touch targets on coarse pointers live in the shared CSS/JS.
+  Keep new controls on the same pattern.
+- Reference counts after the Awards pages: 63 app pages, 5 static pages.
