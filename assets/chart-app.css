@@ -1851,3 +1851,72 @@ body.dc-chart-toolbar .color-legend{display:none!important}
 .chart-card.diff-colors-active .details-panel .details-run-card{background:var(--muted)!important}
 .chart-card.diff-colors-active .details-panel .details-copy-top,
 .chart-card.diff-colors-active .details-panel .details-run-meta{color:var(--muted-foreground)!important}
+
+/* week-calendar-v53 2026-12-24: three-level week calendar in the
+   reference layout, Daegon identity. Days with the selected week in
+   orange, tap month for the 12 months, tap year for the decade. */
+.ct-calendar-panel{padding:18px 18px 14px}
+.ct-cal-title{
+  text-align:center;font-size:15px;font-weight:800;letter-spacing:.14em;
+  text-transform:uppercase;padding:2px 0 16px;color:var(--foreground);
+}
+.ct-cal-head{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:0 2px 10px;border-bottom:1px solid var(--border);margin-bottom:10px;
+}
+.ct-cal-month{
+  min-height:44px;padding:0 6px;border:0;background:transparent;
+  color:var(--foreground);font-size:17px;font-weight:600;text-align:left;
+  white-space:nowrap;cursor:pointer;
+}
+.ct-cal-month:hover:not(:disabled){color:#b34700}
+html.dark .ct-cal-month:hover:not(:disabled){color:var(--accent)}
+.ct-cal-month:disabled{cursor:default;opacity:1}
+.ct-cal-arrows{display:inline-flex;gap:2px}
+.ct-cal-arrow{
+  width:44px;height:44px;border:0;background:transparent;color:var(--foreground);
+  font-size:15px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
+}
+.ct-cal-arrow:hover:not(:disabled){color:#b34700}
+html.dark .ct-cal-arrow:hover:not(:disabled){color:var(--accent)}
+.ct-cal-arrow:disabled{opacity:.3;cursor:not-allowed}
+.ct-calendar-panel .week-picker-menu{max-height:none;overflow:visible}
+.ct-cal-weekdays,.ct-cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.ct-cal-weekdays span{
+  text-align:center;font-size:13px;font-weight:700;color:var(--muted-foreground);
+  padding:4px 0 8px;
+}
+.ct-cal-day{
+  min-height:44px;border:0;background:transparent;color:var(--foreground);
+  font-size:15px;font-weight:500;display:flex;align-items:center;justify-content:center;
+  cursor:pointer;padding:0;
+}
+.ct-cal-day.other-month{color:var(--muted-foreground);opacity:.55}
+.ct-cal-day:hover:not(:disabled):not(.in-selected-week){background:var(--muted)}
+.ct-cal-day.in-selected-week{background:#ff6d00;color:#111;font-weight:700;opacity:1}
+.ct-cal-day:disabled{color:var(--muted-foreground);opacity:.45;cursor:not-allowed}
+.ct-cal-day.in-selected-week:disabled{color:#111;opacity:1}
+.ct-cal-months,.ct-cal-years{grid-template-columns:repeat(3,1fr);gap:6px;padding:6px 0 2px}
+.ct-cal-cell{
+  min-height:52px;border:1px solid var(--border);background:transparent;
+  color:var(--foreground);font-size:15px;font-weight:600;cursor:pointer;
+}
+.ct-cal-cell:hover:not(:disabled){border-color:var(--accent)}
+.ct-cal-cell.selected{background:#ff6d00;border-color:#ff6d00;color:#111;font-weight:800}
+.ct-cal-cell:disabled{opacity:.35;cursor:not-allowed}
+.ct-cal-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  border-top:1px solid var(--border);margin-top:12px;padding-top:12px;
+}
+.ct-cal-foot .ct-cal-nav{min-height:44px}
+.ct-cal-latest{border-color:#b34700;color:#b34700;font-weight:800}
+html.dark .ct-cal-latest{border-color:var(--accent);color:var(--accent)}
+.ct-cal-latest:disabled{opacity:.35}
+@media(max-width:767px){
+  .ct-calendar-panel{padding:16px 14px 12px}
+  .ct-cal-title{font-size:13px}
+  .ct-cal-day{min-height:42px;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  .ct-cal-day,.ct-cal-cell,.ct-cal-month,.ct-cal-arrow{transition:none}
+}

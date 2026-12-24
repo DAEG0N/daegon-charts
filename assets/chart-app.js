@@ -108,10 +108,11 @@ const allChartsPanel=document.createElement('div');
 const movementsBtn=document.createElement('button');
 const movementsPanel=document.createElement('div');
 const calendarPanel=document.createElement('div');
+const calTitle=document.createElement('div'),calMonthBtn=document.createElement('button'),calPrevArrow=document.createElement('button'),calNextArrow=document.createElement('button'),calLatestBtn=document.createElement('button');
 let chartToolbar=null,blackBar=null,grayBar=null;
 function positionToolbarPanel(panel,anchor){
   const a=anchor.getBoundingClientRect();
-  const width=Math.min(panel===allChartsPanel?420:340,window.innerWidth-24);
+  const width=Math.min(panel===allChartsPanel?420:panel===calendarPanel?360:340,window.innerWidth-24);
   panel.style.width=width+'px';
   panel.style.top=(a.bottom+8)+'px';
   panel.style.left=Math.max(12,Math.min(a.left+a.width/2-width/2,window.innerWidth-width-12))+'px';
@@ -187,14 +188,30 @@ function initChartToolbar(){
   calendarPanel.id='calendarPanel';calendarPanel.className='ct-panel ct-calendar-panel';
   calendarPanel.setAttribute('role','group');calendarPanel.setAttribute('aria-label','Chart weeks');
   calendarPanel.setAttribute('aria-hidden','true');calendarPanel.inert=true;
+  /* Three-level week calendar: days, months, years. */
+  calTitle.className='ct-cal-title';
   const calHead=document.createElement('div');calHead.className='ct-cal-head';
-  prevBtn.innerHTML='<i class="fas fa-chevron-left" aria-hidden="true"></i><span>Prev</span>';
+  calMonthBtn.type='button';calMonthBtn.className='ct-cal-month';
+  calMonthBtn.setAttribute('aria-label','Choose month and year');
+  const calArrows=document.createElement('span');calArrows.className='ct-cal-arrows';
+  calPrevArrow.type='button';calPrevArrow.className='ct-cal-arrow';
+  calPrevArrow.innerHTML='<i class="fas fa-chevron-up" aria-hidden="true"></i>';
+  calPrevArrow.setAttribute('aria-label','Previous');
+  calNextArrow.type='button';calNextArrow.className='ct-cal-arrow';
+  calNextArrow.innerHTML='<i class="fas fa-chevron-down" aria-hidden="true"></i>';
+  calNextArrow.setAttribute('aria-label','Next');
+  calArrows.append(calPrevArrow,calNextArrow);
+  calHead.append(calMonthBtn,calArrows);
+  const calFoot=document.createElement('div');calFoot.className='ct-cal-foot';
+  prevBtn.innerHTML='<i class="fas fa-chevron-left" aria-hidden="true"></i><span>Prev week</span>';
   prevBtn.className='ct-cal-nav';prevBtn.title='Previous week';
-  nextBtn.innerHTML='<span>Next</span><i class="fas fa-chevron-right" aria-hidden="true"></i>';
+  nextBtn.innerHTML='<span>Next week</span><i class="fas fa-chevron-right" aria-hidden="true"></i>';
   nextBtn.className='ct-cal-nav';nextBtn.title='Next week';
+  calLatestBtn.type='button';calLatestBtn.className='ct-cal-nav ct-cal-latest';
+  calLatestBtn.textContent='Latest';calLatestBtn.title='Latest chart week';
+  calFoot.append(prevBtn,calLatestBtn,nextBtn);
   weekPickerLabel.className='ct-cal-current';
-  calHead.append(prevBtn,weekPickerLabel,nextBtn);
-  calendarPanel.append(calHead,weekPickerMenu);
+  calendarPanel.append(calTitle,calHead,weekPickerMenu,calFoot);
 
   /* Movements icon button opens the filter panel. */
   movementsBtn.id='movementsBtn';movementsBtn.type='button';movementsBtn.className='ct-icon-btn';
@@ -1480,23 +1497,124 @@ function renderDropouts(data,date){
 
   hydrateDropoutImages(cfg,outs);
 }
-function centerSelectedWeekOption(){
-  const selected=weekPickerMenu.querySelector('.selected');
-  if(!selected)return;
-  const target=selected.offsetTop-(weekPickerMenu.clientHeight-selected.offsetHeight)/2;
-  weekPickerMenu.scrollTop=Math.max(0,target);
+/* Week calendar, three levels like the reference: a month grid with the
+   selected week highlighted, tapping the month opens the 12 months of the
+   year, tapping the year opens the years of the decade. Only published
+   chart weeks are selectable; future weeks and history gaps are disabled. */
+let calData=null;
+const calState={level:'days',year:null,month:null};
+const CAL_MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function calParse(iso){const p=String(iso).split('-').map(Number);return new Date(Date.UTC(p[0],p[1]-1,p[2]))}
+function calIso(d){return d.toISOString().slice(0,10)}
+function calAddDays(d,n){const x=new Date(d);x.setUTCDate(x.getUTCDate()+n);return x}
+function resetCalendarView(){
+  calState.level='days';
+  if(state.date){const d=calParse(state.date);calState.year=d.getUTCFullYear();calState.month=d.getUTCMonth()}
+  if(calData)renderCalendar();
 }
 function renderWeekPicker(data){
+  calData=data;
   weekPickerLabel.textContent=fmtShort(state.date);
-  weekPickerMenu.innerHTML=data.dates.map(d=>'<button type="button" class="week-picker-option '+(d===state.date?'selected':'')+'" data-date="'+d+'"'+(d===state.date?' aria-current="true"':'')+'>'+fmtShort(d)+'</button>').join('');
-  weekPickerMenu.querySelectorAll('.week-picker-option').forEach(btn=>{
+  if(!calendarPanel.classList.contains('open')||calState.year===null)resetCalendarView();
+  else renderCalendar();
+}
+function renderCalendar(focusLevel=false){
+  if(!calData||!calData.dates.length)return;
+  const dates=calData.dates,dateSet=new Set(dates);
+  const min=calParse(dates[0]),max=calParse(dates[dates.length-1]);
+  const sel=state.date?calParse(state.date):max;
+  if(calState.year===null){calState.year=sel.getUTCFullYear();calState.month=sel.getUTCMonth()}
+  calTitle.textContent='Week of '+fmtDate(state.date);
+  calLatestBtn.disabled=state.date===dates[dates.length-1];
+  calLatestBtn.onclick=()=>{
+    const last=dates[dates.length-1];
+    weekPicker.classList.remove('open');setPanel(calendarPanel,weekPickerButton,false);
+    if(last!==state.date)setDate(last,calData);
+  };
+  const hasMonth=(y,m)=>dates.some(d=>{const x=calParse(d);return x.getUTCFullYear()===y&&x.getUTCMonth()===m});
+  const hasYear=y=>dates.some(d=>calParse(d).getUTCFullYear()===y);
+  const decade=Math.floor(calState.year/10)*10;
+  if(calState.level==='days')calMonthBtn.textContent=CAL_MONTHS[calState.month]+'  '+calState.year;
+  else if(calState.level==='months')calMonthBtn.textContent=String(calState.year);
+  else calMonthBtn.textContent=decade+'\u2013'+(decade+9);
+  calMonthBtn.disabled=calState.level==='years';
+  calMonthBtn.onclick=()=>{
+    if(calState.level==='days')calState.level='months';
+    else if(calState.level==='months')calState.level='years';
+    renderCalendar(true);
+  };
+  const viewKey=calState.year*12+calState.month;
+  const minKey=min.getUTCFullYear()*12+min.getUTCMonth(),maxKey=max.getUTCFullYear()*12+max.getUTCMonth();
+  if(calState.level==='days'){
+    calPrevArrow.disabled=viewKey<=minKey;calNextArrow.disabled=viewKey>=maxKey;
+  }else if(calState.level==='months'){
+    calPrevArrow.disabled=calState.year<=min.getUTCFullYear();
+    calNextArrow.disabled=calState.year>=max.getUTCFullYear();
+  }else{
+    calPrevArrow.disabled=decade<=Math.floor(min.getUTCFullYear()/10)*10;
+    calNextArrow.disabled=decade>=Math.floor(max.getUTCFullYear()/10)*10;
+  }
+  const step=dir=>{
+    if(calState.level==='days'){
+      const key=Math.max(minKey,Math.min(maxKey,viewKey+dir));
+      calState.year=Math.floor(key/12);calState.month=key%12;
+    }else if(calState.level==='months'){
+      calState.year=Math.max(min.getUTCFullYear(),Math.min(max.getUTCFullYear(),calState.year+dir));
+    }else{
+      calState.year=Math.max(Math.floor(min.getUTCFullYear()/10)*10,Math.min(Math.floor(max.getUTCFullYear()/10)*10,decade+dir*10));
+    }
+    renderCalendar(true);
+  };
+  calPrevArrow.onclick=()=>step(-1);
+  calNextArrow.onclick=()=>step(1);
+  let html='';
+  if(calState.level==='days'){
+    const first=new Date(Date.UTC(calState.year,calState.month,1));
+    const start=calAddDays(first,-first.getUTCDay());
+    const selSunday=calAddDays(sel,-sel.getUTCDay()),selSaturday=calAddDays(selSunday,6);
+    html='<div class="ct-cal-weekdays" aria-hidden="true">'+['Su','Mo','Tu','We','Th','Fr','Sa'].map(d=>'<span>'+d+'</span>').join('')+'</div><div class="ct-cal-grid ct-cal-days" role="group" aria-label="Chart weeks in '+CAL_MONTHS[calState.month]+' '+calState.year+'">';
+    for(let i=0;i<42;i++){
+      const day=calAddDays(start,i),iso=calIso(day);
+      const saturday=calIso(calAddDays(day,6-day.getUTCDay()));
+      const target=dateSet.has(iso)?iso:(dateSet.has(saturday)?saturday:null);
+      const inMonth=day.getUTCMonth()===calState.month;
+      const inSelWeek=day>=selSunday&&day<=selSaturday;
+      html+='<button type="button" class="ct-cal-day'+(inMonth?'':' other-month')+(inSelWeek?' in-selected-week':'')+(iso===state.date?' selected':'')+'" data-target="'+(target||'')+'" '+(target?'':'disabled ')+(iso===state.date?'aria-current="date" ':'')+'aria-label="'+fmtDate(iso)+(target?', chart week of '+fmtDate(target):', no chart week')+'">'+day.getUTCDate()+'</button>';
+    }
+    html+='</div>';
+  }else if(calState.level==='months'){
+    html='<div class="ct-cal-grid ct-cal-months" role="group" aria-label="Months of '+calState.year+'">';
+    for(let m=0;m<12;m++){
+      const ok=hasMonth(calState.year,m);
+      const selected=calState.year===sel.getUTCFullYear()&&m===sel.getUTCMonth();
+      html+='<button type="button" class="ct-cal-cell'+(selected?' selected':'')+'" data-month="'+m+'" '+(ok?'':'disabled ')+'aria-pressed="'+String(selected)+'">'+CAL_MONTHS[m].slice(0,3)+'</button>';
+    }
+    html+='</div>';
+  }else{
+    html='<div class="ct-cal-grid ct-cal-years" role="group" aria-label="Years '+decade+' to '+(decade+9)+'">';
+    for(let y=decade;y<decade+10;y++){
+      const ok=hasYear(y),selected=y===sel.getUTCFullYear();
+      html+='<button type="button" class="ct-cal-cell'+(selected?' selected':'')+'" data-year="'+y+'" '+(ok?'':'disabled ')+'aria-pressed="'+String(selected)+'">'+y+'</button>';
+    }
+    html+='</div>';
+  }
+  weekPickerMenu.innerHTML=html;
+  weekPickerMenu.querySelectorAll('.ct-cal-day[data-target]').forEach(btn=>{
+    if(!btn.dataset.target)return;
     btn.onclick=()=>{
       weekPicker.classList.remove('open');setPanel(calendarPanel,weekPickerButton,false);
-      if(btn.dataset.date!==state.date)setDate(btn.dataset.date,data);
+      if(btn.dataset.target!==state.date)setDate(btn.dataset.target,calData);
     };
   });
-  if(calendarPanel.classList.contains('open')){
-    requestAnimationFrame(centerSelectedWeekOption);
+  weekPickerMenu.querySelectorAll('[data-month]').forEach(btn=>{
+    btn.onclick=()=>{calState.month=Number(btn.dataset.month);calState.level='days';renderCalendar(true)};
+  });
+  weekPickerMenu.querySelectorAll('[data-year]').forEach(btn=>{
+    btn.onclick=()=>{calState.year=Number(btn.dataset.year);calState.level='months';renderCalendar(true)};
+  });
+  if(focusLevel&&calendarPanel.classList.contains('open')){
+    const focusTarget=weekPickerMenu.querySelector('.selected:not(:disabled)')||calMonthBtn;
+    requestAnimationFrame(()=>focusTarget.focus({preventScroll:true}));
   }
 }
 function syncWeekButtons(data){
@@ -2514,7 +2632,7 @@ weekPickerButton.addEventListener('click',function(e){
   weekPicker.classList.toggle('open',open);
   setPanel(calendarPanel,weekPickerButton,open);
   if(open){positionToolbarPanel(calendarPanel,weekPickerButton);
-    requestAnimationFrame(centerSelectedWeekOption);
+    resetCalendarView();requestAnimationFrame(()=>{const selDay=weekPickerMenu.querySelector('.ct-cal-day.selected');if(selDay)selDay.focus({preventScroll:true})});
   }
 });
 
@@ -2527,7 +2645,7 @@ if(!DC_MODERN)weekPickerButton.addEventListener('touchend',function(e){
   weekPicker.classList.toggle('open',open);
   setPanel(calendarPanel,weekPickerButton,open);
   if(open){positionToolbarPanel(calendarPanel,weekPickerButton);
-    requestAnimationFrame(centerSelectedWeekOption);
+    resetCalendarView();requestAnimationFrame(()=>{const selDay=weekPickerMenu.querySelector('.ct-cal-day.selected');if(selDay)selDay.focus({preventScroll:true})});
   }
 },{passive:false});
 
