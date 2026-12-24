@@ -108,11 +108,13 @@ const allChartsPanel=document.createElement('div');
 const movementsBtn=document.createElement('button');
 const movementsPanel=document.createElement('div');
 const calendarPanel=document.createElement('div');
+const infoBtn=document.createElement('button');
+const infoPanel=document.createElement('div');
 const calTitle=document.createElement('div'),calMonthBtn=document.createElement('button'),calPrevArrow=document.createElement('button'),calNextArrow=document.createElement('button'),calLatestBtn=document.createElement('button');
 let chartToolbar=null,blackBar=null,grayBar=null;
 function positionToolbarPanel(panel,anchor){
   const a=anchor.getBoundingClientRect();
-  const width=Math.min(panel===allChartsPanel?420:panel===calendarPanel?360:340,window.innerWidth-24);
+  const width=Math.min(panel===allChartsPanel?420:panel===calendarPanel?300:panel===infoPanel?320:340,window.innerWidth-24);
   panel.style.width=width+'px';
   panel.style.top=(a.bottom+8)+'px';
   panel.style.left=Math.max(12,Math.min(a.left+a.width/2-width/2,window.innerWidth-width-12))+'px';
@@ -126,6 +128,7 @@ function setPanel(panel,btn,open){
 function closeToolbarPanels(except=null){
   if(except!==allChartsPanel)setPanel(allChartsPanel,allChartsBtn,false);
   if(except!==movementsPanel)setPanel(movementsPanel,movementsBtn,false);
+  if(except!==infoPanel)setPanel(infoPanel,infoBtn,false);
   if(except!==calendarPanel){
     setPanel(calendarPanel,weekPickerButton,false);
     weekPicker.classList.remove('open');
@@ -243,11 +246,22 @@ function initChartToolbar(){
     imageBtn.setAttribute('aria-label','Generate image');
   }
 
-  grayBar.append(weekPicker,movementsBtn);
+  /* Info icon opens a compact summary card for the current chart. */
+  infoBtn.id='chartInfoBtn';infoBtn.type='button';infoBtn.className='ct-icon-btn';
+  infoBtn.innerHTML='<i class="fas fa-info" aria-hidden="true"></i>';
+  infoBtn.title='About this chart';
+  infoBtn.setAttribute('aria-label','About this chart');
+  infoBtn.setAttribute('aria-haspopup','true');infoBtn.setAttribute('aria-expanded','false');
+  infoBtn.setAttribute('aria-controls','chartInfoPanel');
+  infoPanel.id='chartInfoPanel';infoPanel.className='ct-panel ct-info-panel';
+  infoPanel.setAttribute('role','group');infoPanel.setAttribute('aria-label','About this chart');
+  infoPanel.setAttribute('aria-hidden','true');infoPanel.inert=true;
+
+  grayBar.append(weekPicker,movementsBtn,infoBtn);
   if(colorToggle)grayBar.appendChild(colorToggle);
   if(imageTools)grayBar.appendChild(imageTools);
   titleRow.after(grayBar);
-  main.append(calendarPanel,movementsPanel);
+  main.append(calendarPanel,movementsPanel,infoPanel);
   document.body.classList.add('dc-chart-toolbar');
 
   allChartsBtn.addEventListener('click',e=>{
@@ -260,7 +274,21 @@ function initChartToolbar(){
     closeToolbarPanels(open?movementsPanel:null);
     if(open){positionToolbarPanel(movementsPanel,movementsBtn);setPanel(movementsPanel,movementsBtn,true)}
   });
+  infoBtn.addEventListener('click',e=>{
+    e.stopPropagation();
+    const open=!infoPanel.classList.contains('open');
+    closeToolbarPanels(open?infoPanel:null);
+    if(open){updateChartInfo();positionToolbarPanel(infoPanel,infoBtn);setPanel(infoPanel,infoBtn,true)}
+  });
+  /* Clicks inside a panel never count as outside clicks. Re-rendering a
+     panel grid replaces the clicked button, and the orphaned target used
+     to look like an outside click and close the calendar mid-navigation. */
+  [calendarPanel,infoPanel,movementsPanel,allChartsPanel].forEach(panel=>{
+    panel.addEventListener('click',e=>e.stopPropagation());
+  });
   document.addEventListener('click',e=>{
+    if(!e.target.isConnected)return;
+    if(infoPanel.classList.contains('open')&&!infoPanel.contains(e.target)&&!infoBtn.contains(e.target))setPanel(infoPanel,infoBtn,false);
     if(allChartsPanel.classList.contains('open')&&!allChartsPanel.contains(e.target)&&!allChartsBtn.contains(e.target))closeAllCharts();
     if(movementsPanel.classList.contains('open')&&!movementsPanel.contains(e.target)&&!movementsBtn.contains(e.target))setPanel(movementsPanel,movementsBtn,false);
     if(calendarPanel.classList.contains('open')&&!calendarPanel.contains(e.target)&&!weekPicker.contains(e.target)){
@@ -271,6 +299,7 @@ function initChartToolbar(){
     if(e.key!=='Escape')return;
     if(closeAllCharts(true)){e.stopPropagation();return}
     if(movementsPanel.classList.contains('open')){setPanel(movementsPanel,movementsBtn,false);movementsBtn.focus();e.stopPropagation()}
+    if(infoPanel.classList.contains('open')){setPanel(infoPanel,infoBtn,false);infoBtn.focus();e.stopPropagation()}
   },true);
   /* Freeze only the ALL CHARTS strip under the header while scrolling.
      A placeholder keeps its layout height, so freezing never makes the
@@ -305,7 +334,8 @@ function initChartToolbar(){
     if(tools&&tools.classList.contains('open'))positionToolbarPanel(document.getElementById('chartImageMenu'),document.getElementById('chartImageBtn'));
   };
   window.addEventListener('resize',reposition,{passive:true});
-  window.addEventListener('scroll',reposition,{passive:true});
+  /* No scroll repositioning: panels are fixed and stay stable; chasing the
+     scroll made the calendar flicker and jump while navigating levels. */
   syncHeaderHeight();
 }
 initChartToolbar();
@@ -1573,7 +1603,8 @@ function renderCalendar(focusLevel=false){
     const start=calAddDays(first,-first.getUTCDay());
     const selSunday=calAddDays(sel,-sel.getUTCDay()),selSaturday=calAddDays(selSunday,6);
     html='<div class="ct-cal-weekdays" aria-hidden="true">'+['Su','Mo','Tu','We','Th','Fr','Sa'].map(d=>'<span>'+d+'</span>').join('')+'</div><div class="ct-cal-grid ct-cal-days" role="group" aria-label="Chart weeks in '+CAL_MONTHS[calState.month]+' '+calState.year+'">';
-    for(let i=0;i<42;i++){
+    const rows=Math.ceil((first.getUTCDay()+new Date(Date.UTC(calState.year,calState.month+1,0)).getUTCDate())/7);
+    for(let i=0;i<rows*7;i++){
       const day=calAddDays(start,i),iso=calIso(day);
       const saturday=calIso(calAddDays(day,6-day.getUTCDay()));
       const target=dateSet.has(iso)?iso:(dateSet.has(saturday)?saturday:null);
@@ -1616,6 +1647,28 @@ function renderCalendar(focusLevel=false){
     const focusTarget=weekPickerMenu.querySelector('.selected:not(:disabled)')||calMonthBtn;
     requestAnimationFrame(()=>focusTarget.focus({preventScroll:true}));
   }
+}
+/* Chart info card: short summary per chart, faithful to the About page
+   methodology, plus the star legend and a link to About. */
+const CHART_INFO={
+  songs:'The flagship chart combines sales, streaming and radio activity into one weekly ranking. Points = Sales (7d) \u00d7 3 + Streaming (28d) \u00d7 2 + Airplay.',
+  artists:'Ranks artists by total consumption units across their catalog. Units = Sales (7d) + Streaming (28d) \u00f7 2.',
+  albums:'Albums are ranked by consumption units, with album editions normalized into a single entry. Units = Sales (7d) + Streaming (28d) \u00f7 2.',
+  radioSongs:'Ranks songs by accumulated radio audience with weekly decay. Audience = (Previous Audience \u00d7 0.90) + (Weekly Spins \u00d7 10).',
+  topStreamingAlbums:'Streaming-only album ranking over the last 28 days.',
+  topAlbumSales:'Sales-only album ranking based on the current weekly window (7d).',
+  streamingSongs:'Streaming chart based on a rolling four-week window.',
+  digitalSongsSales:'Sales-focused ranking based on the current weekly window (7d).'
+};
+function updateChartInfo(){
+  const cfg=charts[state.active]||charts.songs;
+  infoPanel.innerHTML=
+    '<div class="ct-info-name">'+cfg.title+'</div>'+
+    '<p class="ct-info-summary">'+(CHART_INFO[state.active]||CHART_INFO.songs)+'</p>'+
+    '<div class="ct-info-awards">Awards</div>'+
+    '<div class="ct-info-award"><span class="ct-info-star" aria-hidden="true">\u2605</span><span><strong>Gains in Weekly Performance</strong></span></div>'+
+    '<div class="ct-info-award"><span class="ct-info-star circled" aria-hidden="true">\u2605</span><span><strong>Additional Awards</strong><small>Greatest Gainer of the week</small></span></div>'+
+    '<a class="ct-info-link" href="/about">See charts legends <span class="ct-info-link-arrow" aria-hidden="true">\u203a</span></a>';
 }
 function syncWeekButtons(data){
   const idx=data.dates.indexOf(state.date),prev=idx>0?data.dates[idx-1]:null,next=idx>=0&&idx<data.dates.length-1?data.dates[idx+1]:null;
@@ -2549,7 +2602,7 @@ async function runChartImage(mode){
   }
 }
 async function loadChartLegacy(id,requestedDate=null,{routeMode='push',scroll=true}={}){
-  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';
+  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;updateChartInfo();content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';
   try{
     const data=await loadWeekly(id);if(!data.dates.length)throw new Error('No dates');
     let date=requestedDate&&data.entriesByDate[requestedDate]?requestedDate:data.dates[data.dates.length-1];state.date=date;
@@ -2561,7 +2614,7 @@ async function loadChartLegacy(id,requestedDate=null,{routeMode='push',scroll=tr
 async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}){
   if(!DC_MODERN)return loadChartLegacy(id,requestedDate,{routeMode,scroll});
   const motion=window.DaegonMotion,progress=motion.begin();
-  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;renderNav();
+  state.active=id;state.details.clear();chartTitle.textContent=charts[id].title;updateChartInfo();renderNav();
   // Avoid showing a skeleton for an already-cached chart.
   if(!state.cache.has(id)){content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';}
   for(const buttonId of ['prevBtn','prevBtnBottom','nextBtn','nextBtnBottom'])document.getElementById(buttonId).disabled=true;
@@ -2599,6 +2652,7 @@ chartImageMenu.querySelectorAll('[data-image-mode]').forEach(b=>b.onclick=e=>{
   runChartImage(b.dataset.imageMode);
 });
 document.addEventListener('click',e=>{
+  if(!e.target.isConnected)return;
   if(!chartImageTools.contains(e.target)){
     chartImageTools.classList.remove('open');
     chartImageBtn.setAttribute('aria-expanded','false');
@@ -2650,6 +2704,7 @@ if(!DC_MODERN)weekPickerButton.addEventListener('touchend',function(e){
 },{passive:false});
 
 document.addEventListener('click',function(e){
+  if(!e.target.isConnected)return;
   if(!weekPicker.contains(e.target)&&!calendarPanel.contains(e.target)){weekPicker.classList.remove('open');setPanel(calendarPanel,weekPickerButton,false)}
 });
 document.addEventListener('keydown',function(e){

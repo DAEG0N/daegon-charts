@@ -1980,3 +1980,62 @@ html.dark body.dc-chart-toolbar .ct-graybar .chart-image-menu button{
 @media(prefers-reduced-motion:reduce){
   body.dc-chart-toolbar .ct-graybar .chart-image-menu{transition:none!important;animation:none!important}
 }
+
+/* calendar-compact-info-v54 2026-12-24: compact week calendar (300px,
+   about 77% of a 390px phone, chart visible around it) with stable
+   height between levels, plus the chart info (i) summary card. */
+.ct-calendar-panel{padding:14px 14px 10px;transition:opacity .15s,transform .15s,visibility 0s linear .15s}
+.ct-calendar-panel.open{transition:opacity .15s,transform .15s}
+.ct-cal-title{font-size:12.5px;padding:0 0 10px}
+.ct-cal-head{padding:0 0 6px;margin-bottom:6px}
+.ct-cal-month{font-size:15px;min-height:38px}
+.ct-cal-arrow{width:38px;height:38px;font-size:13px}
+.ct-cal-weekdays span{font-size:11.5px;padding:2px 0 5px}
+.ct-calendar-panel .week-picker-menu{min-height:196px}
+.ct-cal-day{min-height:37px;font-size:13.5px}
+.ct-cal-months,.ct-cal-years{gap:5px;padding:4px 0 0}
+.ct-cal-cell{min-height:44px;font-size:13.5px}
+.ct-cal-foot{margin-top:8px;padding-top:8px}
+.ct-cal-foot .ct-cal-nav{min-height:38px;font-size:12px;padding:0 9px}
+@media(max-width:767px){
+  .ct-calendar-panel{padding:12px 12px 10px}
+  .ct-cal-title{font-size:12px}
+  .ct-cal-day{min-height:36px;font-size:13px}
+}
+.ct-info-panel{padding:18px 20px 16px;transition:opacity .15s,transform .15s,visibility 0s linear .15s}
+.ct-info-panel.open{transition:opacity .15s,transform .15s}
+.ct-info-name{
+  font-size:17px;font-weight:850;padding-bottom:10px;
+  border-bottom:1px solid var(--border);color:var(--foreground);
+}
+.ct-info-summary{
+  margin:14px 0 18px;font-size:13.5px;line-height:1.65;font-weight:600;
+  letter-spacing:.01em;text-transform:uppercase;color:var(--foreground);
+}
+.ct-info-awards{
+  font-size:15px;font-weight:850;padding-bottom:8px;
+  border-bottom:1px solid var(--border);color:var(--foreground);
+}
+.ct-info-award{display:flex;align-items:center;gap:14px;padding:10px 0 2px;color:var(--foreground)}
+.ct-info-award strong{display:block;font-size:13.5px;font-weight:750}
+.ct-info-award small{display:block;font-size:12px;color:var(--muted-foreground);margin-top:1px}
+.ct-info-star{
+  flex:0 0 34px;width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;
+  font-size:19px;color:var(--foreground);
+}
+.ct-info-star.circled{border:1.5px solid var(--foreground);border-radius:50%;font-size:16px}
+.ct-info-link{
+  display:inline-flex;align-items:center;gap:10px;margin-top:16px;min-height:44px;
+  font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--foreground);text-decoration:none;
+}
+.ct-info-link-arrow{
+  display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;
+  background:#ff6d00;color:#111;font-size:16px;font-weight:900;letter-spacing:0;
+}
+.ct-info-link:hover{color:#b34700}
+html.dark .ct-info-link:hover{color:var(--accent)}
+.ct-info-link:focus-visible{outline:3px solid #ff6d00;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){
+  .ct-calendar-panel,.ct-info-panel{transition:none;transform:none}
+}
