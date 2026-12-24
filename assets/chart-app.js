@@ -371,6 +371,8 @@ function formatValue(v,chartId,isStream=false){
   }
   return num.toLocaleString('en-US');
 }
+function parseDecimal(v){let x=String(v??'').trim().replace(/\s/g,'');if(!x||x==='-')return 0;if(/^[-+]?\d{1,3}(?:\.\d{3})+,\d+$/.test(x))x=x.replace(/\./g,'').replace(',','.');else if(/^[-+]?\d+,\d+$/.test(x))x=x.replace(',','.');const n=Number(x);return Number.isFinite(n)?n:0}
+function formatPoints(v){const n=parseDecimal(v);return n?n.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1}):''}
 function certification(units,type){
   if(type==='song'){if(units>=12000000)return'2x Diamond';if(units>=6000000)return'Diamond';if(units>=600000){const x=Math.floor(units/600000);return x>=2?x+'x Platinum':'Platinum'}if(units>=400000)return'Gold';if(units>=200000)return'Silver'}
   else{if(units>=20000000)return'2x Diamond';if(units>=10000000)return'Diamond';if(units>=1000000){const x=Math.floor(units/1000000);return x>=2?x+'x Platinum':'Platinum'}if(units>=500000)return'Gold'}
@@ -439,7 +441,7 @@ function parseSheet(rows,cfg){
     date:findIdx(h,['date','chart date']),position:findIdx(h,['position','rank','pos']),diff:findIdx(h,['dif','diff','▲▼']),
     song:findIdx(h,['song','title','track']),album:findIdx(h,['album']),artist:findIdx(h,['artist','artists']),
     lastWeek:findIdx(h,['last week','lw','last wk','prev week','previous week']),peak:findIdx(h,['peak']),weeks:findIdx(h,['weeks','wks']),
-    weeksAt1:findIdx(h,['weeks at 1','wks at 1','week at #1','week at 1','weeks at #1']),points:findIdx(h,['points']),
+    weeksAt1:findIdx(h,['weeks at 1','wks at 1','week at #1','week at 1','weeks at #1']),points:findIdx(h,['artist points','points']),songsPoints:findIdx(h,['songs points']),albumsPoints:findIdx(h,['albums points']),radioPoints:findIdx(h,['radio points']),totalPoints:findIdx(h,['total artist points']),
     sales:findIdx(h,['sales','sales/streams','sales/streaming','pure sales']),streams:findIdx(h,['streams','sea','streaming']),
     airplay:findIdx(h,['airplay']),audience:findIdx(h,['audience']),certification:findIdx(h,['certification']),
     units:findIdx(h,['units','spins','sales','streams','audience']),totalUnits:findIdx(h,['total units','total']),
@@ -457,9 +459,10 @@ function parseSheet(rows,cfg){
       album:idx.album>=0?val(r,idx.album):'',peak:toInt(r[idx.peak]),weeks:toInt(r[idx.weeks]),weeksAt1:idx.weeksAt1>=0?toInt(r[idx.weeksAt1]):0,
       lastWeek:idx.lastWeek>=0?val(r,idx.lastWeek):'',points:idx.points>=0?val(r,idx.points):'',sales:idx.sales>=0?val(r,idx.sales):'',
       streams:idx.streams>=0?val(r,idx.streams):'',airplay:idx.airplay>=0?val(r,idx.airplay):'',audience:idx.audience>=0?val(r,idx.audience):'',
-      certification:idx.certification>=0?val(r,idx.certification):'',units:idx.units>=0?val(r,idx.units):'',totalUnits:idx.totalUnits>=0?val(r,idx.totalUnits):'',
+      certification:idx.certification>=0?val(r,idx.certification):'',units:idx.units>=0?val(r,idx.units):'',totalUnits:idx.totalUnits>=0?val(r,idx.totalUnits):'',songsPoints:idx.songsPoints>=0?val(r,idx.songsPoints):'',albumsPoints:idx.albumsPoints>=0?val(r,idx.albumsPoints):'',radioPoints:idx.radioPoints>=0?val(r,idx.radioPoints):'',totalPoints:idx.totalPoints>=0?val(r,idx.totalPoints):'',
       totalStreams:idx.totalStreams>=0?val(r,idx.totalStreams):'',totalSales:idx.totalSales>=0?val(r,idx.totalSales):''
     };
+    if(cfg.id==='artists'){e.units=e.points;e.totalUnits=e.totalPoints}
     if(!e.name||!e.position)continue;(out[date]??=[]).push(e);
   }
   return out;
@@ -645,7 +648,7 @@ function awardsFor(e,entries,chartId){
 function detailFields(e,cfg){
   const out=[];
   if(cfg.id==='artists'){
-    out.push(['Units',formatValue(e.units,cfg.id)],['Total Units',formatValue(e.totalUnits,cfg.id)],['Sales',formatValue(e.sales,cfg.id)],['Total Sales',formatValue(e.totalSales,cfg.id)],['Streams',formatValue(e.streams,cfg.id,true)],['Total Streams',formatValue(e.totalStreams,cfg.id,true)]);
+    out.push(['Artist Points',formatPoints(e.points)],['Songs (55)',formatPoints(e.songsPoints)],['Albums (35)',formatPoints(e.albumsPoints)],['Radio (10)',formatPoints(e.radioPoints)],['Total Artist Points',formatPoints(e.totalPoints)]);
   }else if(cfg.id==='songs'){
     if(e.points)out.push(['Points',formatValue(e.points,cfg.id)]);
     out.push(['Streams',formatValue(e.streams,cfg.id,true)]);
@@ -688,6 +691,8 @@ function copyText(e,cfg,date,data,run=runEntries(e,data,date)){
     if(streams)parts.push((streams/1000).toLocaleString('en-US')+' million on-demand streams');
     if(sales)parts.push(sales.toLocaleString('en-US')+' pure sales');
     detail=(units?units.toLocaleString('en-US'):'')+(parts.length?' ['+parts.join(' | ')+'].':'.');
+  }else if(cfg.id==='artists'&&e.points){
+    detail=formatPoints(e.points)+' Artist Points';
   }else if(cfg.kind==='album'&&e.units){
     detail=formatValue(e.units,cfg.id)+(e.totalUnits?' ('+formatValue(e.totalUnits,cfg.id)+' units since release)':'');
   }
@@ -1704,7 +1709,7 @@ function renderCalendar(focusLevel=false){
    methodology, plus the star legend and a link to About. */
 const CHART_INFO={
   songs:'The flagship chart combines sales, streaming and radio activity into one weekly ranking. Points = Sales (7d) \u00d7 3 + Streaming (28d) \u00d7 2 + Airplay.',
-  artists:'Ranks artists by total consumption units across their catalog. Units = Sales (7d) + Streaming (28d) \u00f7 2.',
+  artists:'Artist Points (0-100) from activity on the main charts: Daegon 100 points weight 55, Top 100 Albums units weight 35 and Radio Songs audience weight 10, each normalized by the week\'s leader. Featured credits earn half.',
   albums:'Albums are ranked by consumption units, with album editions normalized into a single entry. Units = Sales (7d) + Streaming (28d) \u00f7 2.',
   radioSongs:'Ranks songs by accumulated radio audience with weekly decay. Audience = (Previous Audience \u00d7 0.90) + (Weekly Spins \u00d7 10).',
   topStreamingAlbums:'Streaming-only album ranking over the last 28 days.',

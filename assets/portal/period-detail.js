@@ -22,7 +22,7 @@ async function renderPeriod(type,chartSeg){
   let mobileExpanded=false;
   const openDetails=new Set();
 
-  const metricLabel=['yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
+  const metricLabel=['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists'].includes(chartSeg)?'TOTAL ARTIST POINTS':['yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
 
   const draw=()=>{
     const official=data.entriesByYear[selected]||[];
@@ -148,11 +148,11 @@ async function renderPeriod(type,chartSeg){
 
 
 const decadeArtistViews={
-  artists:{title:'Artist 50',source:'artists',metric:'units'},
+  artists:{title:'Artist 50',source:'artists',metric:'points'},
   hot100Artists:{title:'Daegon 100 - Artists',source:'songs',metric:'points'},
-  artistFemale:{title:'Top Artists - Female',source:'artists',metric:'units',category:'FEMALE'},
-  artistMale:{title:'Top Artists - Male',source:'artists',metric:'units',category:'MALE'},
-  artistDuoGroup:{title:'Top Artists - Duo/Group',source:'artists',metric:'units',category:'GROUP'},
+  artistFemale:{title:'Top Artists - Female',source:'artists',metric:'points',category:'FEMALE'},
+  artistMale:{title:'Top Artists - Male',source:'artists',metric:'points',category:'MALE'},
+  artistDuoGroup:{title:'Top Artists - Duo/Group',source:'artists',metric:'points',category:'GROUP'},
   albumsArtists:{title:'Top 100 Albums - Artists',source:'albums',metric:'units'},
   streamingArtists:{title:'Top Streaming Artists',source:'streamingSongs',metric:'streams',combined:true},
   salesArtists:{title:'Top Sales Artists',source:'digitalSongsSales',metric:'sales',combined:true},
@@ -337,7 +337,7 @@ async function renderGoat(chartSeg){
     ['performance',cfg.metricLabel||(chartSeg==='goatSongs'?'Total Points':'Chart Performance')],
     ...(chartSeg==='goatSongs'?[['chartPerformance','Chart Performance']]:[]),
     ['weeks','Weeks on Chart'],
-    ...(['goatSongs','goatAlbums','goatArtists'].includes(chartSeg)?[['units','Total Units']]:[])
+    ...(['goatSongs','goatAlbums','goatArtists'].includes(chartSeg)?[['units',chartSeg==='goatArtists'?'Total Artist Points':'Total Units']]:[])
   ];
 
   const metricValue=e=>{
@@ -390,7 +390,7 @@ async function renderGoat(chartSeg){
       const key='goat-'+chartSeg+'-'+e.position+'-'+slugify(e.name);
       const isFirst=e.position===1;
       const expanded=openDetails.has(key);
-      const mainMetric=sort==='chartPerformance'?'CHART PERFORMANCE':sort==='units'?'TOTAL UNITS':(sort==='weeks'?'WEEKS ON CHART':(cfg.metricLabel?cfg.metricLabel.toUpperCase():chartSeg==='goatSongs'?'TOTAL POINTS':'CHART PERFORMANCE'));
+      const mainMetric=sort==='chartPerformance'?'CHART PERFORMANCE':sort==='units'?(chartSeg==='goatArtists'?'TOTAL ARTIST POINTS':'TOTAL UNITS'):(sort==='weeks'?'WEEKS ON CHART':(cfg.metricLabel?cfg.metricLabel.toUpperCase():chartSeg==='goatSongs'?'TOTAL POINTS':'CHART PERFORMANCE'));
       const mainNumber=sort==='chartPerformance'?fmtNum(e.chartPerformance):sort==='units'?fmtNum(e.totalUnits):(sort==='weeks'?fmtNum(e.weeks):(chartSeg==='goatSongs'?fmtNum(e.totalPoints):Number(e.chartPerformance||0).toLocaleString('en-US',{maximumFractionDigits:1})));
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle GOAT details" aria-expanded="'+expanded+'" data-goat-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+

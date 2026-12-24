@@ -182,7 +182,7 @@ async function genreYearEntries(year,kind,until=''){
           const key=genreIdentity(kind,row);
           if(!map.has(key))map.set(key,{name:row.name,artist:row.artist,peak:e.position,weeks:0,chartPerformance:0,totalUnits:0,kind,key,releaseKeys:new Set()});
           const x=map.get(key);if(kind==='song'&&e.album)x.releaseKeys.add(genreIdentity('album',{name:e.album,artist:e.artist}));x.weeks++;x.chartPerformance+=goatHistoricalPerformance(e.position,kind);x.peak=Math.min(x.peak,e.position);
-          x.totalUnits+=metricNumber(kind==='song'?e.points:e.units);
+          x.totalUnits+=metricNumber(kind==='album'?e.units:e.points);
         }
       }
     }
@@ -214,7 +214,7 @@ function curatedGenreRows(list,kind,selection){
 function genreCards(title,rows,kind,curated=false,metricOverride='',sort='official'){
   const limit=curated?rows.length:rows.length>=10?10:Math.min(5,rows.length);
   return '<section class="orig-top5"><h2>'+esc(title)+' - Top '+limit+'</h2><div class="exact-goat-page"><div class="exact-chart-list">'+rows.slice(0,limit).map((e,i)=>{
-    const rank=i+1, metric=metricOverride||(kind==='song'?'TOTAL POINTS':'TOTAL UNITS');
+    const rank=i+1, metric=metricOverride||(kind==='song'?'TOTAL POINTS':kind==='artist'?'TOTAL ARTIST POINTS':'TOTAL UNITS');
     return '<article class="chart-card goat-weekly-card"><div class="desktop-row"><div class="rank-wrap"><div class="rank-num">'+rank+'</div></div><div class="cover">'+refThumb(e,kind,true)+'</div><div class="entry"><div class="entry-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="artist">'+artistLink(e.artist)+'</div>')+'</div><div class="right"><div class="actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div></div><div class="mobile-row"><div class="m-rank"><div class="m-rank-num">'+rank+'</div></div><div class="m-cover">'+refThumb(e,kind,true)+'</div><div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="m-artist">'+artistLink(e.artist)+'</div>')+'</div><div class="m-actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div><div class="details-panel goat-weekly-details"><div class="details-grid"><div class="detail-box"><span>'+metric+'</span><strong>'+(e.totalUnits==null?'—':metric==='TOTAL STREAMS'?fmtYecStreams(e.totalUnits):fmtNum(e.totalUnits))+'</strong></div>'+(sort==='official'?'':'<div class="detail-box"><span>'+(sort==='weeks'?'Weeks on Chart':'Chart Performance')+'</span><strong>'+fmtNum(sort==='weeks'?(e.uniqueWeeks??e.weeks??0):(e.positionPerformance??e.chartPerformance??0))+'</strong></div>')+'</div></div></article>';
   }).join('')+'</div></div>'+(!limit?'<p>No classified eligible entries yet.</p>':'')+'</section>';
 }

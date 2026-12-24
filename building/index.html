@@ -202,10 +202,10 @@ footer a{font-weight:700;text-decoration:none}
           <th scope="col" style="text-align:center">Rank</th>
           <th scope="col">Move</th>
           <th scope="col">Title / Artist</th>
-          <th scope="col" class="num">Streaming*</th>
-          <th scope="col" class="num">Radio*</th>
-          <th scope="col" class="num">Sales*</th>
-          <th scope="col" class="num">Points*</th>
+          <th scope="col" class="num" data-col="streaming">Streaming*</th>
+          <th scope="col" class="num" data-col="radio">Radio*</th>
+          <th scope="col" class="num" data-col="sales">Sales*</th>
+          <th scope="col" class="num" data-col="points">Points*</th>
         </tr>
       </thead>
       <tbody id="rows"></tbody>
@@ -343,7 +343,7 @@ function normalizeEntry(raw, index) {
   var comp = (raw && (raw.components || raw.componentPoints)) || {};
   return {
     rank: +(pick(raw, ["rank", "position", "currentRank"]) || index + 1),
-    title: String(pick(raw, ["title", "name", "song", "album"]) || "Untitled"),
+    title: String(pick(raw, ["title", "name", "song", "album", "artist"]) || "Untitled"),
     artist: String(pick(raw, ["artist", "artists", "artistName"]) || ""),
     lastWeek: pick(raw, ["lastWeek", "previousRank", "lastWeekRank", "lw"]),
     status: String(pick(raw, ["status", "entryStatus", "movementType"]) || "").toLowerCase(),
@@ -357,6 +357,9 @@ function normalizeEntry(raw, index) {
     sales: pick(comp, ["sales", "salesPoints", "digital", "digitalSales"]) != null
       ? pick(comp, ["sales", "salesPoints", "digital", "digitalSales"])
       : pick(raw, ["sales", "salesPoints", "digital", "digitalSales"]),
+    songsPoints: pick(comp, ["songs_points", "songsPoints"]),
+    albumsPoints: pick(comp, ["albums_points", "albumsPoints"]),
+    radioPoints: pick(comp, ["radio_points", "radioPoints"]),
     points: pick(raw, ["points", "totalPoints", "score"])
   };
 }
@@ -448,6 +451,14 @@ function movementCell(entry) {
 }
 
 function renderRows(chart) {
+  var isArtist = chart.id === "artist-50" || chart.id === "artist_50" || chart.name === "Artist 50";
+  var labels = isArtist
+    ? { streaming: "Songs (55)*", radio: "Radio (10)*", sales: "Albums (35)*", points: "Artist Points*" }
+    : { streaming: "Streaming*", radio: "Radio*", sales: "Sales*", points: "Points*" };
+  Object.keys(labels).forEach(function (key) {
+    var th = document.querySelector('th[data-col="' + key + '"]');
+    if (th) th.textContent = labels[key];
+  });
   var tbody = els["rows"];
   while (tbody.firstChild) tbody.removeChild(tbody.firstChild);
   chart.entries.forEach(function (entry) {
@@ -475,7 +486,7 @@ function renderRows(chart) {
     title.className = "title";
     title.textContent = entry.title;
     text.appendChild(title);
-    if (entry.artist) {
+    if (entry.artist && entry.artist !== entry.title) {
       var artist = document.createElement("div");
       artist.className = "artist";
       artist.textContent = entry.artist;
@@ -488,7 +499,12 @@ function renderRows(chart) {
     ["streaming", "radio", "sales", "points"].forEach(function (key) {
       var td = document.createElement("td");
       td.className = "num" + (key === "points" ? " points" : "");
-      td.textContent = fmtNumber(entry[key]);
+      var value = isArtist
+        ? (key === "streaming" ? entry.songsPoints
+          : key === "sales" ? entry.albumsPoints
+          : key === "radio" ? entry.radioPoints : entry.points)
+        : entry[key];
+      td.textContent = fmtNumber(value);
       tr.appendChild(td);
     });
 

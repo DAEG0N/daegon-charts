@@ -24,7 +24,7 @@ async function renderBattle(){
         const key=(d.chartId==='artists'?e.name:e.name+'|'+e.artist).toLowerCase();
         let x=seen.get(key);if(!x){x={peak:e.position,weeks:0,units:0};seen.set(key,x)}
         x.peak=Math.min(x.peak,e.position);x.weeks++;
-        const u=parseFloat(String(e.totalUnits||e.units||'0').replace(/[^0-9.]/g,''))||0;x.units=Math.max(x.units,u);
+        const u=typeof parseDecimal==='function'?parseDecimal(e.totalUnits||e.units||'0'):(parseFloat(String(e.totalUnits||e.units||'0').replace(/[^0-9.]/g,''))||0);x.units=Math.max(x.units,u);
       }
       for(const x of seen.values()){if(x.peak===1)totalNo1s++;if(x.peak<=10)totalTop10s++;totalWeeks+=x.weeks;totalEntries++;totalUnits+=x.units}
     }
@@ -69,7 +69,7 @@ async function renderBattle(){
       '<div class="ref-battle-avatar" data-portal-image data-kind="artist" data-name="'+escAttr(name)+'" data-artist="'+escAttr(name)+'"><i class="fas fa-user"></i></div>'+
       '<h2>'+esc(name)+'</h2><div class="ref-battle-score">'+score+'</div></div>';
     const statRows=[
-      ["#1's",'totalNo1s'],["Top 10's",'totalTop10s'],['Weeks','totalWeeks'],['Entries','totalEntries'],['Units','totalUnits']
+      ["#1's",'totalNo1s'],["Top 10's",'totalTop10s'],['Weeks','totalWeeks'],['Entries','totalEntries'],[selectedChart==='artists'?'Artist Points':'Units','totalUnits']
     ].map(([label,k])=>'<div class="ref-battle-stat"><div class="ref-battle-stat-label">'+label+'</div><div class="ref-battle-stat-values"><strong class="'+(s1[k]>s2[k]?'better':'')+'">'+(k==='totalUnits'?fmtNum(s1[k]):s1[k])+'</strong><i class="fas fa-arrows-alt-h"></i><strong class="'+(s2[k]>s1[k]?'better':'')+'">'+(k==='totalUnits'?fmtNum(s2[k]):s2[k])+'</strong></div></div>').join('');
     if(routeStamp!==routeEpoch)return;
     portalEl.innerHTML=shellHtml('<div class="ref-battle-page">'+

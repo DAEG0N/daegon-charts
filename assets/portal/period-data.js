@@ -21,14 +21,14 @@ function yecPeriodLabel(year){
 }
 const generatedYecCache=new Map();
 const generatedGoatCache=new Map();
-function metricNumber(v){return toInt(String(v??'0'))}
+function metricNumber(v){return typeof parseDecimal==='function'?parseDecimal(v):toInt(String(v??'0'))}
 async function computeYearEndExact(weeklyId,full=false){
   const cacheKey=weeklyId+'|'+full;
   if(generatedYecCache.has(cacheKey))return generatedYecCache.get(cacheKey);
   const job=(async()=>{
     const chartData=await loadOfficialPeriodWeekly(weeklyId);
     const years={};
-    const metricKey=weeklyId==='songs'?'points':(weeklyId==='streamingSongs'||weeklyId==='topStreamingAlbums')?'streams':weeklyId==='radioSongs'?'audience':(weeklyId==='topAlbumSales'||weeklyId==='digitalSongsSales')?'sales':'units';
+    const metricKey=(weeklyId==='songs'||weeklyId==='artists')?'points':(weeklyId==='streamingSongs'||weeklyId==='topStreamingAlbums')?'streams':weeklyId==='radioSongs'?'audience':(weeklyId==='topAlbumSales'||weeklyId==='digitalSongsSales')?'sales':'units';
     
     for(const date of chartData.dates){
       const year=yecYear(date); if(!years[year])years[year]={};
@@ -137,7 +137,7 @@ async function computeNewArtistsExact(full=false){
 
     for(const e of entries){
       // Composite Artist 50 credits count for each credited artist, so a
-      // curated new artist inside a duet still earns the full weekly units.
+      // curated new artist inside a duet still earns the full weekly points.
       for(const credit of entryCreditRoles(e,'artist')){
         const name=credit.name;
         if(!curated.some(c=>creditNorm(c)===creditNorm(name)))continue;
@@ -158,7 +158,7 @@ async function computeNewArtistsExact(full=false){
         entry.weeks+=1;entry.chartPerformance+=goatHistoricalPerformance(e.position,'artist');
         if((e.position||999)<entry.peak)entry.peak=e.position;
         entry.weeksAt1+=(Number(e.position)===1?1:0);
-        entry.totalUnits+=metricNumber(e.units??0);
+        entry.totalUnits+=metricNumber(e.points??e.units??0);
       }
     }
   }
@@ -224,8 +224,8 @@ async function computeTopArtistsYec(limit=true){
     if(!years.has(year))years.set(year,new Map());
     const group=years.get(year);
     for(const e of data.entriesByDate[date]||[]){
-      const units=metricNumber(e.units);
-      // Composite Artist 50 credits earn the full units for each credited
+      const units=metricNumber(e.points??e.units);
+      // Composite Artist 50 credits earn the full Artist Points for each credited
       // artist; protected group names stay one entity.
       for(const credit of entryCreditRoles(e,'artist')){
         const name=credit.name,key=creditNorm(name);

@@ -97,21 +97,21 @@ async function renderYearEndIndex(){
       const matches=base.filter(e=>eligibleKeys.has(norm(e.name))&&e.totalUnits>0&&artistGenres(e).includes(category)).filter(e=>{const k=norm(e.name);if(seen.has(k))return false;seen.add(k);return true});
       const rows=limitRows(sortRows(matches));
       const display=category==='Dance/Eletronic'?'Dance/Electronic':category;
-      return [{kind:'artist',title:'Top New '+display+' '+(rows.length===1?'Artist':'Artists'),rows,metric:'TOTAL UNITS'}];
+      return [{kind:'artist',title:'Top New '+display+' '+(rows.length===1?'Artist':'Artists'),rows,metric:'TOTAL ARTIST POINTS'}];
     }
     const cards=await Promise.allSettled(genre?[...kinds.map(async kind=>{
       const title='Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]);
       const rows=await yecGenreBrowserRows(year,category,kind);
       const card={kind,title,rows};
       if(kind!=='artist'||!rows.length)return [card];
-      try{return [card,...await splitArtists(title,rows,'TOTAL UNITS',curatedGender)]}
+      try{return [card,...await splitArtists(title,rows,'TOTAL ARTIST POINTS',curatedGender)]}
       catch(e){console.warn('Genre artist subdivisions unavailable',e);return [card]}
     }),newGenreArtistCard()]:(groups[category]||groups.Overall).filter(id=>!excluded.has(id)).map(async id=>{
       const data=await chartData(id);
       const kind=data.kind||officialYearEnd[id].kind,title=allCharts.find(x=>x.id===id)?.title||data.title,rows=data.entriesByYear[year]||[];
       const card={id,kind,title,rows};
       if(kind!=='artist'||id==='yearEndNewArtists'||!rows.length)return [card];
-      const metric=aggregateDefs[id]?.[2]||(id==='yecStreamingArtists'?'TOTAL STREAMS':id==='yecSalesArtists'?'TOTAL SALES':'TOTAL UNITS');
+      const metric=aggregateDefs[id]?.[2]||(id==='yecStreamingArtists'?'TOTAL STREAMS':id==='yecSalesArtists'?'TOTAL SALES':'TOTAL ARTIST POINTS');
       try{const full=await fullArtistData(id);return [card,...await splitArtists(title,full.entriesByYear[year]||[],metric)]}
       catch(e){console.warn('Artist subdivisions unavailable',e);return [card]}
     }));
@@ -241,7 +241,7 @@ async function renderDecadeIndex(){
         'How the Decade-End Charts work',
         [
           'Decade-End Charts combine the weekly Daegon archive across the selected ten-year period, so the ranking reflects sustained performance throughout the decade rather than one isolated year or a single peak week.',
-          'Songs are ranked by accumulated points, while Albums and Artists are ranked by accumulated units. Weeks charted and best peak are used only as secondary tie-breakers when accumulated performance is equal.'
+          'Songs are ranked by accumulated points, Albums by accumulated units and Artists by accumulated Artist Points. Weeks charted and best peak are used only as secondary tie-breakers when accumulated performance is equal.'
         ],
         [['/methodology','See the full methodology'],['/stats','Explore chart records']]
       )+
@@ -364,7 +364,7 @@ function statsDebutMetric(e,chartId){
   const field=chartId==='streamingSongs'||chartId==='topStreamingAlbums'?'streams':
     chartId==='radioSongs'?'audience':
     chartId==='digitalSongsSales'||chartId==='topAlbumSales'?'sales':
-    chartId==='songs'?'points':'units';
+    chartId==='songs'||chartId==='artists'?'points':'units';
   const raw=e[field];
   if(raw===null||raw===undefined||String(raw).trim()==='')return 0;
   let normalized=String(raw).trim().replace(/\s/g,'');

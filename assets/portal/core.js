@@ -140,9 +140,9 @@ const officialGoat={
   goatTopAlbumSales:{"kind":"album","title":"Top Album Sales","weeklyId":"topAlbumSales","metric":"sales","metricLabel":"Total Sales"},
   goatTopStreamingAlbums:{"kind":"album","title":"Top Streaming Albums","weeklyId":"topStreamingAlbums","metric":"streams","metricLabel":"Total Streams"},
   goatHot100Artists:{"kind":"artist","title":"Daegon 100 - Artists","weeklyId":"songs","metric":"points","metricLabel":"Total Points"},
-  goatArtistFemale:{"kind":"artist","title":"Top Artists - Female","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"FEMALE"},
-  goatArtistMale:{"kind":"artist","title":"Top Artists - Male","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"MALE"},
-  goatArtistDuoGroup:{"kind":"artist","title":"Top Artists - Duo/Group","weeklyId":"artists","metric":"units","metricLabel":"Total Units","category":"GROUP"},
+  goatArtistFemale:{"kind":"artist","title":"Top Artists - Female","weeklyId":"artists","metric":"points","metricLabel":"Total Artist Points","category":"FEMALE"},
+  goatArtistMale:{"kind":"artist","title":"Top Artists - Male","weeklyId":"artists","metric":"points","metricLabel":"Total Artist Points","category":"MALE"},
+  goatArtistDuoGroup:{"kind":"artist","title":"Top Artists - Duo/Group","weeklyId":"artists","metric":"points","metricLabel":"Total Artist Points","category":"GROUP"},
   goatAlbumsArtists:{"kind":"artist","title":"Top 100 Albums - Artists","weeklyId":"albums","metric":"units","metricLabel":"Total Units"},
   goatRadioArtists:{"kind":"artist","title":"Radio Songs - Artists","weeklyId":"radioSongs","metric":"audience","metricLabel":"Total Audience"},
   goatStreamingArtists:{kind:'artist',title:'Top Streaming Artists',weeklyId:'streamingSongs',combined:'streams',metricLabel:'Total Streams'},
@@ -263,7 +263,7 @@ function rankPoints(pos,chartId){
   const n=periodLimits[chartId]||100;
   return Math.round(1000*Math.pow(Math.max(0,(n-pos+1))/n,1.5));
 }
-function fmtNum(n){return Number(n||0).toLocaleString('en-US')}
+function fmtNum(n){return Number(n||0).toLocaleString('en-US',{maximumFractionDigits:1})}
 // Streaming sheet values represent thousands of streams; format only for display.
 function fmtYecStreams(n){
   const v=Number(n||0);
