@@ -187,8 +187,56 @@ async function renderDecadeIndex(){
   let selected=new URLSearchParams(location.search).get('decade')||decades[0]||'2010';
   if(!decades.includes(selected))selected=decades[0]||'2010';
   const aggregate=(d,id)=>aggregateDecadePeriod(d,id,x=>Number(x.slice(0,4))>=Number(selected)&&Number(x.slice(0,4))<Number(selected)+10).slice(0,5).map((x,i)=>({...x,position:i+1}));
+  // Same editorial landing layout as Year-End Charts, with decade content.
+  const CHARTS={
+    songs:{title:'Daegon 100',kind:'song',weeklyId:'songs'},
+    radio:{title:'Radio Songs',kind:'song',weeklyId:'radioSongs'},
+    'digital-songs-sales':{title:'Digital Songs Sales',kind:'song',weeklyId:'digitalSongsSales'},
+    'streaming-songs':{title:'Streaming Songs',kind:'song',weeklyId:'streamingSongs'},
+    albums:{title:'Top 100 Albums',kind:'album',weeklyId:'albums'},
+    'top-album-sales':{title:'Top Album Sales',kind:'album',weeklyId:'topAlbumSales'},
+    'top-streaming-albums':{title:'Top Streaming Albums',kind:'album',weeklyId:'topStreamingAlbums'},
+    artists:{title:'Artist 50',kind:'artist'},
+    hot100Artists:{title:'Daegon 100 - Artists',kind:'artist'},
+    artistFemale:{title:'Top Artists - Female',kind:'artist'},
+    artistMale:{title:'Top Artists - Male',kind:'artist'},
+    artistDuoGroup:{title:'Top Artists - Duo/Group',kind:'artist'},
+    albumsArtists:{title:'Top 100 Albums - Artists',kind:'artist'},
+    salesArtists:{title:'Top Sales Artists',kind:'artist'},
+    streamingArtists:{title:'Top Streaming Artists',kind:'artist'},
+    radioArtists:{title:'Radio Songs - Artists',kind:'artist'}
+  };
+  const groups={
+    Overall:['artists','artistDuoGroup','artistFemale','artistMale','songs','albums'],
+    'Daegon 100':['songs','hot100Artists'],
+    'Top 100 Albums':['albums','albumsArtists'],
+    'Artist 50':['artists','artistDuoGroup','artistFemale','artistMale'],
+    Streaming:['streaming-songs','top-streaming-albums','streamingArtists'],
+    Sales:['digital-songs-sales','top-album-sales','salesArtists'],
+    Radio:['radio','radioArtists']
+  };
+  let browserSelected='Overall';
+  async function leader(id,decade){
+    const pred=d=>Number(d.slice(0,4))>=Number(decade)&&Number(d.slice(0,4))<Number(decade)+10;
+    const view=decadeArtistViews[id];
+    let rows;
+    if(view&&view.combined){const combined=await combinedArtistPeriods(view.metric,'decade');rows=combined[decade]||[]}
+    else if(view)rows=await aggregateDecadeArtists(view.source,view.metric,pred,view.category);
+    else{const weeklyId=CHARTS[id].weeklyId;rows=aggregateDecadePeriod(await loadOfficialPeriodWeekly(weeklyId),weeklyId,pred)}
+    return rows[0]||null;
+  }
+  async function drawBrowser(root,decade,category){
+    root.innerHTML='<p role="status">Loading chart leaders…</p>';
+    const cards=await Promise.allSettled((groups[category]||groups.Overall).map(async id=>({
+      title:CHARTS[id].title,kind:CHARTS[id].kind,entry:await leader(id,decade),path:'/decade-end/'+id+'?decade='+decade
+    })));
+    if(!root.isConnected||decade!==selected||category!==browserSelected)return;
+    root.innerHTML=editorialLeaderCards(cards.filter(x=>x.status==='fulfilled').map(x=>x.value));
+    if(cards.some(x=>x.status==='rejected'))root.insertAdjacentHTML('beforeend','<p role="status">Some charts could not be loaded. Change the category to retry.</p>');
+    bindLinks();hydratePortalImages();
+  }
   const draw=()=>{
-    const main='<div class="orig-page">'+originalHero('DECADE-END CHARTS','Decade-End Charts','The definitive decade-end rankings across every chart')+
+    const main='<div class="orig-page yec-editorial">'+originalHero('DECADE-END CHARTS','Decade-End Charts','The definitive decade-end rankings across every chart')+
       editorialBlock(
         'How the Decade-End Charts work',
         [
@@ -198,28 +246,27 @@ async function renderDecadeIndex(){
         [['/methodology','See the full methodology'],['/stats','Explore chart records']]
       )+
       originalYearControls('Decade',decades.map(x=>x+'s'),selected+'s','decade')+
-      originalTop5('Daegon 100',aggregate(data[0],'songs'),'song','/decade-end/songs?decade='+selected)+
-      originalTop5('Top 100 Albums',aggregate(data[1],'albums'),'album','/decade-end/albums?decade='+selected)+
-      originalTop5('Artist 50',aggregate(data[2],'artists'),'artist','/decade-end/artists?decade='+selected)+
-      originalChartGrid('Songs',[{id:'songs',title:'Daegon 100'},{id:'radio',title:'Radio Songs'},{id:'digital-songs-sales',title:'Digital Songs Sales'},{id:'streaming-songs',title:'Streaming Songs'}],'/decade-end/')+
-      originalChartGrid('Albums',[{id:'albums',title:'Top 100 Albums'},{id:'top-album-sales',title:'Top Album Sales'},{id:'top-streaming-albums',title:'Top Streaming Albums'}],'/decade-end/')+
-      originalChartGrid('Artists',[
-        {id:'artists',title:'Artist 50'},
-        {id:'hot100Artists',title:'Daegon 100 - Artists'},
-        {id:'artistFemale',title:'Top Artists - Female'},
-        {id:'artistMale',title:'Top Artists - Male'},
-        {id:'artistDuoGroup',title:'Top Artists - Duo/Group'},
-        {id:'albumsArtists',title:'Top 100 Albums - Artists'},{id:'salesArtists',title:'Top Sales Artists'},{id:'streamingArtists',title:'Top Streaming Artists'},{id:'radioArtists',title:'Radio Songs - Artists'}
-      ],'/decade-end/')+
-    '</div>';
+      yecEditorialTop5('Daegon 100 Songs',aggregate(data[0],'songs'),'song','/decade-end/songs?decade='+selected,selected+'s','Decade-End Charts '+selected+'s')+
+      yecEditorialTop5('Top 100 Albums',aggregate(data[1],'albums'),'album','/decade-end/albums?decade='+selected,selected+'s')+
+      yecEditorialTop5('Top Artists',aggregate(data[2],'artists'),'artist','/decade-end/artists?decade='+selected,selected+'s')+
+      editorialBrowserSection('Browse All Decade-End Charts','decade-browser-select',Object.keys(groups),browserSelected,'decade-browser-grid')+
+      '<div class="orig-bottom-control">'+originalYearControls('Decade',decades.map(x=>x+'s'),selected+'s','decadebottom')+'</div></div>';
     if(routeStamp!==routeEpoch)return;
     setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Decade-End Charts','The definitive decade-end rankings across every chart.','/decade-end');
-    const vals=decades.map(x=>x+'s'),sel=selected+'s',idx=vals.indexOf(sel),prev=idx<vals.length-1?vals[idx+1]:null,next=idx>0?vals[idx-1]:null;
-    const toggle=portalEl.querySelector('[data-decade-toggle]'),menu=portalEl.querySelector('[data-decade-menu]');
-    if(toggle&&menu)toggle.onclick=()=>menu.classList.toggle('open');
-    portalEl.querySelectorAll('[data-decade-value]').forEach(b=>b.onclick=()=>{selected=String(b.dataset.decadeValue).replace(/s$/,'');history.replaceState({},'',appHref('/decade-end')+'?decade='+selected);draw()});
-    const pb=portalEl.querySelector('[data-decade-prev]'),nb=portalEl.querySelector('[data-decade-next]');
-    if(pb)pb.onclick=()=>{if(prev){selected=prev.replace(/s$/,'');draw()}}; if(nb)nb.onclick=()=>{if(next){selected=next.replace(/s$/,'');draw()}};
+    const change=v=>{selected=String(v).replace(/s$/,'');history.replaceState({},'',appHref('/decade-end')+'?decade='+selected);draw()};
+    for(const key of ['decade','decadebottom']){
+      const toggle=portalEl.querySelector('[data-'+key+'-toggle]'),menu=portalEl.querySelector('[data-'+key+'-menu]');
+      if(toggle&&menu)toggle.onclick=()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))};
+      portalEl.querySelectorAll('[data-'+key+'-value]').forEach(b=>b.onclick=()=>change(b.dataset[key+'Value']));
+      const vals=decades.map(x=>x+'s'),idx=vals.indexOf(selected+'s'),prev=idx<vals.length-1?vals[idx+1]:null,next=idx>0?vals[idx-1]:null;
+      const pb=portalEl.querySelector('[data-'+key+'-prev]'),nb=portalEl.querySelector('[data-'+key+'-next]');
+      if(pb)pb.onclick=()=>prev&&change(prev); if(nb)nb.onclick=()=>next&&change(next);
+    }
+    ensurePeriodDesktopStyle();
+    ensureYecBrowserStyle();
+    const picker=portalEl.querySelector('#decade-browser-select'),grid=portalEl.querySelector('#decade-browser-grid');
+    picker.onchange=()=>{browserSelected=picker.value;drawBrowser(grid,selected,browserSelected)};
+    drawBrowser(grid,selected,browserSelected);
     bindLinks();hydratePortalImages();
   };
   draw();
@@ -231,8 +278,29 @@ async function renderGoatIndex(){
   const topSongs=[...songs.entries].sort((a,b)=>b.totalPoints-a.totalPoints||b.weeks-a.weeks).slice(0,5).map((e,i)=>({...e,position:i+1}));
   const topAlbums=[...albums.entries].sort((a,b)=>b.chartPerformance-a.chartPerformance||b.weeks-a.weeks).slice(0,5).map((e,i)=>({...e,position:i+1}));
   const topArtists=[...artists.entries].sort((a,b)=>b.chartPerformance-a.chartPerformance||b.weeks-a.weeks).slice(0,5).map((e,i)=>({...e,position:i+1}));
-  const allCharts=exactGoatIds.map(id=>({id,title:officialGoat[id].title}));
-  const main='<div class="orig-page">'+originalHero('GREATEST OF ALL TIME','Greatest of All Time','All-time rankings from the weekly spreadsheets since June 24, 2017')+
+  // Same editorial landing layout as Year-End Charts, with all-time content.
+  const groups={
+    Overall:['goatArtists','goatArtistDuoGroup','goatArtistFemale','goatArtistMale','goatSongs','goatAlbums'],
+    'Daegon 100':['goatSongs','goatHot100Artists'],
+    'Top 100 Albums':['goatAlbums','goatAlbumsArtists'],
+    'Artist 50':['goatArtists','goatArtistDuoGroup','goatArtistFemale','goatArtistMale'],
+    Streaming:['goatStreamingSongs','goatTopStreamingAlbums','goatStreamingArtists'],
+    Sales:['goatDigitalSongsSales','goatTopAlbumSales','goatSalesArtists'],
+    Radio:['goatRadio','goatRadioArtists']
+  };
+  let browserSelected='Overall';
+  async function drawBrowser(root,category){
+    root.innerHTML='<p role="status">Loading chart leaders…</p>';
+    const cards=await Promise.allSettled((groups[category]||groups.Overall).map(async id=>{
+      const data=await computeGoatExact(id);
+      return {title:officialGoat[id].title,kind:officialGoat[id].kind,entry:data.entries[0]||null,path:'/goat/'+id};
+    }));
+    if(!root.isConnected||category!==browserSelected)return;
+    root.innerHTML=editorialLeaderCards(cards.filter(x=>x.status==='fulfilled').map(x=>x.value));
+    if(cards.some(x=>x.status==='rejected'))root.insertAdjacentHTML('beforeend','<p role="status">Some charts could not be loaded. Change the category to retry.</p>');
+    bindLinks();hydratePortalImages();
+  }
+  const main='<div class="orig-page yec-editorial">'+originalHero('GREATEST OF ALL TIME','Greatest of All Time','All-time rankings from the weekly spreadsheets since June 24, 2017')+
     editorialBlock(
       'What Greatest of All Time means here',
       [
@@ -242,13 +310,19 @@ async function renderGoatIndex(){
       ],
       [['/methodology','How chart metrics are calculated'],['/number-ones','Browse every No. 1']]
     )+
-    originalTop5('Greatest Songs',topSongs,'song','/goat/goatSongs')+
-    originalTop5('Greatest Albums',topAlbums,'album','/goat/goatAlbums')+
-    originalTop5('Greatest Artists',topArtists,'artist','/goat/goatArtists')+
-    originalChartGrid('All Charts',allCharts,'/goat/')+
+    yecEditorialTop5('Greatest Songs',topSongs,'song','/goat/goatSongs','','Greatest of All Time')+
+    yecEditorialTop5('Greatest Albums',topAlbums,'album','/goat/goatAlbums','')+
+    yecEditorialTop5('Greatest Artists',topArtists,'artist','/goat/goatArtists','')+
+    editorialBrowserSection('Browse All Greatest of All Time Charts','goat-browser-select',Object.keys(groups),browserSelected,'goat-browser-grid')+
   '</div>';
   if(routeStamp!==routeEpoch)return;
-  setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Greatest of All Time','The definitive all-time rankings.','/goat');bindLinks();hydratePortalImages();
+  setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Greatest of All Time','The definitive all-time rankings.','/goat');
+  ensurePeriodDesktopStyle();
+  ensureYecBrowserStyle();
+  const picker=portalEl.querySelector('#goat-browser-select'),grid=portalEl.querySelector('#goat-browser-grid');
+  picker.onchange=()=>{browserSelected=picker.value;drawBrowser(grid,browserSelected)};
+  drawBrowser(grid,browserSelected);
+  bindLinks();hydratePortalImages();
 }
 
 async function renderNumberOnes(){

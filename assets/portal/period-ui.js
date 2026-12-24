@@ -345,11 +345,24 @@ function ensureYecBrowserStyle(){
   @media(max-width:760px){.yec-editorial .yec-browser-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
   `;document.head.appendChild(style);
 }
-function yecEditorialTop5(title,entries,kind,path,year){
+function yecEditorialTop5(title,entries,kind,path,year,kicker){
   if(!entries?.length)return '';
   const head='<div class="yec-feature-head"><h2>'+esc(title)+'</h2><a class="yec-feature-view" href="'+escAttr(appHref(path))+'" data-portal-link="'+escAttr(path)+'">VIEW CHART</a></div>';
   const cards=entries.slice(0,5).map((e,i)=>'<div class="yec-feature-card"><div class="yec-feature-art">'+refThumb(e,kind,true)+'<span class="yec-feature-rank">'+(i+1)+'</span></div><div class="yec-feature-name">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="yec-feature-credit">'+artistLink(e.artist||'')+'</div>')+'</div>');
-  return '<section class="yec-feature yec-feature-'+kind+'">'+(kind==='song'?'<div class="yec-feature-kicker">Year-End Charts '+esc(year)+'</div><div class="yec-song-overview"><div class="yec-song-leader">'+cards[0]+'</div><div class="yec-song-side">'+head+'<div class="yec-song-runners">'+cards.slice(1).join('')+'</div></div></div>':head+'<div class="yec-feature-grid">'+cards.join('')+'</div>')+'</section>';
+  return '<section class="yec-feature yec-feature-'+kind+'">'+(kind==='song'?'<div class="yec-feature-kicker">'+esc(kicker||('Year-End Charts '+year))+'</div><div class="yec-song-overview"><div class="yec-song-leader">'+cards[0]+'</div><div class="yec-song-side">'+head+'<div class="yec-song-runners">'+cards.slice(1).join('')+'</div></div></div>':head+'<div class="yec-feature-grid">'+cards.join('')+'</div>')+'</section>';
+}
+// Shared editorial chart browser, the YEC landing layout reused by GOAT and Decade-End.
+function editorialBrowserSection(title,selectId,options,selected,gridId){
+  return '<section class="yec-browser"><h2>'+esc(title)+'</h2><select class="yec-browser-select" id="'+escAttr(selectId)+'" aria-label="Select chart category">'+options.map(g=>'<option '+(g===selected?'selected ':'')+'value="'+escAttr(g)+'">'+esc(g)+'</option>').join('')+'</select><div id="'+escAttr(gridId)+'"><p role="status">Loading chart leaders…</p></div></section>';
+}
+function editorialLeaderCards(cards){
+  const entries=cards.filter(c=>c&&c.entry);
+  if(!entries.length)return '<p>No rankings available for this category.</p>';
+  return '<div class="yec-browser-grid">'+entries.map(c=>{
+    const e=c.entry,art='<div class="yec-browser-art">'+refThumb(e,c.kind,true)+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
+    const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(e.artist):'')+'</span>';
+    return '<a class="yec-browser-card" href="'+escAttr(appHref(c.path))+'" data-portal-link="'+escAttr(c.path)+'">'+art+copy+'</a>';
+  }).join('')+'</div>';
 }
 // The 2026 special is a separate, lazy-loaded experience; annual chart routes stay unchanged.
 let yec2026Assets=null;
