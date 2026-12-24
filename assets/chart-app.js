@@ -98,36 +98,54 @@ const desktopChartNav=document.getElementById('desktopChartNav'), mobileActiveCh
 const chartTitle=document.getElementById('chartTitle'), dateLabel=document.getElementById('dateLabel');
 const weekPicker=document.getElementById('weekPicker'), weekPickerButton=document.getElementById('weekPickerButton'), weekPickerLabel=document.getElementById('weekPickerLabel'), weekPickerMenu=document.getElementById('weekPickerMenu');
 
-/* Sticky chart toolbar: ALL CHARTS + calendar + movements + colored in one
-   line, panels open over the page instead of pushing it down. Existing
-   controls are moved into the bar, so their bindings keep working. */
+/* Chart control bars (Billboard-style layout, Daegon identity):
+   black strip with ALL CHARTS at the right, centered title and week,
+   orange strip with calendar / movements / colored / share icons.
+   Both strips stick under the header; panels open over the page.
+   Existing controls are moved into the bars, so bindings keep working. */
 const allChartsBtn=document.createElement('button');
 const allChartsPanel=document.createElement('div');
-let chartToolbar=null;
+const movementsBtn=document.createElement('button');
+const movementsPanel=document.createElement('div');
+const calendarPanel=document.createElement('div');
+let chartToolbar=null,blackBar=null,orangeBar=null;
 function positionToolbarPanel(panel,anchor){
-  if(!chartToolbar)return;
-  const bar=chartToolbar.getBoundingClientRect(),a=anchor.getBoundingClientRect();
-  const width=Math.min(panel===allChartsPanel?420:320,window.innerWidth-24);
+  const a=anchor.getBoundingClientRect();
+  const width=Math.min(panel===allChartsPanel?420:340,window.innerWidth-24);
   panel.style.width=width+'px';
-  panel.style.top=(bar.bottom+8)+'px';
-  panel.style.left=Math.max(12,Math.min(a.left,window.innerWidth-width-12))+'px';
+  panel.style.top=(a.bottom+8)+'px';
+  panel.style.left=Math.max(12,Math.min(a.left+a.width/2-width/2,window.innerWidth-width-12))+'px';
+}
+function setPanel(panel,btn,open){
+  panel.classList.toggle('open',open);
+  panel.setAttribute('aria-hidden',String(!open));
+  panel.inert=!open;
+  if(btn)btn.setAttribute('aria-expanded',String(open));
+}
+function closeToolbarPanels(except=null){
+  if(except!==allChartsPanel)setPanel(allChartsPanel,allChartsBtn,false);
+  if(except!==movementsPanel)setPanel(movementsPanel,movementsBtn,false);
+  if(except!==calendarPanel){
+    setPanel(calendarPanel,weekPickerButton,false);
+    weekPicker.classList.remove('open');
+  }
+  const tools=document.getElementById('chartImageTools');
+  if(tools&&except!==tools){
+    tools.classList.remove('open');
+    const b=document.getElementById('chartImageBtn');
+    if(b)b.setAttribute('aria-expanded','false');
+  }
 }
 function closeAllCharts(returnFocus=false){
   if(!allChartsPanel.classList.contains('open'))return false;
-  allChartsPanel.classList.remove('open');
-  allChartsPanel.setAttribute('aria-hidden','true');
-  allChartsPanel.inert=true;
-  allChartsBtn.setAttribute('aria-expanded','false');
+  setPanel(allChartsPanel,allChartsBtn,false);
   if(returnFocus)allChartsBtn.focus();
   return true;
 }
 function openAllCharts(){
-  weekPicker.classList.remove('open');weekPickerButton.setAttribute('aria-expanded','false');
+  closeToolbarPanels(allChartsPanel);
   positionToolbarPanel(allChartsPanel,allChartsBtn);
-  allChartsPanel.classList.add('open');
-  allChartsPanel.setAttribute('aria-hidden','false');
-  allChartsPanel.inert=false;
-  allChartsBtn.setAttribute('aria-expanded','true');
+  setPanel(allChartsPanel,allChartsBtn,true);
 }
 function syncHeaderHeight(){
   const header=document.querySelector('.site-header');
@@ -136,50 +154,114 @@ function syncHeaderHeight(){
 function initChartToolbar(){
   const main=document.querySelector('.layout .main'),titleRow=main&&main.querySelector('.title-row');
   const filters=document.getElementById('filters'),prevBtn=document.getElementById('prevBtn'),nextBtn=document.getElementById('nextBtn');
-  if(!main||!titleRow||!filters||!prevBtn||!nextBtn||document.getElementById('chartToolbar'))return;
-  chartToolbar=document.createElement('div');
-  chartToolbar.id='chartToolbar';
-  chartToolbar.className='chart-toolbar';
-  chartToolbar.setAttribute('role','region');
-  chartToolbar.setAttribute('aria-label','Chart controls');
-  const scroll=document.createElement('div');scroll.className='ct-scroll';
+  const colorToggle=document.getElementById('colorToggle');
+  const imageTools=document.getElementById('chartImageTools'),imageBtn=document.getElementById('chartImageBtn');
+  if(!main||!titleRow||!filters||!prevBtn||!nextBtn||document.getElementById('chartBlackBar'))return;
+
+  /* Black strip: ALL CHARTS outlined at the right. */
+  blackBar=document.createElement('div');
+  blackBar.id='chartBlackBar';blackBar.className='ct-blackbar';
   allChartsBtn.id='allChartsBtn';allChartsBtn.type='button';allChartsBtn.className='ct-all-charts';
   allChartsBtn.setAttribute('aria-haspopup','true');allChartsBtn.setAttribute('aria-expanded','false');
   allChartsBtn.setAttribute('aria-controls','allChartsPanel');
-  allChartsBtn.innerHTML='<span>All Charts</span><i class="fas fa-chevron-down" aria-hidden="true"></i>';
+  allChartsBtn.textContent='All Charts';
+  blackBar.appendChild(allChartsBtn);
   allChartsPanel.id='allChartsPanel';allChartsPanel.className='ct-panel';
   allChartsPanel.setAttribute('role','menu');allChartsPanel.setAttribute('aria-label','All charts');
   allChartsPanel.setAttribute('aria-hidden','true');allChartsPanel.inert=true;
-  const weekGroup=document.createElement('div');weekGroup.className='ct-group ct-week';
-  weekGroup.setAttribute('role','group');weekGroup.setAttribute('aria-label','Chart week');
-  prevBtn.innerHTML='<i class="fas fa-chevron-left" aria-hidden="true"></i>';prevBtn.title='Previous week';
-  nextBtn.innerHTML='<i class="fas fa-chevron-right" aria-hidden="true"></i>';nextBtn.title='Next week';
-  const calIcon=document.createElement('i');calIcon.className='fas fa-calendar-days ct-cal-icon';calIcon.setAttribute('aria-hidden','true');
-  weekPickerButton.insertBefore(calIcon,weekPickerLabel);
-  weekGroup.append(prevBtn,weekPicker,nextBtn);
-  const colorToggle=document.getElementById('colorToggle');
-  if(colorToggle&&!colorToggle.querySelector('.ct-colored-label')){
-    const label=document.createElement('span');label.className='ct-colored-label';label.textContent='Colored';
-    colorToggle.appendChild(label);
+  main.insertBefore(blackBar,titleRow);
+  main.appendChild(allChartsPanel);
+
+  /* Orange strip: calendar, movements, colored, share icons centered. */
+  orangeBar=document.createElement('div');
+  orangeBar.id='chartToolbar';orangeBar.className='ct-orangebar';
+  orangeBar.setAttribute('role','region');orangeBar.setAttribute('aria-label','Chart controls');
+  chartToolbar=orangeBar;
+
+  /* Calendar icon button opens a panel with Prev / current / Next + weeks. */
+  weekPickerButton.innerHTML='<i class="far fa-calendar" aria-hidden="true"></i>';
+  weekPickerButton.className='ct-icon-btn';
+  weekPickerButton.title='Chart week';
+  weekPickerButton.setAttribute('aria-label','Chart week');
+  weekPickerButton.setAttribute('aria-controls','calendarPanel');
+  calendarPanel.id='calendarPanel';calendarPanel.className='ct-panel ct-calendar-panel';
+  calendarPanel.setAttribute('role','group');calendarPanel.setAttribute('aria-label','Chart weeks');
+  calendarPanel.setAttribute('aria-hidden','true');calendarPanel.inert=true;
+  const calHead=document.createElement('div');calHead.className='ct-cal-head';
+  prevBtn.innerHTML='<i class="fas fa-chevron-left" aria-hidden="true"></i><span>Prev</span>';
+  prevBtn.className='ct-cal-nav';prevBtn.title='Previous week';
+  nextBtn.innerHTML='<span>Next</span><i class="fas fa-chevron-right" aria-hidden="true"></i>';
+  nextBtn.className='ct-cal-nav';nextBtn.title='Next week';
+  weekPickerLabel.className='ct-cal-current';
+  calHead.append(prevBtn,weekPickerLabel,nextBtn);
+  calendarPanel.append(calHead,weekPickerMenu);
+
+  /* Movements icon button opens the filter panel. */
+  movementsBtn.id='movementsBtn';movementsBtn.type='button';movementsBtn.className='ct-icon-btn';
+  movementsBtn.innerHTML='<i class="fas fa-arrow-trend-up" aria-hidden="true"></i>';
+  movementsBtn.title='Chart movements';
+  movementsBtn.setAttribute('aria-label','Chart movements');
+  movementsBtn.setAttribute('aria-haspopup','true');movementsBtn.setAttribute('aria-expanded','false');
+  movementsBtn.setAttribute('aria-controls','movementsPanel');
+  movementsPanel.id='movementsPanel';movementsPanel.className='ct-panel ct-movements-panel';
+  movementsPanel.setAttribute('role','group');movementsPanel.setAttribute('aria-label','Chart movements');
+  movementsPanel.setAttribute('aria-hidden','true');movementsPanel.inert=true;
+  const movTitle=document.createElement('div');movTitle.className='ct-panel-title';movTitle.textContent='Chart Movements';
+  if(colorToggle&&colorToggle.parentElement===filters)colorToggle.remove();
+  movementsPanel.append(movTitle,filters);
+
+  /* Colored toggle as a palette icon with visible active state. */
+  if(colorToggle){
+    colorToggle.className='ct-icon-btn ct-colored';
+    colorToggle.innerHTML='<i class="fas fa-palette" aria-hidden="true"></i>';
+    colorToggle.title='Color movements';
+    colorToggle.setAttribute('aria-label','Color movements');
   }
-  scroll.append(allChartsBtn,weekGroup,filters);
-  chartToolbar.append(scroll,allChartsPanel);
-  titleRow.after(chartToolbar);
+
+  /* Share icon opens the generate-image menu. */
+  if(imageBtn){
+    imageBtn.className='ct-icon-btn';
+    imageBtn.innerHTML='<i class="fas fa-arrow-up-from-bracket" aria-hidden="true"></i>';
+    imageBtn.title='Generate image';
+    imageBtn.setAttribute('aria-label','Generate image');
+  }
+
+  orangeBar.append(weekPicker,movementsBtn);
+  if(colorToggle)orangeBar.appendChild(colorToggle);
+  if(imageTools)orangeBar.appendChild(imageTools);
+  titleRow.after(orangeBar);
+  main.append(calendarPanel,movementsPanel);
   document.body.classList.add('dc-chart-toolbar');
+
   allChartsBtn.addEventListener('click',e=>{
     e.stopPropagation();
     if(allChartsPanel.classList.contains('open'))closeAllCharts();else openAllCharts();
   });
+  movementsBtn.addEventListener('click',e=>{
+    e.stopPropagation();
+    const open=!movementsPanel.classList.contains('open');
+    closeToolbarPanels(open?movementsPanel:null);
+    if(open){positionToolbarPanel(movementsPanel,movementsBtn);setPanel(movementsPanel,movementsBtn,true)}
+  });
   document.addEventListener('click',e=>{
     if(allChartsPanel.classList.contains('open')&&!allChartsPanel.contains(e.target)&&!allChartsBtn.contains(e.target))closeAllCharts();
+    if(movementsPanel.classList.contains('open')&&!movementsPanel.contains(e.target)&&!movementsBtn.contains(e.target))setPanel(movementsPanel,movementsBtn,false);
+    if(calendarPanel.classList.contains('open')&&!calendarPanel.contains(e.target)&&!weekPicker.contains(e.target)){
+      setPanel(calendarPanel,weekPickerButton,false);weekPicker.classList.remove('open');
+    }
   });
   document.addEventListener('keydown',e=>{
-    if(e.key==='Escape'&&closeAllCharts(true))e.stopPropagation();
+    if(e.key!=='Escape')return;
+    if(closeAllCharts(true)){e.stopPropagation();return}
+    if(movementsPanel.classList.contains('open')){setPanel(movementsPanel,movementsBtn,false);movementsBtn.focus();e.stopPropagation()}
   },true);
   const reposition=()=>{
     syncHeaderHeight();
     if(allChartsPanel.classList.contains('open'))positionToolbarPanel(allChartsPanel,allChartsBtn);
-    if(weekPicker.classList.contains('open'))positionToolbarPanel(weekPickerMenu,weekPickerButton);
+    if(movementsPanel.classList.contains('open'))positionToolbarPanel(movementsPanel,movementsBtn);
+    if(calendarPanel.classList.contains('open'))positionToolbarPanel(calendarPanel,weekPickerButton);
+    const tools=document.getElementById('chartImageTools');
+    if(tools&&tools.classList.contains('open'))positionToolbarPanel(document.getElementById('chartImageMenu'),document.getElementById('chartImageBtn'));
   };
   window.addEventListener('resize',reposition,{passive:true});
   window.addEventListener('scroll',reposition,{passive:true});
@@ -1385,11 +1467,11 @@ function renderWeekPicker(data){
   weekPickerMenu.innerHTML=data.dates.map(d=>'<button type="button" class="week-picker-option '+(d===state.date?'selected':'')+'" data-date="'+d+'"'+(d===state.date?' aria-current="true"':'')+'>'+fmtShort(d)+'</button>').join('');
   weekPickerMenu.querySelectorAll('.week-picker-option').forEach(btn=>{
     btn.onclick=()=>{
-      weekPicker.classList.remove('open');weekPickerButton.setAttribute('aria-expanded','false');
+      weekPicker.classList.remove('open');setPanel(calendarPanel,weekPickerButton,false);
       if(btn.dataset.date!==state.date)setDate(btn.dataset.date,data);
     };
   });
-  if(weekPicker.classList.contains('open')){
+  if(calendarPanel.classList.contains('open')){
     requestAnimationFrame(centerSelectedWeekOption);
   }
 }
@@ -2341,7 +2423,7 @@ async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}
   // Avoid showing a skeleton for an already-cached chart.
   if(!state.cache.has(id)){content.innerHTML=weeklySkeleton(charts[id].kind);dropoutsEl.innerHTML='';}
   for(const buttonId of ['prevBtn','prevBtnBottom','nextBtn','nextBtnBottom'])document.getElementById(buttonId).disabled=true;
-  weekPicker.classList.remove('open');weekPickerButton.disabled=true;
+  weekPicker.classList.remove('open');setPanel(calendarPanel,weekPickerButton,false);weekPickerButton.disabled=true;
   try{
     const data=await loadWeekly(id);
     if(!motion.current(progress))return;
@@ -2364,8 +2446,11 @@ const chartImageBtn=document.getElementById('chartImageBtn');
 const chartImageMenu=document.getElementById('chartImageMenu');
 chartImageBtn.onclick=e=>{
   e.preventDefault();e.stopPropagation();
-  const open=chartImageTools.classList.toggle('open');
+  const open=!chartImageTools.classList.contains('open');
+  closeToolbarPanels(open?chartImageTools:null);
+  chartImageTools.classList.toggle('open',open);
   chartImageBtn.setAttribute('aria-expanded',open?'true':'false');
+  if(open)positionToolbarPanel(chartImageMenu,chartImageBtn);
 };
 chartImageMenu.querySelectorAll('[data-image-mode]').forEach(b=>b.onclick=e=>{
   e.preventDefault();e.stopPropagation();
@@ -2400,9 +2485,11 @@ weekPickerButton.addEventListener('click',function(e){
   if(!DC_MODERN&&Date.now()-lastWeekPickerTouch<700)return;
   e.preventDefault();
   e.stopPropagation();
-  closeAllCharts();
-  const open=weekPicker.classList.toggle('open');weekPickerButton.setAttribute('aria-expanded',String(open));
-  if(open){positionToolbarPanel(weekPickerMenu,weekPickerButton);
+  const open=!calendarPanel.classList.contains('open');
+  closeToolbarPanels(open?calendarPanel:null);
+  weekPicker.classList.toggle('open',open);
+  setPanel(calendarPanel,weekPickerButton,open);
+  if(open){positionToolbarPanel(calendarPanel,weekPickerButton);
     requestAnimationFrame(centerSelectedWeekOption);
   }
 });
@@ -2411,20 +2498,22 @@ if(!DC_MODERN)weekPickerButton.addEventListener('touchend',function(e){
   lastWeekPickerTouch=Date.now();
   e.preventDefault();
   e.stopPropagation();
-  closeAllCharts();
-  const open=weekPicker.classList.toggle('open');weekPickerButton.setAttribute('aria-expanded',String(open));
-  if(open){positionToolbarPanel(weekPickerMenu,weekPickerButton);
+  const open=!calendarPanel.classList.contains('open');
+  closeToolbarPanels(open?calendarPanel:null);
+  weekPicker.classList.toggle('open',open);
+  setPanel(calendarPanel,weekPickerButton,open);
+  if(open){positionToolbarPanel(calendarPanel,weekPickerButton);
     requestAnimationFrame(centerSelectedWeekOption);
   }
 },{passive:false});
 
 document.addEventListener('click',function(e){
-  if(!weekPicker.contains(e.target)){weekPicker.classList.remove('open');weekPickerButton.setAttribute('aria-expanded','false')}
+  if(!weekPicker.contains(e.target)&&!calendarPanel.contains(e.target)){weekPicker.classList.remove('open');setPanel(calendarPanel,weekPickerButton,false)}
 });
 document.addEventListener('keydown',function(e){
   if(e.key!=='Escape')return;
   let closed=null;
-  if(weekPicker.classList.contains('open')){weekPicker.classList.remove('open');weekPickerButton.setAttribute('aria-expanded','false');closed=weekPickerButton}
+  if(calendarPanel.classList.contains('open')){setPanel(calendarPanel,weekPickerButton,false);weekPicker.classList.remove('open');closed=weekPickerButton}
   if(chartImageTools.classList.contains('open')){chartImageTools.classList.remove('open');chartImageBtn.setAttribute('aria-expanded','false');closed=chartImageBtn}
   if(mobileChartMenu.classList.contains('open')){mobileChartMenu.classList.remove('open');mobileMoreCharts.textContent='+ More Charts';mobileMoreCharts.setAttribute('aria-expanded','false');mobileActiveChart.setAttribute('aria-expanded','false');closed=mobileMoreCharts}
   if(closed)closed.focus();
