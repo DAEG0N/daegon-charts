@@ -174,10 +174,16 @@ async function genreYearEntries(year,kind,until=''){
       if(yecYear(date)!==year||(until&&date>until))continue;
       for(const e of data.entriesByDate[date]||[]){
         if(until&&(!e.name||!(Number(e.position)>0)))continue;
-        const key=genreIdentity(kind,e);
-        if(!map.has(key))map.set(key,{name:e.name,artist:e.artist,peak:e.position,weeks:0,chartPerformance:0,totalUnits:0,kind,key,releaseKeys:new Set()});
-        const x=map.get(key);if(kind==='song'&&e.album)x.releaseKeys.add(genreIdentity('album',{name:e.album,artist:e.artist}));x.weeks++;x.chartPerformance+=goatHistoricalPerformance(e.position,kind);x.peak=Math.min(x.peak,e.position);
-        x.totalUnits+=metricNumber(kind==='song'?e.points:e.units);
+        // Genre artist rows come from Artist 50; composite credits count
+        // for each credited artist, protected groups stay one entity.
+        const credits=kind==='artist'?entryCreditRoles(e,'artist'):[null];
+        for(const credit of credits){
+          const row=credit?{...e,name:credit.name,artist:credit.name}:e;
+          const key=genreIdentity(kind,row);
+          if(!map.has(key))map.set(key,{name:row.name,artist:row.artist,peak:e.position,weeks:0,chartPerformance:0,totalUnits:0,kind,key,releaseKeys:new Set()});
+          const x=map.get(key);if(kind==='song'&&e.album)x.releaseKeys.add(genreIdentity('album',{name:e.album,artist:e.artist}));x.weeks++;x.chartPerformance+=goatHistoricalPerformance(e.position,kind);x.peak=Math.min(x.peak,e.position);
+          x.totalUnits+=metricNumber(kind==='song'?e.points:e.units);
+        }
       }
     }
     return [...map.values()].sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak||a.name.localeCompare(b.name));

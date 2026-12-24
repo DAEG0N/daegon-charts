@@ -136,30 +136,30 @@ async function computeNewArtistsExact(full=false){
     if(!curated)continue;
 
     for(const e of entries){
-      const name=String(e.name||'').trim();
-      const artist=String(e.artist||name).trim();
-      const key=(name+'||'+artist).toLowerCase();
-
-      if(!curated.some(c=>c.toLowerCase()===name.toLowerCase()))continue;
-
-      if(!years[year][key]){
-        years[year][key]={
-          position:0,
-          name,
-          artist,
-          peak:e.position||999,
-          weeks:0,
-          weeksAt1:0,
-          totalUnits:0,chartPerformance:0,
-          kind:'artist'
-        };
+      // Composite Artist 50 credits count for each credited artist, so a
+      // curated new artist inside a duet still earns the full weekly units.
+      for(const credit of entryCreditRoles(e,'artist')){
+        const name=credit.name;
+        if(!curated.some(c=>creditNorm(c)===creditNorm(name)))continue;
+        const key=creditNorm(name);
+        if(!years[year][key]){
+          years[year][key]={
+            position:0,
+            name,
+            artist:name,
+            peak:e.position||999,
+            weeks:0,
+            weeksAt1:0,
+            totalUnits:0,chartPerformance:0,
+            kind:'artist'
+          };
+        }
+        const entry=years[year][key];
+        entry.weeks+=1;entry.chartPerformance+=goatHistoricalPerformance(e.position,'artist');
+        if((e.position||999)<entry.peak)entry.peak=e.position;
+        entry.weeksAt1+=(Number(e.position)===1?1:0);
+        entry.totalUnits+=metricNumber(e.units??0);
       }
-
-      const entry=years[year][key];
-      entry.weeks+=1;entry.chartPerformance+=goatHistoricalPerformance(e.position,'artist');
-      if((e.position||999)<entry.peak)entry.peak=e.position;
-      entry.weeksAt1+=(Number(e.position)===1?1:0);
-      entry.totalUnits+=metricNumber(e.units??0);
     }
   }
 
@@ -224,12 +224,14 @@ async function computeTopArtistsYec(limit=true){
     if(!years.has(year))years.set(year,new Map());
     const group=years.get(year);
     for(const e of data.entriesByDate[date]||[]){
-      const name=String(e.name||e.artist||'').trim();
-      if(!name)continue;
       const units=metricNumber(e.units);
-      const key=name.toLowerCase();
-      if(!group.has(key))group.set(key,{name,artist:name,totalUnits:0,weeks:0,chartPerformance:0,kind:'artist'});
-      const row=group.get(key);row.totalUnits+=units;row.weeks++;row.chartPerformance+=goatHistoricalPerformance(e.position,'artist');
+      // Composite Artist 50 credits earn the full units for each credited
+      // artist; protected group names stay one entity.
+      for(const credit of entryCreditRoles(e,'artist')){
+        const name=credit.name,key=creditNorm(name);
+        if(!group.has(key))group.set(key,{name,artist:name,totalUnits:0,weeks:0,peak:e.position||100,weeksAt1:0,chartPerformance:0,kind:'artist'});
+        const row=group.get(key);row.totalUnits+=units;row.weeks++;row.peak=Math.min(row.peak,e.position||100);row.weeksAt1+=(Number(e.position)===1?1:0);row.chartPerformance+=goatHistoricalPerformance(e.position,'artist');
+      }
     }
   }
   const entriesByYear=Object.fromEntries([...years].map(([year,group])=>[year,[...group.values()].sort((a,b)=>b.totalUnits-a.totalUnits||a.name.localeCompare(b.name)).slice(0,limit?100:undefined).map((e,i)=>({...e,position:i+1}))]));
