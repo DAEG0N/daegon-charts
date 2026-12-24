@@ -97,10 +97,15 @@ async function renderSearch(){
     if(all)return Promise.resolve(all);
     if(loadingPromise)return loadingPromise;
     loadingPromise=Promise.all([loadWeekly('songs'),loadWeekly('albums'),loadWeekly('artists')]).then(([songs,albums,artists])=>{
+      const artistItems=aggregateCatalog(artists,'artist').map(x=>({...x,kind:'artist'}));
+      const knownArtists=new Set(artistItems.map(x=>creditNorm(x.name)));
+      for(const [key,x] of aggregateFeaturedArtists(songs)){
+        if(!knownArtists.has(key))artistItems.push({...x,kind:'artist'});
+      }
       all=[
         ...aggregateCatalog(songs,'song').map(x=>({...x,kind:'song'})),
         ...aggregateCatalog(albums,'album').map(x=>({...x,kind:'album'})),
-        ...aggregateCatalog(artists,'artist').map(x=>({...x,kind:'artist'}))
+        ...artistItems
       ];
       return all;
     }).finally(()=>{loadingPromise=null});
@@ -115,7 +120,7 @@ async function renderSearch(){
     if(inp.value.trim().toLowerCase()!==q)return;
     const hits=data.filter(x=>(x.name+' '+(x.artist||'')).toLowerCase().includes(q)).slice(0,100);
     rows.className='portal-list';
-    rows.innerHTML=hits.map(x=>'<div class="portal-row"><div class="portal-row-rank"><i class="fas '+iconFor(x.kind)+'"></i></div><div class="portal-row-main"><div class="portal-row-title">'+entityLink(x,x.kind)+'</div><div class="portal-row-sub">'+labelFor(x.kind)+(x.kind!=='artist'?' · '+esc(portalArtist(x.artist)):'')+'</div></div><div class="portal-row-meta">Peak #'+x.peak+' · '+x.weeks+' weeks</div></div>').join('')||'<div class="portal-empty">No results.</div>';
+    rows.innerHTML=hits.map(x=>'<div class="portal-row"><div class="portal-row-rank"><i class="fas '+iconFor(x.kind)+'"></i></div><div class="portal-row-main"><div class="portal-row-title">'+entityLink(x,x.kind)+'</div><div class="portal-row-sub">'+labelFor(x.kind)+(x.featuredOnly?' · Featured credits':'')+(x.kind!=='artist'?' · '+esc(portalArtist(x.artist)):'')+'</div></div><div class="portal-row-meta">Peak #'+x.peak+' · '+x.weeks+' weeks</div></div>').join('')||'<div class="portal-empty">No results.</div>';
     bindLinks();
   };
 

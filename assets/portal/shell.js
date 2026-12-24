@@ -330,6 +330,62 @@ function artistLink(name,text){
   const p='/artist/'+slugify(artist);
   return '<a class="portal-link portal-artist-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(text??portalArtist(artist))+'</a>';
 }
+// Featured credits live in the song title in the archive data, in a few
+// real formats: "(feat. X)", "[feat. X]", "(ft. X)", "(featuring X)",
+// "(with X)", trailing "featuring X" and "; feat. X". Multiple names are
+// separated by commas, "&" or "and", with a nested ", feat." possible
+// inside a "(with ...)" segment. A small protection list keeps stage
+// names that contain those separators intact.
+const CREDIT_PROTECTED_NAMES=['Christine and the Queens','Elvira, Mistress of the Dark','Tyler, The Creator','Tyler, the Creator'];
+const featuredTitleCache=new Map();
+function splitCreditNames(segment){
+  let text=String(segment||'').replace(/,?\s*\bfeat\.?\s+/gi,', ');
+  const saved=[];
+  for(const name of CREDIT_PROTECTED_NAMES){
+    const at=text.toLowerCase().indexOf(name.toLowerCase());
+    if(at>=0){saved.push(text.slice(at,at+name.length));text=text.slice(0,at)+'\u0001'+(saved.length-1)+'\u0002'+text.slice(at+name.length)}
+  }
+  return text.split(/\s*(?:,|&|\band\b)\s*/i)
+    .map(part=>part.replace(/\u0001(\d+)\u0002/g,(m,i)=>saved[Number(i)]).trim().replace(/\.+$/,'').trim())
+    .filter(part=>part&&creditNorm(part));
+}
+function featuredArtistsFromTitle(title){
+  const raw=String(title||'');
+  if(featuredTitleCache.has(raw))return featuredTitleCache.get(raw);
+  const segments=[];
+  for(const m of raw.matchAll(/[\(\[]\s*(?:feat\.?|ft\.?|featuring|with)\s+([^\)\]]+)[\)\]]/gi))segments.push(m[1]);
+  if(!segments.length){
+    const trailing=raw.match(/\bfeaturing\s+(.+)$/i)||raw.match(/;\s*feat\.?\s+(.+)$/i);
+    if(trailing)segments.push(trailing[1]);
+  }
+  const seen=new Set(),names=[];
+  for(const segment of segments)for(const name of splitCreditNames(segment)){
+    const key=creditNorm(name);
+    if(!seen.has(key)){seen.add(key);names.push(name)}
+  }
+  featuredTitleCache.set(raw,names);
+  return names;
+}
+function isFeaturedOn(entry,artistName){
+  const target=creditNorm(artistName);
+  return !!target&&featuredArtistsFromTitle(entry?.name).some(name=>creditNorm(name)===target);
+}
+// Every artist credited as featured on the Daegon 100, keyed by normalized
+// name, so artists without lead credits still get a page, a catalog card
+// and a search result. Built from the already cached weekly data.
+function aggregateFeaturedArtists(songsData){
+  const map=new Map();
+  for(const date of songsData?.dates||[])for(const e of songsData.entriesByDate[date]||[]){
+    for(const name of featuredArtistsFromTitle(e.name)){
+      const key=creditNorm(name);
+      if(!key||key===creditNorm(e.artist))continue;
+      let x=map.get(key);
+      if(!x){x={name,artist:name,peak:e.position,weeks:0,weeksAt1:0,first:date,last:date,lastEntry:e,featuredOnly:true,titles:new Set()};map.set(key,x)}
+      x.weeks++;x.peak=Math.min(x.peak,e.position);if(e.position===1)x.weeksAt1++;x.last=date;x.lastEntry=e;x.titles.add(itemKey(e));
+    }
+  }
+  return map;
+}
 function refThumb(e,kind,period=false){
   const round=kind==='artist'?' period-deezer-square':'';
   return '<div class="ref-thumb'+round+'" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist||e.name)+'"><i class="fas '+iconFor(kind)+'"></i></div>';

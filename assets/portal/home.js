@@ -152,7 +152,20 @@ async function renderCatalog(kind){
   const routeStamp=routeEpoch;
   const id=chartIdForKind(kind);
   loading(labelFor(kind)+'s');
-  const data=await loadWeekly(id),items=aggregateCatalog(data,kind).map(x=>({...x,entries:x.weeks,slug:entitySlug(x,kind)}));
+  const data=await loadWeekly(id);
+  let items=aggregateCatalog(data,kind).map(x=>({...x,entries:x.weeks,slug:entitySlug(x,kind)}));
+  if(kind==='artist'){
+    // Featured-only artists belong in the catalog too, with their own page.
+    try{
+      const songs=await loadWeekly('songs');
+      const known=new Set(items.map(x=>creditNorm(x.name)));
+      for(const [key,x] of aggregateFeaturedArtists(songs)){
+        if(known.has(key))continue;
+        items.push({...x,entries:x.weeks,slug:slugify(x.name)});
+      }
+      items.sort((a,b)=>a.name.localeCompare(b.name));
+    }catch{}
+  }
   const letters=[...new Set(items.map(x=>(x.name||'').charAt(0).toUpperCase()).filter(Boolean))].sort();
   let selected=letters[0]||'',searchValue=new URLSearchParams(location.search).get('q')||'';
 
@@ -171,7 +184,7 @@ async function renderCatalog(kind){
       '<a href="'+appHref(entityPath(x,kind))+'" data-portal-link="'+entityPath(x,kind)+'" class="ref-catalog-card">'+
       refThumb(x,kind)+
       '<div class="ref-catalog-copy"><div class="ref-catalog-title">'+esc(portalText(x.name))+'</div>'+
-      '<div class="ref-catalog-sub">'+(kind==='artist'?fmtNum(x.entries)+' entries':artistLink(x.artist)+' · '+fmtNum(x.entries)+' entries')+'</div></div></a>'
+      '<div class="ref-catalog-sub">'+(kind==='artist'?(x.featuredOnly?'Featured · ':'')+fmtNum(x.entries)+' entries':artistLink(x.artist)+' · '+fmtNum(x.entries)+' entries')+'</div></div></a>'
     ).join('')+'</div></section>').join('');
 
     if(routeStamp!==routeEpoch)return;
