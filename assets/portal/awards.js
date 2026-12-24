@@ -88,6 +88,29 @@ function awardArtists(editions){
   awardsArtistsCache={key:editions.map(x=>x.year).join(','),list};
   return list;
 }
+/* Awards record for one artist, for the artist detail page. Matching is by
+   normalized exact name (accents, case and punctuation ignored) against the
+   main artist and each featured artist listed in the edition data. Duo and
+   group names stay whole: "Chloe x Halle" never credits a solo member, and
+   no fuzzy matching is used, so a prize is never attributed by guess. */
+function awardForArtist(editions,name){
+  const target=creditNorm(name);
+  if(!target)return{wins:0,nominations:0,entries:[]};
+  const entries=[],seen=new Set();
+  for(const ed of editions||[])for(const [category,nominees] of Object.entries(ed.categories||{}))
+    for(const n of nominees){
+      const roles=[];
+      if(creditNorm(n.artist)===target)roles.push('Main Artist');
+      else if(n.feature&&n.feature.split(',').some(x=>creditNorm(x)===target))roles.push('Featured Artist');
+      for(const role of roles){
+        const unique=[n.year,category,n.item,role].join('|');
+        if(seen.has(unique))continue;
+        seen.add(unique);entries.push({...n,category,role});
+      }
+    }
+  entries.sort((a,b)=>b.year-a.year||(a.status===b.status?0:a.status==='Winner'?-1:1)||a.category.localeCompare(b.category));
+  return{wins:entries.filter(e=>e.status==='Winner').length,nominations:entries.length,entries};
+}
 function awardHeader(active){
   const nav=[['Home','/awards'],['Categories','/awards/categories'],['Artists','/awards/artists'],['Stats','/awards/stats'],['About','/awards/about']];
   return '<div class="orig-awards-bar">'+awardLink('/awards','<i class="fas fa-trophy"></i><span>DAEGON AWARDS</span>','orig-awards-logo')+
@@ -119,9 +142,26 @@ function aw2Kind(cat,n){
   return 'song';
 }
 const aw2ArtistLine=n=>awardArtistLink(n.artist)+(n.feature?' feat. '+n.feature.split(',').map(x=>awardArtistLink(x.trim())).join(', '):'');
+/* Credited artists of a nomination: main artist plus featured artists,
+   deduplicated, capped at four slices for the split image. */
+function awardCreditedArtists(n){
+  const names=[n.artist,...String(n.feature||'').split(',')].map(x=>String(x||'').trim()).filter(Boolean);
+  const seen=new Set(),out=[];
+  for(const name of names){const key=creditNorm(name);if(seen.has(key))continue;seen.add(key);out.push(name)}
+  return out.slice(0,4);
+}
+/* Split image: one equal slice per credited artist, side by side, center
+   cropped. A single artist keeps the full image. Each slice hydrates on its
+   own and keeps the icon fallback if a photo is missing. */
+function awardSplitSlices(names,icon){
+  return names.map(name=>'<span class="aw-split-slice" data-portal-image data-kind="artist" data-name="'+escAttr(name)+'" data-artist="'+escAttr(name)+'"><i class="fas '+icon+'" aria-hidden="true"></i></span>').join('');
+}
 function aw2Card(cat,n){
-  const kind=aw2Kind(cat,n),winner=n.status==='Winner';
-  return '<article class="aw2-card"><div class="aw2-media"><div class="aw2-img" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(n.item||n.artist)+'" data-artist="'+escAttr(n.artist)+'"><i class="fas '+(kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music')+'" aria-hidden="true"></i></div>'+
+  const kind=aw2Kind(cat,n),winner=n.status==='Winner',credited=awardCreditedArtists(n);
+  const media=credited.length>1
+    ?'<div class="aw2-img aw-split" role="img" aria-label="Photos of '+escAttr(credited.join(' and '))+'">'+awardSplitSlices(credited,'fa-user')+'</div>'
+    :'<div class="aw2-img" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(n.item||n.artist)+'" data-artist="'+escAttr(n.artist)+'"><i class="fas '+(kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music')+'" aria-hidden="true"></i></div>';
+  return '<article class="aw2-card"><div class="aw2-media">'+media+
     (winner?'<div class="aw2-winner">WINNER</div>':'')+'</div>'+
     (n.item?'<div class="aw2-title">&quot;'+esc(n.item)+'&quot;</div><div class="aw2-artist">'+aw2ArtistLine(n)+'</div>'
            :'<div class="aw2-title aw2-title-artist">'+aw2ArtistLine(n)+'</div>')+'</article>';

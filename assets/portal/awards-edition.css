@@ -50,3 +50,10 @@ html body .aw2-media>.aw2-img[data-kind="artist"]{position:absolute!important;in
   .aw2-category{scroll-margin-top:110px}
 }
 
+
+/* Split image for nominations credited to two or more artists: equal
+   slices side by side, each photo center cropped without distortion. */
+.aw2-img.aw-split{display:flex;align-items:stretch}
+.aw-split-slice{flex:1 1 0;min-width:0;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:var(--muted);color:var(--muted-foreground)}
+.aw-split-slice+.aw-split-slice{border-left:2px solid var(--background,#fff)}
+.aw-split-slice img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
