@@ -5139,7 +5139,378 @@ async function generateTop10ChartImage(entries,cfg,date){
     host.remove();
   }
 }
+async function generateDaegon100FullImage(entries,cfg,date){
+  const F='"Daegon Grotesk","Helvetica Neue",Arial,sans-serif';
+  const RED='#f4002f',PURPLE='#a93df5',GREEN='#00c853',PINK='#ff2ea6',INK='#111111',GRAY='#d9d9d9';
+  const list=[...entries].sort((a,b)=>a.position-b.position).slice(0,100);
+  const top=list[0]||{};
+  const data=state.cache.get('songs');
+  const dates=data?.dates||[date];
+  const di=Math.max(0,dates.indexOf(date));
+  const prevEntries=di>0?(data.entriesByDate[dates[di-1]]||[]):[];
+  const prev2Entries=di>1?(data.entriesByDate[dates[di-2]]||[]):[];
+  const byKey=arr=>new Map((arr||[]).map(e=>[itemKey(e),e]));
+  const prevMap=byKey(prevEntries),prev2Map=byKey(prev2Entries);
+  const num=v=>toInt(v);
+  const pct=(cur,prev)=>prev>0?((cur-prev)/prev*100):null;
+  const fmtPct=p=>p==null?'':(p>0?'▲ ':p<0?'▼ ':'')+Math.abs(p).toFixed(Math.abs(p)%1?1:0)+'%';
+  const ordinal=n=>{const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
+  const titleOf=e=>displayTitle(e?.name||'');
+  const artistOf=e=>displayArtist(e?.artist||'');
+  const certText=e=>{
+    const c=String(e?.certification||'').trim();
+    if(!c||c==='-')return'';
+    const plat=(c.match(/💿/g)||[]).length;
+    if(plat)return (plat>1?plat+'× ':'')+'Platinum';
+    if(c.includes('📀'))return'Gold';
+    if(c.includes('🥈'))return'Silver';
+    return c.replace(/[💿📀🥈]/g,'').trim();
+  };
+  const certMark=e=>{
+    const c=String(e?.certification||'');
+    const plat=(c.match(/💿/g)||[]).length;
+    if(plat)return'▲'+(plat>1?plat:'');
+    if(c.includes('📀'))return'●';
+    if(c.includes('🥈'))return'○';
+    return'';
+  };
+
+  // Gainers, from real week-to-week metric movement in the Daegon 100 data.
+  const gainerLabels=new Map();
+  const addGainer=(entry,label)=>{
+    if(!entry)return;
+    const k=itemKey(entry),cur=gainerLabels.get(k)||[];
+    if(!cur.includes(label))cur.push(label);
+    gainerLabels.set(k,cur);
+  };
+  const metricWinner=(field,minCurrent)=>{
+    let best=null;
+    for(const e of list){
+      const p=prevMap.get(itemKey(e));if(!p)continue;
+      const cur=num(e[field]),prev=num(p[field]);
+      if(prev<=0||cur<minCurrent||cur<=prev)continue;
+      const gain=(cur-prev)/prev;
+      if(!best||gain>best.gain||(gain===best.gain&&e.position<best.entry.position))best={entry:e,gain};
+    }
+    return best?.entry||null;
+  };
+  addGainer(metricWinner('streams',3000),'STREAMING GAINER');
+  addGainer(metricWinner('airplay',5000),'AIRPLAY GAINER');
+  addGainer(metricWinner('sales',1000),'SALES GAINER');
+  let greatest=null;
+  for(const e of list){
+    const p=prevMap.get(itemKey(e));if(!p)continue;
+    const gain=p.position-e.position;
+    if(gain<=0)continue;
+    const pointsGain=pct(num(e.points),num(p.points))||0;
+    if(!greatest||gain>greatest.gain||(gain===greatest.gain&&pointsGain>greatest.pointsGain))greatest={entry:e,gain,pointsGain};
+  }
+  if(greatest){
+    const k=itemKey(greatest.entry),cur=gainerLabels.get(k);
+    if(cur)gainerLabels.set(k,cur.map(l=>l.replace(' GAINER',' & GREATEST GAINER')));
+    else addGainer(greatest.entry,'GREATEST GAINER');
+  }
+
+  // Component charts for the same week (or the latest available up to it).
+  const compDefs=[
+    {id:'streamingSongs',label:'Streaming Songs',icon:'((•))',metric:e=>num(e?.streams),metricText:v=>v?(v/1000).toFixed(v%1000?1:0).replace(/\.0$/,'')+' million':'',songsField:'streams'},
+    {id:'radioSongs',label:'Radio Songs',icon:'▣',metric:e=>num(e?.audience||e?.units),metricText:v=>v?(v/1000).toFixed(1).replace(/\.0$/,'')+' million':'',songsField:'airplay'},
+    {id:'digitalSongsSales',label:'Digital Song Sales',icon:'$$',metric:e=>num(e?.sales),metricText:v=>v?v.toLocaleString('en-US'):'',songsField:'sales'}
+  ];
+  const comps=await Promise.all(compDefs.map(async def=>{
+    try{
+      const cdata=await loadWeekly(def.id);
+      const cdates=(cdata.dates||[]).filter(d=>d<=date);
+      if(!cdates.length)return{...def,entries:null};
+      const cdate=cdates[cdates.length-1];
+      const centries=[...(cdata.entriesByDate[cdate]||[])].sort((a,b)=>a.position-b.position);
+      const cprevDate=cdates.length>1?cdates[cdates.length-2]:null;
+      const cprev=cprevDate?(cdata.entriesByDate[cprevDate]||[]):[];
+      return{...def,date:cdate,entries:centries,prevMap:byKey(cprev),mine:centries.find(e=>itemKey(e)===itemKey(top))||null};
+    }catch{return{...def,entries:null}}
+  }));
+
+  // Chart notes: short factual sentences calculated from this week's data.
+  const topKey=itemKey(top);
+  let streak=0;
+  for(let i=di;i>=0;i--){
+    const first=(data?.entriesByDate[dates[i]]||[]).find(e=>e.position===1);
+    if(first&&itemKey(first)===topKey)streak++;else break;
+  }
+  const weeksAt1=chartImageWeeksAt1(top);
+  const notes=[];
+  notes.push('"'+titleOf(top)+'" by '+artistOf(top)+' '+(streak>1?'holds at':weeksAt1>1?'returns to':'reaches')+' No. 1 on this week\'s Daegon 100'+(weeksAt1?', for its '+ordinal(weeksAt1)+' week at the summit':'')+' ('+(top.weeks||1)+' weeks on chart).');
+  const compFacts=comps.filter(c=>c.mine).map(c=>c.mine.position===1?'leads '+c.label:'ranks No. '+c.mine.position+' on '+c.label);
+  if(compFacts.length)notes.push('It also '+compFacts.join(', ').replace(/, ([^,]*)$/,' and $1')+'.');
+  if(greatest&&greatest.gain>=5)notes.push('"'+titleOf(greatest.entry)+'" by '+artistOf(greatest.entry)+' vaults '+greatest.gain+' places to No. '+greatest.entry.position+', the week\'s greatest gainer.');
+  const debut=list.find(e=>e.diff==='NEW'),reentry=list.find(e=>e.diff==='RE');
+  if(debut)notes.push('"'+titleOf(debut)+'" by '+artistOf(debut)+' is the highest debut, at No. '+debut.position+'.');
+  else if(reentry)notes.push('"'+titleOf(reentry)+'" by '+artistOf(reentry)+' is the highest re-entry, at No. '+reentry.position+'.');
+  const top10Artists={};
+  for(const e of list.slice(0,10))top10Artists[artistOf(e)]=(top10Artists[artistOf(e)]||0)+1;
+  const multi=Object.entries(top10Artists).filter(([,n])=>n>=3).sort((a,b)=>b[1]-a[1])[0];
+  if(multi)notes.push(multi[0]+' places '+multi[1]+' songs in the top 10.');
+  while(notes.join(' ').length>420&&notes.length>2)notes.pop();
+  const notesText=notes.join(' ');
+
+  // The Rewind: furthest whole-year lookback the archive supports.
+  let rewind=null;
+  if(data){
+    for(let years=10;years>=1&&!rewind;years--){
+      const target=(Number(date.slice(0,4))-years)+date.slice(4);
+      const cand=dates.filter(d=>d<=target);
+      if(!cand.length)continue;
+      const rdate=cand[cand.length-1];
+      if(rdate>=date)continue;
+      const entry=(data.entriesByDate[rdate]||[]).find(e=>e.position===1);
+      if(entry)rewind={years,date:rdate,entry};
+    }
+  }
+  let rewindText='';
+  if(rewind){
+    const rk=itemKey(rewind.entry);
+    let totalWeeks=0,peak=Infinity;
+    for(const d of dates){
+      if(d>date)break;
+      for(const e of data.entriesByDate[d]||[])if(itemKey(e)===rk){totalWeeks++;peak=Math.min(peak,e.position)}
+    }
+    rewindText=rewind.years+(rewind.years===1?' year':' years')+' ago, on '+fmtShort(rewind.date)+', "'+titleOf(rewind.entry)+'" by '+artistOf(rewind.entry)+' was No. 1 on the Daegon 100, in its '+ordinal(rewind.entry.weeks||1)+' week on chart'+(chartImageWeeksAt1(rewind.entry)?' and '+ordinal(chartImageWeeksAt1(rewind.entry))+' week at No. 1':'')+'. Through this week it has spent '+totalWeeks+' weeks on chart, peaking at No. '+(peak===Infinity?1:peak)+'.';
+  }
+
+  // Cover art as data URLs (CORS-clean only), with an elegant fallback block.
+  const withTimeout=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
+  const artDataUrl=async entry=>{
+    try{
+      const url=await withTimeout(resolveImage(entry,cfg),7000);
+      if(!url)return'';
+      const img=await withTimeout(chartImageLoad(url),7000);
+      if(!img)return'';
+      const size=Math.min(700,img.naturalWidth||700);
+      const canvas=document.createElement('canvas');canvas.width=size;canvas.height=size;
+      canvas.getContext('2d').drawImage(img,0,0,size,size);
+      return canvas.toDataURL('image/jpeg',.88);
+    }catch{return''}
+  };
+  const artEntries=[top,...comps.map(c=>c.entries?.[0]).filter(Boolean),...(rewind?[rewind.entry]:[])];
+  const artMap=new Map();
+  await Promise.all([...new Map(artEntries.map(e=>[itemKey(e),e])).values()].map(async e=>{
+    artMap.set(itemKey(e),await artDataUrl(e));
+  }));
+  const coverHtml=(entry,w,h)=>{
+    const url=artMap.get(itemKey(entry));
+    if(url)return'<img src="'+url+'" style="width:'+w+'px;height:'+h+'px;object-fit:cover;display:block;flex-shrink:0">';
+    return'<div style="width:'+w+'px;height:'+h+'px;flex-shrink:0;background:linear-gradient(135deg,#111111,'+RED+' 55%,'+PURPLE+');color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;box-sizing:border-box;overflow:hidden"><div style="font-size:'+Math.max(17,w/7)+'px;font-weight:900;line-height:1.02;text-transform:uppercase">'+esc(titleOf(entry))+'</div><div style="font-size:'+Math.max(12,w/11)+'px;font-weight:600;margin-top:7px">'+esc(artistOf(entry))+'</div></div>';
+  };
+
+  const lwOf=e=>{
+    const p=prevMap.get(itemKey(e));
+    if(p)return{value:String(p.position),kind:''};
+    if(e.diff==='NEW')return{value:'NEW',kind:'new'};
+    if(e.diff==='RE')return{value:'RE',kind:'re'};
+    return{value:'-',kind:''};
+  };
+  const twoWOf=e=>{
+    const p=prev2Map.get(itemKey(e));
+    return p?String(p.position):'-';
+  };
+  const tableHtml=(rows,right)=>{
+    const cols=right?[32,32,28,168,28,118,28,32]:[34,34,30,232,34,170,30,36];
+    const head=['TW','LW','2W','TITLE','CERT','ARTIST(S)','PK','WK'].map((h,i)=>
+      '<div style="width:'+cols[i]+'px;flex-shrink:0;'+(i>=6?'text-align:center':'')+'">'+h+'</div>').join('');
+    let html='<div style="display:flex;align-items:flex-end;height:24px;font-size:10px;font-weight:700;color:#777;letter-spacing:.02em;border-bottom:1px solid #bbb;box-sizing:border-box">'+head+'</div>';
+    for(const e of rows){
+      const lw=lwOf(e),labels=gainerLabels.get(itemKey(e))||[];
+      const prev=prevMap.get(itemKey(e));
+      const pointsUp=prev&&num(e.points)>num(prev.points);
+      const twBg=labels.length?GREEN:lw.kind==='new'?PINK:pointsUp?'#111111':GRAY;
+      const twColor=twBg===GRAY?'#111':'#fff';
+      const lwBg=lw.kind==='new'?PINK:lw.kind==='re'?'#c9b8f5':'transparent';
+      const lwColor=lw.kind==='new'?'#fff':'#111';
+      html+='<div style="display:flex;align-items:stretch;flex:1;min-height:0;border-bottom:'+(e.position%10===0?'2px solid #111':'1px solid #dddddd')+';box-sizing:border-box">'
+        +'<div style="width:'+cols[0]+'px;flex-shrink:0;background:'+twBg+';color:'+twColor+';display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800">'+e.position+'</div>'
+        +'<div style="width:'+cols[1]+'px;flex-shrink:0;background:'+lwBg+';color:'+lwColor+';display:flex;align-items:center;justify-content:center;font-size:'+(lw.kind?10.5:13.5)+'px;font-weight:'+(lw.kind?800:600)+'">'+lw.value+'</div>'
+        +'<div style="width:'+cols[2]+'px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:13px;color:#444">'+twoWOf(e)+'</div>'
+        +'<div style="width:'+cols[3]+'px;flex-shrink:0;display:flex;align-items:center;gap:6px;padding:0 4px 0 7px;box-sizing:border-box;overflow:hidden"><span style="font-size:14px;font-weight:800;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(titleOf(e))+'</span>'+(labels.length?'<span style="font-size:8px;font-weight:800;color:'+GREEN+';white-space:nowrap;letter-spacing:.02em">'+esc(labels.join(' · '))+'</span>':'')+'</div>'
+        +'<div style="width:'+cols[4]+'px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#555">'+certMark(e)+'</div>'
+        +'<div style="width:'+cols[5]+'px;flex-shrink:0;display:flex;align-items:center;padding:0 4px;box-sizing:border-box;font-size:13.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(artistOf(e))+'</div>'
+        +'<div style="width:'+cols[6]+'px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600">'+(e.peak||'-')+'</div>'
+        +'<div style="width:'+cols[7]+'px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:13px;color:#444">'+(e.weeks||'-')+'</div>'
+        +'</div>';
+    }
+    return html;
+  };
+
+  const compBoxHtml=comp=>{
+    const mine=comp.mine;
+    const metricValue=mine?comp.metric(mine):num(top[comp.songsField]);
+    const prevMine=mine?comp.prevMap?.get(itemKey(top)):prevMap.get(itemKey(top));
+    const prevMetric=prevMine?(mine?comp.metric(prevMine):num(prevMine[comp.songsField])):0;
+    const change=pct(metricValue,prevMetric);
+    const changeColor=change>0?GREEN:change<0?RED:'#777';
+    return'<div style="flex:1;border:1px solid #bbb;box-sizing:border-box;display:flex;flex-direction:column">'
+      +'<div style="flex:1;display:flex;align-items:center;gap:10px;padding:8px 10px;box-sizing:border-box">'
+      +'<div style="width:50px;height:50px;flex-shrink:0;border:3px solid #111;border-radius:50%!important;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:900">'+(mine?mine.position:'—')+'</div>'
+      +'<div style="min-width:0"><div style="font-size:11.5px;font-weight:800;letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(comp.label.toUpperCase())+'</div>'
+      +'<div style="font-size:13.5px;font-weight:600;white-space:nowrap;margin-top:3px">'+(change!=null&&change!==0?'<span style="color:'+changeColor+';font-weight:800">'+fmtPct(change)+'</span> ':'')+esc(comp.metricText(metricValue))+'</div></div></div>'
+      +'<div style="display:flex;border-top:1px solid #bbb;font-size:12.5px;font-weight:600">'
+      +['LW: '+(mine?chartImageLastWeek(mine):'—'),'PK: '+(mine?.peak||'—'),'WK: '+(mine?.weeks||'—')].map((s,i)=>'<div style="flex:1;text-align:center;padding:5px 0;'+(i?'border-left:1px solid #bbb':'')+'">'+s+'</div>').join('')
+      +'</div></div>';
+  };
+
+  const compBlockHtml=comp=>{
+    let body='';
+    if(!comp.entries?.length){
+      body='<div style="flex:1;display:flex;align-items:center;justify-content:center;color:#777;font-size:15px;font-weight:600;padding:16px;text-align:center">Component chart unavailable this week.</div>';
+    }else{
+      const first=comp.entries[0];
+      const firstPrev=comp.prevMap?.get(itemKey(first));
+      const firstUp=firstPrev&&comp.metric(first)>comp.metric(firstPrev);
+      const firstBg=gainerLabels.has(itemKey(first))?GREEN:'#111111';
+      const note=chartImageWeeksAt1(first)>1
+        ? chartImageWeeksAt1(first)+' weeks at No. 1 on '+comp.label+'.'
+        : (comp.metricText(comp.metric(first))?comp.metricText(comp.metric(first))+' this week.':'');
+      const rows=comp.entries.slice(1,5).map(e=>{
+        const p=comp.prevMap?.get(itemKey(e));
+        const bg=e.diff==='NEW'?PINK:e.diff==='RE'?'#8b7cc8':p&&comp.metric(e)>comp.metric(p)?'#111111':p&&comp.metric(e)<comp.metric(p)?RED:'#999999';
+        return'<div style="display:flex;align-items:stretch;flex:1;min-height:0;border-bottom:1px solid #dddddd">'
+          +'<div style="width:36px;flex-shrink:0;background:'+bg+';color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:800">'+e.position+'</div>'
+          +'<div style="flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:0 8px;box-sizing:border-box"><div style="font-size:13.5px;font-weight:800;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(titleOf(e))+'</div><div style="font-size:11.5px;color:#444;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(artistOf(e))+'</div></div></div>';
+      }).join('');
+      body='<div style="display:flex;align-items:stretch;height:64px;flex-shrink:0">'
+        +'<div style="width:64px;flex-shrink:0;background:'+firstBg+';color:#fff;display:flex;align-items:flex-start;justify-content:center;padding-top:7px;box-sizing:border-box"><span style="font-size:34px;font-weight:900;line-height:1">1</span>'+(chartImageWeeksAt1(first)?'<span style="font-size:14px;font-weight:800;margin-left:2px">'+chartImageWeeksAt1(first)+'</span>':'')+'</div>'
+        +'<div style="flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:0 10px;box-sizing:border-box"><div style="font-size:17px;font-weight:900;text-transform:uppercase;line-height:1.02;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(titleOf(first))+'</div><div style="font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(artistOf(first))+'</div></div>'
+        +(note?'<div style="width:96px;flex-shrink:0;font-size:11.5px;line-height:1.25;color:#333;display:flex;align-items:center;padding-right:6px;box-sizing:border-box">'+esc(note)+'</div>':'')
+        +'</div>'
+        +'<div style="display:flex;flex:1;min-height:0">'+coverHtml(first,118,118)
+        +'<div style="flex:1;min-width:0;display:flex;flex-direction:column">'+rows+'</div></div>';
+    }
+    return'<div style="display:flex;flex-direction:column;height:216px;flex-shrink:0;border-top:2px solid #111;box-sizing:border-box">'
+      +'<div style="height:38px;flex-shrink:0;display:flex;align-items:center;gap:9px;padding:0 4px"><span style="font-size:19px;font-weight:900">'+esc(comp.icon)+'</span><span style="font-size:27px;font-weight:800;letter-spacing:-.01em">'+esc(comp.label)+'</span></div>'
+      +body+'</div>';
+  };
+
+  const creditCells=[];
+  if(top.album&&top.album!=='-')creditCells.push(['ALBUM',top.album]);
+  if(num(top.points))creditCells.push(['POINTS',num(top.points).toLocaleString('en-US')]);
+  if(certText(top))creditCells.push(['CERTIFICATION',certText(top)]);
+  if(num(top.totalUnits))creditCells.push(['TOTAL UNITS',num(top.totalUnits).toLocaleString('en-US')]);
+  if(top.peak)creditCells.push(['PEAK','No. '+top.peak]);
+  if(num(top.units))creditCells.push(['UNITS',num(top.units).toLocaleString('en-US')]);
+  const credits=creditCells.slice(0,4);
+  while(credits.length<4)credits.push(['','']);
+  const creditsHtml='<div style="display:grid;grid-template-columns:1fr 1fr;border:1px solid #bbb;box-sizing:border-box;height:82px;flex-shrink:0">'
+    +credits.map(([label,value],i)=>'<div style="padding:7px 10px;box-sizing:border-box;overflow:hidden;'+(i%2?'border-left:1px solid #bbb;':'')+(i>=2?'border-top:1px solid #bbb;':'')+'"><div style="font-size:10px;font-weight:700;color:#777;letter-spacing:.06em">'+esc(label)+'</div><div style="font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px">'+esc(value)+'</div></div>').join('')
+    +'</div>';
+
+  const d=new Date(date+'T00:00:00');
+  const day=String(d.getDate()).padStart(2,'0');
+  const month=d.toLocaleDateString('en-US',{month:'short'}).toUpperCase();
+  const year=String(d.getFullYear());
+  const topLw=lwOf(top).value,top2w=twoWOf(top);
+
+  const rewindHtml=rewind
+    ?'<div style="flex:1;min-height:0;display:flex;flex-direction:column;border-top:2px solid #111;padding-top:10px;box-sizing:border-box">'
+      +'<div style="font-size:33px;font-weight:800;letter-spacing:-.01em">↺ The Rewind: '+rewind.date.slice(0,4)+'</div>'
+      +'<div style="display:flex;gap:12px;margin-top:10px"><div style="flex:1;min-width:0">'
+      +'<div style="font-size:12px;font-weight:600;color:#555">Title:</div><div class="d100full-fit" data-max="34" data-min="20" style="font-size:34px;font-weight:900;text-transform:uppercase;line-height:1.02;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(titleOf(rewind.entry))+'</div>'
+      +'<div style="font-size:12px;font-weight:600;color:#555;margin-top:10px">Artist:</div><div class="d100full-fit" data-max="30" data-min="18" style="font-size:30px;font-weight:700;line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(artistOf(rewind.entry))+'</div></div>'
+      +coverHtml(rewind.entry,132,132)+'</div>'
+      +'<div style="font-size:14.5px;line-height:1.34;margin-top:12px">'+esc(rewindText)+'</div></div>'
+    :'<div style="flex:1;min-height:0;display:flex;flex-direction:column;border-top:2px solid #111;padding-top:10px;box-sizing:border-box">'
+      +'<div style="font-size:33px;font-weight:800">This Week\'s Entries</div>'
+      +list.filter(e=>e.diff==='NEW'||e.diff==='RE').slice(0,6).map(e=>'<div style="display:flex;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid #dddddd"><span style="font-size:20px;font-weight:900;width:42px;flex-shrink:0">'+e.position+'</span><span style="flex:1;min-width:0"><span style="display:block;font-size:16px;font-weight:800;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(titleOf(e))+'</span><span style="display:block;font-size:13px;color:#444;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(artistOf(e))+'</span></span><span style="font-size:12px;font-weight:800;color:'+(e.diff==='NEW'?PINK:PURPLE)+'">'+e.diff+'</span></div>').join('')
+      +'</div>';
+
+  const host=document.createElement('div');
+  host.style.cssText='position:fixed;top:0;left:0;width:1600px;opacity:0;pointer-events:none;z-index:-99999;overflow:hidden;';
+  const root=document.createElement('div');
+  root.style.cssText='width:1600px;height:1600px;background:#ffffff;color:'+INK+';font-family:'+F+';display:flex;flex-direction:column;padding:30px 36px 0;box-sizing:border-box;position:relative';
+  root.innerHTML=
+    '<div style="display:flex;gap:16px;flex:1;min-height:0">'
+    // Left column
+    +'<div style="width:600px;flex-shrink:0;display:flex;flex-direction:column;min-height:0">'
+      +'<div style="display:flex;gap:16px;height:372px;flex-shrink:0">'
+        +'<div style="width:356px;flex-shrink:0;display:flex;flex-direction:column">'
+          +'<div style="display:flex;height:112px;flex-shrink:0;border:1px solid #bbb;box-sizing:border-box">'
+            +'<div style="width:62px;flex-shrink:0;display:flex;flex-direction:column"><div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;border-bottom:1px solid #bbb"><span style="font-size:9px;font-weight:700;color:#777">LAST WEEK</span><span style="font-size:21px;font-weight:800;line-height:1.05">'+esc(topLw)+'</span></div><div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-size:9px;font-weight:700;color:#777">2 WEEKS AGO</span><span style="font-size:21px;font-weight:800;line-height:1.05">'+esc(top2w)+'</span></div></div>'
+            +'<div style="width:106px;flex-shrink:0;background:linear-gradient(180deg,#e8e8e8,#cfcfcf);display:flex;align-items:center;justify-content:center;font-size:86px;font-weight:900;line-height:1">1</div>'
+            +'<div style="flex:1;border-left:1px solid #bbb;display:flex;flex-direction:column;justify-content:center;padding:0 10px;box-sizing:border-box"><span style="font-size:10.5px;font-weight:700;color:#555;line-height:1.25">WEEKS<br>AT NO. 1</span><span style="font-size:42px;font-weight:900;line-height:1.05">'+(weeksAt1||'—')+'</span></div>'
+            +'<div style="flex:1;border-left:1px solid #bbb;display:flex;flex-direction:column;justify-content:center;padding:0 10px;box-sizing:border-box"><span style="font-size:10.5px;font-weight:700;color:#555;line-height:1.25">WEEKS<br>ON CHART</span><span style="font-size:42px;font-weight:900;line-height:1.05">'+(top.weeks||'—')+'</span></div>'
+          +'</div>'
+          +'<div style="height:104px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid #bbb;box-sizing:border-box"><div style="font-size:13px;font-weight:600">Title:</div><div style="font-size:'+(titleOf(top).length>24?34:titleOf(top).length>16?40:46)+'px;font-weight:900;text-transform:uppercase;line-height:.98;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">'+esc(titleOf(top))+'</div></div>'
+          +'<div style="height:74px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box"><div style="font-size:13px;font-weight:600">Artist(s):</div><div style="font-size:'+(artistOf(top).length>22?30:artistOf(top).length>15?36:42)+'px;font-weight:800;line-height:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">'+esc(artistOf(top))+'</div></div>'
+          +creditsHtml
+        +'</div>'
+        +'<div style="flex:1;display:flex;flex-direction:column;gap:12px">'+coverHtml(top,228,228)
+          +'<div style="flex:1;border:1px solid #bbb;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;padding:10px 14px"><div style="font-size:10px;font-weight:700;color:#777;letter-spacing:.06em">POINTS THIS WEEK</div><div style="font-size:34px;font-weight:900;line-height:1.1">'+(num(top.points)?num(top.points).toLocaleString('en-US'):'—')+'</div><div style="font-size:13px;font-weight:600;color:#555">'+(prevMap.get(topKey)?fmtPct(pct(num(top.points),num(prevMap.get(topKey).points)))+' vs. last week':'')+'</div></div>'
+        +'</div>'
+      +'</div>'
+      +'<div style="display:flex;gap:10px;height:104px;flex-shrink:0;margin-top:12px">'+comps.map(compBoxHtml).join('')+'</div>'
+      +'<div style="display:flex;gap:14px;height:138px;flex-shrink:0;margin-top:12px;box-sizing:border-box">'
+        +'<div style="width:186px;flex-shrink:0;font-size:50px;font-weight:900;line-height:.92;letter-spacing:-.02em"><span style="color:'+RED+'">CHART</span><br><span style="color:'+PURPLE+'">NOTES:</span></div>'
+        +'<div style="flex:1;font-size:14.5px;line-height:1.3;overflow:hidden"><span style="color:'+RED+';font-weight:900">▶ </span>'+esc(notesText)+'</div>'
+      +'</div>'
+      +'<div style="flex:1;min-height:0;display:flex;flex-direction:column;margin-top:6px">'+tableHtml(list.slice(1,40),false)+'</div>'
+    +'</div>'
+    // Center column
+    +'<div style="width:430px;flex-shrink:0;background:#f2f2f2;display:flex;flex-direction:column;min-height:0;padding:6px 14px 0;box-sizing:border-box">'
+      +'<div style="font-size:36px;font-weight:900;letter-spacing:-.03em;line-height:1">daegon charts</div>'
+      +'<div style="font-size:132px;font-weight:900;line-height:.86;letter-spacing:-.035em;color:'+RED+';transform:scaleX(.74);transform-origin:left center;white-space:nowrap">DAEGON</div>'
+      +'<div style="font-size:132px;font-weight:900;line-height:.86;letter-spacing:-.035em;color:'+PURPLE+';transform:scaleX(1.35);transform-origin:left center;white-space:nowrap">100</div>'
+      +'<div style="text-align:center;font-size:13px;font-weight:800;letter-spacing:.22em;white-space:nowrap;margin:10px 0 12px">WEEKLY MUSIC CHARTS</div>'
+      +'<div style="display:flex;border:1px solid #bbb;background:#fff;box-sizing:border-box">'
+        +[['DAY',day],['MONTH',month],['YEAR',year]].map(([label,value],i)=>'<div style="flex:1;padding:7px 12px 9px;box-sizing:border-box;'+(i?'border-left:1px solid #bbb;':'')+'"><div style="font-size:10px;font-weight:700;color:#777;letter-spacing:.14em">'+label+'</div><div style="font-size:40px;font-weight:800;line-height:1.05">'+value+'</div></div>').join('')
+      +'</div>'
+      +'<div style="border:3px solid #111;text-align:center;font-size:17px;font-weight:700;letter-spacing:.14em;white-space:nowrap;padding:12px 0;margin-top:12px">DAEGONCHARTS.COM.BR</div>'
+      +'<div style="margin-top:16px;height:96px;flex-shrink:0"><div style="font-size:20px;font-weight:600">This Week\'s</div><div style="font-size:40px;font-weight:800;line-height:1.02;letter-spacing:-.01em">Daegon 100<br>Component Charts:</div></div>'
+      +comps.map(compBlockHtml).join('')
+      +rewindHtml
+    +'</div>'
+    // Right column
+    +'<div style="width:466px;flex-shrink:0;display:flex;flex-direction:column;min-height:0">'+tableHtml(list.slice(40,100),true)+'</div>'
+    +'</div>'
+    // Footer
+    +'<div style="height:56px;flex-shrink:0;border-top:2px solid #111;display:flex;align-items:center;gap:18px;font-size:12px;font-weight:600;color:#333;box-sizing:border-box">'
+      +'<span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;background:#111;display:inline-block"></span>Increase in overall performance</span>'
+      +'<span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;background:'+GRAY+';display:inline-block"></span>No increase</span>'
+      +'<span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;background:'+GREEN+';display:inline-block"></span>Gainer</span>'
+      +'<span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;background:'+PINK+';display:inline-block"></span>New entry</span>'
+      +'<span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:14px;background:#c9b8f5;display:inline-block"></span>Re-entry</span>'
+      +'<span>▲ Platinum&nbsp;&nbsp;● Gold&nbsp;&nbsp;○ Silver</span>'
+      +'<span style="flex:1;text-align:center;color:#777">Independent weekly music chart · daegoncharts.com.br</span>'
+      +'<span style="font-size:16px;font-weight:900;color:#111">@daegoncharts</span>'
+    +'</div>';
+
+  host.appendChild(root);
+  document.body.appendChild(host);
+  try{
+    await document.fonts.ready;
+    await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
+    root.querySelectorAll('.d100full-fit').forEach(el=>{
+      let size=Number(el.dataset.max);
+      const min=Number(el.dataset.min);
+      while(size>min&&el.scrollWidth>el.clientWidth){size-=1;el.style.fontSize=size+'px';}
+    });
+    if(typeof ensureChartImageLibrary==='function')await ensureChartImageLibrary();
+    else if(!window.htmlToImage?.toPng)throw new Error('html-to-image did not load');
+    let dataUrl;
+    try{
+      dataUrl=await window.htmlToImage.toPng(root,{width:1600,height:1600,pixelRatio:1.5,backgroundColor:'#ffffff',cacheBust:true});
+    }catch{
+      dataUrl=await window.htmlToImage.toPng(root,{width:1600,height:1600,pixelRatio:1,backgroundColor:'#ffffff',cacheBust:true});
+    }
+    const img=new Image();
+    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=reject;img.src=dataUrl});
+    const canvas=document.createElement('canvas');
+    canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+    canvas.getContext('2d').drawImage(img,0,0);
+    return canvas;
+  }finally{
+    host.remove();
+  }
+}
 async function generateFullChartImage(entries,cfg,date){
+  if(state.active==='songs'&&cfg&&cfg.title==='Daegon 100')return generateDaegon100FullImage(entries,cfg,date);
   const titleText=String(cfg.title||'').toUpperCase();
   const dateLabel=chartImageDateLabel(date);
   const kind=cfg.kind;
