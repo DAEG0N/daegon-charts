@@ -327,8 +327,19 @@ function entityLink(e,kind,text){
 function artistLink(name,text){
   const artist=String(name||'').trim();
   if(!artist)return '';
-  const p='/artist/'+slugify(artist);
-  return '<a class="portal-link portal-artist-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(text??portalArtist(artist))+'</a>';
+  const one=value=>{
+    const p='/artist/'+slugify(value);
+    return '<a class="portal-link portal-artist-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(portalArtist(value))+'</a>';
+  };
+  if(text!==undefined){
+    const p='/artist/'+slugify(artist);
+    return '<a class="portal-link portal-artist-link" href="'+appHref(p)+'" data-portal-link="'+p+'">'+esc(text)+'</a>';
+  }
+  // Composite credits (duets, co-leads, cast albums) link each credited
+  // artist to their own page; protected group names stay one entity.
+  const names=typeof creditedArtists==='function'?creditedArtists(artist):[artist];
+  if(names.length<2)return one(artist);
+  return names.map(one).join(names.length===2?' & ':', ').replace(/, ([^,]*)$/,' & $1');
 }
 // Featured credits live in the song title in the archive data, in a few
 // real formats: "(feat. X)", "[feat. X]", "(ft. X)", "(featuring X)",

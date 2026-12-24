@@ -475,8 +475,9 @@ async function renderStats(){
     const raw=[...stats.values()];
     const number=(rows,fn,label,icon,title)=>({title,icon,records:rows.map(x=>({...x,value:fn(x)})).filter(x=>Number.isFinite(x.value)&&x.value>0).sort((x,y)=>y.value-x.value).slice(0,1000),metric:x=>x.value,value:x=>label(x.value)});
     const weeks=(field,title,icon)=>number(raw,x=>x[field],v=>v+' weeks',icon,title);
-    const artists=(map,field,title,icon,label)=>number([...map].map(([artist,v])=>({name:artist,artist,firstDate:'',n:v})),x=>x.n[field].size,v=>v+' '+label,icon,title);
-    const entries=number([...artistEntries].map(([artist,v])=>({name:artist,artist,n:v})),x=>x.n.size,v=>v+' entries','fa-users','Artists with Most Entries');
+    const artistCat=c=>({...c,artistRecord:true});
+    const artists=(map,field,title,icon,label)=>artistCat(number([...map].map(([artist,v])=>({name:artist,artist,firstDate:'',n:v})),x=>x.n[field].size,v=>v+' '+label,icon,title));
+    const entries=artistCat(number([...artistEntries].map(([artist,v])=>({name:artist,artist,n:v})),x=>x.n.size,v=>v+' entries','fa-users','Artists with Most Entries'));
     // Sum every individual chart entry's weeks for each artist (not unique calendar weeks).
     // Example: three songs charting for 100 weeks each = 300 artist-weeks.
     const artistWeeksMap=new Map();
@@ -492,7 +493,7 @@ async function renderStats(){
         if(entry.firstDate&&(!group.firstDate||entry.firstDate<group.firstDate))group.firstDate=entry.firstDate;
       }
     }
-    const artistWeeks=number([...artistWeeksMap.values()],x=>x.weeksTotal,v=>v+' weeks','fa-calendar-days','Artists with Most Weeks on Chart');
+    const artistWeeks=artistCat(number([...artistWeeksMap.values()],x=>x.weeksTotal,v=>v+' weeks','fa-calendar-days','Artists with Most Weeks on Chart'));
     artistWeeks.records.forEach(x=>{x.details=x.itemCount+' chart '+(x.itemCount===1?'entry':'entries')+' · '+x.leadItems+' lead · '+x.featuredItems+' featured · summed weeks';});
     // Biggest Debuts: actual debut-week metric, descending, exactly formatted with separators.
     // Do not substitute chart position or extrapolated values for missing spreadsheet data.
@@ -510,11 +511,11 @@ async function renderStats(){
       weeks('top50','Most Weeks in Top 50','fa-list-ol'),
       weeks('weeks','Most Weeks on Chart','fa-calendar-check'),
       artistWeeks,
-      number([...artistWeeksMap.values()],x=>x.at1,v=>v+' weeks','fa-crown','Artists with Most Weeks at #1'),
-      number([...artistWeeksMap.values()],x=>x.top5,v=>v+' weeks','fa-star','Artists with Most Weeks in Top 5'),
-      number([...artistWeeksMap.values()],x=>x.top10,v=>v+' weeks','fa-chart-line','Artists with Most Weeks in Top 10'),
-      number([...artistWeeksMap.values()],x=>x.top50,v=>v+' weeks','fa-list-ol','Artists with Most Weeks in Top 50'),
-      number([...simul.values()],x=>x.value,v=>v+' entries','fa-layer-group','Most Simultaneous Entries'),
+      artistCat(number([...artistWeeksMap.values()],x=>x.at1,v=>v+' weeks','fa-crown','Artists with Most Weeks at #1')),
+      artistCat(number([...artistWeeksMap.values()],x=>x.top5,v=>v+' weeks','fa-star','Artists with Most Weeks in Top 5')),
+      artistCat(number([...artistWeeksMap.values()],x=>x.top10,v=>v+' weeks','fa-chart-line','Artists with Most Weeks in Top 10')),
+      artistCat(number([...artistWeeksMap.values()],x=>x.top50,v=>v+' weeks','fa-list-ol','Artists with Most Weeks in Top 50')),
+      artistCat(number([...simul.values()],x=>x.value,v=>v+' entries','fa-layer-group','Most Simultaneous Entries')),
       ...simultaneousLimits.map(limit=>({...number([...simultaneousTop.get(limit).values()],x=>x.value,v=>v+' entries','fa-layer-group','Most Simultaneous Entries in Top '+limit),artistRecord:true})),
       entries,
       change(changesDown,'Biggest Drops','fa-arrow-down','▼'),
@@ -546,8 +547,8 @@ async function renderStats(){
     else if(sort==='name-desc')records.sort((a,b)=>String(b.name).localeCompare(String(a.name)));
     else if(sort==='value-asc'||sort==='value-desc')records.sort((a,b)=>(cat.metric(a)-cat.metric(b))*(sort==='value-asc'?1:-1));
     const pages=Math.max(1,Math.ceil(records.length/PAGE_SIZE));page=Math.max(1,Math.min(page,pages));
-    const summary=cats.map(c=>{const x=c.records[0];return '<div class="orig-summary-card"><div class="orig-summary-head"><span class="orig-summary-icon"><i class="fas '+c.icon+'"></i></span><span>'+esc(c.title)+'</span></div>'+(x?'<div class="orig-summary-name">'+esc(portalText(x.name))+'</div>'+(kind!=='artist'?'<div class="orig-summary-artist">'+artistLink(x.artist||'')+'</div>':'')+'<div class="orig-summary-value">'+esc(c.value(x))+'</div>':'')+'</div>'}).join('');
-    const rows=records.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).map((x,i)=>'<div class="orig-record-row"><div class="orig-record-rank '+(i+(page-1)*PAGE_SIZE<3?'top':'')+'">'+(i+1+(page-1)*PAGE_SIZE)+'</div>'+refThumb(x,kind)+'<div class="orig-record-main"><div class="orig-record-name">'+entityLink(x,kind)+'</div>'+(kind!=='artist'?'<div class="orig-record-artist">'+artistLink(x.artist||'')+'</div>':'')+'</div><div class="orig-record-value">'+esc(cat.value(x))+(x.peak?'<small>Peak #'+x.peak+'</small>':'')+(cat.artistRecord?'<small>'+esc(fmtDate(x.firstDate))+'</small>':'')+'</div></div>').join('');
+    const summary=cats.map(c=>{const x=c.records[0],catKind=c.artistRecord?'artist':charts[active]?.kind||'song';return '<div class="orig-summary-card"><div class="orig-summary-head"><span class="orig-summary-icon"><i class="fas '+c.icon+'"></i></span><span>'+esc(c.title)+'</span></div>'+(x?'<div class="orig-summary-name">'+esc(portalText(x.name))+'</div>'+(catKind!=='artist'?'<div class="orig-summary-artist">'+artistLink(x.artist||'')+'</div>':'')+'<div class="orig-summary-value">'+esc(c.value(x))+'</div>':'')+'</div>'}).join('');
+    const rows=records.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).map((x,i)=>'<div class="orig-record-row"><div class="orig-record-rank '+(i+(page-1)*PAGE_SIZE<3?'top':'')+'">'+(i+1+(page-1)*PAGE_SIZE)+'</div>'+refThumb(x,kind)+'<div class="orig-record-main"><div class="orig-record-name">'+entityLink(x,kind)+'</div>'+(kind!=='artist'?'<div class="orig-record-artist">'+artistLink(x.artist||'')+'</div>':'')+'</div><div class="orig-record-value">'+esc(cat.value(x))+(x.peak?'<small>Peak #'+x.peak+'</small>':'')+(cat.artistRecord&&x.firstDate?'<small>'+esc(fmtDate(x.firstDate))+'</small>':'')+'</div></div>').join('');
     const select=(id,options,selected)=>'<select id="'+id+'">'+options.map(o=>'<option value="'+escAttr(String(o[0]))+'" '+(String(o[0])===String(selected)?'selected':'')+'>'+esc(String(o[1]))+'</option>').join('')+'</select>';
     const style='<style id="stats-extended-style">.orig-stats-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.orig-stats-tools select,.orig-stats-tools input{min-width:0;flex:1 1 170px;padding:12px;border:1px solid var(--border,#444);border-radius:8px;background:var(--card,#181818);color:var(--foreground,#fff);font:inherit}.orig-stats-tools input{flex:2 1 220px}.orig-stats-count{margin:18px 0;color:var(--muted-foreground,#999);font-size:13px}.orig-stats-pagination{display:flex;justify-content:center;align-items:center;gap:12px;margin:24px 0}.orig-stats-pagination button{padding:10px 18px;border:1px solid var(--border,#444);background:var(--card,#222);color:inherit;border-radius:8px;cursor:pointer}.orig-stats-pagination button:disabled{opacity:.35;cursor:default}@media(max-width:620px){.orig-stats-tools select,.orig-stats-tools input{flex-basis:calc(50% - 6px)}.orig-record-row{min-width:0}}</style>';
     const main='<div class="orig-stats-page">'+style+originalHero('STATS','Stats','Records, milestones & chart history across every chart')+

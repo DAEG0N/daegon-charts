@@ -420,22 +420,42 @@ async function renderDetail(kind,slug){
   const stamp=routeEpoch;loading(labelFor(kind),kind);
   const data=await loadWeekly(chartIdForKind(kind));if(stamp!==routeEpoch)return;
   let found=null;for(let i=data.dates.length-1;i>=0&&!found;i--)found=(data.entriesByDate[data.dates[i]]||[]).find(e=>entitySlug(e,kind)===slug);
+  if(!found&&kind!=='artist'){
+    // Songs and albums that only charted on a component chart (Digital
+    // Songs Sales, Top Album Sales, streaming or radio) still resolve:
+    // Stats links to them, and the detail page already loads every
+    // component chart for its trajectory panel.
+    try{
+      const componentIds=kind==='song'?['streamingSongs','digitalSongsSales','radioSongs']:['topStreamingAlbums','topAlbumSales'];
+      const datasets=await Promise.all(componentIds.map(id=>loadWeekly(id).catch(()=>null)));
+      if(stamp!==routeEpoch)return;
+      for(const chartData of datasets){
+        if(!chartData||found)continue;
+        for(let i=chartData.dates.length-1;i>=0&&!found;i--)found=(chartData.entriesByDate[chartData.dates[i]]||[]).find(e=>entitySlug(e,kind)===slug);
+      }
+    }catch{}
+  }
   if(!found&&kind==='artist'){
     // Artists without an Artist 50 entry still get a page when they are
-    // credited on charted songs or albums, lead or featured. The most
-    // frequent written form of the name becomes the page name.
+    // credited on charted songs or albums, lead or featured, on any
+    // chart. The most frequent written form of the name becomes the
+    // page name.
     try{
-      const [songs,albums]=await Promise.all([loadWeekly('songs'),loadWeekly('albums')]);
+      const ids=['songs','albums','streamingSongs','radioSongs','digitalSongsSales','topStreamingAlbums','topAlbumSales'];
+      const datasets=await Promise.all(ids.map(id=>loadWeekly(id).catch(()=>null)));
       if(stamp!==routeEpoch)return;
       const variants=new Map();
       const consider=name=>{
         if(!name||slugify(name)!==slug)return;
         variants.set(name,(variants.get(name)||0)+1);
       };
-      for(const chartData of [songs,albums])for(const date of chartData.dates||[])for(const e of chartData.entriesByDate[date]||[]){
-        for(const name of creditedArtists(e.artist))consider(name);
-        if(chartData===songs)for(const name of featuredArtistsFromTitle(e.name))consider(name);
-      }
+      ids.forEach((id,ix)=>{
+        const chartData=datasets[ix];if(!chartData)return;
+        for(const date of chartData.dates||[])for(const e of chartData.entriesByDate[date]||[]){
+          for(const name of creditedArtists(e.artist))consider(name);
+          if(charts[id]?.kind==='song')for(const name of featuredArtistsFromTitle(e.name))consider(name);
+        }
+      });
       const best=[...variants.entries()].sort((a,b)=>b[1]-a[1])[0];
       if(best)found={name:best[0],artist:best[0]};
     }catch{}
