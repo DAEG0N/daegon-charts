@@ -9,9 +9,16 @@ Rules (About page + calibration against the published weeks of 2026):
 - Song points        = 3*Sales + 2*Streaming + Airplay
 - Song units         = Sales + Streaming
 - Album/artist units = Sales + Streaming/2
-- Radio audience     = previous*0.90 + spins*10, capped at 100M. Audience is
-  stored in millions here, so spins*10 (in 100k units) is spins*1.0M.
-  The spins model itself is PROVISIONAL, see radio.py.
+- Radio (original newradio.gs): continuous stock pool, spins = 25% of
+  stock, audience = previous*0.90 + spins*10, 100M ceiling with the
+  top-stability rule and a three-per-artist queue. See radio.py.
+- Daegon 100 (original newhot100.gs): airplay-only songs are candidates;
+  re-entries with >52 prior weeks need proposed top 25, >20 need
+  proposed top 50. See generate.py.
+- Top 100 Albums (original updatealbum.gs): edition terms are stripped
+  from album names before keying, Singles stay out, pre-release plays
+  become pre-sale Sales only in the first post-release week, and
+  Units = Sales + floor(Streaming/2) in sheet scale.
 """
 from __future__ import annotations
 
@@ -110,7 +117,10 @@ def song_units(sales, streaming):
 
 
 def album_artist_units(sales, streaming):
-    return sales + streaming / 2
+    # Original: sales + Math.floor(streaming / 2) in sheet scale (x1000),
+    # with sales/streaming here in millions.
+    import math
+    return sales + math.floor(streaming * 1000 / 2) / 1000
 
 
 def cert_song(total_units_m):
@@ -131,3 +141,42 @@ def cert_album(total_units_m):
     if total_units_m >= 500:
         return "\U0001F4BF" * max(1, int(total_units_m // 1000))
     return ""
+
+
+# TERMOS_LIMPEZA from updatealbum.gs, in the original order.
+ALBUM_CLEANUP_TERMS = [
+    r"\(deluxe(?:\s+edition)?\)", r"\[deluxe(?:\s+edition)?\]",
+    r"\(deluxe\s+version\)", r"\(digital\s+deluxe(?:\s+version)?\)",
+    r"\(expanded(?:\s+edition)?\)",
+    r"\(super\s+deluxe(?:\s+edition)?\)",
+    r"\(special\s+edition\)", r"\(bonus\s+(?:track\s+)?version\)",
+    r"\(bonus\s+edition\)", r"\(complete\s+edition\)",
+    r"\(the\s+moonlight\s+edition\)", r"\(3am\s+edition\)",
+    r"\(international[^)]*\)",
+    r"\[platinum\s+edition\]", r"\(remaster(?:izado)?\)",
+    r"\(\d{4}\s+remaster\)",
+    r"\[clean\]", r"\[explicit\]",
+    r"\(the\s+complete\s+collection\)", r"\(without\s+dialogue\)",
+    r":\s*the\s+deluxe\s+edition", r":\s*guest\s+list\s+edition",
+    r":\s*the\s+double\s+album", r"deluxe\s+edition",
+    r"\((?:standard|retail|tour|anniversary|collector'?s?|target|"
+    r"walmart|japan|uk|australian|version)\s+edition\)",
+    r"\((?:clean|explicit)(?:\s+version)?\)",
+]
+_ALBUM_CLEANUP_RES = [re.compile(term, re.IGNORECASE)
+                      for term in ALBUM_CLEANUP_TERMS]
+
+
+def clean_album_name(name):
+    """limparNomeAlbum from updatealbum.gs: strip edition terms so
+    deluxe/expanded/etc. plays merge into the base album."""
+    if not name:
+        return ""
+    cleaned = str(name)
+    for pattern in _ALBUM_CLEANUP_RES:
+        cleaned = pattern.sub("", cleaned)
+    return re.sub(r"\s{2,}", " ", cleaned).strip()
+
+
+def album_key(album, artist):
+    return (norm(clean_album_name(album)), norm(artist))

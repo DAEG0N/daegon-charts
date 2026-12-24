@@ -32,7 +32,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from .rules import norm, parse_date
+from .rules import album_key, clean_album_name, norm, parse_date
 
 SEED_FORMAT = "daegon-releases/v1"
 OVERRIDES_FORMAT = "daegon-releases-overrides/v1"
@@ -77,10 +77,10 @@ class ReleaseRegistry:
                     source="manual"):
         if not artist or not album:
             return None
-        key = (norm(album), norm(artist))
+        key = album_key(album, artist)
         self.albums[key] = {
             "artist": artist,
-            "album": album,
+            "album": clean_album_name(album),
             "type": (rtype or "").strip(),
             "release_date": parse_date(release_date),
             "tracks": set(),
@@ -139,7 +139,7 @@ class ReleaseRegistry:
     def canonical_album_artist(self, album, artist):
         """Full album credit (duet, cast, soundtrack) for an album whose
         scrobbles carry a single track artist."""
-        return self.album_artist_display.get((norm(album), norm(artist)), artist)
+        return self.album_artist_display.get(album_key(album, artist), artist)
 
     # -- queries ---------------------------------------------------------
     def info(self, album_key):
@@ -163,7 +163,7 @@ class ReleaseRegistry:
 
     def link_track(self, track, artist, album, source="detected",
                    release_date=None):
-        akey = (norm(album), norm(artist))
+        akey = album_key(album, artist)
         if akey not in self.albums:
             self.add_release(artist, album, "Album", release_date,
                              source=source)
@@ -177,7 +177,7 @@ class ReleaseRegistry:
     def queue_review(self, kind, track=None, artist=None, album=None,
                      detail=None):
         item = {"kind": kind, "track": track, "artist": artist,
-                "album": album, "detail": detail}
+                "album": clean_album_name(album), "detail": detail}
         marker = (kind, norm(track), norm(artist), norm(album))
         if marker in self._review_seen:
             return None
@@ -237,7 +237,7 @@ def seed_from_sheet_export(sheet_export_path, out_path):
         if len(row) > 3 and row[3]:
             parsed = parse_date(str(row[3]).strip())
             rdate = parsed.isoformat() if parsed else None
-        key = (norm(album), norm(artist))
+        key = album_key(album, artist)
         if key not in by_key:
             order.append(key)
         by_key[key] = [artist, album, rtype, rdate]

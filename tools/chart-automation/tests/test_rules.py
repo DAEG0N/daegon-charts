@@ -48,16 +48,59 @@ class FormulaTest(unittest.TestCase):
         self.assertEqual(song_units(10, 20), 30)
         self.assertEqual(album_artist_units(10, 20), 20)
 
-    def test_radio_audience_decay_and_cap(self):
-        # audience = previous*0.90 + spins*10 (100k units) == +spins*1M
-        self.assertEqual(radio.audience(50.0, 10), 55.0)
-        self.assertEqual(radio.audience(0.0, 0), 0.0)
-        self.assertEqual(radio.audience(99.0, 50), 100.0)  # cap 100M
+    def test_original_radio_stock_spins_and_audience(self):
+        pool = {("song", "artist"): dict(
+            radio.new_pool_entry("Song", "Artist"), stock=40.0,
+            audience=50.0)}
+        rows, airplay, after = radio.advance_radio(
+            pool, {("song", "artist"): 20},
+            {("song", "artist"): ("Song", "Artist", "Album")},
+            date(2027, 1, 2))
+        # stock 40+20=60, spins 25% = 15, stock left 45;
+        # audience 50*0.90 + 15 = 60M.
+        self.assertEqual(rows[0]["spins"], 15.0)
+        self.assertEqual(rows[0]["audience"], 60.0)
+        self.assertEqual(after[("song", "artist")]["stock"], 45.0)
+        self.assertEqual(airplay[("song", "artist")], 60.0)
+        self.assertEqual(radio.SPINS_MODEL_STATUS,
+                         "original_apps_script_newradio")
 
-    def test_spins_model_is_marked_provisional(self):
-        self.assertIn("provisional", radio.SPINS_MODEL_STATUS)
-        self.assertIn("PROVISIONAL", radio.SPINS_MODEL_NOTE)
-        self.assertGreaterEqual(radio.spins_model(0, 0, 0), 0)
+    def test_original_radio_ceiling_stability(self):
+        def run(stock):
+            pool = {("song", "artist"): dict(
+                radio.new_pool_entry("Song", "Artist"), stock=stock,
+                audience=100.0, was_at_ceiling=True)}
+            rows, _air, _after = radio.advance_radio(
+                pool, {}, {}, date(2027, 1, 2))
+            return rows[0]["audience"]
+        # spins 40 > 30 keeps the ceiling; spins 20 drops to
+        # 100*0.90 - 20 = 70M, the original post-ceiling fall.
+        self.assertEqual(run(160.0), 100.0)
+        self.assertEqual(run(80.0), 70.0)
+
+    def test_original_radio_queue_max_three_and_strong_holdback(self):
+        pool = {}
+        display = {}
+        for i in range(5):
+            key = ("song %d" % i, "artist")
+            pool[key] = dict(radio.new_pool_entry(
+                "Song %d" % i, "Artist"), stock=400.0,
+                audience=90.0 - i, last_rank=i + 1,
+                last_date=date(2026, 12, 26), weeks=10,
+                ever_charted=True)
+            display[key] = ("Song %d" % i, "Artist", "")
+        newcomer = ("new song", "artist")
+        pool[newcomer] = dict(radio.new_pool_entry("New Song", "Artist"),
+                              stock=400.0, audience=95.0)
+        display[newcomer] = ("New Song", "Artist", "")
+        rows, _air, _after = radio.advance_radio(
+            pool, {}, display, date(2027, 1, 2))
+        keys = [row["key"] for row in rows]
+        self.assertEqual(len(keys), 3)
+        self.assertNotIn(newcomer, keys)  # 3 strong last week: held back
+        self.assertEqual(keys, [("song 0", "artist"),
+                                ("song 1", "artist"),
+                                ("song 2", "artist")])
 
 
 if __name__ == "__main__":

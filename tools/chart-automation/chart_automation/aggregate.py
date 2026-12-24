@@ -32,7 +32,7 @@ import json
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from .rules import TZ, norm, parse_date
+from .rules import TZ, album_key, clean_album_name, norm, parse_date
 
 FORMAT = "daegon-scrobble-aggregates/v1"
 
@@ -108,13 +108,13 @@ class ScrobbleAggregates:
             if count == 0:
                 continue
             tkey = (norm(track), norm(artist))
-            akey = (norm(album), norm(artist))
+            akey = album_key(album, artist)
             agg.track[day_date][tkey] += count
             agg.artist[day_date][norm(artist)] += count
             if album:
                 agg.album[day_date][akey] += count
                 agg.track_album[day_date][(tkey[0], tkey[1], akey[0])] += count
-                agg.display_album[akey] = (album, artist)
+                agg.display_album.setdefault(akey, (clean_album_name(album), artist))
             agg.display_track[tkey] = (track, artist, album)
             agg.display_artist[norm(artist)] = artist
             if first_at:
@@ -217,7 +217,12 @@ class ScrobbleAggregates:
             if registry and registry.is_single(akey):
                 continue  # single without a linked album: no album charts
             rdate = registry.release_date(akey) if registry else None
-            sales = self._album_count(registry, akey, sales_start, sales_end)
+            # Original: pre-release records never enter weekly Sales;
+            # they only become pre-sale in the debut week.
+            sales_from = sales_start
+            if rdate and rdate > sales_from:
+                sales_from = rdate
+            sales = self._album_count(registry, akey, sales_from, sales_end)
             stream_from = stream_start
             if rdate and rdate > stream_start:
                 stream_from = rdate  # streaming only counts post-release
@@ -233,3 +238,19 @@ class ScrobbleAggregates:
                 out[akey] = {"sales": sales, "streaming": streaming,
                              "presale": presale}
         return out
+
+
+
+def earliest_album_play(aggregates, registry, akey, not_before=None):
+    """First post-release play date in the aggregates, counting the
+    album field and linked tracks (original debutWeeks)."""
+    linked = set(registry.linked_tracks(akey)) if registry else set()
+    for day in sorted(aggregates.album):
+        if not_before and day < not_before:
+            continue
+        if aggregates.album[day].get(akey):
+            return day
+        if linked and any((t, ar) in linked and al != akey[0]
+                          for (t, ar, al) in aggregates.track_album.get(day, {})):
+            return day
+    return None

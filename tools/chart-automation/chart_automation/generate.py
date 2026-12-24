@@ -9,7 +9,10 @@ chart week only; album streaming counts post-release scrobbles only.
 
 Building chart: same math on partial windows (sales since Friday,
 streaming = last 28 days up to today), marked provisional, never mutates
-state and never consumes pre-sale.
+state and never consumes pre-sale. Radio and Daegon 100 follow the
+original Apps Script rules (newradio.gs / newhot100.gs): continuous
+radio stock pool with ceiling and queue, airplay-only Daegon candidates,
+and the recurrent/re-entry gates.
 
 Validations (official): Saturday chart date, aggregates covering the
 close, non-empty pools, no repeated week, contiguous ranks, no duplicate
@@ -21,6 +24,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta
 
 from . import radio as radio_module
+from .aggregate import earliest_album_play
 from .credits import artist_points, credit_norm
 from .rules import (SALES_DAYS, STREAMING_DAYS, TZ, album_artist_units,
                     cert_album, cert_song, close_datetime, norm, song_points,
@@ -33,10 +37,8 @@ CHART_SIZES = {"daegon_100": 100, "top_100_albums": 100, "artist_50": 50,
                "streaming_songs": 50, "digital_songs_sales": 50,
                "top_streaming_albums": 50, "top_album_sales": 50,
                "radio_songs": 40}
-# Pre-sale only fires for a genuinely new album: release inside this many
-# days before the close, not seen/consumed in history. Older first
-# appearances are queued for review instead of silently inflating Sales.
-PRESALE_MAX_AGE_DAYS = 21
+# Pre-sale follows updatealbum.gs: added only in the album debut week
+# (first week with post-release plays), whatever its age.
 
 
 class GenerationError(ValueError):
@@ -52,17 +54,17 @@ def _observe_metadata(aggregates, registry):
     return detections
 
 
-def _presale_eligible(registry, history, sales_end, warnings):
+def _presale_eligible(aggregates, registry, history, sales_start, sales_end):
     eligible = set()
     for akey, info in registry.albums.items():
         rdate = info["release_date"]
         if not rdate or rdate > sales_end:
             continue
-        if akey in history.presale_consumed or akey in history.albums_seen:
+        if akey in history.presale_consumed or registry.is_single(akey):
             continue
-        if registry.is_single(akey):
-            continue
-        if (sales_end - rdate).days <= PRESALE_MAX_AGE_DAYS:
+        debut_day = earliest_album_play(aggregates, registry, akey,
+                                        not_before=rdate)
+        if debut_day is not None and sales_start <= debut_day <= sales_end:
             eligible.add(akey)
     return eligible
 
@@ -75,8 +77,8 @@ def _build_charts(aggregates, registry, history, chart_date,
     metrics = aggregates.metrics(sales_start, sales_end,
                                  stream_start, stream_end)
     tracks, artists = metrics["track"], metrics["artist"]
-    eligible = set() if provisional else _presale_eligible(
-        registry, history, sales_end, warnings)
+    eligible = _presale_eligible(aggregates, registry, history,
+                                 sales_start, sales_end)
     albums = aggregates.album_metrics(
         registry, sales_start, sales_end, stream_start, stream_end,
         presale_eligible=eligible)
@@ -107,8 +109,24 @@ def _build_charts(aggregates, registry, history, chart_date,
             "pre-sale/streaming may be undercounted, seed the collector "
             "with a longer lookback" % (aggregates.first_date, stream_start))
 
-    radio_ranked, airplay = radio_module.compute_radio(
-        tracks, history.radio_prev, size=CHART_SIZES["radio_songs"])
+    display_by_key = {}
+    for key in tracks:
+        title, artist, album = aggregates.display_track.get(
+            key, (key[0], key[1], ""))
+        artist = registry.canonical_artist(title, artist)
+        title = registry.canonical_track(title, artist.split(' & ')[0])
+        display_by_key[key] = (title, artist, album)
+    radio_ranked, airplay, radio_pool_after = radio_module.advance_radio(
+        history.radio_pool,
+        {key: sales for key, (sales, _streaming) in tracks.items()
+         if sales},
+        display_by_key, chart_date,
+        size=CHART_SIZES["radio_songs"], mutate=not provisional)
+    if not provisional:
+        history.radio_pool = radio_pool_after
+        history.radio_prev = {
+            key: {"audience": state["audience"], "spins": state["spins"]}
+            for key, state in radio_pool_after.items()}
     first_order = aggregates.first_scrobble_order(sales_start, sales_end)
 
     def song_entry(rank, key, sales, streaming):
@@ -116,7 +134,7 @@ def _build_charts(aggregates, registry, history, chart_date,
         points = song_points(sales, streaming, air)
         units = song_units(sales, streaming)
         title, artist, album = aggregates.display_track.get(
-            key, (key[0], key[1], ""))
+            key, display_by_key.get(key, (key[0], key[1], "")))
         artist = registry.canonical_artist(title, artist)
         title = registry.canonical_track(title, artist.split(' & ')[0])
         if provisional:
@@ -142,12 +160,44 @@ def _build_charts(aggregates, registry, history, chart_date,
     song_pool = [(key, sales, streaming)
                  for key, (sales, streaming) in tracks.items()
                  if sales or streaming]
+    # newhot100.gs also admits songs with only Airplay this week, even
+    # with no sales or rolling streams. Their display names come from
+    # the radio pool; sales/streams are zero by construction here.
+    pooled = {key for key, _sales, _streaming in song_pool}
+    for row in radio_ranked:
+        key = row["key"]
+        if key not in pooled and airplay.get(key, 0.0):
+            song_pool.append((key, 0, 0))
+            display_by_key.setdefault(
+                key, (row["song"], row["artist"], row["album"]))
     song_pool.sort(key=lambda item: (
         -song_points(item[1], item[2], airplay.get(item[0], 0.0)),
         -item[2], -item[1], first_order.get(item[0], ""), item[0]))
+
+    # Original recurrent/re-entry gates. proposed_rank advances only
+    # for songs that actually enter, so a barred re-entry does not
+    # consume a slot or push later candidates down.
+    daegon_candidates = []
+    proposed_rank = 1
+    for key, sales, streaming in song_pool:
+        if len(daegon_candidates) >= CHART_SIZES["daegon_100"]:
+            break
+        _lw, prior = history.state["daegon_100"].peek(key, chart_date)
+        prev_weeks = prior["weeks"] if prior else 0
+        was_last_week = _lw is not None
+        has_activity = bool(sales or streaming or airplay.get(key, 0.0))
+        if prev_weeks > 20 and not was_last_week and not has_activity:
+            continue
+        if prev_weeks > 0 and not was_last_week:
+            if prev_weeks > 52 and proposed_rank > 25:
+                continue
+            if prev_weeks > 20 and proposed_rank > 50:
+                continue
+        daegon_candidates.append((key, sales, streaming))
+        proposed_rank += 1
     daegon_100 = [song_entry(rank, key, sales, streaming)
                   for rank, (key, sales, streaming) in enumerate(
-                      song_pool[:CHART_SIZES["daegon_100"]], 1)]
+                      daegon_candidates, 1)]
 
     def album_entry(rank, key, values):
         sales = values["sales"] + values["presale"]
@@ -174,24 +224,35 @@ def _build_charts(aggregates, registry, history, chart_date,
                 "units": units, "total_units": round(total, 3),
                 "certification": cert_album(total)}
 
+    def album_display_name(akey):
+        info = registry.info(akey)
+        if info:
+            return info["album"]
+        return aggregates.display_album.get(akey, (akey[0], akey[1]))[0]
+
+    # Original tie-break: units, then album name (localeCompare).
     album_pool = sorted(
         albums.items(),
         key=lambda kv: (-album_artist_units(
             kv[1]["sales"] + kv[1]["presale"], kv[1]["streaming"]),
-            -kv[1]["streaming"], -kv[1]["sales"], kv[0]))
+            album_display_name(kv[0]).casefold(), kv[0][1]))
     top_albums = [album_entry(rank, key, values)
                   for rank, (key, values) in enumerate(
                       album_pool[:CHART_SIZES["top_100_albums"]], 1)]
 
     radio_rows = []
-    for rank, (key, aud, spins) in enumerate(radio_ranked, 1):
-        title, artist, _ = aggregates.display_track.get(key, (key[0], key[1], ""))
+    for row in radio_ranked:
+        key = row["key"]
+        title, artist = row["song"], row["artist"]
         artist = registry.canonical_artist(title, artist)
         title = registry.canonical_track(title, artist.split(' & ')[0])
-        radio_rows.append({"rank": rank, "key": "%s|%s" % key, "song": title,
-                           "artist": artist, "spins": spins,
-                           "audience": round(aud, 3),
-                           "spins_provisional": True})
+        radio_rows.append({
+            "rank": row["rank"], "key": "%s|%s" % key, "song": title,
+            "artist": artist, "album": row["album"], "lw": row["lw"],
+            "peak": row["peak"], "weeks": row["weeks"],
+            "weeks_at_1": row["weeks_at_1"],
+            "spins": round(row["spins"]),
+            "audience": round(row["audience"], 3)})
 
 
     # Artist 50 (Artist Points 55/35/10) derives from the three charts
@@ -280,7 +341,8 @@ def _build_charts(aggregates, registry, history, chart_date,
                        if values["presale"]]
     albums_charted = [key for key, _ in
                       album_pool[:CHART_SIZES["top_100_albums"]]]
-    return charts, warnings, detections, presale_applied, albums_charted
+    return (charts, warnings, detections, presale_applied,
+            albums_charted, radio_pool_after)
 
 
 def validate_charts(charts, provisional=False):
@@ -375,8 +437,8 @@ def generate_official_week(chart_date, aggregates, registry, history,
         raise GenerationError(
             "no scrobbles in the tracking week %s..%s; refusing to "
             "generate an empty week" % (sales_start, sales_end))
-    charts, warnings, detections, presale_applied, albums_charted = \
-        _build_charts(aggregates, registry, history, chart_date,
+    (charts, warnings, detections, presale_applied, albums_charted,
+     radio_pool_after) = _build_charts(aggregates, registry, history, chart_date,
                       sales_start, sales_end, stream_start, stream_end,
                       provisional=False)
     validate_charts(charts)
@@ -408,9 +470,9 @@ def generate_official_week(chart_date, aggregates, registry, history,
             return registry.canonical_track(title, artist), artist
         return display
 
-    radio_state = [{"song": row["song"], "artist": row["artist"],
-                    "audience": row["audience"], "spins": row["spins"]}
-                   for row in charts["radio_songs"]]
+    # Full continuous pool: off-chart stock/audience must survive to
+    # next week, exactly as songPool did inside the Apps Script run.
+    radio_state = radio_module.pool_to_entries(radio_pool_after)
     presale_consumed = sorted(history.presale_consumed | set(presale_applied))
     albums_seen = sorted(history.albums_seen | set(albums_charted))
     state_after = {
@@ -462,8 +524,8 @@ def generate_official_week(chart_date, aggregates, registry, history,
 def generate_building(aggregates, registry, history, now=None):
     """Provisional chart for the tracking week in progress. Sales counts
     scrobbles since Friday; streaming is the rolling last 28 days up to
-    today. Airplay is a projection (provisional spins model). State is
-    not mutated and pre-sale is not consumed."""
+    today. Airplay projects the original radio pool on partial sales.
+    State is not mutated and pre-sale is not consumed."""
     now = now or datetime.now(TZ)
     if now.tzinfo is None:
         now = now.replace(tzinfo=TZ)
@@ -473,7 +535,7 @@ def generate_building(aggregates, registry, history, now=None):
         raise GenerationError("tracking week already closed")
     stream_end = today
     stream_start = today - timedelta(days=STREAMING_DAYS - 1)
-    charts, warnings, detections, _, _ = _build_charts(
+    charts, warnings, detections, _, _, _ = _build_charts(
         aggregates, registry, history, chart_date,
         sales_start, today, stream_start, stream_end, provisional=True)
     validate_charts(charts, provisional=True)

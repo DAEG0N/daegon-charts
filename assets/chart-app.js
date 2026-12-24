@@ -1708,10 +1708,10 @@ function renderCalendar(focusLevel=false){
 /* Chart info card: short summary per chart, faithful to the About page
    methodology, plus the star legend and a link to About. */
 const CHART_INFO={
-  songs:'The flagship chart combines sales, streaming and radio activity into one weekly ranking. Points = Sales (7d) \u00d7 3 + Streaming (28d) \u00d7 2 + Airplay.',
+  songs:'The flagship chart combines sales, streaming and radio activity into one weekly ranking. Points = Sales (7d) \u00d7 3 + Streaming (28d) \u00d7 2 + Airplay. Airplay-only songs can chart; re-entries after 20 weeks need a proposed top 50, after 52 weeks a proposed top 25.',
   artists:'Artist Points (0-100) from activity on the main charts: Daegon 100 points weight 55, Top 100 Albums units weight 35 and Radio Songs audience weight 10, each normalized by the week\'s leader. Featured credits earn half.',
-  albums:'Albums are ranked by consumption units, with album editions normalized into a single entry. Units = Sales (7d) + Streaming (28d) \u00f7 2.',
-  radioSongs:'Ranks songs by accumulated radio audience with weekly decay. Audience = (Previous Audience \u00d7 0.90) + (Weekly Spins \u00d7 10).',
+  albums:'Albums are ranked by consumption units, with editions (deluxe, expanded, remaster) normalized into one entry. Singles are excluded and pre-release plays count as pre-sale in the debut week only. Units = Sales (7d) + Streaming (28d) \u00f7 2.',
+  radioSongs:'Weekly plays build a stock for each song and spins are 25% of that stock. Audience = (Previous Audience \u00d7 0.90) + (Weekly Spins \u00d7 10), capped at 100M, with at most three songs per artist.',
   topStreamingAlbums:'Streaming-only album ranking over the last 28 days.',
   topAlbumSales:'Sales-only album ranking based on the current weekly window (7d).',
   streamingSongs:'Streaming chart based on a rolling four-week window.',

@@ -152,14 +152,19 @@ python tools/chart-automation/chart_automation.py close \
 
 Se uma publicação sair errada, o caminho de volta é reverter o commit de dados no GitHub. Os charts oficiais anteriores continuam intactos nos arquivos das semanas anteriores.
 
-## Radio provisório
+## Radio e Daegon 100 nas regras originais
 
-Os spins do Radio estão **provisórios** nesta etapa. A fonte original dos spins é o Apps Script que alimentava a planilha, e ele ainda precisa ser reconectado ao gerador. Enquanto isso:
-
-- O componente de radio no building e nas primeiras semanas automáticas usa a aproximação provisória definida no gerador, e a página `/building/` avisa que o radio é provisório.
-- Quando o Apps Script original voltar, o gerador passa a ler os spins reais e as semanas afetadas podem ser reproduzidas pela seção acima, se você quiser corrigir o histórico automático.
-
-Não trate posição decidida por margem pequena de radio como definitiva até essa reconexão.
+Os prints do Apps Script (`newradio.gs` e `newhot100.gs`, transcritos em
+`tools/chart-automation/docs/apps-script-original-rules.md`) fecharam a
+metodologia: pool contínuo com estoque, spins de 25% do estoque,
+audiência com decay de 0,90, teto de 100M com estabilidade no topo,
+fila de 3 músicas por artista, candidata só com Airplay no Daegon 100
+e gates de reentrada por semanas acumuladas. O gerador usa essas
+regras, sem modelo provisório. O pool inicial é semeado repetindo o
+histórico congelado (`seed_radio_pool.py`); como a Base bruta não está
+no repositório, o estoque de músicas fora do chart na virada é
+aproximado, e da primeira semana automática em diante o pool inteiro é
+carregado no estado do gerador.
 
 ## O que falta para 02/01/2027
 
@@ -169,5 +174,5 @@ Não trate posição decidida por margem pequena de radio como definitiva até e
 - [ ] Teste manual dos dois workflows em dry-run, com log e validação conferidos.
 - [ ] Variável `CHART_AUTOMATION_ENABLED` criada com valor `true` no início da contagem, sexta 25/12/2026.
 - [ ] Conferência visual da página `/building/` com dados reais do primeiro building, e decisão sobre quando ela entra na navegação do site (nesta etapa ela existe sem link no menu).
-- [ ] Reconexão dos spins reais do Radio a partir do Apps Script original, ou aceite explícito de publicar as primeiras semanas com radio provisório.
+- [x] Regras originais do Radio e do Daegon 100 incorporadas ao gerador a partir dos prints do Apps Script.
 - [ ] Acompanhamento do primeiro fechamento, sábado 02/01/2027 de madrugada, conferindo a semana publicada e o rebuild do Pages.

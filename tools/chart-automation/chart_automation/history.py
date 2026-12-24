@@ -19,7 +19,10 @@ data/charts/manifest.json
       "top_100_albums": {...}, "artist_50": {...}
     },
     "radio": [{"song": "...", "artist": "...", "audience": 97.39,
-               "spins": 12}],
+               "spins": 12, "stock": 36.0, "was_at_ceiling": false,
+               "peak": 1, "weeks": 29, "weeks_at_1": 23,
+               "last_rank": 1, "last_date": "2026-12-19",
+               "ever_charted": true}],  # full continuous radio pool
     "presale_consumed": [{"album": "...", "artist": "...",
                           "chart_date": "2026-08-08"}],
     "albums_seen": [{"album": "...", "artist": "..."}]
@@ -39,8 +42,10 @@ cataloguing charts[] with dates[] and state_file per chart, accumulated
 items in state/<slug>.json (slugs with hyphens: daegon-100,
 top-100-albums, artist-50, radio-songs) and weekly entries in
 history/<slug>/<year>.json. In that layout totals and audience are in
-sheet scale (x1000) and are converted to millions here; radio audience/
-spins come from the latest radio week. Generated weeks land in
+sheet scale (x1000) and are converted to millions here; the continuous
+radio pool comes from state/radio-pool.json when present (seeded by
+replaying the frozen history), otherwise from the latest radio week.
+Generated weeks land in
 generated/YYYY-MM-DD.json and the generator state in
 manifest["generator_state"], preserving the export catalog untouched.
 """
@@ -148,7 +153,8 @@ class History:
     def __init__(self):
         self.weeks = []            # sorted official chart dates (date)
         self.state = {name: ChartState() for name in CHARTS_WITH_STATE}
-        self.radio_prev = {}       # track key -> {audience, spins}
+        self.radio_pool = {}       # track key -> original radio state
+        self.radio_prev = {}       # legacy alias: charted pool subset
         self.presale_consumed = set()  # album keys
         self.albums_seen = set()       # album keys that already charted
         self.warnings = []
@@ -206,7 +212,7 @@ def _seed_state_entries(history, chart_name, entries, as_of,
             history.albums_seen.add(entry_key(title, artist))
 
 
-def _seed_radio(history, radio_entries):
+def _seed_radio(history, radio_entries, audience_scale=1.0):
     if isinstance(radio_entries, dict):
         radio_entries = [dict(value, key=key)
                          for key, value in radio_entries.items()]
@@ -219,10 +225,38 @@ def _seed_radio(history, radio_entries):
             song, artist = str(entry["key"]).split("|", 1)
         if not song:
             continue
-        history.radio_prev[entry_key(song, artist)] = {
-            "audience": _num(_pick(entry, "audience", "airplay", default=0)),
-            "spins": int(_num(_pick(entry, "spins", default=0))),
+        audience = _num(_pick(entry, "audience", "airplay", default=0)) \
+            * audience_scale
+        spins = _num(_pick(entry, "spins", default=0))
+        key = entry_key(song, artist)
+        current = history.radio_pool.get(key, {})
+        history.radio_pool[key] = {
+            "song": song, "artist": artist or "",
+            "album": _pick(entry, "album", default=current.get("album", "")),
+            # Legacy state only kept rounded spins; stock after the week
+            # is three times continuous spins, the best available seed.
+            "stock": _num(_pick(entry, "stock", default=3.0 * spins)),
+            "audience": audience,
+            "spins": spins,
+            "was_at_ceiling": bool(_pick(
+                entry, "was_at_ceiling", default=audience >= 100.0)),
+            "peak": _pick(entry, "peak", default=current.get("peak")),
+            "weeks": int(_num(_pick(
+                entry, "weeks", default=current.get("weeks", 0)))),
+            "weeks_at_1": int(_num(_pick(
+                entry, "weeks_at_1", "weeks_at_number_one",
+                default=current.get("weeks_at_1", 0)))),
+            "last_rank": _pick(entry, "last_rank", "rank",
+                               default=current.get("last_rank")),
+            "last_date": parse_date(_pick(
+                entry, "last_date", default=current.get("last_date"))),
+            "ever_charted": bool(_pick(
+                entry, "ever_charted",
+                default=int(_num(_pick(entry, "weeks", default=0))) > 0)),
         }
+    history.radio_prev = {
+        key: {"audience": state["audience"], "spins": state["spins"]}
+        for key, state in history.radio_pool.items()}
 
 
 def _seed_album_refs(history, refs, target):
@@ -294,29 +328,76 @@ def _load_export_layout(history, history_dir):
                             totals_scale=1.0 if chart_name == "artist_50"
                             else 0.001)
         loaded = True
-    radio_dir = history_dir / "history" / "radio-songs"
-    if radio_dir.is_dir():
-        year_files = sorted(radio_dir.glob("*.json"))
-        if year_files:
-            try:
-                payload = json.loads(
-                    year_files[-1].read_text(encoding="utf-8"))
-                weeks = payload.get("weeks", [])
-                if weeks:
-                    latest = max(weeks, key=lambda w: w.get("date", ""))
-                    for entry in latest.get("entries", []):
-                        metrics = entry.get("metrics", {})
-                        title = _pick(entry, "title", "song")
-                        if title and "audience" in metrics:
-                            history.radio_prev[entry_key(
-                                title, entry.get("artist"))] = {
-                                "audience": _num(metrics["audience"]) / 1000,
-                                "spins": int(_num(metrics.get("spins", 0))),
-                            }
-            except ValueError as exc:
-                history.warnings.append(
-                    "could not read radio history %s: %s"
-                    % (year_files[-1], exc))
+    pool_path = history_dir / "state" / "radio-pool.json"
+    if pool_path.exists():
+        try:
+            payload = json.loads(pool_path.read_text(encoding="utf-8"))
+            _seed_radio(history, payload.get("items")
+                        or payload.get("entries") or payload.get("pool"))
+            pool_as_of = parse_date(payload.get("as_of"))
+            if pool_as_of:
+                as_of = max(as_of, pool_as_of) if as_of else pool_as_of
+        except ValueError as exc:
+            history.warnings.append(
+                "could not read %s: %s" % (pool_path, exc))
+    # Accumulated Radio Songs statistics fill display/peak/weeks for any
+    # pool entry seeded from a thinner source.
+    radio_state_path = history_dir / "state" / "radio-songs.json"
+    if radio_state_path.exists():
+        try:
+            payload = json.loads(
+                radio_state_path.read_text(encoding="utf-8"))
+            for entry in payload.get("items", []):
+                key = entry_key(entry.get("title"), entry.get("artist"))
+                state = history.radio_pool.setdefault(key, {
+                    "song": entry.get("title") or "",
+                    "artist": entry.get("artist") or "", "album": "",
+                    "stock": 0.0, "audience": 0.0, "spins": 0.0,
+                    "was_at_ceiling": False})
+                for field in ("peak", "weeks", "weeks_at_1", "last_rank"):
+                    if not state.get(field) and entry.get(field):
+                        state[field] = entry[field]
+                if not state.get("last_date"):
+                    state["last_date"] = parse_date(entry.get("last_date"))
+                state["ever_charted"] = True
+        except ValueError as exc:
+            history.warnings.append(
+                "could not read %s: %s" % (radio_state_path, exc))
+    if not history.radio_pool:
+        radio_dir = history_dir / "history" / "radio-songs"
+        if radio_dir.is_dir():
+            year_files = sorted(radio_dir.glob("*.json"))
+            if year_files:
+                try:
+                    payload = json.loads(
+                        year_files[-1].read_text(encoding="utf-8"))
+                    weeks = payload.get("weeks", [])
+                    if weeks:
+                        latest = max(weeks, key=lambda w: w.get("date", ""))
+                        entries = []
+                        for entry in latest.get("entries", []):
+                            metrics = entry.get("metrics", {})
+                            entries.append({
+                                "song": _pick(entry, "title", "song"),
+                                "artist": entry.get("artist"),
+                                "audience": metrics.get("audience", 0),
+                                "spins": metrics.get("spins", 0),
+                                "peak": entry.get("peak"),
+                                "weeks": entry.get("weeks"),
+                                "weeks_at_1": entry.get("weeks_at_1"),
+                                "last_rank": entry.get("rank"),
+                                "last_date": latest.get("date"),
+                                "ever_charted": True})
+                        _seed_radio(history, entries, audience_scale=0.001)
+                        history.warnings.append(
+                            "radio pool seeded only from the latest "
+                            "published top 40; state/radio-pool.json is "
+                            "missing, so off-chart stock/audience is "
+                            "approximate")
+                except ValueError as exc:
+                    history.warnings.append(
+                        "could not read radio history %s: %s"
+                        % (year_files[-1], exc))
     return as_of if loaded else None
 
 

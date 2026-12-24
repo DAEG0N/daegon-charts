@@ -10,8 +10,8 @@ chart-weekly-close.yml:
 
 Collects Last.fm scrobble aggregates (key only from LASTFM_API_KEY),
 generates with the chart_automation package and writes only inside
-data/charts/. Radio spins use the provisional calibrated model until the
-original Apps Script is read; see chart_automation/radio.py.
+data/charts/. Radio and Daegon 100 use the original Apps Script rules;
+see chart_automation/radio.py and chart_automation/generate.py.
 Nothing here commits; the workflows own committing.
 """
 from __future__ import annotations
@@ -119,8 +119,8 @@ def _normalize_building(payload):
     return {
         "format_version": 1, "status": "provisional", "provisional": True,
         "note": "Provisional building chart; positions and components are "
-                "partial until the Thursday close. Radio spins use the "
-                "provisional calibrated model.",
+                "partial until the Thursday close. Radio uses the "
+                "original Apps Script stock-pool rule on partial sales.",
         "chart_date": payload["chart_date"],
         "tracking_window": {"start": window["start"], "end": window["close"],
                             "rule": "sexta a quinta, publica no sabado"},

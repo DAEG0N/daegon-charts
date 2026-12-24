@@ -24,20 +24,32 @@ comandos escrevem arquivos locais e o workflow decide o que commitar.
 - **Pré-venda:** todos os scrobbles das faixas do álbum feitos antes da
   data de lançamento entram no Sales da **primeira semana** do álbum no
   chart, uma única vez. O streaming do álbum conta só scrobbles a partir
-  do lançamento dentro da janela de 28 dias. A pré-venda entra no Artist 50 só via units do álbum na estreia, sem bônus próprio. A pré-venda só dispara para álbum genuinamente novo (lançamento
-  até 21 dias antes do fechamento e álbum ainda não visto no histórico);
-  fora disso o caso vai para a fila de revisão em vez de inflar o Sales.
-- **Radio:** `audience = anterior × 0,90 + spins × 10`, teto 100M
-  (audience guardada em milhões, então spins×10 em unidades de 100k é
-  spins×1M). **Os spins são PROVISÓRIOS:** o Apps Script original que os
-  gerava ainda não apareceu, então `chart_automation/radio.py` usa uma
-  regressão calibrada nas últimas 12 semanas publicadas de 2026
-  (spins ≈ 0,144 + 0,031·streaming28 + 0,229·sales7 + 0,619·spins
-  anterior). Isso está marcado no código e em todo payload gerado
-  (`radio_spins_model.status =
-  provisional_calibrated_pending_original_apps_script`, `spins_provisional:
-  true` em cada linha do radio). Quando o Apps Script aparecer, trocar só
-  `spins_model` em `radio.py`.
+  do lançamento dentro da janela de 28 dias. A pré-venda entra no Artist 50 só via units do álbum na estreia, sem bônus próprio. Regra original
+  do `updatealbum.gs`: a pré-venda entra só na semana de estreia do
+  álbum (primeira semana com plays pós-lançamento), qualquer que seja a
+  idade dele; se essa semana passar sem chartar, a pré-venda se perde,
+  como no original. Nomes de álbum têm termos de edição removidos
+  (`TERMOS_LIMPEZA`: deluxe, expanded, special, bonus, complete,
+  remaster, clean, explicit, anniversary etc.) antes da chave, singles
+  ficam fora, Units = Sales + piso(Streaming/2) na escala da planilha e
+  o desempate é pelo nome do álbum. O original regenerava todas as
+  semanas varrendo todos os records (por isso demorava); aqui o estado
+  acumulado incremental dá o mesmo resultado sem regenerar o histórico.
+- **Radio e Daegon 100, regras originais do Apps Script**
+  (`docs/apps-script-original-rules.md`, transcrição de `newradio.gs`,
+  `newhot100.gs` e `updatealbum.gs` dos prints de 24/12/2026): pool contínuo de músicas,
+  plays da semana entram no estoque, spins = 25% do estoque, audiência
+  = anterior × 0,90 + spins × 10, teto 100M com regra de estabilidade
+  no topo e fila de no máximo 3 músicas por artista (com bloqueio de
+  entrada quando o artista tinha 3 fortes na semana anterior). O
+  Daegon 100 admite candidata só com Airplay e aplica recorrência de
+  reentradas: mais de 52 semanas só reentra com pontos para o top 25
+  proposto, mais de 20 só para o top 50 proposto. O pool é semeado de
+  `data/charts/state/radio-pool.json` (`seed_radio_pool.py` repete o
+  histórico congelado; a Base bruta não está no repo, então o estoque
+  inicial fora do chart é aproximado) e carregado adiante inteiro no
+  estado do gerador. Payload marca
+  `radio_spins_model.status = original_apps_script_newradio`.
 
 ## Estrutura
 
@@ -46,7 +58,9 @@ comandos escrevem arquivos locais e o workflow decide o que commitar.
   matemática de sales/streaming/pré-venda por música, álbum e artista.
 - `chart_automation/releases.py` — cadastro dinâmico, overrides e fila de
   revisão.
-- `chart_automation/radio.py` — audience e spins provisórios (ver acima).
+- `chart_automation/radio.py` — pool contínuo, spins, audiência, teto e fila originais (ver acima).
+- `docs/apps-script-original-rules.md` — transcrição de `newhot100.gs` e `newradio.gs`.
+- `seed_radio_pool.py` — semeia o pool do rádio repetindo o histórico congelado.
 - `chart_automation/history.py` — histórico congelado em `data/charts/`
   (manifesto tolerante) e estado acumulado (peak, weeks, weeks at #1,
   totais, audience anterior, pré-vendas consumidas).
@@ -137,7 +151,7 @@ uma lista pura desses itens.
 
 **Semana gerada** (`daegon-chart-week/v1`, em `data/charts/AAAA-MM-DD.json`):
 `chart_date`, `status: "official"`, janelas de contagem e streaming,
-`radio_spins_model` (provisório), `detections`, `review_queue_additions`,
+`radio_spins_model` (regra original), `detections`, `review_queue_additions`,
 `warnings`, `state_after` (pré-vendas consumidas e álbuns vistos na
 semana) e `charts` com `daegon_100` (100), `top_100_albums` (100),
 `artist_50` (50), `streaming_songs` (50), `digital_songs_sales` (50),
@@ -148,8 +162,9 @@ seguinte, depois chave).
 
 **Building** (`daegon-building-chart/v1`): mesmo formato de `charts`, com
 `status: "provisional"`, `progress` da semana e fechamento. Sales conta
-desde a sexta, streaming é a janela móvel de 28 dias até hoje, airplay é
-projeção. Não muda estado nem consome pré-venda.
+desde a sexta, streaming é a janela móvel de 28 dias até hoje e o pool
+do rádio é projetado com os sales parciais, sem mudar o estado oficial
+nem consumir pré-venda.
 
 **Histórico congelado** (`data/charts/`): o gerador consome o layout da
 exportação do histórico, manifesto catálogo com `charts[].dates` e
@@ -157,8 +172,7 @@ exportação do histórico, manifesto catálogo com `charts[].dates` e
 hífen: `daegon-100`, `top-100-albums`, `artist-50`, `radio-songs`) e
 semanas em `history/<slug>/<ano>.json`. Nesse layout totais e audience
 vêm na escala da planilha (×1000) e são convertidos para milhões na
-leitura; audience/spins do radio vêm da semana mais recente de
-`history/radio-songs/`. Semanas geradas pela automação ficam em
+leitura; o pool contínuo do rádio vem de `state/radio-pool.json`. Semanas geradas pela automação ficam em
 `generated/AAAA-MM-DD.json` e o estado do gerador em
 `manifest["generator_state"]` (peak/weeks/weeks_at_1/total_units/
 last_rank/last_date por chart, radio, pré-vendas consumidas, álbuns
