@@ -36,6 +36,7 @@ function ensureShell(){
     mobileBtn.id='portalMenuToggle';
     mobileBtn.className='portal-menu-toggle';
     mobileBtn.setAttribute('aria-label','Menu');
+    mobileBtn.setAttribute('aria-controls','portalMobileMenu');
     mobileBtn.innerHTML='<span class="portal-hamb"><span></span><span></span><span></span></span>';
     const mobileMenu=document.createElement('div');
     mobileMenu.id='portalMobileMenu';
@@ -48,16 +49,10 @@ function ensureShell(){
     mobileBtn.setAttribute('aria-expanded','false');
     mobileMenu.setAttribute('aria-hidden','true');
     mobileMenu.style.display='none';
+    if('inert' in mobileMenu)mobileMenu.inert=true;
     mobileBtn.onclick=()=>{
-      const willOpen=!mobileMenu.classList.contains('open');
-      if(willOpen){
-        mobileMenu.style.display='';
-        mobileMenu.setAttribute('aria-hidden','false');
-        mobileMenu.classList.add('open');
-      }else{
-        closePortalMenu();
-      }
-      mobileBtn.setAttribute('aria-expanded',willOpen?'true':'false');
+      if(mobileMenu.classList.contains('open'))closePortalMenu();
+      else openPortalMenu();
     };
     mobileMenu.addEventListener('click',e=>{
       const link=e.target.closest('a[data-portal-link]');

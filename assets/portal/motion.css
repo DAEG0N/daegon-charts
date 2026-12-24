@@ -402,3 +402,128 @@ input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus
   .portal-btn,.portal-topnav a,.global-topnav a,.aw-category-toggle,.orig-select-toggle{min-height:44px}
   .portal-mobile-drawer a,.mobile-drawer a{min-height:44px;display:flex;align-items:center}
 }
+
+/* ============================================================
+   Menu mobile em cortina (2026-12-24): painel desliza da
+   esquerda cobrindo a tela, itens grandes em cascata,
+   hambúrguer vira X. Só transform/opacity/visibility.
+   ============================================================ */
+@media(max-width:767px){
+  html body .site-header .portal-mobile-drawer,
+  html body .global-static-header .mobile-drawer{
+    display:block!important;
+    position:absolute!important;
+    left:0!important;
+    right:0!important;
+    top:100%!important;
+    width:100%!important;
+    height:calc(100dvh - 62px)!important;
+    max-height:calc(100dvh - 62px)!important;
+    overflow-y:auto!important;
+    overscroll-behavior:contain;
+    z-index:130!important;
+    background:#0f0f0f!important;
+    border-top:1px solid #2a2a2a!important;
+    padding:10px 20px 32px!important;
+    opacity:0;
+    visibility:hidden;
+    transform:translateX(-102%);
+    pointer-events:none;
+    animation:none!important;
+    transition:transform 380ms var(--dc-ease),opacity 300ms var(--dc-ease),
+      visibility 0s linear 380ms;
+    will-change:transform;
+  }
+  html body .site-header .portal-mobile-drawer.open,
+  html body .global-static-header .mobile-drawer.open{
+    opacity:1;
+    visibility:visible;
+    transform:translateX(0);
+    pointer-events:auto;
+    transition:transform 380ms var(--dc-ease),opacity 300ms var(--dc-ease),
+      visibility 0s;
+  }
+  html body .site-header .portal-mobile-drawer a,
+  html body .global-static-header .mobile-drawer a{
+    display:flex!important;
+    align-items:center!important;
+    min-height:56px!important;
+    padding:16px 2px!important;
+    border-bottom:1px solid #2a2a2a!important;
+    color:#f5f5f5!important;
+    text-decoration:none!important;
+    font-size:19px!important;
+    font-weight:800!important;
+    line-height:1.15!important;
+    text-transform:uppercase!important;
+    letter-spacing:.06em!important;
+    opacity:0;
+    transform:translateY(14px);
+    transition:opacity 260ms var(--dc-ease),transform 320ms var(--dc-ease),
+      color var(--dc-dur-1) var(--dc-ease);
+  }
+  html body .site-header .portal-mobile-drawer.open a,
+  html body .global-static-header .mobile-drawer.open a{
+    opacity:1;
+    transform:translateY(0);
+  }
+  html body .site-header .portal-mobile-drawer.open a:nth-child(1),
+  html body .global-static-header .mobile-drawer.open a:nth-child(1){transition-delay:70ms,70ms,0ms}
+  html body .site-header .portal-mobile-drawer.open a:nth-child(2),
+  html body .global-static-header .mobile-drawer.open a:nth-child(2){transition-delay:105ms,105ms,0ms}
+  html body .site-header .portal-mobile-drawer.open a:nth-child(3),
+  html body .global-static-header .mobile-drawer.open a:nth-child(3){transition-delay:140ms,140ms,0ms}
+  html body .site-header .portal-mobile-drawer.open a:nth-child(4),
+  html body .global-static-header .mobile-drawer.open a:nth-child(4){transition-delay:175ms,175ms,0ms}
+  html body .site-header .portal-mobile-drawer.open a:nth-child(5),
+  html body .global-static-header .mobile-drawer.open a:nth-child(5){transition-delay:210ms,210ms,0ms}
+  html body .site-header .portal-mobile-drawer.open a:nth-child(6),
+  html body .global-static-header .mobile-drawer.open a:nth-child(6){transition-delay:245ms,245ms,0ms}
+  html body .site-header .portal-mobile-drawer.open a:nth-child(7),
+  html body .global-static-header .mobile-drawer.open a:nth-child(7){transition-delay:280ms,280ms,0ms}
+  html body .site-header .portal-mobile-drawer.open a:nth-child(8),
+  html body .global-static-header .mobile-drawer.open a:nth-child(8){transition-delay:315ms,315ms,0ms}
+  html body .site-header .portal-mobile-drawer.open a:nth-child(n+9),
+  html body .global-static-header .mobile-drawer.open a:nth-child(n+9){transition-delay:350ms,350ms,0ms}
+  html body .site-header .portal-mobile-drawer a:hover,
+  html body .site-header .portal-mobile-drawer a:focus-visible,
+  html body .global-static-header .mobile-drawer a:hover,
+  html body .global-static-header .mobile-drawer a:focus-visible{
+    color:#FF6D00!important;
+  }
+  /* Hambúrguer vira X */
+  .portal-hamb,.global-static-header .hamb{position:relative}
+  .portal-hamb span,.global-static-header .hamb span{
+    transition:transform 300ms var(--dc-ease),opacity 200ms var(--dc-ease);
+    transform-origin:center;
+  }
+  #portalMenuToggle[aria-expanded="true"] .portal-hamb span:nth-child(1),
+  #globalMenuToggle[aria-expanded="true"] .hamb span:nth-child(1){
+    transform:translateY(7px) rotate(45deg);
+  }
+  #portalMenuToggle[aria-expanded="true"] .portal-hamb span:nth-child(2),
+  #globalMenuToggle[aria-expanded="true"] .hamb span:nth-child(2){
+    opacity:0;transform:scaleX(0);
+  }
+  #portalMenuToggle[aria-expanded="true"] .portal-hamb span:nth-child(3),
+  #globalMenuToggle[aria-expanded="true"] .hamb span:nth-child(3){
+    transform:translateY(-7px) rotate(-45deg);
+  }
+}
+@media(min-width:768px){
+  html body .site-header .portal-mobile-drawer,
+  html body .global-static-header .mobile-drawer{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html body .site-header .portal-mobile-drawer,
+  html body .global-static-header .mobile-drawer,
+  html body .site-header .portal-mobile-drawer a,
+  html body .global-static-header .mobile-drawer a,
+  .portal-hamb span,.global-static-header .hamb span{
+    transition:none!important;
+  }
+  html body .site-header .portal-mobile-drawer a,
+  html body .global-static-header .mobile-drawer a{
+    opacity:1;transform:none;
+  }
+}

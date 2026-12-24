@@ -177,20 +177,52 @@ function isHandled(pathname=cleanPath()){
   if(!p.length)return true;
   return PORTAL_ROUTES.has(p[0]) && p[0]!=='chart';
 }
-function closePortalMenu(){
+let portalMenuCloseTimer=null;
+function openPortalMenu(){
+  const menu=document.getElementById('portalMobileMenu');
+  const btn=document.getElementById('portalMenuToggle');
+  if(!menu)return;
+  if(portalMenuCloseTimer){clearTimeout(portalMenuCloseTimer);portalMenuCloseTimer=null}
+  menu.style.removeProperty('display');
+  menu.removeAttribute('hidden');
+  if('inert' in menu)menu.inert=false;
+  menu.setAttribute('aria-hidden','false');
+  // Force reflow so the off-canvas state paints before sliding in.
+  void menu.offsetWidth;
+  menu.classList.add('open');
+  if(btn)btn.setAttribute('aria-expanded','true');
+  document.documentElement.classList.add('menu-open');
+  document.body.classList.add('menu-open');
+  document.body.style.overflow='hidden';
+}
+function closePortalMenu(instant=false){
   const menu=document.getElementById('portalMobileMenu');
   const btn=document.getElementById('portalMenuToggle');
   const globalDrawer=document.getElementById('globalMobileDrawer');
   const globalBtn=document.getElementById('globalMenuToggle');
-  if(menu){
+  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(menu&&menu.classList.contains('open')){
     menu.classList.remove('open');
+    if('inert' in menu)menu.inert=true;
+    if(portalMenuCloseTimer)clearTimeout(portalMenuCloseTimer);
+    const finish=()=>{
+      portalMenuCloseTimer=null;
+      if(!menu.classList.contains('open')){
+        menu.setAttribute('aria-hidden','true');
+        menu.style.display='none';
+      }
+    };
+    if(instant===true||reduced)finish();
+    else portalMenuCloseTimer=setTimeout(finish,420);
+  }else if(menu){
     menu.setAttribute('aria-hidden','true');
-    menu.style.display='none';
+    if(instant===true)menu.style.display='none';
   }
   if(btn)btn.setAttribute('aria-expanded','false');
   if(globalDrawer){
     globalDrawer.classList.remove('open');
     globalDrawer.setAttribute('aria-hidden','true');
+    if('inert' in globalDrawer)globalDrawer.inert=true;
   }
   if(globalBtn)globalBtn.setAttribute('aria-expanded','false');
   document.documentElement.classList.remove('menu-open');
