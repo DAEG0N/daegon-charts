@@ -3,7 +3,7 @@
    shared across portal modules. See assets/portal/README.md. */
 'use strict';
 const AWARD_SHEET='1DNb6uYi6K231-fhrSt3XPlaag8eG9ZFVHhvSXyjWCuk';
-const AWARD_GIDS={2017:'0',2018:'912023648',2019:'221365296',2020:'1123138246',2021:'919977085',2022:'2065423547',2023:'1803569858',2024:'1350904783',2025:'1189047483'};
+const AWARD_GIDS={2017:'0',2018:'912023648',2019:'221365296',2020:'1123138246',2021:'919977085',2022:'2065423547',2023:'1803569858',2024:'1350904783',2025:'1189047483',2026:'1379278611'};
 const AWARD_YEARS=Object.keys(AWARD_GIDS).map(Number).sort((a,b)=>b-a);
 const awardCache=new Map(),awardInflight=new Map();
 let awardsAllPromise=null,awardsArtistsCache=null;
@@ -170,6 +170,8 @@ function aw2Edition(data){
   const cats=(data.order.length?data.order:Object.keys(data.categories)).filter(cat=>(data.categories[cat]||[]).length);
   const sections=cats.map(cat=>'<section class="aw2-category" id="aw2-cat-'+awardSlug(cat)+'"><h2>'+esc(cat)+'</h2><div class="aw2-grid">'+
     data.categories[cat].map(n=>aw2Card(cat,n)).join('')+'</div></section>').join('');
+  const hasWinners=cats.some(cat=>data.categories[cat].some(n=>n.status==='Winner'));
+  if(!hasWinners)return sections;
   const rows=cats.map(cat=>{
     const w=data.categories[cat].find(n=>n.status==='Winner')||data.categories[cat][0];
     return '<div class="aw2-winner-row"><div class="aw2-winner-cat">'+esc(cat)+'</div><div class="aw2-winner-artist">'+aw2ArtistLine(w)+'</div>'+
@@ -220,7 +222,7 @@ function awardStatsView(all){
     '<div><strong>'+x[0].toLocaleString('en-US')+'</strong><span>'+x[1]+'</span></div>').join('')+'</div><div class="aw-stat-lists"><section><h3><i class="fas fa-trophy"></i> Most Wins</h3>'+ranked(mostWins)+'</section><section><h3><i class="fas fa-list"></i> Most Nominations</h3>'+ranked(mostNoms)+'</section></div>';
 }
 function awardAbout(){
-  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2025.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
+  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2026.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
 }
 const awardArtistArtCache=new Map();
 function awardArtistArtwork(artistName){

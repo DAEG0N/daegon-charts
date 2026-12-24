@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daegon Awards 2026 | Daegon Charts</title>
+  <meta name="description" content="Nominees of the 2026 Daegon Music Awards edition.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="author" content="Daegon Charts">
+  <meta property="og:title" content="Daegon Awards 2026 | Daegon Charts">
+  <meta property="og:description" content="Nominees of the 2026 Daegon Music Awards edition.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Daegon Charts">
+  <meta property="og:image" content="https://i.imgur.com/jaBZ19n.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0f0f0f">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5838624736955714" crossorigin="anonymous"></script>
+  <meta property="og:url" content="https://daegoncharts.com.br/awards/2026">
+  <link rel="canonical" href="https://daegoncharts.com.br/awards/2026">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://docs.google.com" crossorigin>
+  <link rel="preconnect" href="https://kvnzhuwmgadqicixbzvb.supabase.co" crossorigin>
+  <link rel="dns-prefetch" href="//itunes.apple.com">
+  <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  </noscript>
+  <script>
+    (function(){
+      try{
+        var t=localStorage.getItem('theme');
+        if(t!=='light') document.documentElement.classList.add('dark');
+      }catch(e){}
+    })();
+  </script>
+  <style id="daegon-motion-v1">
+    html::before{content:"";position:fixed;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#FF6D00,#FFB54A);z-index:2147483647;pointer-events:none;opacity:0;transform:scaleX(var(--dc-progress,0));transform-origin:left;transition:transform .22s cubic-bezier(.2,.75,.25,1),opacity .18s}
+    html.dc-loading::before{opacity:1;box-shadow:0 0 7px #FF6D0066}
+    @keyframes dc-enter{from{opacity:.78;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+    .dc-enter{animation:dc-enter .22s cubic-bezier(.2,.75,.25,1) both}
+    button,a,[role="button"]{touch-action:manipulation}
+    .gold-btn,.filter,.action,.week-picker-button,.chart-nav button,.mobile-more-charts,.mobile-active-chart,.portal-btn,.portal-topnav a,.portal-menu-toggle,.theme-btn{transition:background-color .16s,color .16s,border-color .16s,opacity .16s,transform .16s}
+    .gold-btn:not(:disabled):active,.filter:active,.action:active,.week-picker-button:active,.chart-nav button:active,.mobile-more-charts:active,.portal-btn:active,.theme-btn:active{transform:scale(.97)}
+    .dc-art-reveal{animation:dc-enter .2s ease-out both}
+    @media(prefers-reduced-motion:reduce){html::before{transition:none}.dc-enter,.dc-art-reveal{animation:none!important}button,a,[role="button"]{transition:none!important}}
+  </style>
+  <script>
+    (function(){
+      const root=document.documentElement;let serial=0,timers=[];
+      const clear=()=>{timers.forEach(clearTimeout);timers=[]};
+      const width=n=>root.style.setProperty('--dc-progress',String(n));
+      const motion={
+        begin(){const id=++serial;clear();root.classList.add('dc-loading');width(.09);[[200,.35],[650,.62],[1600,.82],[5000,.92]].forEach(([ms,n])=>timers.push(setTimeout(()=>{if(id===serial)width(n)},ms)));return id},
+        current(id){return id===serial},
+        finish(id){if(id!==serial)return;clear();width(1);timers.push(setTimeout(()=>{if(id===serial){root.classList.remove('dc-loading');timers.push(setTimeout(()=>{if(id===serial)width(0)},220))}},180))},
+        reveal(el){if(!el)return;el.classList.remove('dc-enter');requestAnimationFrame(()=>{if(el.isConnected)el.classList.add('dc-enter')})}
+      };
+      window.DaegonMotion=motion;motion.begin();
+      // Artwork lookup is distinct from browser image lazy loading: only resolve nearby/visible tiles.
+      const targets=new WeakMap(),jobs=new Map(),queue=[],pending=new Set();let active=0,pruning=false;
+      function pump(){while(active<5&&queue.length){const task=queue.shift();if(!task.node.isConnected){targets.delete(task.node);continue}active++;Promise.resolve().then(task.run).catch(()=>{}).finally(()=>{active--;pump()})}}
+      const start=node=>{const run=targets.get(node);if(!run)return;observer?.unobserve(node);pending.delete(node);queue.push({node,run});pump()};
+      const observer='IntersectionObserver' in window?new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting)start(entry.target)},{rootMargin:'450px 0px'}):null;
+      window.DaegonArtwork={
+        observe(node,run){if(!node||targets.has(node)||node.querySelector('img'))return;targets.set(node,run);if(observer){pending.add(node);observer.observe(node);if(!pruning){pruning=true;requestAnimationFrame(()=>{pruning=false;for(const old of pending){if(!old.isConnected){observer.unobserve(old);pending.delete(old);targets.delete(old)}}})}}else start(node)},
+        resolve(entry,cfg,resolver){const key=JSON.stringify([cfg.kind,entry.name,entry.artist||entry.name,entry.album||'']);if(jobs.has(key))return jobs.get(key);const job=Promise.resolve().then(()=>resolver(entry,cfg));jobs.set(key,job);job.finally(()=>{if(jobs.get(key)===job)jobs.delete(key)}).catch(()=>{});return job}
+      };
+      // IndexedDB avoids the small synchronous sessionStorage quota for multi-year archives.
+      let database;
+      function db(){if(!('indexedDB' in window))return Promise.resolve(null);if(!database)database=new Promise(resolve=>{try{const request=indexedDB.open('daegon-performance-v1',1);request.onupgradeneeded=()=>request.result.createObjectStore('csv');request.onsuccess=()=>resolve(request.result);request.onerror=request.onblocked=()=>resolve(null)}catch{resolve(null)}});return database}
+      window.DaegonCsvCache={
+        async get(key){try{const d=await db();if(!d)return null;return await new Promise(resolve=>{const req=d.transaction('csv').objectStore('csv').get(key);req.onsuccess=()=>resolve(req.result||null);req.onerror=()=>resolve(null)})}catch{return null}},
+        async put(key,value){try{const d=await db();if(d)d.transaction('csv','readwrite').objectStore('csv').put(value,key)}catch{}}
+      };
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/chart-app-base.css?v=20261224-shared-v2">
+  <link rel="stylesheet" href="/assets/portal/core.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/portal/responsive.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/portal/period.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/portal/detail.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/portal/parity.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/portal/awards.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/portal/chart-beat.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/portal/awards-edition.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/portal/motion.css?v=20261224-portal-modules-v7">
+  <link rel="stylesheet" href="/assets/chart-app.css?v=20261224-shared-v2">
+  <style id="exact-chart-card-override">.exact-chart-card{border:1px solid var(--border);background:var(--card)}</style>
+
+<!-- YEC_GOAT_MOBILE_CRITICAL_V17 -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- WEEKLY_SKELETON_V26 -->
+
+
+<!-- WEEKLY_ARTIST_FINAL_PARITY_V31 -->
+
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"WebSite",
+        "@id":"https://daegoncharts.com.br/#website",
+        "url":"https://daegoncharts.com.br/",
+        "name":"Daegon Charts",
+        "description":"Independent weekly music charts and historical chart archive.",
+        "inLanguage":"en"
+      },
+      {
+        "@type":"Organization",
+        "@id":"https://daegoncharts.com.br/#publisher",
+        "name":"Daegon Charts",
+        "url":"https://daegoncharts.com.br/",
+        "logo":{"@type":"ImageObject","url":"https://i.imgur.com/jaBZ19n.png"}
+      }
+    ]
+  }
+  </script>
+<!-- PERFORMANCE_RENDERING_V34 -->
+
+
+<script>
+  let chartImageLibraryPromise;
+  function ensureChartImageLibrary(){
+    if(!document.getElementById('dc-inter-font')){const l=document.createElement('link');l.id='dc-inter-font';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap';document.head.appendChild(l)}
+    const fontsReady=document.fonts?.load?Promise.allSettled([400,600,700,800,900].map(w=>document.fonts.load(w+' 32px Inter'))):Promise.resolve();
+    if(window.htmlToImage?.toPng)return fontsReady.then(()=>undefined);
+    if(!chartImageLibraryPromise)chartImageLibraryPromise=new Promise((resolve,reject)=>{
+      const script=document.createElement('script');
+      script.src='https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.min.js';
+      script.onload=()=>window.htmlToImage?.toPng?fontsReady.then(resolve,resolve):reject(new Error('Image export unavailable'));
+      script.onerror=()=>{script.remove();reject(new Error('Image export unavailable'))};
+      document.head.appendChild(script);
+    }).catch(err=>{chartImageLibraryPromise=null;throw err});
+    return chartImageLibraryPromise;
+  }
+</script>
+
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="shell">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="weekly-label">WEEKLY CHARTS</div>
+      <div class="brand"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-word">aegon charts</span></div>
+      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle theme" aria-pressed="false"><i class="fas fa-sun" aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <div class="page" id="main-content" tabindex="-1">
+    <div class="layout" id="weeklyView" hidden>
+      <aside class="sidebar">
+    <div id="desktopChartNav" class="chart-nav desktop-chart-nav"></div>
+    <div class="mobile-chart-nav">
+      <button id="mobileActiveChart" class="mobile-active-chart" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mobileChartMenu"></button>
+      <button id="mobileMoreCharts" class="mobile-more-charts" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mobileChartMenu">+ More Charts</button>
+      <div id="mobileChartMenu" class="mobile-chart-menu" role="menu" aria-label="Charts"></div>
+    </div>
+  </aside>
+      <main class="main">
+        <div class="title-row">
+          <div>
+            <h1 id="chartTitle"></h1>
+            <div id="dateLabel" class="date-label"></div>
+          </div>
+          <div id="chartImageTools" class="chart-image-tools">
+            <button id="chartImageBtn" class="chart-image-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="chartImageMenu">
+              <i class="fas fa-image" aria-hidden="true"></i>
+              <span>Generate Image</span>
+              <i class="fas fa-chevron-down image-chevron" aria-hidden="true"></i>
+            </button>
+            <div id="chartImageMenu" class="chart-image-menu" role="menu" aria-label="Generate chart image">
+              <button type="button" data-image-mode="top10"><i class="fas fa-list-ol" aria-hidden="true"></i><span>Top 10</span></button>
+              <button type="button" data-image-mode="full"><i class="fas fa-table-list" aria-hidden="true"></i><span>Full Chart</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-nav">
+          <div class="week-label">Chart Week</div>
+          <div class="week-controls">
+            <button id="prevBtn" class="gold-btn" type="button" aria-label="Previous chart week"><i class="fas fa-chevron-left" aria-hidden="true"></i> Prev</button>
+            <div id="weekPicker" class="week-picker">
+              <button id="weekPickerButton" class="week-picker-button" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="weekPickerMenu">
+                <span id="weekPickerLabel">Select week</span>
+                <i id="weekPickerChevron" class="fas fa-chevron-down"></i>
+              </button>
+              <div id="weekPickerMenu" class="week-picker-menu" role="group" aria-label="Chart weeks"></div>
+            </div>
+            <button id="nextBtn" class="gold-btn" type="button" aria-label="Next chart week">Next <i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+        <div id="filters" class="filters">
+          <button class="filter active" type="button" data-filter="all" aria-pressed="true">ALL</button>
+          <button class="filter" type="button" data-filter="debut" aria-pressed="false">NEW</button>
+          <button class="filter" type="button" data-filter="re" aria-pressed="false">RE</button>
+          <button class="filter" type="button" data-filter="rising" aria-label="Show rising entries" aria-pressed="false"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+          <button class="filter" type="button" data-filter="falling" aria-label="Show falling entries" aria-pressed="false"><i class="fas fa-arrow-down" aria-hidden="true"></i></button>
+          <button class="filter" type="button" data-filter="static" aria-label="Show entries with no movement" aria-pressed="false"><i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+          <div class="color-control">
+            <button id="colorToggle" class="filter" type="button" title="Color movements" aria-label="Color movements" aria-pressed="false"><i class="fas fa-palette" aria-hidden="true"></i></button>
+            <div class="color-legend" role="tooltip">
+              <div class="color-legend-title">Color Legend</div>
+              <div class="color-legend-row"><span class="color-swatch legend-new"></span><span>New entry</span></div>
+              <div class="color-legend-row"><span class="color-swatch legend-re"></span><span>Re-entry</span></div>
+              <div class="color-legend-row"><span class="color-swatch legend-up-small"></span><span>Up (small)</span></div>
+              <div class="color-legend-row"><span class="color-swatch legend-up-big"></span><span>Up (+10 or more)</span></div>
+              <div class="color-legend-row"><span class="color-swatch legend-down-small"></span><span>Down (small)</span></div>
+              <div class="color-legend-row"><span class="color-swatch legend-down-big"></span><span>Down (-10 or more)</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="content" class="chart-list"><div class="loader-wrap" role="status" aria-label="Loading chart"><div class="loader" aria-hidden="true"></div></div></div>
+        <div id="dropouts"></div>
+
+        <div class="week-nav bottom-week-nav">
+          <div class="week-controls">
+            <button id="prevBtnBottom" class="gold-btn bottom-nav-btn" type="button" aria-label="Previous chart week"><i class="fas fa-chevron-left" aria-hidden="true"></i> Prev</button>
+            <button id="nextBtnBottom" class="gold-btn bottom-nav-btn" type="button" aria-label="Next chart week">Next <i class="fas fa-chevron-right" aria-hidden="true"></i></button>
+          </div>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <section class="site-about-note global-site-about" aria-labelledby="global-about-chart-heading">
+    <h2 id="global-about-chart-heading">About Daegon Charts</h2>
+    <p>Daegon Charts is an independent music-ranking project and historical archive. The weekly pages organize songs, albums and artists into original rankings and preserve chart movement, peak, weeks charted, weeks at number one and historical chart runs.</p>
+    <p>The project combines structured music-performance data with a consistent chart methodology designed for continuity across weeks and years. It is not affiliated with Billboard, Spotify, Last.fm or any record label. Learn more about how the rankings are built in the <a href="/methodology">methodology</a>.</p>
+  </section>
+
+  <footer class="site-footer">
+    <nav class="footer-links" aria-label="Site information">
+      <a href="/about">About</a>
+      <a href="/methodology">Methodology</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/contact">Contact</a>
+      <a href="/terms">Terms</a>
+    </nav>
+    <div class="footer-copy">Daegon Charts — independent weekly music charts and historical archive.</div>
+  </footer>
+  <button id="backTop" class="back-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+</div>
+
+<script src="/assets/chart-app.js?v=20261224-shared-v2" data-profile="modern" data-credit-mode="explicit-only" data-artist-art="square-deezer" data-chart-image-ghost="wide"></script>
+<script src="/assets/portal/core.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/shell.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/home.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/entity.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/period-data.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/period-ui.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/indexes.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/period-detail.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/chart-beat.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/awards.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/discover.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/router.js?v=20261224-portal-modules-v7"></script>
+<script src="/assets/portal/motion.js?v=20261224-portal-modules-v7"></script>
+</body>
+</html>
+

@@ -241,10 +241,16 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://daegoncharts.com.br/awards/2025</loc>
+    <loc>https://daegoncharts.com.br/awards/2026</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://daegoncharts.com.br/awards/2025</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://daegoncharts.com.br/awards/2024</loc>
