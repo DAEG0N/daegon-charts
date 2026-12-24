@@ -1920,3 +1920,63 @@ html.dark .ct-cal-latest{border-color:var(--accent);color:var(--accent)}
 @media(prefers-reduced-motion:reduce){
   .ct-cal-day,.ct-cal-cell,.ct-cal-month,.ct-cal-arrow{transition:none}
 }
+
+/* generate-panel-fix-v53 2026-12-24: the generate-image menu is a fixed
+   toolbar panel positioned by JS (centered under the share icon), but
+   the old mobile menu rule still applied left:50% + translateX(-50%),
+   shifting it half its width left and cutting the Top 10 / Full Chart
+   buttons off-screen. Zero the transform inside the toolbar and give
+   the buttons explicit, legible colors in both themes. */
+body.dc-chart-toolbar .ct-graybar .chart-image-menu{
+  transform:none!important;
+  animation:none!important;
+  opacity:1!important;
+  visibility:visible!important;
+  left:auto;
+  right:auto;
+  box-sizing:border-box;
+  max-width:calc(100vw - 24px);
+  background:var(--card);
+  color:var(--foreground);
+  border:1px solid var(--border);
+  padding:6px;
+}
+body.dc-chart-toolbar .ct-graybar .chart-image-tools.open .chart-image-menu{display:block}
+body.dc-chart-toolbar .ct-graybar .chart-image-menu button{
+  width:100%;
+  min-height:52px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px 14px;
+  border:0;
+  border-bottom:1px solid var(--border);
+  background:var(--card);
+  color:var(--foreground);
+  font-family:inherit;
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  text-align:left;
+  cursor:pointer;
+  opacity:1;
+  visibility:visible;
+}
+body.dc-chart-toolbar .ct-graybar .chart-image-menu button:last-child{border-bottom:0}
+body.dc-chart-toolbar .ct-graybar .chart-image-menu button i{color:var(--accent);font-size:15px}
+@media(hover:hover) and (pointer:fine){
+  body.dc-chart-toolbar .ct-graybar .chart-image-menu button:hover{background:var(--muted);color:var(--foreground)}
+}
+body.dc-chart-toolbar .ct-graybar .chart-image-menu button:focus-visible{
+  outline:3px solid #ff6d00;
+  outline-offset:-3px;
+}
+html.dark body.dc-chart-toolbar .ct-graybar .chart-image-menu,
+html.dark body.dc-chart-toolbar .ct-graybar .chart-image-menu button{
+  background:var(--card);
+  color:var(--foreground);
+}
+@media(prefers-reduced-motion:reduce){
+  body.dc-chart-toolbar .ct-graybar .chart-image-menu{transition:none!important;animation:none!important}
+}
