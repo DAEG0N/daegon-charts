@@ -111,7 +111,7 @@ async function renderHome(){
     [['Instagram','https://www.instagram.com/daegoncharts','fab fa-instagram'],
      ['Twitter','https://twitter.com/daegoncharts','fab fa-twitter'],
      ['YouTube','https://www.youtube.com/@daegoncharts','fab fa-youtube']]
-    .map(([name,url,icon])=>'<a href="'+url+'" target="_blank" rel="noopener" aria-label="Daegon Charts on '+name+'"><i class="'+icon+'" aria-hidden="true"></i><span>'+name+' @daegoncharts</span></a>').join('')+'</div>';
+    .map(([name,url,icon])=>'<a href="'+url+'" target="_blank" rel="noopener" aria-label="Daegon Charts on '+name+'"><i class="'+icon+'" aria-hidden="true"></i><span>'+name+' <span class="dc-social-handle">@daegoncharts</span></span></a>').join('')+'</div>';
   const ghost=Array.from({length:6},()=>'<span>Daegon Charts</span>').join('');
   const weekLabel=latestDate?new Date(latestDate+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):'';
   const main='<div class="ref-home-hero dc-home-hero"><div class="dc-home-ghost" aria-hidden="true"><div class="dc-home-ghost-track">'+ghost+'</div></div><h1>Daegon Charts</h1>'+socialLinks('dc-home-social')+'</div>'+
