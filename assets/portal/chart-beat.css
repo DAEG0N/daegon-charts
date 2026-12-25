@@ -226,3 +226,77 @@ html.dark .week-picker-button:focus-visible{
   outline-offset:2px;
 }
 
+
+/* Chart Beat hero + tabs (2026-12-25): ghost contained behind the title,
+   compact side-by-side tabs with a sliding indicator, editorial first.
+   Scoped to .beat-ref-page so other ref-hero pages keep their look. */
+.beat-ref-page .beat-hero{
+  position:relative;text-align:center;overflow:hidden;
+  padding:34px 0 20px;margin-bottom:6px;
+}
+.beat-ref-page .beat-hero-ghost{
+  position:absolute;left:0;right:0;top:10px;height:84px;
+  display:flex;align-items:center;justify-content:flex-start;
+  overflow:hidden;pointer-events:none;user-select:none;
+}
+.beat-ref-page .beat-hero-ghost-track{
+  display:flex;width:max-content;will-change:transform;
+  animation:dc-home-ghost-slide 46s linear infinite;
+  font-size:70px;font-weight:900;line-height:1.12;
+  color:var(--foreground);opacity:.07;
+  text-transform:uppercase;letter-spacing:-.04em;white-space:nowrap;
+}
+.beat-ref-page .beat-hero-ghost-track>span{padding-right:.45em}
+.beat-ref-page .beat-hero h1{
+  position:relative;z-index:1;margin:0;
+  font-size:clamp(40px,6vw,64px);line-height:1.02;font-weight:900;
+  letter-spacing:-.03em;text-transform:uppercase;color:var(--accent);
+}
+.beat-ref-page .beat-hero p{
+  position:relative;z-index:1;margin:10px auto 0;max-width:52ch;
+  font-size:15px;line-height:1.5;color:var(--muted-foreground);
+}
+@media(prefers-reduced-motion:reduce){
+  .beat-ref-page .beat-hero-ghost-track{animation:none;transform:none}
+}
+.beat-ref-page .beat-ref-tabs{
+  position:relative;display:flex;flex-wrap:nowrap;gap:2px;
+  overflow-x:auto;overscroll-behavior-x:contain;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+  margin:0 0 22px;padding:0 2px;
+  border-bottom:1px solid var(--border);
+}
+.beat-ref-page .beat-ref-tabs::-webkit-scrollbar{display:none}
+.beat-ref-page .beat-ref-tabs a{
+  flex:0 0 auto;width:auto;min-height:44px;padding:10px 13px;
+  border:0;border-radius:0;background:transparent;
+  color:var(--muted-foreground);font-size:13px;font-weight:750;
+  white-space:nowrap;transition:color .16s ease;
+}
+.beat-ref-page .beat-ref-tabs a:hover{color:var(--foreground);border-color:transparent}
+.beat-ref-page .beat-ref-tabs a.active{background:transparent;color:var(--accent)}
+.beat-ref-page .beat-tabs-indicator{
+  position:absolute;left:0;bottom:-1px;height:3px;width:0;
+  background:var(--accent);border-radius:2px;pointer-events:none;
+  transform:translateX(0);transition:transform .28s cubic-bezier(.2,.75,.25,1),width .28s cubic-bezier(.2,.75,.25,1);
+}
+@media(prefers-reduced-motion:reduce){
+  .beat-ref-page .beat-tabs-indicator{transition:none}
+}
+.beat-ref-page .beat-ref-article h2{color:var(--foreground)}
+.beat-ref-page .beat-ref-date{
+  color:var(--accent);font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+}
+@media(max-width:900px){
+  .beat-ref-page .beat-ref-articles{order:1}
+  .beat-ref-page .beat-ref-archive{order:2}
+}
+@media(max-width:600px){
+  .beat-ref-page .beat-hero{padding:26px 0 16px;margin-bottom:2px}
+  .beat-ref-page .beat-hero-ghost{top:8px;height:66px}
+  .beat-ref-page .beat-hero-ghost-track{font-size:54px}
+  .beat-ref-page .beat-hero h1{font-size:40px}
+  .beat-ref-page .beat-hero p{font-size:13.5px;margin-top:8px;padding:0 8px}
+  .beat-ref-page .beat-ref-tabs{display:flex;gap:0;margin-bottom:16px}
+  .beat-ref-page .beat-ref-tabs a{width:auto;padding:10px 11px;font-size:12.5px}
+}

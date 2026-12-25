@@ -12,9 +12,40 @@ const CHART_BEAT_BLOGS={
   topStreamingAlbums:{title:'Top Streaming Albums',chart:'topStreamingAlbums'},
   topAlbumSales:{title:'Top Album Sales',chart:'topAlbumSales'}
 };
-const chartBeatTabStyle=document.createElement('style');
-chartBeatTabStyle.textContent='.beat-ref-tabs{flex-wrap:wrap;gap:8px!important}.beat-ref-tabs a{white-space:nowrap;flex-shrink:0}@media(max-width:700px){.beat-ref-tabs{flex-wrap:nowrap!important;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;-webkit-overflow-scrolling:touch;padding-bottom:6px;justify-content:flex-start!important}.beat-ref-tabs a{flex:0 0 auto}}';
-document.head.appendChild(chartBeatTabStyle);
+// Beat hero: animated ghost contained behind the title only, subtitle clear
+// below it (same pattern as the home hero). Tabs are compact side-by-side
+// with a sliding indicator; the previous tab rect is kept so the indicator
+// glides across the re-render when switching charts.
+let beatTabPrevRect=null;
+function beatHero(){
+  const ghost=Array.from({length:6},()=>'<span>Chart Beat</span>').join('');
+  return '<div class="beat-hero"><div class="beat-hero-ghost" aria-hidden="true"><div class="beat-hero-ghost-track">'+ghost+'</div></div><h1>Chart Beat</h1><p>Stories, analysis and insights from the charts</p></div>';
+}
+function positionBeatTabsIndicator(animateFromPrev){
+  const nav=portalEl.querySelector('.beat-ref-tabs');
+  if(!nav)return;
+  const active=nav.querySelector('a.active');
+  const indicator=nav.querySelector('.beat-tabs-indicator');
+  if(!active||!indicator)return;
+  const place=(left,width)=>{
+    indicator.style.width=width+'px';
+    indicator.style.transform='translateX('+left+'px)';
+  };
+  const left=active.offsetLeft,width=active.offsetWidth;
+  if(animateFromPrev&&beatTabPrevRect){
+    const prev=beatTabPrevRect;beatTabPrevRect=null;
+    indicator.style.transition='none';
+    place(prev.left,prev.width);
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      indicator.style.transition='';
+      place(left,width);
+    }));
+  }else{
+    beatTabPrevRect=null;
+    place(left,width);
+  }
+  active.scrollIntoView({block:'nearest',inline:'nearest'});
+}
 // Prepared editorial JSON is the only publication source. No runtime text generation.
 const chartBeatCache=new Map();
 let chartBeatBundlePromise=null;
@@ -96,7 +127,7 @@ async function renderChartBeat(){
     setMode(true);
     if(!chartBeatCache.has(active)){
       if(routeStamp!==routeEpoch)return;
-      portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+refHero('BEAT','Chart Beat','Stories, analysis and insights from the charts')+'<div class="beat-ref-loading">Loading articles…</div></div>');
+      portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+beatHero()+'<div class="beat-ref-loading">Loading articles…</div></div>');
     }
     setMeta('Chart Beat','Stories, analysis and insights from the charts.','/chart-beat');
     let posts;
@@ -104,7 +135,7 @@ async function renderChartBeat(){
     catch(error){
       if(serial!==sequence)return;
       if(routeStamp!==routeEpoch)return;
-      portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+refHero('BEAT','Chart Beat','Stories, analysis and insights from the charts')+'<div class="portal-empty">Unable to load Chart Beat articles. '+esc(error.message||'')+' <button type="button" id="beatRetry">Try again</button></div></div>');
+      portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+beatHero()+'<div class="portal-empty">Unable to load Chart Beat articles. '+esc(error.message||'')+' <button type="button" id="beatRetry">Try again</button></div></div>');
       portalEl.querySelector('#beatRetry').onclick=()=>{chartBeatCache.delete(active);chartBeatBundlePromise=null;render()};
       return;
     }
@@ -141,16 +172,19 @@ async function renderChartBeat(){
         relatedLink+'</article>';
     };
     const backToArticles=requestedArticle?'<a class="beat-ref-related" href="'+appHref('/chart-beat/'+active)+'" data-portal-link="/chart-beat/'+active+'">← All '+esc(config.title)+' articles</a>':'';
-    const tabs='<nav class="beat-ref-tabs" aria-label="Chart Beat categories">'+Object.entries(CHART_BEAT_BLOGS).map(([key,c])=>'<a href="'+appHref('/chart-beat/'+key)+'" data-beat-blog="'+key+'" class="'+(key===active?'active':'')+'" '+(key===active?'aria-current="page"':'')+'>'+esc(c.title)+'</a>').join('')+'</nav>';
+    const tabs='<nav class="beat-ref-tabs" aria-label="Chart Beat categories">'+Object.entries(CHART_BEAT_BLOGS).map(([key,c])=>'<a href="'+appHref('/chart-beat/'+key)+'" data-beat-blog="'+key+'" class="'+(key===active?'active':'')+'" '+(key===active?'aria-current="page"':'')+'>'+esc(c.title)+'</a>').join('')+'<span class="beat-tabs-indicator" aria-hidden="true"></span></nav>';
     if(routeStamp!==routeEpoch)return;
-    portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+refHero('BEAT','Chart Beat','Stories, analysis and insights from the charts')+tabs+backToArticles+'<div class="beat-ref-layout">'+archive+'<main class="beat-ref-articles">'+(activePosts.length?activePosts.slice(0,visibleCount).map(article).join('')+(activePosts.length>visibleCount?'<button class="beat-ref-more" id="beatMore" type="button">Load more articles ('+(activePosts.length-visibleCount)+' remaining)</button>':''):'<div class="portal-empty">No posts yet.</div>')+'</main></div></div>');
+    portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+beatHero()+tabs+backToArticles+'<div class="beat-ref-layout">'+archive+'<main class="beat-ref-articles">'+(activePosts.length?activePosts.slice(0,visibleCount).map(article).join('')+(activePosts.length>visibleCount?'<button class="beat-ref-more" id="beatMore" type="button">Load more articles ('+(activePosts.length-visibleCount)+' remaining)</button>':''):'<div class="portal-empty">No posts yet.</div>')+'</main></div></div>');
     setMeta(config.title+' - Chart Beat','Stories, analysis and insights from the charts.','/chart-beat/'+active);
     bindLinks();
+    positionBeatTabsIndicator(true);
     const more=document.getElementById('beatMore');
     if(more)more.onclick=()=>{visibleCount+=12;render()};
     portalEl.querySelectorAll('[data-beat-blog]').forEach(el=>el.onclick=e=>{
       e.preventDefault();
       if(active===el.dataset.beatBlog)return;
+      const currentTab=portalEl.querySelector('.beat-ref-tabs a.active');
+      if(currentTab)beatTabPrevRect={left:currentTab.offsetLeft,width:currentTab.offsetWidth};
       active=el.dataset.beatBlog;requestedArticle=null;selectedYear='';selectedMonth='';visibleCount=12;openYears=new Set();
       history.pushState({},'',appHref('/chart-beat/'+active));render();window.scrollTo({top:0,behavior:'smooth'});
     });
