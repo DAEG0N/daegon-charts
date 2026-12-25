@@ -463,4 +463,5 @@
     <priority>0.6</priority>
   </url>
   <url><loc>https://daegoncharts.com.br/data/chart-beat/latest.html</loc></url>
+  <url><loc>https://daegoncharts.com.br/awards</loc></url>
 </urlset>
