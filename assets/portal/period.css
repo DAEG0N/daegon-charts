@@ -996,3 +996,67 @@ body.global-header-canonical.global-bars-weekly.global-site-shell .header-inner{
     display:none!important;
   }
 }
+
+/* Year-End category page in the weekly chart pattern (2026-12-25):
+   white ALL CHARTS bar frozen under the header, animated ghost hero,
+   compact sort/year line and weekly-style rows with credited feats. */
+.yec-cat-page{max-width:920px}
+.yec-cat-bar{
+  position:sticky;top:var(--dc-header-h,62px);z-index:910;
+  height:46px;margin:0 -24px;background:#fff;
+  display:flex;align-items:center;justify-content:flex-end;
+  padding:0 14px;box-sizing:border-box;border-bottom:1px solid #d9d9d9;
+}
+html.dark .yec-cat-bar{background:#ececec;border-bottom-color:#c9c9c9}
+.yec-cat-panel{
+  position:absolute;top:calc(100% + 8px);right:12px;width:min(420px,calc(100vw - 24px));
+  max-height:min(70vh,560px);overflow-y:auto;z-index:950;
+  background:var(--card);color:var(--card-foreground);border:1px solid var(--border);
+  box-shadow:0 24px 48px rgba(0,0,0,.22);padding:8px;box-sizing:border-box;
+  opacity:0;visibility:hidden;transform:translateY(-8px);
+  transition:opacity .24s cubic-bezier(.22,1,.36,1),transform .24s cubic-bezier(.22,1,.36,1),visibility 0s linear .24s;
+}
+.yec-cat-panel.open{opacity:1;visibility:visible;transform:none;transition:opacity .24s cubic-bezier(.22,1,.36,1),transform .24s cubic-bezier(.22,1,.36,1)}
+.yec-cat-panel a{
+  min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 12px;border-left:3px solid transparent;color:var(--foreground);
+  font-size:16px;font-weight:600;text-decoration:none;
+}
+.yec-cat-panel a:hover{background:var(--muted)}
+.yec-cat-panel a.active{border-left-color:var(--accent);font-weight:800}
+.yec-cat-panel a.active i{color:var(--accent)}
+.yec-cat-panel a:focus-visible,.yec-cat-all-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.yec-cat-panel-back{border-top:1px solid var(--border);margin-top:6px;justify-content:flex-start!important;color:var(--muted-foreground)!important;font-size:13px!important;font-weight:800!important;text-transform:uppercase;letter-spacing:.08em}
+.yec-cat-content .orig-hero{padding:28px 0 24px;margin-bottom:8px}
+.yec-cat-content .orig-hero h1{font-size:3rem}
+.yec-cat-content .orig-hero-bg{font-size:3.4rem}
+.yec-cat-content .orig-hero p{margin-top:8px;font-size:14px}
+.yec-cat-controls{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;
+  margin:0 auto 18px;max-width:896px;
+}
+.yec-cat-sort label{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted-foreground)}
+.yec-cat-sort select{
+  min-height:44px;padding:8px 10px;border:1px solid var(--border);
+  background:var(--card);color:var(--foreground);font-size:13px;font-weight:700;
+}
+.yec-cat-controls .orig-period-control{flex-direction:row;align-items:center;gap:8px;margin:0}
+.yec-cat-controls .orig-select-btn{min-width:110px}
+.yec-cat-controls .orig-period-row button.ref-gold{min-height:44px}
+.yec-cat-metrics{
+  display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px;
+  font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--muted-foreground);text-transform:uppercase;
+}
+.yec-cat-metrics strong{color:var(--foreground);font-weight:700}
+@media(max-width:767px){
+  .yec-cat-bar{margin:0 -12px}
+  .yec-cat-panel a{min-height:52px}
+  .yec-cat-content .orig-hero{padding:22px 0 18px}
+  .yec-cat-content .orig-hero h1{font-size:2rem}
+  .yec-cat-content .orig-hero-bg{font-size:2.2rem}
+  .yec-cat-controls{gap:8px}
+  .yec-cat-metrics{font-size:10.5px;gap:3px 10px}
+}
+@media(prefers-reduced-motion:reduce){
+  .yec-cat-panel{transition:none;transform:none}
+}

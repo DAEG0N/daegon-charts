@@ -37,18 +37,24 @@ async function renderPeriod(type,chartSeg){
       const mainMetric=metricLabel;
       const mainNumber=fmtMetricValue(metricLabel,e.totalUnits||0);
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle Year-End details" aria-expanded="'+expanded+'" data-yec-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
+      const artistHtml=kind==='artist'?'':(typeof chartRowArtistHtml==='function'?chartRowArtistHtml(e,kind):artistLink(e.artist||''));
+      const metricParts=[];
+      if(!['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup'].includes(chartSeg)){metricParts.push('PEAK <strong>#'+(e.peak||e.position)+'</strong>');metricParts.push('WEEKS <strong>'+fmtNum(e.weeks)+'</strong>')}
+      if(e.entries!=null)metricParts.push('ENTRIES <strong>'+fmtNum(e.entries)+'</strong>');
+      metricParts.push(esc(mainMetric)+' <strong>'+esc(mainNumber)+'</strong>');
+      const metricLine='<div class="yec-cat-metrics">'+metricParts.map(x=>'<span>'+x+'</span>').join('')+'</div>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
           '<div class="rank-wrap"><div class="rank-num '+(isFirst?'one':'')+'">'+e.position+'</div></div>'+
           '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
-          '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
+          '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistHtml+'</div>':'')+metricLine+'</div>'+
           '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
           '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
-          '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
+          '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistHtml+'</div>':'')+metricLine+
             '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
         '</div>'+
@@ -62,34 +68,28 @@ async function renderPeriod(type,chartSeg){
       '</article>';
     }).join('');
 
-    const mobileNav=
-      '<div class="exact-mobile-only exact-goat-mobile-nav">'+
-        '<a class="exact-goat-mobile-active" href="'+appHref(path)+'?year='+encodeURIComponent(selected)+'">'+esc(cfg.title)+'</a>'+
-        '<button type="button" class="exact-mobile-more" data-yec-more>'+(mobileExpanded?'− Less':'+ More Charts')+'</button>'+
-        '<div class="exact-mobile-more-list '+(mobileExpanded?'open':'')+'">'+
-          visibleIds.filter(id=>id!==chartSeg).map(id=>'<a href="'+appHref('/year-end/'+id)+'?year='+encodeURIComponent(selected)+'">'+esc(officialYearEnd[id]?.title||id)+'</a>').join('')+
+    const allChartsPanel=
+      '<div class="yec-cat-bar">'+
+        '<button type="button" class="ct-all-charts yec-cat-all-btn" data-yec-all-btn aria-haspopup="true" aria-expanded="false" aria-controls="yecAllChartsPanel">All Charts</button>'+
+        '<div class="yec-cat-panel" id="yecAllChartsPanel" role="menu" aria-label="All Year-End charts" aria-hidden="true" inert>'+
+          '<div class="ct-panel-title">Year-End Charts</div>'+
+          visibleIds.map(id=>'<a role="menuitem" href="'+appHref('/year-end/'+id)+'?year='+encodeURIComponent(selected)+'" class="'+(id===chartSeg?'active':'')+'"'+(id===chartSeg?' aria-current="page"':'')+'>'+esc(officialYearEnd[id]?.title||id)+(id===chartSeg?' <i class="fas fa-check" aria-hidden="true"></i>':'')+'</a>').join('')+
+          '<a role="menuitem" class="yec-cat-panel-back" href="'+appHref('/year-end')+'?year='+encodeURIComponent(selected)+'"><i class="fas fa-arrow-left" aria-hidden="true"></i> All Year-End</a>'+
         '</div>'+
       '</div>';
 
-    const desktopNav=
-      '<div class="exact-desktop-only exact-goat-chart-links">'+
-        visibleIds.map(id=>'<a href="'+appHref('/year-end/'+id)+'?year='+encodeURIComponent(selected)+'" class="'+(id===chartSeg?'active':'')+'">'+esc(officialYearEnd[id]?.title||id)+'</a>').join('')+
-      '</div>';
-
     const main=
-      '<div class="exact-goat-page"><div class="exact-goat-flex">'+
-        '<aside class="exact-goat-sidebar">'+
-          '<div class="exact-sidebar-section">'+yecSortSelect(metricLabel.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()),sort,'yecSort')+'</div>'+
-          '<div class="exact-sidebar-section"><div class="exact-sidebar-label">Charts</div>'+mobileNav+desktopNav+'</div>'+
-          '<a class="exact-back-card" href="'+appHref('/year-end')+'?year='+encodeURIComponent(selected)+'"><i class="fas fa-arrow-left"></i> All Year-End</a>'+
-        '</aside>'+
-        '<main class="exact-goat-content">'+
-          '<div class="exact-goat-heading"><div class="exact-goat-bg">Year-End Charts</div><h1>'+esc(cfg.title)+'</h1><p>'+arr.length+' items · '+esc(selected)+'</p></div>'+
-          originalYearControls('Year',years,selected,'detailperiod')+
+      '<div class="exact-goat-page yec-cat-page">'+allChartsPanel+
+        '<main class="exact-goat-content yec-cat-content">'+
+          originalHero('Year-End Charts',cfg.title,arr.length+' items \u00b7 '+selected)+
+          '<div class="yec-cat-controls">'+
+            '<div class="yec-cat-sort">'+yecSortSelect(metricLabel.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()),sort,'yecSort')+'</div>'+
+            originalYearControls('Year',years,selected,'detailperiod')+
+          '</div>'+
           '<div class="exact-chart-list">'+desktopCards+'</div>'+
           (!arr.length?'<div class="exact-empty">'+(selected?'No data for this year.':'Select a year.')+'</div>':'')+
         '</main>'+
-      '</div></div>';
+      '</div>';
 
     if(routeStamp!==routeEpoch)return;
     setMode(true);
@@ -117,8 +117,21 @@ async function renderPeriod(type,chartSeg){
     if(pb)pb.onclick=()=>prev&&change(prev);
     if(nb)nb.onclick=()=>next&&change(next);
 
-    const more=portalEl.querySelector('[data-yec-more]');
-    if(more)more.onclick=()=>{mobileExpanded=!mobileExpanded;draw()};
+    const siteHeader=document.querySelector('.site-header');
+    if(siteHeader)document.documentElement.style.setProperty('--dc-header-h',siteHeader.offsetHeight+'px');
+    const allBtn=portalEl.querySelector('[data-yec-all-btn]');
+    const allPanel=portalEl.querySelector('#yecAllChartsPanel');
+    if(window.__yecCatCleanup)window.__yecCatCleanup();
+    if(allBtn&&allPanel){
+      const setAll=open=>{allPanel.classList.toggle('open',open);allPanel.setAttribute('aria-hidden',String(!open));allPanel.inert=!open;allBtn.setAttribute('aria-expanded',String(open))};
+      const onDocClick=e=>{if(!allBtn.isConnected)return;if(allPanel.classList.contains('open')&&!allPanel.contains(e.target)&&!allBtn.contains(e.target))setAll(false)};
+      const onKey=e=>{if(e.key==='Escape'&&allPanel.classList.contains('open')){setAll(false);allBtn.focus();e.stopPropagation()}};
+      allBtn.onclick=e=>{e.stopPropagation();setAll(!allPanel.classList.contains('open'))};
+      allPanel.addEventListener('click',e=>e.stopPropagation());
+      document.addEventListener('click',onDocClick);
+      document.addEventListener('keydown',onKey,true);
+      window.__yecCatCleanup=()=>{document.removeEventListener('click',onDocClick);document.removeEventListener('keydown',onKey,true)};
+    }
 
     portalEl.querySelectorAll('[data-yec-detail]').forEach(b=>b.onclick=e=>{
       e.preventDefault();
