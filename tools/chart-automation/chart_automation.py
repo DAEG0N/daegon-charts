@@ -31,6 +31,7 @@ from chart_automation.collector import (CollectorError, LastFmCollector,
 from chart_automation.generate import (GenerationError, generate_building,
                                        generate_official_week, validate_charts)
 from chart_automation.history import load_history, update_manifest
+from chart_automation.metadata import lookup_release
 from chart_automation.releases import ReleaseRegistry, merge_review_queue
 from chart_automation.rules import STREAMING_DAYS, TZ, parse_date
 
@@ -38,7 +39,8 @@ ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent.parent
 DATA = REPO / "data" / "charts"
 STORE = DATA / "aggregates.json"
-REVIEW_QUEUE = DATA / "review_queue.json"
+REVIEW_QUEUE = ROOT / "data" / "review_queue.json"
+AUTO_RELEASES = ROOT / "data" / "releases_auto.json"
 FIRST_AUTOMATIC = "2027-01-02"
 CHART_TITLES = {
     "daegon_100": "Daegon 100", "top_100_albums": "Top 100 Albums",
@@ -51,9 +53,14 @@ CHART_TITLES = {
 
 
 def _registry():
-    return ReleaseRegistry.from_files(
+    registry = ReleaseRegistry.from_files(
         ROOT / "data" / "releases.json",
-        ROOT / "data" / "releases_overrides.json")
+        ROOT / "data" / "releases_overrides.json",
+        auto_path=AUTO_RELEASES)
+    # Unknown/untyped releases resolve via iTunes metadata; ambiguous
+    # cases stay in the review queue. Overrides always win.
+    registry.resolver = lookup_release
+    return registry
 
 
 def _write(path, payload):
@@ -137,7 +144,10 @@ def _normalize_building(payload):
 
 def cmd_building(args):
     aggregates = _collect(dry_run=args.dry_run)
-    payload = generate_building(aggregates, _registry(), load_history(DATA))
+    registry = _registry()
+    payload = generate_building(aggregates, registry, load_history(DATA))
+    if not args.dry_run and registry.auto_releases:
+        registry.save_auto(AUTO_RELEASES)
     out = Path(args.output)
     _write(out, _normalize_building(payload))
     print("wrote provisional building chart for %s to %s"
@@ -166,6 +176,8 @@ def cmd_close(args):
                         "generated/%s.json" % chart_date.isoformat(),
                         state_after)
         merge_review_queue(REVIEW_QUEUE, registry.review_queue)
+        if registry.auto_releases:
+            registry.save_auto(AUTO_RELEASES)
     print("wrote official week %s to %s%s"
           % (chart_date, week_path, " (dry-run)" if args.dry_run else ""))
     return 0

@@ -50,10 +50,13 @@ class ReleaseRegistry:
         self.album_artist_display = {}  # (album_norm, artist_norm) -> credit
         self.review_queue = []
         self._review_seen = set()
+        self.resolver = None       # callable(album, artist) -> dict|None
+        self.auto_releases = []    # resolved by metadata, to persist
+        self._resolve_seen = {}
 
     # -- loading ---------------------------------------------------------
     @classmethod
-    def from_files(cls, seed_path, overrides_path=None):
+    def from_files(cls, seed_path, overrides_path=None, auto_path=None):
         registry = cls()
         seed = json.loads(Path(seed_path).read_text(encoding="utf-8"))
         rows = seed.get("releases", []) if isinstance(seed, dict) else seed
@@ -68,6 +71,13 @@ class ReleaseRegistry:
                 rtype = row[2] if len(row) > 2 else ""
                 rdate = row[3] if len(row) > 3 else None
             registry.add_release(artist, album, rtype, rdate, source="seed")
+        if auto_path and Path(auto_path).exists():
+            auto = json.loads(Path(auto_path).read_text(encoding="utf-8"))
+            for row in auto.get("releases", []):
+                # [artist, album, type, release_date, source]
+                registry.add_release(row[0], row[1], row[2],
+                                     row[3] if len(row) > 3 else None,
+                                     source=row[4] if len(row) > 4 else "auto")
         if overrides_path and Path(overrides_path).exists():
             registry.apply_overrides(
                 json.loads(Path(overrides_path).read_text(encoding="utf-8")))
@@ -210,6 +220,17 @@ class ReleaseRegistry:
                             source="lastfm_album_field")
             return {"kind": "single_linked_to_album", "track": track,
                     "artist": artist, "album": album_field}
+        resolved = self._resolve(akey, album_field, artist)
+        if resolved:
+            if resolved["type"] == "Single":
+                return {"kind": "release_detected_single", "track": track,
+                        "artist": artist, "album": album_field}
+            self.link_track(track, artist, album_field,
+                            source="metadata_detected",
+                            release_date=resolved.get("release_date"))
+            return {"kind": "single_linked_to_album", "track": track,
+                    "artist": artist, "album": album_field,
+                    "detected_type": resolved["type"]}
         # Unknown album name: plays count under that album field, but do not
         # link the track (and its pre-sale) until a human confirms.
         self.queue_review(
@@ -217,6 +238,58 @@ class ReleaseRegistry:
             detail="album field not in registry; confirm type/release date "
                    "and link the track via overrides if it is an album")
         return None
+
+
+    def _resolve(self, akey, album_field, artist):
+        """Confident external metadata for an unknown/untyped release.
+
+        Registers the release (source from the resolver) and records it in
+        auto_releases for persistence. Ambiguous or failed lookups return
+        None and the caller queues the case for a human. Overrides always
+        win: resolution never touches a release that already has a type.
+        """
+        if not self.resolver:
+            return None
+        info = self.albums.get(akey)
+        if info and info["type"]:
+            return None
+        if akey in self._resolve_seen:
+            return self._resolve_seen[akey]
+        try:
+            found = self.resolver(clean_album_name(album_field), artist)
+        except Exception:
+            found = None
+        if not found or found.get("type") not in ("Single", "EP", "Album"):
+            self._resolve_seen[akey] = None
+            return None
+        self.add_release(artist, album_field, found["type"],
+                         found.get("release_date"),
+                         source=found.get("source", "metadata"))
+        self.auto_releases.append(
+            [artist, clean_album_name(album_field), found["type"],
+             found.get("release_date"), found.get("source", "metadata")])
+        self._resolve_seen[akey] = found
+        return found
+
+    def save_auto(self, path):
+        """Merge auto_releases into the versioned auto registry file."""
+        path = Path(path)
+        existing = []
+        if path.exists():
+            data = json.loads(path.read_text(encoding="utf-8"))
+            existing = data.get("releases", [])
+        seen = {(norm(r[1]), norm(r[0])) for r in existing}
+        for row in self.auto_releases:
+            if (norm(row[1]), norm(row[0])) not in seen:
+                existing.append(row)
+                seen.add((norm(row[1]), norm(row[0])))
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(
+            {"format": "daegon-releases-auto/v1", "releases": existing},
+            ensure_ascii=False, indent=1), encoding="utf-8")
+        tmp.replace(path)
+        return len(existing)
 
 
 def seed_from_sheet_export(sheet_export_path, out_path):

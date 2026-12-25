@@ -18,7 +18,7 @@ A contagem de cada semana vai de sexta-feira 00:00 até quinta-feira 23:59, no f
 1. **Coletor/gerador** em `tools/chart-automation/` (CLI em Python). Lê os scrobbles do Last.fm do usuário `dantaswt` usando a chave guardada no secret `LASTFM_API_KEY`, aplica as regras de streaming, sales e radio da página About do site, resolve singles, álbuns e EPs pelo cadastro de releases e calcula pontos, unidades, certificações e posições.
 2. **Dados gerados** em `data/charts/`:
    - `building.json`: estado provisório da semana em contagem, lido pela página `/building/`.
-   - `weeks/AAAA-MM-DD.json`: semana oficial fechada, datada do sábado.
+   - `generated/AAAA-MM-DD.json`: semana oficial fechada, datada do sábado.
    - `manifest.json`: índice das semanas oficiais e da semana mais recente.
 3. **Página building** em `building/index.html` (rota `/building/`). Lê `/data/charts/building.json`, mostra posição provisória, movimento contra a última semana oficial, componentes parciais marcados como parciais/projeção, progresso da semana e contagem para o fechamento de quinta 23:59. Sem dados novos, ela mostra uma mensagem clara e não quebra. Nesta etapa ela não entra na navegação do site.
 4. **Workflows** em `.github/workflows/`:
@@ -124,6 +124,23 @@ Guardas que continuam valendo mesmo depois de ativar:
 
 O momento combinado para ativar é o início da contagem da primeira semana automática, sexta 25/12/2026, para o building já acompanhar a semana que fecha em 31/12/2026 e publica em 02/01/2027.
 
+## Cadastro de releases automático
+
+Sem planilha: release desconhecido ou sem tipo é resolvido na geração via
+metadados do iTunes (sem chave), com classificação conservadora de Single,
+EP e álbum por sufixo do nome e número de faixas, artista e nome conferidos
+após normalização. Resolvido entra em
+`tools/chart-automation/data/releases_auto.json` (versionado, commitado
+pelos workflows) e a faixa é vinculada ao álbum, com a pré-venda dos
+scrobbles anteriores ao lançamento entrando na estreia. Ambíguo, sem
+correspondência ou com falha de rede vai para
+`tools/chart-automation/data/review_queue.json` e conta como álbum enquanto
+aguarda, como na planilha. Overrides manuais sempre vencem o automático.
+Na fila herdada do teste de 26/12/2026, 49 de 88 álbuns distintos
+resolveram sozinhos e a fila caiu de 367 para 136 itens (37 álbuns), em
+geral lançamentos futuros, independentes brasileiros e nomes divergentes
+das lojas.
+
 ## Corrigir um release
 
 O cadastro de releases é dinâmico: uma faixa lançada como single pode depois ser vinculada a um álbum anunciado, e os streams dela passam a contar para o chart de álbuns, incluindo os feitos antes do lançamento do álbum como pré-venda na primeira semana dele.
@@ -171,8 +188,11 @@ carregado no estado do gerador.
 - [ ] Secret `LASTFM_API_KEY` cadastrado no GitHub por você.
 - [ ] Gerador e coletor em `tools/chart-automation/` finalizados na interface acima, com histórico congelado em `data/charts/` e calibração conferida contra as últimas semanas de planilha, incluindo a de 26/12/2026.
 - [ ] Cadastro de releases semeado e dinâmico, cobrindo singles que depois viram faixa de álbum e a regra de pré-venda na primeira semana do álbum.
-- [ ] Teste manual dos dois workflows em dry-run, com log e validação conferidos.
+- [ ] Teste manual dos dois workflows em dry-run, com log e validação conferidos (depende do secret).
 - [ ] Variável `CHART_AUTOMATION_ENABLED` criada com valor `true` no início da contagem, sexta 25/12/2026.
 - [ ] Conferência visual da página `/building/` com dados reais do primeiro building, e decisão sobre quando ela entra na navegação do site (nesta etapa ela existe sem link no menu).
 - [x] Regras originais do Radio e do Daegon 100 incorporadas ao gerador a partir dos prints do Apps Script.
+- [x] Workflows `chart-building.yml` e `chart-weekly-close.yml` validados contra o gerador real (caminhos `generated/`, manifesto, dry-run sem commit, falha segura sem secret).
+- [x] Cadastro de releases automático via metadados, fila de revisão só para ambíguos.
+- [ ] Ligar as páginas weekly e o Chart Beat à semana gerada em `data/charts/generated/`; hoje ainda leem a planilha, então a semana automática precisa dessa ligação para aparecer no site.
 - [ ] Acompanhamento do primeiro fechamento, sábado 02/01/2027 de madrugada, conferindo a semana publicada e o rebuild do Pages.

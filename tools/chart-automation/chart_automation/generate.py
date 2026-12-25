@@ -481,8 +481,14 @@ def generate_official_week(chart_date, aggregates, registry, history,
     # Full continuous pool: off-chart stock/audience must survive to
     # next week, exactly as songPool did inside the Apps Script run.
     radio_state = radio_module.pool_to_entries(radio_pool_after)
-    presale_consumed = sorted(history.presale_consumed | set(presale_applied))
-    albums_seen = sorted(history.albums_seen | set(albums_charted))
+    def _pair(key):
+        # History may carry bare-string keys for artist-less entries;
+        # album keys are (album, artist) pairs everywhere else.
+        return key if isinstance(key, tuple) else (key, "")
+    presale_consumed = sorted({_pair(k) for k in history.presale_consumed}
+                              | {_pair(k) for k in presale_applied})
+    albums_seen = sorted({_pair(k) for k in history.albums_seen if k}
+                         | {_pair(k) for k in albums_charted})
     state_after = {
         "as_of": chart_date.isoformat(),
         "charts": {name: {"entries": history.state[name].to_entries(
