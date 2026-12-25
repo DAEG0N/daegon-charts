@@ -279,13 +279,13 @@ function fmtStreams(n){return fmtAbbreviated(Number(n||0)*1000000)}
 function fmtYecStreams(n){return fmtStreams(n)}
 function fmtMetricValue(label,n){
   const l=String(label||'').toLowerCase();
-  if(l.includes('stream'))return fmtStreams(n);
+  if(l.includes('stream')||l.includes('audience'))return fmtStreams(n);
   if(l.includes('sales')||l.includes('units'))return fmtSalesUnits(n);
   return fmtNum(n);
 }
 function fmtMetricFull(label,n){
   const l=String(label||'').toLowerCase();
-  if(l.includes('stream'))return (Number(n||0)*1000000).toLocaleString('en-US',{maximumFractionDigits:0});
+  if(l.includes('stream')||l.includes('audience'))return (Number(n||0)*1000000).toLocaleString('en-US',{maximumFractionDigits:0});
   if(l.includes('sales')||l.includes('units'))return (Number(n||0)*1000).toLocaleString('en-US',{maximumFractionDigits:0});
   return fmtNum(n);
 }

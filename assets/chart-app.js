@@ -391,6 +391,26 @@ function formatFullValue(v,isStream=false){
   return (num*(isStream?1000000:1000)).toLocaleString('en-US',{maximumFractionDigits:0});
 }
 function parseDecimal(v){let x=String(v??'').trim().replace(/\s/g,'');if(!x||x==='-')return 0;if(/^[-+]?\d{1,3}(?:\.\d{3}){2,}$/.test(x))return Number(x.replace(/\./g,''))/1000;if(/^[-+]?\d{1,3}(?:\.\d{3})+,\d+$/.test(x))x=x.replace(/\./g,'').replace(',','.');else if(/^[-+]?\d+,\d+$/.test(x))x=x.replace(',','.');const n=Number(x);return Number.isFinite(n)?n:0}
+// Scaled sheet columns (sales, streams, airplay, audience, units and their
+// totals) carry the real value in Brazilian spelling: "48.000" is 48,000
+// real = 48 internal, "2.126.500" is 2126.5 internal and a bare "500" is
+// 500 real = 0.5 internal, not 500 internal. Convert once, at parse time,
+// so every downstream reader sees the internal scale.
+function parseScaledDecimal(v){
+  let x=String(v??'').trim().replace(/\s/g,'');
+  if(!x||x==='-')return 0;
+  if(/^[-+]?\d+\.\d{1,2}$/.test(x))return Number(x); // already internal
+  x=x.replace(/\./g,'').replace(',','.');
+  const n=Number(x);return Number.isFinite(n)?n/1000:0;
+}
+function scaledField(v){return v===''||v==null?'':String(parseScaledDecimal(v))}
+// Song points are plain integers; above 999 the sheet spells them with a
+// thousands dot ("2.597" = 2597 points), which must not read as a decimal.
+function pointsField(v,cfg){
+  const x=String(v??'').trim();
+  if(cfg.id==='songs'&&/^[-+]?\d{1,3}(?:\.\d{3})+$/.test(x))return x.replace(/\./g,'');
+  return x;
+}
 function formatPoints(v){const n=parseDecimal(v);return n?n.toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1}):''}
 function certification(units,type){
   if(type==='song'){if(units>=12000000)return'2x Diamond';if(units>=6000000)return'Diamond';if(units>=600000){const x=Math.floor(units/600000);return x>=2?x+'x Platinum':'Platinum'}if(units>=400000)return'Gold';if(units>=200000)return'Silver'}
@@ -472,14 +492,14 @@ function parseSheet(rows,cfg){
   for(const r of rows.slice(1)){
     const date=normalizeDate(r[idx.date]);if(!date)continue;
     const rawName=val(r,nameIdx),rawArtist=val(r,idx.artist);
-    const finalName=(ALBUM_OVERRIDES[rawArtist.toLowerCase()]||{})[rawName.toLowerCase()]||rawName;
+    const finalName=cfg.kind==='album'?((ALBUM_OVERRIDES[rawArtist.toLowerCase()]||{})[rawName.toLowerCase()]||rawName):rawName;
     const e={
       position:toInt(r[idx.position]),diff:idx.diff>=0?val(r,idx.diff):'',name:finalName,artist:rawArtist,
       album:idx.album>=0?val(r,idx.album):'',peak:toInt(r[idx.peak]),weeks:toInt(r[idx.weeks]),weeksAt1:idx.weeksAt1>=0?toInt(r[idx.weeksAt1]):0,
-      lastWeek:idx.lastWeek>=0?val(r,idx.lastWeek):'',points:idx.points>=0?val(r,idx.points):'',sales:idx.sales>=0?val(r,idx.sales):'',
-      streams:idx.streams>=0?val(r,idx.streams):'',airplay:idx.airplay>=0?val(r,idx.airplay):'',audience:idx.audience>=0?val(r,idx.audience):'',
-      certification:idx.certification>=0?val(r,idx.certification):'',units:idx.units>=0?val(r,idx.units):'',totalUnits:idx.totalUnits>=0?val(r,idx.totalUnits):'',songsPoints:idx.songsPoints>=0?val(r,idx.songsPoints):'',albumsPoints:idx.albumsPoints>=0?val(r,idx.albumsPoints):'',radioPoints:idx.radioPoints>=0?val(r,idx.radioPoints):'',totalPoints:idx.totalPoints>=0?val(r,idx.totalPoints):'',
-      totalStreams:idx.totalStreams>=0?val(r,idx.totalStreams):'',totalSales:idx.totalSales>=0?val(r,idx.totalSales):''
+      lastWeek:idx.lastWeek>=0?val(r,idx.lastWeek):'',points:idx.points>=0?pointsField(val(r,idx.points),cfg):'',sales:idx.sales>=0?scaledField(val(r,idx.sales)):'',
+      streams:idx.streams>=0?scaledField(val(r,idx.streams)):'',airplay:idx.airplay>=0?scaledField(val(r,idx.airplay)):'',audience:idx.audience>=0?scaledField(val(r,idx.audience)):'',
+      certification:idx.certification>=0?val(r,idx.certification):'',units:idx.units>=0?scaledField(val(r,idx.units)):'',totalUnits:idx.totalUnits>=0?scaledField(val(r,idx.totalUnits)):'',songsPoints:idx.songsPoints>=0?val(r,idx.songsPoints):'',albumsPoints:idx.albumsPoints>=0?val(r,idx.albumsPoints):'',radioPoints:idx.radioPoints>=0?val(r,idx.radioPoints):'',totalPoints:idx.totalPoints>=0?val(r,idx.totalPoints):'',
+      totalStreams:idx.totalStreams>=0?scaledField(val(r,idx.totalStreams)):'',totalSales:idx.totalSales>=0?scaledField(val(r,idx.totalSales)):''
     };
     if(cfg.id==='artists'){e.units=e.points;e.totalUnits=e.totalPoints}
     if(!e.name||!e.position)continue;(out[date]??=[]).push(e);
@@ -687,7 +707,7 @@ function detailFields(e,cfg){
     out.push(['Sales',formatValue(e.sales||e.units,cfg.id)]);
     if(e.totalSales)out.push(['Total Sales',formatValue(e.totalSales,cfg.id)]);
   }
-  const cert=e.certification||((cfg.id==='songs'||cfg.id==='albums')?certification(toInt(e.totalUnits),cfg.kind):'');
+  const cert=e.certification||((cfg.id==='songs'||cfg.id==='albums')?certification(parseDecimal(e.totalUnits)*1000,cfg.kind):'');
   if(cert)out.push(['Certification',cert]);
   return out.filter(x=>x[1]&&x[1]!=='-'&&x[1]!=='0');
 }

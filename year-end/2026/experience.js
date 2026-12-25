@@ -6,11 +6,21 @@ const RACE_LIMIT=10, ARCHIVE_START='2017-06-24';
 const DEFINITIONS={
  songs:{kind:'song',label:'Daegon 100',award:'Song of the Year',metric:'points',metricLabel:'Total points',yec:'yearEndSongs'},
  albums:{kind:'album',label:'Top 100 Albums',award:'Album of the Year',metric:'units',metricLabel:'Total units',yec:'yearEndAlbums'},
- artists:{kind:'artist',label:'Artist 50',award:'Artist of the Year',metric:'units',metricLabel:'Total units',yec:'yearEndArtists'}
+ artists:{kind:'artist',label:'Artist 50',award:'Artist of the Year',metric:'points',metricLabel:'Total Artist Points',yec:'yearEndArtists'}
 };
 const norm=v=>String(v??'').trim().toLowerCase();
 const keyOf=(e,id)=>id==='artists'?norm(e.name):norm(e.name+'||'+e.artist);
-const amount=(e,id,metricNumber)=>metricNumber(e[DEFINITIONS[id].metric]??(id==='artists'?0:e.units??0));
+const amount=(e,id,metricNumber)=>metricNumber(e[DEFINITIONS[id].metric]??(id==='artists'?e.units??0:e.units??0));
+// Display nomenclature: album units are internal thousands (1 = 1,000,
+// 1,000 = 1M); song points and Artist Points print as plain totals.
+const fmtValue=(id,v)=>{
+ const n=Number(v||0);
+ if(id!=='albums')return n.toLocaleString('en-US',{maximumFractionDigits:1});
+ const actual=n*1000,a=Math.abs(actual);
+ if(a>=1e9)return (actual/1e9).toLocaleString('en-US',{maximumFractionDigits:3})+'B';
+ if(a>=1e6)return (actual/1e6).toLocaleString('en-US',{maximumFractionDigits:3})+'M';
+ return actual.toLocaleString('en-US',{maximumFractionDigits:0});
+};
 const days=(a,b)=>(Date.parse(a+'T00:00:00Z')-Date.parse(b+'T00:00:00Z'))/DAY;
 const localDate=()=>{
  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Maceio',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
@@ -120,14 +130,14 @@ async function render(ctx){
  '<section class="ym-section" id="ym-genres"><div class="ym-section-head"><div><h2>Sound of 2026</h2><p>Song, album and artist highlights from every year-end genre chart.</p></div></div><div id="ym-genre-grid" class="ym-genre-grid"><div class="ym-placeholder">Loading genre rankings…</div></div></section>'+
  '<section class="ym-section" id="ym-no1"><div class="ym-section-head"><div><h2>The Number Ones</h2><p>Every reign, in chronological order.</p></div>'+selector('leaders','songs')+'</div><div class="ym-summary" id="ym-no1-summary"></div><div class="ym-leaders" id="ym-leaders-list"></div><button class="ym-btn ym-outline" id="ym-leaders-more" hidden>Show all reigns</button></section>'+
  '<section class="ym-section" id="ym-records"><div class="ym-section-head"><div><h2>The Record Book</h2><p>Records from the published 2026 weeks, not all-time totals.</p></div>'+selector('records','songs')+'</div><div class="ym-record-grid" id="ym-record-grid"></div></section>'+
- '<section class="ym-section" id="ym-class"><div class="ym-section-head"><div><h2>The Class of 2026</h2><p>Eligible new artists, ranked by Artist 50 units.</p></div></div><div class="ym-class-grid" id="ym-class-grid"></div></section>'+
+ '<section class="ym-section" id="ym-class"><div class="ym-section-head"><div><h2>The Class of 2026</h2><p>Eligible new artists, ranked by Artist Points.</p></div></div><div class="ym-class-grid" id="ym-class-grid"></div></section>'+
  '<section class="ym-section" id="artist-report"><div class="ym-section-head"><div><h2>Artist Report 2026</h2><p>Look up an artist and create a shareable annual report card.</p></div></div><div class="ym-report-control"><label for="ym-artist-search">Artist</label><input id="ym-artist-search" type="search" placeholder="Search an artist…" list="ym-artist-list" autocomplete="off" disabled><datalist id="ym-artist-list"></datalist><button class="ym-btn" id="ym-report-submit" disabled>View report</button></div><div id="ym-report" class="ym-report"></div></section>'+
  '<section class="ym-section" id="ym-decade"><div class="ym-section-head"><div><h2>Ten Chart Years</h2><p>2017–2026 · The archive begins June 24, 2017.</p></div></div><div class="ym-history-grid" id="ym-years"></div><div id="ym-history-detail"></div><div class="ym-crown" id="ym-crown"></div><div class="ym-historical-race" id="ym-history-race"><div class="ym-section-head"><div><h2>The Decade in Motion</h2><p>Follow the cumulative Top 10 from the first chart week on June 24, 2017 through the latest published edition. Every week counts; totals never reset at the start of a year.</p></div></div>'+raceMarkup('ym-history',true)+'</div></section>'+
  '<section class="ym-section"><div class="ym-section-head"><div><h2>Beyond the rankings</h2></div></div><div class="ym-more-grid">'+
  link('/year-end','<span>YEAR-END ARCHIVE</span><strong>Explore every chart</strong><small>Overall, genres, streaming, sales and radio →</small>','ym-more')+
  link('/chart-beat','<span>CHART BEAT</span><strong>The stories behind the numbers</strong><small>Read the archive →</small>','ym-more')+
  link('/awards','<span>DAEGON AWARDS</span><strong>Artistic recognition</strong><small>Separate from the statistical rankings →</small>','ym-more')+'</div></section>'+
- '<footer class="ym-footer"><span>DAEGON CHARTS • 2026</span><p>Data: official weekly Daegon Charts archive. Rankings sum points for songs and units for albums and artists across the 52 weekly editions of 2026.</p>'+link('/methodology','Methodology →')+'</footer></div></main>';
+ '<footer class="ym-footer"><span>DAEGON CHARTS • 2026</span><p>Data: official weekly Daegon Charts archive. Rankings sum points for songs, units for albums and Artist Points for artists across the 52 weekly editions of 2026.</p>'+link('/methodology','Methodology →')+'</footer></div></main>';
  setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('2026 - The Year in Motion','Explore the Daegon Charts 2026 year-end experience, chart race, number ones, records and artist reports.','/year-end/2026');
  const page=portalEl.querySelector('#ym-page'),q=s=>page.querySelector(s),qa=s=>[...page.querySelectorAll(s)];
  const alive=()=>page.isConnected&&isActive();
@@ -159,7 +169,7 @@ async function render(ctx){
   const def=DEFINITIONS[id],e=series[id].rows[0];
   if(!e)return '<article class="ym-placeholder"><strong>'+def.award+'</strong><span>Data unavailable</span></article>';
   const open=complete?link('/year-end/'+def.yec+'?year=2026','Full chart →','ym-big-link'):link(entityPath(e,def.kind),'Chart history →','ym-big-link');
-  return '<article class="ym-winner"><div class="ym-winner-label"><span>'+def.award+'</span><b>'+ (complete?'#1':'#1 TO DATE')+'</b></div>'+art(e,def.kind)+'<div class="ym-winner-copy"><h3>'+titleLink(e,def.kind)+'</h3>'+sub(e,id)+'<div class="ym-winner-value"><strong'+countAttr(e.totalUnits)+'>'+fmtNum(e.totalUnits)+'</strong><span>'+def.metricLabel+'</span></div>'+open+'</div></article>';
+  return '<article class="ym-winner"><div class="ym-winner-label"><span>'+def.award+'</span><b>'+ (complete?'#1':'#1 TO DATE')+'</b></div>'+art(e,def.kind)+'<div class="ym-winner-copy"><h3>'+titleLink(e,def.kind)+'</h3>'+sub(e,id)+'<div class="ym-winner-value"><strong'+countAttr(e.totalUnits)+'>'+fmtValue(id,e.totalUnits)+'</strong><span>'+def.metricLabel+'</span></div>'+open+'</div></article>';
  }).join('');
  let leader=available[0]||'songs',record=leader,more=false;
  const pressed=(group,id)=>qa('[data-'+group+']').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[group]===id)));
@@ -221,7 +231,7 @@ async function render(ctx){
     ref.name.innerHTML='<span class="ym-bar-title">'+esc(e.name)+'</span>'+sub(e,race);
     ref.name.title=e.name+(race!=='artists'&&e.artist?' - '+e.artist:'');
     ref.fill.style.width=Math.max(0,e.totalUnits/max*100).toFixed(2)+'%';
-    ref.value.textContent=fmtNum(e.totalUnits);
+    ref.value.textContent=fmtValue(race,e.totalUnits);
     return ref;
    });
    const keep=new Set(refs.map(ref=>ref.row));
@@ -295,11 +305,11 @@ async function render(ctx){
  function genreItem(e,id,label,unavailable){
   const def=DEFINITIONS[id];
   if(!e||e.totalUnits==null||!Number.isFinite(e.totalUnits))return '<div class="ym-genre-entry ym-genre-empty"><div><span class="ym-small">'+label+'</span><p>'+esc(unavailable?'Data unavailable':e?'No published result for the curated leader':'No eligible entry')+'</p></div></div>';
-  return '<div class="ym-genre-entry">'+art(e,def.kind)+'<div><span class="ym-small">'+label+' <b>#1'+(complete?'':' TO DATE')+'</b></span><h4>'+titleLink(e,def.kind)+'</h4>'+sub(e,id)+'<span class="ym-genre-value"><strong'+countAttr(e.totalUnits)+'>'+fmtNum(e.totalUnits)+'</strong> '+(id==='artists'?'Genre points':def.metricLabel)+'</span></div></div>';
+  return '<div class="ym-genre-entry">'+art(e,def.kind)+'<div><span class="ym-small">'+label+' <b>#1'+(complete?'':' TO DATE')+'</b></span><h4>'+titleLink(e,def.kind)+'</h4>'+sub(e,id)+'<span class="ym-genre-value"><strong'+countAttr(e.totalUnits)+'>'+fmtValue(id,e.totalUnits)+'</strong> '+(id==='artists'?'Genre points':def.metricLabel)+'</span></div></div>';
  }
  function genreRanking(rows,id,label){
   const def=DEFINITIONS[id];
-  return '<div class="ym-genre-ranking"><h4>'+label+'</h4>'+(rows.length?'<ol>'+rows.map((e,i)=>'<li><span class="ym-genre-rank">'+(i+1)+'</span><div>'+titleLink(e,def.kind)+sub(e,id)+'</div><b>'+(e.totalUnits!=null&&Number.isFinite(e.totalUnits)?fmtNum(e.totalUnits):'—')+'</b></li>').join('')+'</ol>':'<p>No eligible entries.</p>')+'</div>';
+  return '<div class="ym-genre-ranking"><h4>'+label+'</h4>'+(rows.length?'<ol>'+rows.map((e,i)=>'<li><span class="ym-genre-rank">'+(i+1)+'</span><div>'+titleLink(e,def.kind)+sub(e,id)+'</div><b>'+(e.totalUnits!=null&&Number.isFinite(e.totalUnits)?fmtValue(id,e.totalUnits):'—')+'</b></li>').join('')+'</ol>':'<p>No eligible entries.</p>')+'</div>';
  }
  async function drawGenres(){
   if(!genreIds.length||typeof loadGenreRows!=='function'){genreGrid.innerHTML='<p class="ym-empty">Genre rankings unavailable.</p>';return}
@@ -334,19 +344,19 @@ async function render(ctx){
  drawLeaders();
  function drawRecords(){
   const s=series[record],def=DEFINITIONS[record];pressed('records',record);
-  const specs=[['debut','Biggest Debut',def.metric==='points'?'points':'units'],['climb','Biggest Climber','positions'],['longevity','Longest Chart Run','weeks in 2026'],['reign','Longest Consecutive Reign','consecutive weeks at #1'],['no1weeks','Most Weeks at #1','weeks at #1']];
+  const specs=[['debut','Biggest Debut',record==='artists'?'Artist Points':def.metric==='points'?'points':'units'],['climb','Biggest Climber','positions'],['longevity','Longest Chart Run','weeks in 2026'],['reign','Longest Consecutive Reign','consecutive weeks at #1'],['no1weeks','Most Weeks at #1','weeks at #1']];
   if(record!=='artists')specs.push(['simultaneous','Most Simultaneous Entries','entries in one week'],['entries','Most Chart Entries','distinct entries in 2026']);
   q('#ym-record-grid').innerHTML=specs.map(([key,label,unit])=>{
    const r=s.records[key];if(!r)return '<article class="ym-record"><span>'+label+'</span><strong>—</strong><small>No documented result</small></article>';
    const kind=['simultaneous','entries'].includes(key)?'artist':def.kind;
-   return '<article class="ym-record"><span>'+label+'</span><strong'+countAttr(r.value)+'>'+fmtNum(r.value)+'</strong><small>'+unit+(r.ties>1?' · shared record':'')+'</small><h3>'+titleLink(r.entry,kind)+'</h3>'+(kind!=='artist'?sub(r.entry,record):'')+(r.date?link(chartPath(record,r.date),'View edition →','ym-edition'):'')+'</article>';
+   return '<article class="ym-record"><span>'+label+'</span><strong'+countAttr(r.value)+'>'+(key==='debut'?fmtValue(record,r.value):fmtNum(r.value))+'</strong><small>'+unit+(r.ties>1?' · shared record':'')+'</small><h3>'+titleLink(r.entry,kind)+'</h3>'+(kind!=='artist'?sub(r.entry,record):'')+(r.date?link(chartPath(record,r.date),'View edition →','ym-edition'):'')+'</article>';
   }).join('');
   bindLinks();
  }
  qa('[data-records]').forEach(b=>b.onclick=()=>{record=b.dataset.records;drawRecords()});drawRecords();
  const eligible=new Set((curatedNewArtists||[]).map(norm));
  const newRows=series.artists.rows.filter(e=>eligible.has(norm(e.name))).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,10);
- q('#ym-class-grid').innerHTML=newRows.map((e,i)=>'<article class="ym-new">'+art(e,'artist')+'<div><span class="ym-small">#'+(i+1)+(complete?'':' TO DATE')+'</span><h3>'+titleLink(e,'artist')+'</h3><span class="ym-credit"><b'+countAttr(e.totalUnits)+'>'+fmtNum(e.totalUnits)+'</b> units</span></div></article>').join('')||'<p class="ym-empty">New artist data unavailable.</p>';
+ q('#ym-class-grid').innerHTML=newRows.map((e,i)=>'<article class="ym-new">'+art(e,'artist')+'<div><span class="ym-small">#'+(i+1)+(complete?'':' TO DATE')+'</span><h3>'+titleLink(e,'artist')+'</h3><span class="ym-credit"><b'+countAttr(e.totalUnits)+'>'+fmtNum(e.totalUnits)+'</b> Artist Points</span></div></article>').join('')||'<p class="ym-empty">New artist data unavailable.</p>';
  const storyHost=q('#ym-story-studio');
  storyHost.classList.remove('ym-placeholder');
  if(window.DaegonYecStories)window.DaegonYecStories.mount(storyHost,{series,newRows,complete,resolveImage:ctx.resolveImage});
@@ -370,8 +380,8 @@ async function render(ctx){
   const r=reportFor(name),a=r.a,rank=a&&a.position<=100?'#'+a.position:'—';
   const datum=(id,value)=>datasets[id]?value:'—';
   const movement=r.old&&a?'2025 #'+r.old.position+' → 2026 #'+a.position:'';
-  q('#ym-report').innerHTML='<div class="ym-report-card"><div class="ym-report-header">'+art({name:r.name,artist:r.name},'artist')+'<div><span class="ym-small">'+status+' ARTIST REPORT</span><h3>'+link(entityPath({name:r.name,artist:r.name},'artist'),esc(r.name))+'</h3><span>'+esc(movement)+'</span></div><b class="ym-report-year">26</b></div><div class="ym-report-grid">'+stat('Year-End Artists'+(complete?'':' to date'),rank)+stat('Artist 50 units',a?a.totalUnits:datum('artists','—'))+stat('Artist 50 weeks',a?.weeks??datum('artists',0))+stat('Weeks at #1',a?.weeksAt1??datum('artists',0))+stat('Weeks in Top 5',a?.top5??datum('artists',0))+stat('Weeks in Top 10',a?.top10??datum('artists',0))+stat('Songs charted',datum('songs',r.song?.titles.size??0))+stat('Albums charted',datum('albums',r.album?.titles.size??0))+'</div><div class="ym-report-actions"><button class="ym-btn" data-report-download>Download PNG</button><button class="ym-btn ym-outline" data-report-copy>Copy text</button><span role="status" data-report-status></span></div></div>';
-  const lines=[r.name+' | Daegon Charts 2026 '+status,'Year-End Artists: '+rank,'Artist 50 units: '+(a?fmtNum(a.totalUnits):'—'),'Weeks at #1: '+(a?.weeksAt1??datum('artists',0)),'Songs charted: '+datum('songs',r.song?.titles.size??0),'Albums charted: '+datum('albums',r.album?.titles.size??0),'Data through '+(through?fmtDate(through):'available published weeks')];
+  q('#ym-report').innerHTML='<div class="ym-report-card"><div class="ym-report-header">'+art({name:r.name,artist:r.name},'artist')+'<div><span class="ym-small">'+status+' ARTIST REPORT</span><h3>'+link(entityPath({name:r.name,artist:r.name},'artist'),esc(r.name))+'</h3><span>'+esc(movement)+'</span></div><b class="ym-report-year">26</b></div><div class="ym-report-grid">'+stat('Year-End Artists'+(complete?'':' to date'),rank)+stat('Artist Points',a?a.totalUnits:datum('artists','—'))+stat('Artist 50 weeks',a?.weeks??datum('artists',0))+stat('Weeks at #1',a?.weeksAt1??datum('artists',0))+stat('Weeks in Top 5',a?.top5??datum('artists',0))+stat('Weeks in Top 10',a?.top10??datum('artists',0))+stat('Songs charted',datum('songs',r.song?.titles.size??0))+stat('Albums charted',datum('albums',r.album?.titles.size??0))+'</div><div class="ym-report-actions"><button class="ym-btn" data-report-download>Download PNG</button><button class="ym-btn ym-outline" data-report-copy>Copy text</button><span role="status" data-report-status></span></div></div>';
+  const lines=[r.name+' | Daegon Charts 2026 '+status,'Year-End Artists: '+rank,'Artist Points: '+(a?fmtNum(a.totalUnits):'—'),'Weeks at #1: '+(a?.weeksAt1??datum('artists',0)),'Songs charted: '+datum('songs',r.song?.titles.size??0),'Albums charted: '+datum('albums',r.album?.titles.size??0),'Data through '+(through?fmtDate(through):'available published weeks')];
   q('[data-report-copy]').onclick=async()=>{try{await navigator.clipboard.writeText(lines.join('\n'));q('[data-report-status]').textContent='Copied'}catch{q('[data-report-status]').textContent='Clipboard unavailable. Use Download PNG instead.'}};
   q('[data-report-download]').onclick=()=>{
    const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1080;const c=canvas.getContext('2d');if(!c)return;

@@ -53,13 +53,13 @@ async function computeYearEndExact(weeklyId,full=false){
   generatedYecCache.set(cacheKey,job);
   try{return await job}catch(err){generatedYecCache.delete(cacheKey);throw err}
 }
-async function computeArtistAggregateExact(weeklyId,title,metricField,limit=20){
+async function computeArtistAggregateExact(weeklyId,title,metricField,limit=100){
   const chartData=await loadOfficialPeriodWeekly(weeklyId),years={};
   for(const date of chartData.dates){
     const year=yecYear(date);if(!years[year])years[year]={};
     for(const e of chartData.entriesByDate[date]||[]){
       for(const credit of entryCreditRoles(e,chartData.kind)){
-        const artist=credit.name,key=artist.toLowerCase();
+        const artist=credit.name,key=creditNorm(artist);
         if(!years[year][key])years[year][key]={position:0,name:artist,artist,peak:100,weeks:0,leadWeeks:0,featuredWeeks:0,weeksAt1:0,totalUnits:0,chartPerformance:0,datesSet:new Set(),entriesSet:new Set(),kind:'artist'};
         const x=years[year][key];x.weeks++;if(credit.role==='featured')x.featuredWeeks++;else x.leadWeeks++;x.datesSet.add(date);x.chartPerformance+=goatHistoricalPerformance(e.position,chartData.kind);x.entriesSet.add(e.name.toLowerCase());x.peak=Math.min(x.peak,e.position||100);x.weeksAt1+=(Number(e.position)===1?1:0);x.totalUnits+=metricNumber(e[metricField]??e.units??0);
       }
@@ -67,7 +67,7 @@ async function computeArtistAggregateExact(weeklyId,title,metricField,limit=20){
   }
   const entriesByYear={};
   for(const [year,obj] of Object.entries(years)){
-    entriesByYear[year]=Object.values(obj).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,limit).map((e,i)=>({position:i+1,name:e.name,artist:e.artist,peak:e.peak,weeks:e.weeks,leadWeeks:e.leadWeeks,featuredWeeks:e.featuredWeeks,uniqueWeeks:e.datesSet.size,chartPerformance:e.chartPerformance,weeksAt1:e.weeksAt1,totalUnits:e.totalUnits,entries:e.entriesSet.size,kind:'artist'}));
+    entriesByYear[year]=Object.values(obj).sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak).slice(0,limit).map((e,i)=>({position:i+1,name:e.name,artist:e.artist,peak:e.peak,weeks:e.datesSet.size,entryWeeks:e.weeks,leadWeeks:e.leadWeeks,featuredWeeks:e.featuredWeeks,uniqueWeeks:e.datesSet.size,chartPerformance:e.chartPerformance,weeksAt1:e.weeksAt1,totalUnits:e.totalUnits,entries:e.entriesSet.size,kind:'artist'}));
   }
   return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:'artist',title};
 }
@@ -105,7 +105,7 @@ async function computeGenderYecExact(category){
       // Keep the artist in general YEC and New Artists rankings unchanged.
       if(slugify(e.name)==='potyguara-bardo')return false;
       return confirmedArtistCategory(meta,e.name)===category;
-    }).slice(0,10).map((e,i)=>({...e,position:i+1}));
+    }).slice(0,50).map((e,i)=>({...e,position:i+1}));
   }
   return {years:base.years,entriesByYear,kind:'artist',title:category==='FEMALE'?'Top Artists - Female':category==='MALE'?'Top Artists - Male':'Top Artists - Duo/Group'};
 }
@@ -138,7 +138,8 @@ async function computeNewArtistsExact(full=false){
       // curated new artist inside a duet still earns the full weekly points.
       for(const credit of entryCreditRoles(e,'artist')){
         const name=credit.name;
-        if(!curated.some(c=>creditNorm(c)===creditNorm(name)))continue;
+        const NEW_ARTIST_ALIASES={'(g)i-dle':'i-dle','eslabon armando':'eslabon armado','bizarrap':'bzrp'};
+        if(!curated.some(c=>creditNorm(NEW_ARTIST_ALIASES[c.toLowerCase()]||c)===creditNorm(name)))continue;
         const key=creditNorm(name);
         if(!years[year][key]){
           years[year][key]={
@@ -165,7 +166,7 @@ async function computeNewArtistsExact(full=false){
   for(const [year,items] of Object.entries(years)){
     entriesByYear[year]=Object.values(items)
       .sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak)
-      .slice(0,full?undefined:10)
+      .slice(0,full?undefined:20)
       .map((e,i)=>({...e,position:i+1}));
 
   }
@@ -191,7 +192,7 @@ async function combinedArtistPeriods(metric,period='all'){
       const value=metricNumber(e[metric]);
       if(!(value>0))continue;
       for(const credit of entryCreditRoles(e,data.kind)){
-        const name=credit.name,key=name.toLowerCase();
+        const name=credit.name,key=creditNorm(name);
         if(!group.has(key))group.set(key,{name,artist:name,value:0,leadValue:0,featuredValue:0});
         const row=group.get(key);row.value+=value;
         if(credit.role==='featured')row.featuredValue+=value;else row.leadValue+=value;
@@ -205,7 +206,7 @@ async function combinedArtistPeriods(metric,period='all'){
     const aggregate=periods.get(bucket);
     const ranked=[...group.values()].sort((a,b)=>b.value-a.value||a.name.localeCompare(b.name));
     for(const [i,e] of ranked.entries()){
-      const key=e.name.toLowerCase(),pos=i+1;
+      const key=creditNorm(e.name),pos=i+1;
       if(!aggregate.has(key))aggregate.set(key,{name:e.name,artist:e.name,kind:'artist',peak:pos,weeks:0,weeksAt1:0,totalMetric:0,totalUnits:0,chartPerformance:0,positionPerformance:0});
       const x=aggregate.get(key);
       x.peak=Math.min(x.peak,pos);x.weeks++;if(pos===1)x.weeksAt1++;
@@ -239,7 +240,7 @@ async function loadYecExact(chartId){
   if(chartId==='yearEndArtists')return computeTopArtistsYec();
   if(chartId==='yecStreamingArtists'||chartId==='yecSalesArtists'){
     const entriesByYear=await combinedArtistPeriods(chartId==='yecStreamingArtists'?'streams':'sales','year');
-    return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear:Object.fromEntries(Object.entries(entriesByYear).map(([y,rows])=>[y,rows.slice(0,20)])),kind:'artist',title:officialYearEnd[chartId].title};
+    return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear:Object.fromEntries(Object.entries(entriesByYear).map(([y,rows])=>[y,rows.slice(0,100)])),kind:'artist',title:officialYearEnd[chartId].title};
   }
   if(chartId==='yecHot100Artists')return computeArtistAggregateExact('songs','Daegon 100 - Artists','points');
   if(chartId==='yecTop100AlbumsArtists')return computeArtistAggregateExact('albums','Top 100 Albums - Artists','units');
@@ -272,6 +273,19 @@ async function loadOfficialPeriodWeekly(id){
   const job=(async()=>{
     const cfg=charts[id];
     const entries=parseSheet(await fetchRows(cfg.url),cfg);
+    // One work, one row per week: source duplicates (same title and lead
+    // credit, e.g. expectations twice on 26/12/2026) keep the best position
+    // instead of summing twice into period totals.
+    for(const d of Object.keys(entries)){
+      const byKey=new Map();
+      for(const e of entries[d]){
+        const lead=(typeof creditedArtists==='function'?creditedArtists(e.artist)[0]:e.artist)||e.artist;
+        const k=creditNorm(e.name)+'|'+creditNorm(cfg.kind==='artist'?e.name:lead);
+        const prev=byKey.get(k);
+        if(!prev||e.position<prev.position)byKey.set(k,e);
+      }
+      entries[d]=[...byKey.values()].sort((a,b)=>a.position-b.position);
+    }
     const dates=Object.keys(entries).filter(d=>d>=PERIOD_FIRST_WEEK).sort();
     return {kind:cfg.kind,dates,entriesByDate:Object.fromEntries(dates.map(d=>[d,entries[d]]))};
   })();

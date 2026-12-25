@@ -2,8 +2,17 @@
 'use strict';
 const W=1080,H=1920,DURATION=7200;
 const INK='#111111',ORANGE='#ff7200',PAPER='#f3eee4',MUTED='#c3bdb4';
-const META={songs:{label:'DAEGON 100',noun:'Songs',metric:'POINTS',kind:'song'},albums:{label:'TOP 100 ALBUMS',noun:'Albums',metric:'UNITS',kind:'album'},artists:{label:'ARTIST 50',noun:'Artists',metric:'UNITS',kind:'artist'}};
-const num=v=>Number(v||0).toLocaleString('en-US');
+const META={songs:{label:'DAEGON 100',noun:'Songs',metric:'POINTS',kind:'song'},albums:{label:'TOP 100 ALBUMS',noun:'Albums',metric:'UNITS',kind:'album'},artists:{label:'ARTIST 50',noun:'Artists',metric:'ARTIST POINTS',kind:'artist'}};
+const num=v=>Number(v||0).toLocaleString('en-US',{maximumFractionDigits:1});
+// Album units are internal thousands: 1 = 1,000 and 1,000 = 1M.
+const metricNum=(v,metric)=>{
+ const n=Number(v||0);
+ if(metric!=='UNITS')return num(n);
+ const actual=n*1000,a=Math.abs(actual);
+ if(a>=1e9)return (actual/1e9).toLocaleString('en-US',{maximumFractionDigits:3})+'B';
+ if(a>=1e6)return (actual/1e6).toLocaleString('en-US',{maximumFractionDigits:3})+'M';
+ return actual.toLocaleString('en-US',{maximumFractionDigits:0});
+};
 const entry=(e,id)=>({...e,kind:META[id].kind});
 const assetKey=e=>[e.kind,e.name,e.artist].join('|').toLowerCase();
 function buildDeck(series,newRows,complete){
@@ -18,7 +27,7 @@ function buildDeck(series,newRows,complete){
  }
  if(newRows?.length){
   const rows=newRows.slice(0,5).map(e=>entry(e,'artists'));
-  result.push({id:'new-artists',type:'collage',label:'Class of 2026',kicker:'TOP NEW ARTISTS',entries:rows,date:series.artists.dates.at(-1),metric:'UNITS'});
+  result.push({id:'new-artists',type:'collage',label:'Class of 2026',kicker:'TOP NEW ARTISTS',entries:rows,date:series.artists.dates.at(-1),metric:'ARTIST POINTS'});
  }
  const song=series.songs;
  if(song?.records?.no1weeks){
@@ -132,7 +141,7 @@ function collage(c,s,p,assets,theme){
    text(c,String(i+1).padStart(2,'0'),61,y+9,51,light?'#9b3b00':ORANGE,900);
    fit(c,e.name,155,y,700,44,25,fg);
    if(e.kind!=='artist')fit(c,e.artist||'',155,y+50,680,28,20,muted,700);
-   text(c,num(e.totalUnits),1018,y+14,32,fg,800,'right',190);
+   text(c,metricNum(e.totalUnits,s.metric),1018,y+14,32,fg,800,'right',190);
    text(c,s.metric,1018,y+51,21,muted,700,'right',190);
   });
  },0,45);
@@ -147,7 +156,7 @@ function hero(c,s,p,assets){
   const sub=e.kind==='artist'?'':e.artist||'';
   if(sub)fit(c,sub,60,end+9,960,45,26,MUTED,700);
   const y=Math.max(1538,Math.min(1580,end+(sub?76:35)));
-  fit(c,record?num(s.value):num(e.totalUnits),60,y,960,95,48,ORANGE);
+  fit(c,record?num(s.value):metricNum(e.totalUnits,s.metric),60,y,960,95,48,ORANGE);
   text(c,record?s.unit+(s.shared?' / SHARED RECORD':''):s.metric,64,y+103,30,PAPER,800,'left',950);
  },0,60);
 }

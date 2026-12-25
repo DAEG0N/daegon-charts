@@ -54,7 +54,7 @@ async function renderPeriod(type,chartSeg){
         '</div>'+
         '<div class="details-panel goat-weekly-details '+(expanded?'open':'')+'">'+
           '<div class="details-grid">'+
-            (['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup'].includes(chartSeg)?'':'<div class="detail-box"><span>Peak</span><strong>#'+(e.peak||e.position)+'</strong></div><div class="detail-box"><span>Weeks on Chart</span><strong>'+fmtNum(e.weeks)+'</strong></div>')+
+            (['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup'].includes(chartSeg)?'':'<div class="detail-box"><span>Peak in '+esc(selected)+'</span><strong>#'+(e.peak||e.position)+'</strong></div><div class="detail-box"><span>Weeks in '+esc(selected)+'</span><strong>'+fmtNum(e.weeks)+'</strong></div>')+
             (e.entries!=null?'<div class="detail-box"><span>Entries</span><strong>'+fmtNum(e.entries)+'</strong></div>':'')+
             '<div class="detail-box"><span>'+esc(mainMetric)+'</span><strong>'+esc(mainNumber)+'</strong></div>'+(sort==='official'?'':'<div class="detail-box"><span>'+ (sort==='weeks'?'Weeks on Chart':'Chart Performance')+'</span><strong>'+fmtNum(sort==='weeks'?(e.uniqueWeeks??e.weeks??0):(e.positionPerformance??e.chartPerformance??0))+'</strong></div>')+
           '</div>'+
