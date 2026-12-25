@@ -455,3 +455,47 @@ if(existing&&existing.begin&&existing.reveal){
 scanReveal(document.body,false);
 scanIndicators();scanCounters();
 })();
+
+/* Artist line fit (2026-12-25): when every credited artist does not fit
+   on one line, shrink that line's font until it fits whole, without
+   growing the row. Only nowrap artist lines are touched, only when
+   they overflow, with a legibility floor. */
+(function(){
+'use strict';
+var SELECTOR='.m-artist,.orig-period-artist,.exact-mobile-artist,.orig-top5-artist,.orig-summary-artist,.orig-record-artist,.ref-on-artist';
+var MIN_PX=7.5;
+function fitOne(el){
+  el.style.removeProperty('font-size');
+  var cs=window.getComputedStyle(el);
+  if(cs.whiteSpace!=='nowrap')return;
+  var avail=el.clientWidth;
+  if(!avail)return;
+  var base=parseFloat(cs.fontSize);
+  if(!base||el.scrollWidth<=avail+1)return;
+  var size=Math.max(MIN_PX,Math.floor(base*(avail/el.scrollWidth)*10)/10);
+  el.style.setProperty('font-size',size+'px','important');
+  /* Second pass for rounding and link spacing. */
+  if(el.scrollWidth>avail+1&&size>MIN_PX){
+    size=Math.max(MIN_PX,Math.floor(size*(avail/el.scrollWidth)*10)/10);
+    el.style.setProperty('font-size',size+'px','important');
+  }
+}
+var queued=false;
+function fitAll(){
+  queued=false;
+  var els=document.querySelectorAll(SELECTOR);
+  for(var i=0;i<els.length;i++)fitOne(els[i]);
+}
+function queue(){
+  if(queued)return;
+  queued=true;
+  requestAnimationFrame(fitAll);
+}
+if(typeof MutationObserver!=='undefined'){
+  new MutationObserver(queue).observe(document.body,{childList:true,subtree:true});
+}
+window.addEventListener('resize',queue,{passive:true});
+window.addEventListener('orientationchange',queue,{passive:true});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(queue);
+queue();
+})();
