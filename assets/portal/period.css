@@ -1060,3 +1060,28 @@ html.dark .yec-cat-bar{background:#ececec;border-bottom-color:#c9c9c9}
 @media(prefers-reduced-motion:reduce){
   .yec-cat-panel{transition:none;transform:none}
 }
+
+/* YEC category fix 2026-12-25: title clear of the frozen bar, clean
+   weekly rows with only name and credited artists in the closed row. */
+.yec-cat-page{max-width:none!important;padding:0 0 64px!important}
+.yec-cat-bar{margin:0!important;width:100%}
+.yec-cat-content{max-width:920px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.yec-cat-content .orig-hero{margin-top:8px}
+.yec-cat-page .exact-chart-list{gap:0!important}
+.yec-cat-page .goat-weekly-card{border:0!important;border-bottom:9px solid var(--background)!important;box-shadow:none!important;padding:8px 10px!important}
+.yec-cat-page .goat-weekly-card:hover{transform:none;box-shadow:none}
+.yec-cat-page .goat-weekly-first .cover.one{width:96px!important;height:96px!important}
+@media(max-width:767px){
+  .yec-cat-content{padding:0}
+  .yec-cat-content .orig-hero{padding:26px 12px 18px;margin:0 0 4px}
+  .yec-cat-controls{padding:0 12px}
+  .yec-cat-page .exact-chart-list{width:100%!important;max-width:none!important}
+  .yec-cat-page .goat-weekly-card{padding:8px 7px!important;min-height:0!important}
+  .yec-cat-page .mobile-row{display:grid!important;grid-template-columns:36px 82px minmax(0,1fr) 38px!important;gap:8px!important;align-items:center!important;min-height:82px!important}
+  .yec-cat-page .m-rank{width:36px!important;height:82px!important;align-self:center!important;justify-content:center!important}
+  .yec-cat-page .m-cover,.yec-cat-page .m-cover.one{width:82px!important;height:82px!important;flex:0 0 82px!important;align-self:center!important;margin:0!important}
+  .yec-cat-page .m-entry{min-height:0!important;height:auto!important;align-self:center!important;display:block!important}
+  .yec-cat-page .m-title{font-size:16px!important;line-height:1.14!important;margin:0!important;padding-bottom:0!important}
+  .yec-cat-page .m-artist{font-size:15px!important;line-height:1.14!important;margin-top:0!important;padding-bottom:0!important}
+  .yec-cat-page .m-actions{width:38px!important;height:82px!important;align-self:center!important;display:flex!important;align-items:flex-end!important;justify-content:center!important}
+}

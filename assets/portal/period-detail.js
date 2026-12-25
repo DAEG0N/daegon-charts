@@ -54,7 +54,7 @@ async function renderPeriod(type,chartSeg){
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
           '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
-          '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistHtml+'</div>':'')+metricLine+
+          '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistHtml+'</div>':'')+
             '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
         '</div>'+
