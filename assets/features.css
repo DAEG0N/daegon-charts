@@ -1,21 +1,36 @@
-.features-wrap{max-width:860px;margin:0 auto;padding:40px 20px 64px}
-.features-kicker{color:#FF6D00;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin:0 0 12px}
-.features-wrap h1{font-size:clamp(32px,6vw,52px);line-height:1.02;letter-spacing:-.03em;margin:0 0 16px}
-.features-dek{font-size:19px;line-height:1.55;color:var(--muted,#666);margin:0 0 28px}
-.features-meta{font-size:13px;color:var(--muted,#666);border-top:1px solid var(--border,#ddd);border-bottom:1px solid var(--border,#ddd);padding:12px 0;margin:0 0 28px}
-.features-video{aspect-ratio:16/9;background:#000;margin:0 0 32px}
+/* Daegon Features: minimal page-specific rules only. Shell, header, footer,
+   typography and themes come from static-pages.css; hero and editorial card
+   come from assets/portal/chart-beat.css (.beat-hero, .beat-ref-article) and
+   the home Chart Beat lead pattern (.dc-beat-lead in core.css). */
+/* Bridge portal variable names to the static-page palette. */
+:root{--foreground:var(--fg);--muted-foreground:var(--muted);--background:var(--bg)}
+/* Static pages add an orange bar under h1 and a square before h2; the
+   editorial pages do not. */
+.features-page h1::after{display:none}
+.features-page h2::before,.features-page h3::before{display:none}
+/* Index list: same measure as the home editorial column. */
+.features-list{max-width:896px;margin:0 auto}
+.features-lead{display:block;color:var(--fg);text-decoration:none}
+.features-lead+.features-lead{margin-top:36px}
+.features-lead:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.features-lead-art{aspect-ratio:16/9;overflow:hidden;background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:16px}
+.features-lead-art img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.features-ago{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.features-lead h3{margin:6px 0 8px;font-size:28px;line-height:1.15;font-weight:900;letter-spacing:-.015em;color:var(--fg)}
+.features-lead:hover h3{color:var(--accent)}
+.features-lead p{margin:0;font-size:14px;line-height:1.6;color:var(--muted)}
+.features-page .features-cta{max-width:896px;margin:44px auto 0;border-top:1px solid var(--border);padding-top:20px}
+.features-page .features-cta p{margin:0;font-size:14px;line-height:1.65;color:var(--muted)}
+/* Article: Chart Beat article card, headline at article scale. */
+.features-article{max-width:896px;margin:22px auto 0}
+.features-article h1{margin:0 0 14px;padding:0;font-size:clamp(26px,4.5vw,38px);line-height:1.12;font-weight:900;letter-spacing:-.02em;color:var(--fg)}
+.features-article .features-byline{color:var(--muted);letter-spacing:.02em;text-transform:none;font-weight:600;margin:0 0 20px}
+.features-video{aspect-ratio:16/9;background:#000;border:1px solid var(--border);border-radius:10px;overflow:hidden;margin:0 0 26px}
 .features-video iframe{width:100%;height:100%;border:0;display:block}
-.features-body{font-size:17px;line-height:1.75}
-.features-body h2{font-size:24px;line-height:1.2;letter-spacing:-.02em;margin:36px 0 12px}
-.features-body p{margin:0 0 18px}
-.features-body a{color:#FF6D00;text-decoration:none;font-weight:600}
-.features-body a:hover{text-decoration:underline}
-.features-cta{border-top:2px solid #FF6D00;padding-top:20px;margin-top:40px;font-size:16px;line-height:1.65}
-.features-list{display:grid;gap:0;margin-top:8px}
-.features-card{display:block;padding:24px 0;border-top:1px solid var(--border,#ddd);color:inherit;text-decoration:none}
-.features-card:last-child{border-bottom:1px solid var(--border,#ddd)}
-.features-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:16px;background:#111}
-.features-card h2{font-size:26px;line-height:1.15;letter-spacing:-.02em;margin:0 0 8px}
-.features-card p{color:var(--muted,#666);line-height:1.6;margin:0}
-.features-card .features-meta{border:0;padding:0;margin:0 0 8px}
-@media(max-width:640px){.features-wrap{padding:28px 16px 48px}.features-dek{font-size:17px}.features-body{font-size:16px}}
+.features-body h2{font-size:20px;line-height:1.25;font-weight:900;letter-spacing:-.01em;margin:32px 0 10px;color:var(--fg)}
+.features-article .features-cta{border-top:1px solid var(--border);padding-top:20px;margin-top:36px}
+.features-article .features-cta p{font-size:14px;line-height:1.65;color:var(--muted)}
+@media(max-width:767px){
+  .features-lead h3{font-size:22px}
+  .features-lead+.features-lead{margin-top:30px}
+}

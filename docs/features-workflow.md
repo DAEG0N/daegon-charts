@@ -8,9 +8,14 @@ para tráfego, SEO e conteúdo original (também ajuda a reaplicação ao AdSens
 - Matéria: `/features/<slug>/index.html`, texto estático no HTML (legível sem JS),
   vídeo embutido via youtube-nocookie com `loading="lazy"`, og:image = thumbnail
   do vídeo, links internos para charts/awards/year-end e CTA para o YouTube.
-- Estilo: `assets/features.css` (calmo, laranja só como acento, temas claro/escuro
-  via variáveis do portal). Header/footer no padrão das páginas institucionais,
-  com FEATURES no menu.
+- Estilo: mesmo shell das páginas institucionais (`static-pages.css` + módulos
+  do portal, como `about.html`), hero ghost e card editorial do Chart Beat
+  (`assets/portal/chart-beat.css`) e cards no padrão do Chart Beat da home.
+  `assets/features.css` guarda só o mínimo específico da matéria, herdando
+  fonte, variáveis e temas do site. Header/footer idênticos aos das páginas
+  institucionais, com FEATURES no menu. Não criar CSS paralelo nem página
+  sem a pilha completa de folhas: foi o que fez a seção fugir do layout na
+  estreia (sem fonte, sem cabeçalho, links azuis).
 - Home: seção discreta "Daegon Features" antes do bloco About + link no rodapé.
 - Sitemap: índice e cada matéria entram no `sitemap.xml`.
 
