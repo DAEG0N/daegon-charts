@@ -12,7 +12,7 @@ import {pathToFileURL} from 'node:url';
 export const CONFIG = {
   hot100:             {gid:904867620, title:'Daegon 100',            kind:'Song',   slug:'daegon-100',          size:100, metric:'Points',   label:'points',    code:1},
   top100Albums:       {gid:1940039611,title:'Top 100 Albums',       kind:'Album',  slug:'daegon-albums-100',   size:100, metric:'Units',    label:'units',     code:2},
-  artists:            {gid:1568177610,title:'Artist 50',            kind:'Artist', slug:'daegon-artists-50',   size:50,  metric:'Units',    label:'units',     code:3},
+  artists:            {gid:1568177610,title:'Artist 50',            kind:'Artist', slug:'daegon-artists-50',   size:50,  metric:'Artist Points',    label:'points',     code:3},
   radioSongs:         {gid:1681272096,title:'Radio Songs',          kind:'Song',   slug:'radio-songs',         size:40,  metric:'Audience', label:'audience',  code:4},
   streamingSongs:     {gid:626144821, title:'Streaming Songs',      kind:'Song',   slug:'streaming-songs',     size:50,  metric:'Streams',  label:'streams',    code:5},
   digitalSongsSales:  {gid:302176914, title:'Digital Songs Sales',  kind:'Song',   slug:'digital-songs-sales', size:50,  metric:'Sales',    label:'sales',      code:6},
