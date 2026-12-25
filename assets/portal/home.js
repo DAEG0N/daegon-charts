@@ -18,9 +18,9 @@ async function renderHome(){
   const artistsData=byId.artists,firstTimers=[];
   for(const d of [...artistsData.dates].reverse()){
     for(const e of artistsData.entriesByDate[d]||[]){
-      if(e.diff==='NEW'&&!firstTimers.some(x=>x.name===e.name)){firstTimers.push({...e,date:d});if(firstTimers.length>=4)break}
+      if(e.diff==='NEW'&&!firstTimers.some(x=>x.name===e.name)){firstTimers.push({...e,date:d});if(firstTimers.length>=5)break}
     }
-    if(firstTimers.length>=4)break;
+    if(firstTimers.length>=5)break;
   }
   const songLatest=latest('songs');
   const latestDate=songLatest.date;
@@ -90,21 +90,16 @@ async function renderHome(){
         '<div class="ref-beat-card ref-beat-pending"><div class="ref-beat-copy"><div class="ref-no1-chart">'+esc(label)+'</div><div class="ref-beat-title">Latest chart edition: '+esc(fmtDate(date))+'</div><div class="ref-beat-deck">Editorial article in preparation. Previous stories remain in the Chart Beat archive.</div></div></div>').join('')
         :'<p class="portal-empty">No published articles yet.</p>')+'</section>';
   }
-  const lead=withPost[0],rest=withPost.slice(1);
-  const leadTarget='/chart-beat/'+lead.blog+'?article='+encodeURIComponent(String(lead.post.key));
+  // All three flagship stories share the same editorial format.
   return '<section class="ref-home-section dc-beat-section">'+beatHead+
-    '<a href="'+appHref(leadTarget)+'" data-portal-link="'+escAttr(leadTarget)+'" class="dc-beat-lead">'+
-      '<div class="dc-beat-lead-art">'+chartBeatDeezerImage(lead.post.artist,'home')+'</div>'+
-      '<div class="ref-no1-chart">'+esc(lead.label)+'</div>'+
-      '<h3>'+esc(lead.post.title)+'</h3>'+
-      '<div class="dc-beat-ago">'+esc(ago(lead.post))+'</div></a>'+
-    (rest.length?'<div class="dc-beat-rest">'+rest.map(({blog,label,post})=>{
+    withPost.map(({blog,label,post})=>{
       const target='/chart-beat/'+blog+'?article='+encodeURIComponent(String(post.key));
-      return '<a href="'+appHref(target)+'" data-portal-link="'+escAttr(target)+'" class="dc-beat-row">'+
-        '<div class="dc-beat-row-art">'+chartBeatDeezerImage(post.artist,'home')+'</div>'+
-        '<div><div class="ref-no1-chart">'+esc(label)+'</div><div class="dc-beat-row-title">'+esc(post.title)+'</div>'+
-        '<div class="dc-beat-ago">'+esc(ago(post))+'</div></div></a>';
-    }).join('')+'</div>':'')+'</section>';
+      return '<a href="'+appHref(target)+'" data-portal-link="'+escAttr(target)+'" class="dc-beat-lead">'+
+        '<div class="dc-beat-lead-art">'+chartBeatDeezerImage(post.artist,'home')+'</div>'+
+        '<div class="ref-no1-chart">'+esc(label)+'</div>'+
+        '<h3>'+esc(post.title)+'</h3>'+
+        '<div class="dc-beat-ago">'+esc(ago(post))+'</div></a>';
+    }).join('')+'</section>';
   };
 
   const socialLinks=(cls)=>'<div class="'+cls+'">'+
@@ -113,18 +108,13 @@ async function renderHome(){
      ['YouTube','https://www.youtube.com/@daegoncharts','fab fa-youtube']]
     .map(([name,url,icon])=>'<a href="'+url+'" target="_blank" rel="noopener" aria-label="Daegon Charts on '+name+'"><i class="'+icon+'" aria-hidden="true"></i><span>'+name+' <span class="dc-social-handle">@daegoncharts</span></span></a>').join('')+'</div>';
   const ghost=Array.from({length:6},()=>'<span>Daegon Charts</span>').join('');
-  const weekLabel=latestDate?new Date(latestDate+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):'';
   const main='<div class="ref-home-hero dc-home-hero"><div class="dc-home-ghost" aria-hidden="true"><div class="dc-home-ghost-track">'+ghost+'</div></div><h1>Daegon Charts</h1>'+socialLinks('dc-home-social')+'</div>'+
-    '<div class="dc-week-bar"><span>Week of '+esc(weekLabel)+'</span><details class="dc-all-charts"><summary>All Charts</summary><div class="dc-all-charts-menu">'+
-      ids.map(id=>'<a href="'+appHref(chartPath(id,latest(id).date||latestDate))+'">'+esc(charts[id].title)+'</a>').join('')+
-    '</div></details></div>'+
-    '<div id="dcHomeLeaders">'+numberOnes(true)+'</div>'+
     '<div id="refTopCharts">'+topSection('songs')+'</div>'+
+    '<div id="dcHomeLeaders">'+numberOnes(true)+'</div>'+
     yec2026Promo('Explore 2026')+
-    '<div class="dc-home-promos">'+
-      '<a class="dc-home-promo" href="'+appHref('/awards/2026')+'" data-portal-link="/awards/2026"><small>Daegon Awards 2026</small><strong>105 nominees</strong><span>19 categories, winners to be announced.</span></a>'+
-      '<a class="dc-home-promo" href="'+appHref('/building/')+'"><small>Building Chart</small><strong>Week of Jan 2, 2027</strong><span>The next chart week, forming live.</span></a>'+
-    '</div>'+
+    '<section class="ref-home-section dc-awards-video"><div class="dc-awards-video-head"><div><small>Daegon Awards 2026</small><h2>105 nominees</h2><p>19 categories, winners to be announced.</p></div><a href="'+appHref('/awards/2026')+'" data-portal-link="/awards/2026">See all nominees</a></div>'+
+      '<div class="dc-awards-video-wrap"><video controls preload="none" playsinline poster="/assets/awards-2026-nominees-poster.svg" aria-label="Daegon Awards 2026 nominees video" data-awards-video></video>'+
+      '<button type="button" class="dc-awards-video-play" data-awards-video-play data-parts="12" aria-label="Play Daegon Awards 2026 nominees video"><span aria-hidden="true">▶</span><small>Watch the nominees</small></button></div></section>'+
     first+
     '<section class="ref-home-section dc-on-week-section"><div class="ref-section-banner"><span>On This Week</span></div><div id="refOnThisWeek"></div></section>'+
     '<div id="dcHomeBeat"><section class="ref-home-section dc-beat-section"><div class="dc-beat-head"><div><h2>Chart Beat</h2><p>Latest chart stories</p></div><a href="'+appHref('/chart-beat')+'">More</a></div><p class="portal-empty" role="status">Loading articles…</p></section></div>'+
@@ -140,6 +130,27 @@ async function renderHome(){
   if(routeStamp!==routeEpoch)return;
   setMode(true);portalEl.innerHTML=shellHtml(main,true);setMeta('Daegon Charts - Weekly Music Charts & Historical Archive','Weekly music charts, year-end rankings and greatest of all time lists.','/',true);
   bindLinks();hydratePortalImages();bindHomeSidebar();
+  const awardsPlay=portalEl.querySelector('[data-awards-video-play]');
+  if(awardsPlay)awardsPlay.onclick=async()=>{
+    const video=portalEl.querySelector('[data-awards-video]'),label=awardsPlay.querySelector('small');
+    if(video.dataset.loaded){try{await video.play();awardsPlay.remove()}catch(e){}return}
+    awardsPlay.disabled=true;
+    try{
+      const parts=Number(awardsPlay.dataset.parts||0),chunks=[];
+      for(let i=0;i<parts;i++){
+        label.textContent='Loading video '+Math.round(i/parts*100)+'%';
+        const res=await fetch('/assets/awards-video/part-'+String(i).padStart(2,'0')+'.txt');
+        if(!res.ok)throw new Error('part '+i);
+        chunks.push((await res.text()).trim());
+      }
+      const bin=atob(chunks.join('')),bytes=new Uint8Array(bin.length);
+      for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      video.src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
+      video.dataset.loaded='1';
+      try{await video.play();awardsPlay.remove()}
+      catch(e){label.textContent='Tap to play';awardsPlay.disabled=false}
+    }catch(e){label.textContent='Could not load. Tap to retry';awardsPlay.disabled=false}
+  };
   const leaders=document.getElementById('dcHomeLeaders'),beatNode=document.getElementById('dcHomeBeat');
   // Let the browser paint the flagship content before starting the remaining history and editorial.
   requestAnimationFrame(()=>requestAnimationFrame(()=>{
