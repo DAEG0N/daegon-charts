@@ -2139,3 +2139,45 @@ html.dark .chart-image-status.is-error{color:#ffb27a}
 @media(prefers-reduced-motion:reduce){
   .chart-image-spinner{animation-duration:2.4s}
 }
+
+/* descender-gap-fix 2026-12-25: overflow hidden + tight line-height +
+   padding-bottom:0 (v51) clipped g/y/p descenders on the artist line,
+   and the title/artist leading left a visible gap. Give both lines
+   descender room inside the clip box via padding, compensate with a
+   negative bottom margin so the card does not grow, and tighten the
+   leading so title and artist sit compact, weekly style. */
+.entry-title{line-height:1.12!important;padding-bottom:.14em!important;margin-bottom:-.08em!important}
+.artist{line-height:1.16!important;padding-bottom:.16em!important;margin-bottom:-.10em!important}
+.orig-top5-title,.orig-top5-artist,.orig-summary-name,.orig-summary-artist,
+.orig-period-artist,.ref-on-title,.ref-on-artist,.exact-podium-title,.exact-podium-artist,
+.exact-mobile-title,.exact-mobile-artist{
+  line-height:1.18!important;
+  padding-bottom:.16em!important;
+  margin-bottom:-.12em!important;
+}
+@media(max-width:767px){
+  .m-title{
+    line-height:1.08!important;
+    padding-bottom:.14em!important;
+    margin-bottom:-.10em!important;
+  }
+  .m-artist{
+    line-height:1.12!important;
+    margin-top:0!important;
+    padding-bottom:.18em!important;
+    margin-bottom:-.14em!important;
+    max-height:none!important;
+  }
+  .yec-cat-page .m-title{
+    line-height:1.08!important;
+    padding-bottom:.14em!important;
+    margin-bottom:-.10em!important;
+  }
+  .yec-cat-page .m-artist{
+    line-height:1.12!important;
+    margin-top:0!important;
+    padding-bottom:.18em!important;
+    margin-bottom:-.14em!important;
+    max-height:none!important;
+  }
+}
