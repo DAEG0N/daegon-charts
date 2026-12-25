@@ -730,8 +730,6 @@ function copyText(e,cfg,date,data,run=runEntries(e,data,date)){
     if(streams)parts.push(formatValue(streams,cfg.id,true)+' on-demand streams');
     if(sales)parts.push(formatValue(sales,cfg.id)+' pure sales');
     detail=(units?formatValue(units,cfg.id):'')+(parts.length?' ['+parts.join(' | ')+'].':'.');
-  }else if(cfg.id==='artists'&&e.points){
-    detail=formatPoints(e.points)+' Artist Points';
   }else if(cfg.kind==='album'&&e.units){
     detail=formatValue(e.units,cfg.id)+(e.totalUnits?' ('+formatFullValue(e.totalUnits)+' units since release)':'');
   }
