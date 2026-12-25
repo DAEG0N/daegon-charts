@@ -52,7 +52,7 @@ let chartBeatBundlePromise=null;
 function loadChartBeatBundle(){
   if(chartBeatBundlePromise)return chartBeatBundlePromise;
   chartBeatBundlePromise=(async()=>{
-    const response=await fetch(appHref('/data/chart-beat-editorial.json'),{cache:'no-cache'});
+    const response=await fetch(appHref('/data/chart-beat-editorial.json'),{cache:'default'});
     if(!response.ok)throw new Error('Published Chart Beat articles unavailable (HTTP '+response.status+')');
     const prepared=await response.json();
     if(!prepared||typeof prepared.posts!=='object')throw new Error('Invalid Chart Beat editorial data');

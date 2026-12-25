@@ -9,8 +9,9 @@ async function renderHome(){
   // Render flagship charts first. Secondary charts and editorial are independent sections.
   const ids=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','digitalSongsSales'];
   const mainIds=ids.slice(0,3),secondaryIds=ids.slice(3);
-  const read=async id=>{try{return await loadWeekly(id)}catch{return {chartId:id,dates:[],entriesByDate:{}}}};
-  const primary=await Promise.all(mainIds.map(read));
+  const read=async(id,opts)=>{try{return await loadWeekly(id,opts)}catch{return {chartId:id,dates:[],entriesByDate:{}}}};
+  const noOnesPromise=fetch(appHref('/data/charts/no-ones.json'),{cache:'default'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const [primary,noOnes]=await Promise.all([Promise.all(mainIds.map(id=>read(id,{partial:true}))),noOnesPromise]);
   if(routeStamp!==routeEpoch)return;
   const byId=Object.fromEntries(mainIds.map((id,i)=>[id,primary[i]]));
   const latest=id=>{const d=byId[id],date=d?.dates[d.dates.length-1]||'';return{date,entries:d?.entriesByDate[date]||[]}};
@@ -33,15 +34,19 @@ async function renderHome(){
     target.setUTCFullYear(year);
     const items=mainIds.map(id=>{
       const data=byId[id];
-      let best='',diff=Infinity;
+      const candidates=new Map();
+      for(const item of noOnes?.charts?.[id]||[])candidates.set(item.date,{position:1,name:item.name,artist:item.artist,album:item.album||''});
       for(const date of data.dates){
+        const top=(data.entriesByDate[date]||[])[0];
+        if(top)candidates.set(date,top);
+      }
+      let best='',diff=Infinity;
+      for(const date of candidates.keys()){
         if(date<PERIOD_FIRST_WEEK||Number(date.slice(0,4))!==year)continue;
         const distance=Math.abs(new Date(date+'T00:00:00Z')-target);
-        if(distance<diff&&distance<=6*86400000&&(data.entriesByDate[date]||[]).length){
-          diff=distance;best=date;
-        }
+        if(distance<diff&&distance<=6*86400000){diff=distance;best=date}
       }
-      return {id,date:best,e:(data.entriesByDate[best]||[])[0]};
+      return {id,date:best,e:candidates.get(best)};
     });
     if(items.some(item=>item.e))onWeekByYear.set(year,items);
   }
@@ -155,7 +160,7 @@ async function renderHome(){
   // Let the browser paint the flagship content before starting the remaining history and editorial.
   requestAnimationFrame(()=>requestAnimationFrame(()=>{
     if(routeStamp!==routeEpoch)return;
-    Promise.all(secondaryIds.map(read)).then(results=>{
+    Promise.all(secondaryIds.map(id=>read(id,{latestOnly:true}))).then(results=>{
       if(routeStamp!==routeEpoch||!leaders.isConnected)return;
       secondaryIds.forEach((id,i)=>{byId[id]=results[i]});
       leaders.innerHTML=numberOnes();bindLinks();hydratePortalImages();

@@ -272,7 +272,8 @@ async function loadOfficialPeriodWeekly(id){
   if(officialPeriodCache.has(id))return officialPeriodCache.get(id);
   const job=(async()=>{
     const cfg=charts[id];
-    const entries=parseSheet(await fetchRows(cfg.url),cfg);
+    const weekly=await loadWeekly(id);
+    const entries=Object.fromEntries(Object.entries(weekly.entriesByDate).map(([d,list])=>[d,[...list]]));
     // One work, one row per week: source duplicates (same title and lead
     // credit, e.g. expectations twice on 26/12/2026) keep the best position
     // instead of summing twice into period totals.
