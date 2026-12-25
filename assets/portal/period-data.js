@@ -45,7 +45,7 @@ async function computeYearEndExact(weeklyId,full=false){
     for(const [year,obj] of Object.entries(years)){
       entriesByYear[year]=Object.values(obj)
         .sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak)
-        .slice(0,full?undefined:['topStreamingAlbums','streamingSongs','topAlbumSales','digitalSongsSales'].includes(weeklyId)?50:100)
+        .slice(0,full?undefined:['topStreamingAlbums','streamingSongs','topAlbumSales','digitalSongsSales','radioSongs'].includes(weeklyId)?50:100)
         .map((e,i)=>({...e,position:i+1}));
     }
     return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:chartData.kind,title:charts[weeklyId]?.title||weeklyId};
@@ -105,7 +105,7 @@ async function computeGenderYecExact(category){
       // Keep the artist in general YEC and New Artists rankings unchanged.
       if(slugify(e.name)==='potyguara-bardo')return false;
       return confirmedArtistCategory(meta,e.name)===category;
-    }).slice(0,50).map((e,i)=>({...e,position:i+1}));
+    }).slice(0,10).map((e,i)=>({...e,position:i+1}));
   }
   return {years:base.years,entriesByYear,kind:'artist',title:category==='FEMALE'?'Top Artists - Female':category==='MALE'?'Top Artists - Male':'Top Artists - Duo/Group'};
 }
@@ -166,7 +166,7 @@ async function computeNewArtistsExact(full=false){
   for(const [year,items] of Object.entries(years)){
     entriesByYear[year]=Object.values(items)
       .sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak)
-      .slice(0,full?undefined:20)
+      .slice(0,full?undefined:10)
       .map((e,i)=>({...e,position:i+1}));
 
   }
@@ -233,18 +233,18 @@ async function computeTopArtistsYec(limit=true){
       }
     }
   }
-  const entriesByYear=Object.fromEntries([...years].map(([year,group])=>[year,[...group.values()].sort((a,b)=>b.totalUnits-a.totalUnits||a.name.localeCompare(b.name)).slice(0,limit?100:undefined).map((e,i)=>({...e,position:i+1}))]));
+  const entriesByYear=Object.fromEntries([...years].map(([year,group])=>[year,[...group.values()].sort((a,b)=>b.totalUnits-a.totalUnits||a.name.localeCompare(b.name)).slice(0,limit?50:undefined).map((e,i)=>({...e,position:i+1}))]));
   return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:'artist',title:'Top Artists'};
 }
 async function loadYecExact(chartId){
   if(chartId==='yearEndArtists')return computeTopArtistsYec();
   if(chartId==='yecStreamingArtists'||chartId==='yecSalesArtists'){
     const entriesByYear=await combinedArtistPeriods(chartId==='yecStreamingArtists'?'streams':'sales','year');
-    return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear:Object.fromEntries(Object.entries(entriesByYear).map(([y,rows])=>[y,rows.slice(0,100)])),kind:'artist',title:officialYearEnd[chartId].title};
+    return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear:Object.fromEntries(Object.entries(entriesByYear).map(([y,rows])=>[y,rows.slice(0,20)])),kind:'artist',title:officialYearEnd[chartId].title};
   }
-  if(chartId==='yecHot100Artists')return computeArtistAggregateExact('songs','Daegon 100 - Artists','points');
-  if(chartId==='yecTop100AlbumsArtists')return computeArtistAggregateExact('albums','Top 100 Albums - Artists','units');
-  if(chartId==='yecRadioSongsArtists')return computeArtistAggregateExact('radioSongs','Radio Songs - Artists','audience');
+  if(chartId==='yecHot100Artists')return computeArtistAggregateExact('songs','Daegon 100 - Artists','points',20);
+  if(chartId==='yecTop100AlbumsArtists')return computeArtistAggregateExact('albums','Top 100 Albums - Artists','units',20);
+  if(chartId==='yecRadioSongsArtists')return computeArtistAggregateExact('radioSongs','Radio Songs - Artists','audience',20);
   if(chartId==='yecArtist50Female')return computeGenderYecExact('FEMALE');
   if(chartId==='yecArtist50Male')return computeGenderYecExact('MALE');
   if(chartId==='yecArtist50DuoGroup')return computeGenderYecExact('GROUP');

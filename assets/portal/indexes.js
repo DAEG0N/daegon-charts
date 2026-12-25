@@ -45,7 +45,7 @@ async function renderYearEndIndex(){
     const kinds=['song','album','artist'];
     const curatedGender=CURATED_YEC_GENRES[year]?.[category];
     const definitions=[['Duo/Group','GROUP','artistGroup'],['Female','FEMALE','artistFemale'],['Male','MALE','artistMale']];
-    const limitRows=rows=>rows.slice(0,5).map((e,i)=>({...e,position:i+1}));
+    const limitRows=rows=>rows.slice(0,10).map((e,i)=>({...e,position:i+1}));
     const sortRows=rows=>[...rows].sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position);
     async function splitArtists(title,base,metric,manual=null){
       const meta=await loadExactArtistMetadata();
@@ -84,8 +84,8 @@ async function renderYearEndIndex(){
     }
     const cards=await Promise.allSettled(genre?[...kinds.map(async kind=>{
       const title='Top '+category+' '+({song:'Songs',album:'Albums',artist:'Artists'}[kind]);
-      const rows=await yecGenreBrowserRows(year,category,kind,'',kind==='artist'?50:10);
-      const card={kind,title,rows:kind==='artist'?rows.slice(0,10):rows,metric:kind==='artist'?'TOTAL GENRE POINTS':undefined};
+      const rows=await yecGenreBrowserRows(year,category,kind,'',kind==='artist'?50:20);
+      const card={kind,title,rows:kind==='artist'?rows.slice(0,20):rows,metric:kind==='artist'?'TOTAL GENRE POINTS':undefined};
       if(kind!=='artist'||!rows.length)return [card];
       try{return [card,...await splitArtists(title,rows,'TOTAL GENRE POINTS',curatedGender)]}
       catch(e){console.warn('Genre artist subdivisions unavailable',e);return [card]}

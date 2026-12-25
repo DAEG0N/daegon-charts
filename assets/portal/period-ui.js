@@ -224,7 +224,7 @@ function curatedGenreMaps(){
   curatedGenreMapsCache={artistByYear,historicalArtist,work,displayName};
   return curatedGenreMapsCache;
 }
-async function computedGenreArtistRows(year,genre,until='',limit=10){
+async function computedGenreArtistRows(year,genre,until='',limit=20){
   const cacheKey=year+'|'+genre+(until?'|'+until:'');
   if(!genreArtistRowsCache.has(cacheKey)){
     const job=(async()=>{
@@ -352,7 +352,7 @@ function curatedGenreRows(list,kind,selection){
     .map((e,i)=>({...e,position:i+1}));
 }
 function genreCards(title,rows,kind,curated=false,metricOverride='',sort='official'){
-  const limit=curated?rows.length:rows.length>=10?10:Math.min(5,rows.length);
+  const limit=curated?rows.length:Math.min(20,rows.length);
   return '<section class="orig-top5"><h2>'+esc(title)+' - Top '+limit+'</h2><div class="exact-goat-page"><div class="exact-chart-list">'+rows.slice(0,limit).map((e,i)=>{
     const rank=i+1, metric=metricOverride||(kind==='song'?'TOTAL POINTS':kind==='artist'?'TOTAL GENRE POINTS':'TOTAL UNITS');
     const artistHtml=kind==='artist'?'':(typeof chartRowArtistHtml==='function'?chartRowArtistHtml(e,kind):artistLink(e.artist));
@@ -361,16 +361,11 @@ function genreCards(title,rows,kind,curated=false,metricOverride='',sort='offici
     return '<article class="chart-card goat-weekly-card"><div class="desktop-row"><div class="rank-wrap"><div class="rank-num">'+rank+'</div></div><div class="cover">'+refThumb(e,kind,true)+'</div><div class="entry"><div class="entry-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="artist">'+artistHtml+'</div>')+metricLine+'</div><div class="right"><div class="actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div></div><div class="mobile-row"><div class="m-rank"><div class="m-rank-num">'+rank+'</div></div><div class="m-cover">'+refThumb(e,kind,true)+'</div><div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind==='artist'?'':'<div class="m-artist">'+artistHtml+'</div>')+metricLine+'</div><div class="m-actions"><button class="action details-btn" data-genre-detail aria-label="Toggle details">+</button></div></div><div class="details-panel goat-weekly-details"><div class="details-grid"><div class="detail-box"><span>'+metric+'</span><strong>'+(e.totalUnits==null?'—':metric==='TOTAL STREAMS'||metric==='TOTAL AUDIENCE'?fmtYecStreams(e.totalUnits):metric==='TOTAL UNITS'||metric==='TOTAL SALES'?fmtSalesUnits(e.totalUnits):fmtNum(e.totalUnits))+'</strong></div>'+(sort==='official'?'':'<div class="detail-box"><span>'+(sort==='weeks'?'Weeks on Chart':'Chart Performance')+'</span><strong>'+fmtNum(sort==='weeks'?(e.uniqueWeeks??e.weeks??0):(e.positionPerformance??e.chartPerformance??0))+'</strong></div>')+'</div></div></article>';
   }).join('')+'</div></div>'+(!limit?'<p>No classified eligible entries yet.</p>':'')+'</section>';
 }
-async function yecGenreBrowserRows(year,genre,kind,until='',limit=10){
+async function yecGenreBrowserRows(year,genre,kind,until='',limit=20){
   if(kind==='artist')return computedGenreArtistRows(year,genre,until,limit);
   const curated=CURATED_YEC_GENRES[year]?.[genre];
   const hasCurated=(curated?.[kind]||[]).length>0;
-  const [list,meta]=await Promise.all([genreYearEntries(year,kind,until),hasCurated?Promise.resolve(null):loadGenreMetadata()]);
-  if(hasCurated){
-    let rows=curatedGenreRows(list,kind,curated[kind]);
-    if(String(year)==='2024'&&genre==='Dance/Eletronic'&&kind==='album')rows=rows.sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position).slice(0,10).map((e,i)=>({...e,position:i+1}));
-    return rows;
-  }
+  const [list,meta]=await Promise.all([genreYearEntries(year,kind,until),loadGenreMetadata().catch(()=>({entries:{}}))]);
   const resolve=e=>{
     const direct=meta.entries?.[e.key]?.genre;if(direct)return direct;
     if(kind!=='song')return '';
@@ -378,7 +373,23 @@ async function yecGenreBrowserRows(year,genre,kind,until='',limit=10){
     return values.length&&values.every(g=>g&&g===values[0])?values[0]:'';
   };
   const matches=list.filter(e=>genreCategories(resolve(e)).includes(genre));
-  return matches.slice(0,matches.length>=10?10:Math.min(5,matches.length));
+  if(hasCurated){
+    let rows=curatedGenreRows(list,kind,curated[kind]);
+    if(String(year)==='2024'&&genre==='Dance/Eletronic'&&kind==='album')rows=rows.sort((a,b)=>(b.totalUnits??-Infinity)-(a.totalUnits??-Infinity)||a.position-b.position).slice(0,limit).map((e,i)=>({...e,position:i+1}));
+    // Genre charts show 20: curated picks keep their order, remaining
+    // places fill from metadata-classified entries of the same genre.
+    if(rows.length<limit){
+      const seen=new Set(rows.map(e=>genreIdentity(kind,e)));
+      for(const e of matches){
+        if(rows.length>=limit)break;
+        if(seen.has(genreIdentity(kind,e)))continue;
+        seen.add(genreIdentity(kind,e));
+        rows.push({...e,position:rows.length+1});
+      }
+    }
+    return rows.slice(0,limit);
+  }
+  return matches.slice(0,limit).map((e,i)=>({...e,position:i+1}));
 }
 function ensureYecBrowserStyle(){
   if(document.getElementById('yec-browser-style'))return;
@@ -522,14 +533,14 @@ function yec2026Promo(label='Explore 2026'){
 }
 function ensureYec2026Style(){
   if(document.getElementById('yec-2026-css'))return;
-  const css=document.createElement('link');css.id='yec-2026-css';css.rel='stylesheet';css.href=appHref('/year-end/2026/experience.css?v=20261224-yec-fix');document.head.appendChild(css);
+  const css=document.createElement('link');css.id='yec-2026-css';css.rel='stylesheet';css.href=appHref('/year-end/2026/experience.css?v=20261225-yec-limits');document.head.appendChild(css);
 }
 async function renderYearEndExperience(){
   const routeStamp=routeEpoch;
   ensureYec2026Style();
   if(!yec2026Assets)yec2026Assets=new Promise((resolve,reject)=>{
-    const css=document.createElement('link');css.rel='stylesheet';css.id='yec-2026-stories-css';css.href=appHref('/year-end/2026/stories.css?v=20261224-yec-fix');if(!document.getElementById(css.id))document.head.appendChild(css);
-    const load=(file)=>new Promise((ok,fail)=>{const script=document.createElement('script');script.src=appHref('/year-end/2026/'+file+'?v=20261224-yec-fix');
+    const css=document.createElement('link');css.rel='stylesheet';css.id='yec-2026-stories-css';css.href=appHref('/year-end/2026/stories.css?v=20261225-yec-limits');if(!document.getElementById(css.id))document.head.appendChild(css);
+    const load=(file)=>new Promise((ok,fail)=>{const script=document.createElement('script');script.src=appHref('/year-end/2026/'+file+'?v=20261225-yec-limits');
       script.onload=ok;script.onerror=()=>{script.remove();fail(new Error('The 2026 experience could not load.'))};document.head.appendChild(script)});
     Promise.all([load('stories.js').catch(()=>null),load('motion.js').catch(()=>null),load('experience.js')]).then(resolve,error=>{yec2026Assets=null;reject(error)});
   });

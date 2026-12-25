@@ -377,7 +377,7 @@ async function render(ctx){
  function drawReport(){
   const name=input.value.trim(),key=norm(name);
   if(!artistMap.has(key)){q('#ym-report').innerHTML='<p class="ym-empty">Select an artist with a published 2026 chart entry.</p>';return}
-  const r=reportFor(name),a=r.a,rank=a&&a.position<=100?'#'+a.position:'—';
+  const r=reportFor(name),a=r.a,rank=a&&a.position<=50?'#'+a.position:'—';
   const datum=(id,value)=>datasets[id]?value:'—';
   const movement=r.old&&a?'2025 #'+r.old.position+' → 2026 #'+a.position:'';
   q('#ym-report').innerHTML='<div class="ym-report-card"><div class="ym-report-header">'+art({name:r.name,artist:r.name},'artist')+'<div><span class="ym-small">'+status+' ARTIST REPORT</span><h3>'+link(entityPath({name:r.name,artist:r.name},'artist'),esc(r.name))+'</h3><span>'+esc(movement)+'</span></div><b class="ym-report-year">26</b></div><div class="ym-report-grid">'+stat('Year-End Artists'+(complete?'':' to date'),rank)+stat('Artist Points',a?a.totalUnits:datum('artists','—'))+stat('Artist 50 weeks',a?.weeks??datum('artists',0))+stat('Weeks at #1',a?.weeksAt1??datum('artists',0))+stat('Weeks in Top 5',a?.top5??datum('artists',0))+stat('Weeks in Top 10',a?.top10??datum('artists',0))+stat('Songs charted',datum('songs',r.song?.titles.size??0))+stat('Albums charted',datum('albums',r.album?.titles.size??0))+'</div><div class="ym-report-actions"><button class="ym-btn" data-report-download>Download PNG</button><button class="ym-btn ym-outline" data-report-copy>Copy text</button><span role="status" data-report-status></span></div></div>';
