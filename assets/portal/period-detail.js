@@ -83,8 +83,12 @@ async function renderPeriod(type,chartSeg){
         '<main class="exact-goat-content yec-cat-content">'+
           originalHero('Year-End Charts',cfg.title,arr.length+' items \u00b7 '+selected)+
           '<div class="yec-cat-controls">'+
-            '<div class="yec-cat-sort">'+yecSortSelect(metricLabel.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()),sort,'yecSort')+'</div>'+
-            originalYearControls('Year',years,selected,'detailperiod')+
+            '<label class="yec-cat-sort"><span>Sort by</span><select id="yecSort" aria-label="Sort by">'+[['official',metricLabel.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())],['weeks','Weeks on Chart'],['chartPerformance','Chart Performance']].map(([k,v])=>'<option value="'+k+'" '+(sort===k?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></label>'+
+            '<div class="yec-cat-year" role="group" aria-label="Year">'+
+              '<button type="button" class="yec-cat-step" data-detailperiod-prev aria-label="Previous year" '+(!(years.indexOf(selected)<years.length-1)?'disabled':'')+'><i class="fas fa-chevron-left" aria-hidden="true"></i></button>'+
+              '<div class="orig-select-wrap"><button type="button" class="yec-cat-year-btn" aria-haspopup="true" aria-expanded="false" data-detailperiod-toggle>'+esc(selected)+' <i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="orig-select-menu yec-cat-year-menu" data-detailperiod-menu>'+years.map(v=>'<button data-detailperiod-value="'+escAttr(v)+'" class="'+(v===selected?'active':'')+'">'+esc(v)+'</button>').join('')+'</div></div>'+
+              '<button type="button" class="yec-cat-step" data-detailperiod-next aria-label="Next year" '+(!(years.indexOf(selected)>0)?'disabled':'')+'><i class="fas fa-chevron-right" aria-hidden="true"></i></button>'+
+            '</div>'+
           '</div>'+
           '<div class="exact-chart-list">'+desktopCards+'</div>'+
           (!arr.length?'<div class="exact-empty">'+(selected?'No data for this year.':'Select a year.')+'</div>':'')+
@@ -109,7 +113,7 @@ async function renderPeriod(type,chartSeg){
 
     const toggle=portalEl.querySelector('[data-detailperiod-toggle]');
     const menu=portalEl.querySelector('[data-detailperiod-menu]');
-    if(toggle&&menu)toggle.onclick=()=>menu.classList.toggle('open');
+    if(toggle&&menu)toggle.onclick=()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))};
     portalEl.querySelectorAll('[data-detailperiod-value]').forEach(b=>b.onclick=()=>change(b.dataset.detailperiodValue));
 
     const idx=years.indexOf(selected),prev=idx<years.length-1?years[idx+1]:null,next=idx>0?years[idx-1]:null;
@@ -319,7 +323,7 @@ async function renderDecadeDetailExact(chartSeg){
     };
     const toggle=portalEl.querySelector('[data-decadedetail-toggle]');
     const menu=portalEl.querySelector('[data-decadedetail-menu]');
-    if(toggle&&menu)toggle.onclick=()=>menu.classList.toggle('open');
+    if(toggle&&menu)toggle.onclick=()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))};
     portalEl.querySelectorAll('[data-decadedetail-value]').forEach(b=>b.onclick=()=>change(b.dataset.decadedetailValue));
 
     const idx=values.indexOf(selectedLabel),prev=idx<values.length-1?values[idx+1]:null,next=idx>0?values[idx-1]:null;
