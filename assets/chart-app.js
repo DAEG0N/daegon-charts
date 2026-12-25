@@ -555,14 +555,152 @@ async function loadSecondaryFromSupabase(chartId){
   }
 }
 
+
+// Static chart data (data/charts) is the primary weekly source. The sheet
+// remains a safe fallback when static data is missing or stale. Partial
+// loads fetch only the latest published year (or only the generated latest
+// week for home leaders); full loads fetch every static year in parallel
+// and are triggered by calendar, detail expansion, older weeks and the
+// aggregate routes that need complete history.
+const STATIC_GENERATED_KEYS={songs:'daegon_100',albums:'top_100_albums',artists:'artist_50',radioSongs:'radio_songs',streamingSongs:'streaming_songs',digitalSongsSales:'digital_songs_sales',topStreamingAlbums:'top_streaming_albums',topAlbumSales:'top_album_sales'};
+let staticStatePromise=null;
+let staticGeneratedPromise=null;
+const staticYearJobs=new Map();
+function staticJson(path){
+  return fetch(sitePath(path),{cache:'default'}).then(res=>{
+    if(!res.ok)throw new Error('Static chart data '+res.status);
+    return res.json();
+  });
+}
+function loadStaticState(){
+  if(!staticStatePromise){
+    staticStatePromise=staticJson('/data/charts/state.json');
+    staticStatePromise.catch(()=>{staticStatePromise=null});
+  }
+  return staticStatePromise;
+}
+function loadStaticGenerated(date){
+  if(!staticGeneratedPromise){
+    staticGeneratedPromise=staticJson('/data/charts/generated/'+date+'.json');
+    staticGeneratedPromise.catch(()=>{staticGeneratedPromise=null});
+  }
+  return staticGeneratedPromise;
+}
+function staticEntry(e,cfg,generated=false){
+  const m=e.metrics||{},c=e.components||{},totals=e.totals||{};
+  const scaled=v=>v==null||v===''?'':String(Number(v)/(generated?1:1000));
+  const name=cfg.kind==='artist'?(e.artist||''):(e.title||e.song||e.album||'');
+  const lastWeek=e.last_week??e.lw??'';
+  const position=toInt(e.rank??e.position);
+  const weeks=toInt(e.weeks);
+  const entry={
+    position,
+    diff:lastWeek===''||lastWeek==null?(weeks<=1?'NEW':'RE'):(Number(lastWeek)-position>0?'▲'+(Number(lastWeek)-position):Number(lastWeek)-position<0?'▼'+(position-Number(lastWeek)):'='),
+    name,artist:e.artist||'',album:cfg.kind==='album'?name:(e.album||''),
+    peak:toInt(e.peak),weeks,weeksAt1:toInt(e.weeks_at_1),
+    lastWeek:lastWeek==null?'':String(lastWeek),
+    points:e.points??'',
+    sales:scaled(m.sales??e.sales),streams:scaled(m.streams??e.streams??e.streaming),
+    airplay:scaled(m.airplay??e.airplay),audience:scaled(m.audience??e.audience),
+    certification:e.certification||'',units:scaled(e.units),
+    totalUnits:scaled(totals.units??e.total_units),
+    songsPoints:String(m.songs_points??c.songs_points??''),
+    albumsPoints:String(m.albums_points??c.albums_points??''),
+    radioPoints:String(m.radio_points??c.radio_points??''),
+    totalPoints:String(totals.points??e.total_points??''),
+    totalStreams:scaled(totals.streams??e.total_streams),
+    totalSales:scaled(totals.sales??e.total_sales)
+  };
+  if(cfg.id==='radioSongs')entry.units=entry.audience;
+  if(cfg.id==='artists'){entry.units=entry.points;entry.totalUnits=entry.totalPoints}
+  return entry;
+}
+function loadStaticYear(chartId,year){
+  const key=chartId+'|'+year;
+  if(staticYearJobs.has(key))return staticYearJobs.get(key);
+  const cfg=charts[chartId];
+  const job=staticJson('/data/charts/history/'+chartSlugs[chartId]+'/'+year+'.json').then(data=>{
+    const entriesByDate={};
+    for(const week of data.weeks||[]){
+      entriesByDate[week.date]=(week.entries||[]).map(e=>staticEntry(e,cfg)).sort((a,b)=>a.position-b.position);
+    }
+    return entriesByDate;
+  });
+  staticYearJobs.set(key,job);
+  job.catch(()=>{if(staticYearJobs.get(key)===job)staticYearJobs.delete(key)});
+  return job;
+}
+async function mergeGeneratedWeek(chartId,entriesByDate,asOf){
+  const dates=Object.keys(entriesByDate).sort();
+  if(!asOf||entriesByDate[asOf]||(dates.length&&dates[dates.length-1]>asOf))return entriesByDate;
+  const generated=await loadStaticGenerated(asOf);
+  const list=generated?.charts?.[STATIC_GENERATED_KEYS[chartId]];
+  if(!Array.isArray(list)||!list.length)throw new Error('Generated week missing chart');
+  const cfg=charts[chartId];
+  const prevDate=dates[dates.length-1]||'';
+  const entries=list.map(raw=>{
+    const e=staticEntry(raw,cfg,true);
+    if(!e.weeks||!e.peak){
+      let prev=null,prevSeen='';
+      for(const d of dates){
+        const hit=(entriesByDate[d]||[]).find(x=>itemKey(x)===itemKey(e));
+        if(hit){prev=hit;prevSeen=d}
+      }
+      e.weeks=prev?prev.weeks+1:1;
+      e.peak=prev?Math.min(prev.peak||e.position,e.position):e.position;
+      e.weeksAt1=(prev?prev.weeksAt1||0:0)+(e.position===1?1:0);
+      e.lastWeek=prev&&prevSeen===prevDate?String(prev.position):'';
+      e.diff=e.lastWeek===''?(e.weeks<=1?'NEW':'RE'):(Number(e.lastWeek)-e.position>0?'▲'+(Number(e.lastWeek)-e.position):Number(e.lastWeek)-e.position<0?'▼'+(e.position-Number(e.lastWeek)):'=');
+    }
+    return e;
+  }).sort((a,b)=>a.position-b.position);
+  entriesByDate[asOf]=entries;
+  return entriesByDate;
+}
+async function loadStaticWeekly(chartId,{partial=false,latestOnly=false}={}){
+  const cfg=charts[chartId];
+  const stateData=await loadStaticState();
+  const asOf=stateData?.as_of||'';
+  if(!asOf)throw new Error('Static chart state missing as_of');
+  if(latestOnly){
+    const generated=await loadStaticGenerated(asOf);
+    const list=generated?.charts?.[STATIC_GENERATED_KEYS[chartId]];
+    if(!Array.isArray(list)||!list.length)throw new Error('Generated week missing chart');
+    const entries=list.map(e=>staticEntry(e,cfg,true)).sort((a,b)=>a.position-b.position);
+    return {chartId,title:cfg.title,kind:cfg.kind,dates:[asOf],entriesByDate:{[asOf]:entries},partial:true,latestOnly:true,static:true};
+  }
+  const latestYear=Number(asOf.slice(0,4));
+  const years=partial?[latestYear]:Array.from({length:latestYear-2016},(_,i)=>2017+i);
+  const parts=await Promise.all(years.map(year=>loadStaticYear(chartId,year)));
+  const entriesByDate=Object.assign({},...parts);
+  await mergeGeneratedWeek(chartId,entriesByDate,asOf);
+  for(const d of Object.keys(entriesByDate))if(d<PUBLIC_CHART_START)delete entriesByDate[d];
+  const dates=Object.keys(entriesByDate).sort();
+  if(!dates.length||dates[dates.length-1]<asOf)throw new Error('Static chart data is stale');
+  if(!partial)computeDiffs(dates,entriesByDate);
+  return {chartId,title:cfg.title,kind:cfg.kind,dates,entriesByDate,partial,static:true};
+}
+
 const weeklyJobs=new Map();
-function loadWeekly(chartId){
+function loadWeekly(chartId,opts={}){
   if(!DC_MODERN){if(state.cache.has(chartId))return Promise.resolve(state.cache.get(chartId));return loadWeeklyUncached(chartId)}
-  if(state.cache.has(chartId))return Promise.resolve(state.cache.get(chartId));
-  if(weeklyJobs.has(chartId))return weeklyJobs.get(chartId);
-  const job=loadWeeklyUncached(chartId);
-  weeklyJobs.set(chartId,job);
-  job.finally(()=>{if(weeklyJobs.get(chartId)===job)weeklyJobs.delete(chartId)}).catch(()=>{});
+  const cached=state.cache.get(chartId);
+  if(cached&&(!cached.partial||opts.partial||opts.latestOnly)&&!(opts.partial&&cached.latestOnly))return Promise.resolve(cached);
+  const jobKey=chartId+'|'+(opts.latestOnly?'latest':opts.partial?'partial':'full');
+  if(weeklyJobs.has(jobKey))return weeklyJobs.get(jobKey);
+  const job=(async()=>{
+    try{
+      const data=await loadStaticWeekly(chartId,opts);
+      const current=state.cache.get(chartId);
+      if(!current||!current.partial||data.partial===false||current.latestOnly)state.cache.set(chartId,data);
+      return data;
+    }catch(e){
+      // Safe fallback: the published sheet still covers every week.
+      return loadWeeklyUncached(chartId);
+    }
+  })();
+  weeklyJobs.set(jobKey,job);
+  job.finally(()=>{if(weeklyJobs.get(jobKey)===job)weeklyJobs.delete(jobKey)}).catch(()=>{});
   return job;
 }
 async function loadWeeklyUncached(chartId){
@@ -1339,7 +1477,17 @@ function bindDetailPanel(panel,entry,cfg,data,date){
       if(top){const old=top.textContent;top.textContent='Copied!';setTimeout(()=>top.textContent=old,1200)}
     }catch{}
   };
-  panel.querySelectorAll('.run-jump').forEach(run=>run.onclick=()=>setDate(run.dataset.date,data));
+  panel.querySelectorAll('.run-jump').forEach(run=>run.onclick=async()=>{const target=run.dataset.date;setDate(target,data.entriesByDate[target]?data:await loadWeekly(cfg.id))});
+  if(data.partial&&!panel.dataset.fullRun){
+    panel.dataset.fullRun='1';
+    loadWeekly(cfg.id).then(full=>{
+      if(!panel.isConnected||state.date!==date)return;
+      const template=document.createElement('template');
+      template.innerHTML=detailHtml(entry,cfg,full,date).trim();
+      const next=template.content.firstElementChild;
+      if(next){panel.replaceWith(next);bindDetailPanel(next,entry,cfg,full,date)}
+    }).catch(()=>{});
+  }
   const more=panel.querySelector('.details-run-more');
   if(more)more.onclick=()=>{
     const template=document.createElement('template');
@@ -1766,7 +1914,7 @@ function updateChartInfo(){
 }
 function syncWeekButtons(data){
   const idx=data.dates.indexOf(state.date),prev=idx>0?data.dates[idx-1]:null,next=idx>=0&&idx<data.dates.length-1?data.dates[idx+1]:null;
-  for(const id of ['prevBtn','prevBtnBottom']){const b=document.getElementById(id);b.disabled=!prev;b.onclick=()=>prev&&setDate(prev,data)}
+  for(const id of ['prevBtn','prevBtnBottom']){const b=document.getElementById(id);const boundary=data.partial&&idx===0;b.disabled=!prev&&!boundary;b.onclick=async()=>{if(prev)setDate(prev,data);else if(boundary){b.disabled=true;try{const full=await loadWeekly(data.chartId);const fullIdx=full.dates.indexOf(state.date);if(fullIdx>0)setDate(full.dates[fullIdx-1],full)}catch{b.disabled=false}}}}
   for(const id of ['nextBtn','nextBtnBottom']){const b=document.getElementById(id);b.disabled=!next;b.onclick=()=>next&&setDate(next,data)}
 }
 function setDateLegacy(date,data,{routeMode='push',scroll=true}={}){
@@ -2764,7 +2912,8 @@ async function loadChart(id,requestedDate=null,{routeMode='push',scroll=true}={}
   for(const buttonId of ['prevBtn','prevBtnBottom','nextBtn','nextBtnBottom'])document.getElementById(buttonId).disabled=true;
   weekPicker.classList.remove('open');setPanel(calendarPanel,weekPickerButton,false);weekPickerButton.disabled=true;
   try{
-    const data=await loadWeekly(id);
+    let data=await loadWeekly(id,{partial:true});
+    if(requestedDate&&!data.entriesByDate[requestedDate])data=await loadWeekly(id);
     if(!motion.current(progress))return;
     if(!data.dates.length)throw new Error('No dates');
     const date=requestedDate&&data.entriesByDate[requestedDate]?requestedDate:data.dates[data.dates.length-1];
@@ -2833,6 +2982,11 @@ weekPickerButton.addEventListener('click',function(e){
   setPanel(calendarPanel,weekPickerButton,open);
   if(open){positionToolbarPanel(calendarPanel,weekPickerButton);
     resetCalendarView();requestAnimationFrame(()=>{const selDay=weekPickerMenu.querySelector('.ct-cal-day.selected');if(selDay)selDay.focus({preventScroll:true})});
+    const cachedData=state.cache.get(state.active);
+    if(cachedData?.partial)loadWeekly(state.active).then(full=>{
+      if(!calendarPanel.classList.contains('open'))return;
+      renderWeekPicker(full);syncWeekButtons(full);positionToolbarPanel(calendarPanel,weekPickerButton);
+    }).catch(()=>{});
   }
 });
 
