@@ -51,14 +51,14 @@ async function renderHome(){
     const cfg=charts[active],l=latest(active),entries=l.entries.slice(0,5);
     return '<section class="ref-home-section"><div class="ref-section-banner"><span>Top Charts</span><a href="'+appHref(chartPath(active,l.date))+'">View Chart <i class="fas fa-arrow-right"></i></a></div>'+
       '<div class="ref-home-tabs"><button data-home-tab="songs" class="'+(active==='songs'?'active':'')+'">DAEGON 100</button><button data-home-tab="albums" class="'+(active==='albums'?'active':'')+'">TOP 100 ALBUMS</button><button data-home-tab="artists" class="'+(active==='artists'?'active':'')+'">ARTIST 50</button></div>'+
-      '<div class="ref-top-grid">'+entries.map(e=>'<div class="ref-top-card"><div class="ref-top-art">'+refThumb(e,cfg.kind)+'<div class="ref-rank-badge">'+e.position+'</div></div><div class="ref-top-copy"><div class="ref-top-title">'+entityLink(e,cfg.kind)+'</div>'+(cfg.kind!=='artist'?'<div class="ref-top-sub">'+artistLink(e.artist)+'</div>':'')+'</div></div>').join('')+'</div></section>';
+      '<div class="ref-top-grid dc-carousel" role="region" aria-label="Top charts, scroll sideways">'+entries.map(e=>'<div class="ref-top-card"><div class="ref-top-art">'+refThumb(e,cfg.kind)+'<div class="ref-rank-badge">'+e.position+'</div></div><div class="ref-top-copy"><div class="ref-top-title">'+entityLink(e,cfg.kind)+'</div>'+(cfg.kind!=='artist'?'<div class="ref-top-sub">'+artistLink(e.artist)+'</div>':'')+'</div></div>').join('')+'</div></section>';
   };
 
   const numberOnes=(pending=false)=>'<section class="ref-home-section"><div class="ref-section-banner"><span>No. 1 This Week</span><a href="'+appHref('/number-ones')+'" data-portal-link="/number-ones">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-home-no1-grid">'+
     no1s().filter(x=>x.e).map(x=>'<div class="ref-home-no1"><div class="ref-home-no1-body">'+refThumb(x.e,charts[x.id].kind)+'<div><div class="ref-no1-chart">'+esc(charts[x.id].title)+'</div><div class="ref-no1-title">'+entityLink(x.e,charts[x.id].kind)+'</div>'+(charts[x.id].kind!=='artist'?'<div class="ref-no1-artist">'+artistLink(x.e.artist)+'</div>':'')+'</div></div><a href="'+appHref(chartPath(x.id,x.date))+'" class="ref-no1-view">View Chart →</a></div>').join('')+
     '</div>'+(pending?'<p class="portal-empty" role="status">Loading more chart leaders…</p>':'')+'</section>';
 
-  const first='<section class="ref-home-section"><div class="ref-section-banner"><span>First-Timers</span><a href="'+appHref('/artists')+'" data-portal-link="/artists">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-first-grid">'+
+  const first='<section class="ref-home-section"><div class="ref-section-banner"><span>First-Timers</span><a href="'+appHref('/artists')+'" data-portal-link="/artists">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-first-grid dc-carousel" role="region" aria-label="First-timers, scroll sideways">'+
     firstTimers.map(e=>'<div class="ref-first-card"><div class="ref-first-chart">'+esc(charts.artists.title)+'</div><div class="ref-first-art">'+refThumb(e,'artist')+'<span>DEBUT</span></div><div class="ref-first-copy"><div class="ref-first-pos">NO. '+e.position+'</div><div class="ref-first-title">'+entityLink(e,'artist')+'</div><a href="'+appHref(chartPath('artists',e.date))+'" class="ref-first-see">See Chart</a></div></div>').join('')+
     '</div></section>';
 
@@ -78,29 +78,64 @@ async function renderHome(){
     // Never label an article from a previous edition as the newest Chart Beat story.
     return {blog,label,date:currentDate,post:articleDate===currentDate?newest:null};
   }).filter(Boolean);
-  return '<section class="ref-home-section"><div class="ref-section-banner"><span>Chart Beat</span><a href="'+appHref('/chart-beat')+'" data-portal-link="/chart-beat">View All <i class="fas fa-arrow-right"></i></a></div><div class="ref-beat-list">'+
-    (featuredBeat.length?featuredBeat.map(({blog,label,date,post})=>{
-      if(!post)return '<div class="ref-beat-card ref-beat-pending"><div class="ref-beat-copy"><div class="ref-no1-chart">'+esc(label)+'</div><div class="ref-beat-title">Latest chart edition: '+esc(fmtDate(date))+'</div><div class="ref-beat-deck">Editorial article in preparation. Previous stories remain in the Chart Beat archive.</div></div></div>';
+  const beatHead='<div class="dc-beat-head"><div><h2>Chart Beat</h2><p>Latest chart stories</p></div><a href="'+appHref('/chart-beat')+'" data-portal-link="/chart-beat">More</a></div>';
+  const ago=post=>{
+    const days=Math.floor((Date.now()-beatTimestamp(post.date))/86400000);
+    return days>=1?days+(days===1?' day ago':' days ago'):fmtDate(new Date(beatTimestamp(post.date)).toISOString().slice(0,10));
+  };
+  const withPost=featuredBeat.filter(x=>x.post);
+  if(!withPost.length){
+    return '<section class="ref-home-section dc-beat-section">'+beatHead+
+      (featuredBeat.length?featuredBeat.map(({label,date})=>
+        '<div class="ref-beat-card ref-beat-pending"><div class="ref-beat-copy"><div class="ref-no1-chart">'+esc(label)+'</div><div class="ref-beat-title">Latest chart edition: '+esc(fmtDate(date))+'</div><div class="ref-beat-deck">Editorial article in preparation. Previous stories remain in the Chart Beat archive.</div></div></div>').join('')
+        :'<p class="portal-empty">No published articles yet.</p>')+'</section>';
+  }
+  const lead=withPost[0],rest=withPost.slice(1);
+  const leadTarget='/chart-beat/'+lead.blog+'?article='+encodeURIComponent(String(lead.post.key));
+  return '<section class="ref-home-section dc-beat-section">'+beatHead+
+    '<a href="'+appHref(leadTarget)+'" data-portal-link="'+escAttr(leadTarget)+'" class="dc-beat-lead">'+
+      '<div class="dc-beat-lead-art">'+chartBeatDeezerImage(lead.post.artist,'home')+'</div>'+
+      '<div class="ref-no1-chart">'+esc(lead.label)+'</div>'+
+      '<h3>'+esc(lead.post.title)+'</h3>'+
+      '<div class="dc-beat-ago">'+esc(ago(lead.post))+'</div></a>'+
+    (rest.length?'<div class="dc-beat-rest">'+rest.map(({blog,label,post})=>{
       const target='/chart-beat/'+blog+'?article='+encodeURIComponent(String(post.key));
-      const image=chartBeatDeezerImage(post.artist,'home');
-      return '<a href="'+appHref(target)+'" data-portal-link="'+escAttr(target)+'" class="ref-beat-card"><div class="ref-beat-art">'+image+'</div><div class="ref-beat-copy"><div class="ref-no1-chart">'+esc(label)+'</div><div class="ref-beat-title">'+esc(post.title)+'</div>'+
-        (post.subtitle?'<div class="ref-beat-deck">'+esc(post.subtitle)+'</div>':'')+
-        '<div class="ref-beat-date">'+esc(post.date||'')+'</div></div></a>';
-    }).join(''):'<p class="portal-empty">No published articles yet.</p>')+'</div></section>';
+      return '<a href="'+appHref(target)+'" data-portal-link="'+escAttr(target)+'" class="dc-beat-row">'+
+        '<div class="dc-beat-row-art">'+chartBeatDeezerImage(post.artist,'home')+'</div>'+
+        '<div><div class="ref-no1-chart">'+esc(label)+'</div><div class="dc-beat-row-title">'+esc(post.title)+'</div>'+
+        '<div class="dc-beat-ago">'+esc(ago(post))+'</div></div></a>';
+    }).join('')+'</div>':'')+'</section>';
   };
 
-  const main='<div class="ref-home-hero"><div>CHARTS</div><h1>daegon charts</h1><p>Weekly music charts, year-end rankings & greatest of all time lists</p></div>'+
-    editorialBlock(
-      'An independent weekly music chart and historical archive',
-      [
-        'Daegon Charts follows songs, albums and artists week by week, preserving movement, peaks, weeks charted and long-term chart runs in one continuous archive. The main rankings are original Daegon Charts outputs rather than copies of a commercial chart.',
-        'Beyond the current week, the site generates year-end and all-time rankings from the underlying weekly history. That means the archive can be explored from several angles while keeping the same underlying chart record.'
-      ],
-      [['/methodology','Read the methodology'],['/about','About the project']]
-    )+
+  const socialLinks=(cls)=>'<div class="'+cls+'">'+
+    [['Instagram','https://www.instagram.com/daegoncharts','fab fa-instagram'],
+     ['Twitter','https://twitter.com/daegoncharts','fab fa-twitter'],
+     ['YouTube','https://www.youtube.com/@daegoncharts','fab fa-youtube']]
+    .map(([name,url,icon])=>'<a href="'+url+'" target="_blank" rel="noopener" aria-label="Daegon Charts on '+name+'"><i class="'+icon+'" aria-hidden="true"></i><span>'+name+' @daegoncharts</span></a>').join('')+'</div>';
+  const ghost=Array.from({length:6},()=>'<span>Daegon Charts</span>').join('');
+  const weekLabel=latestDate?new Date(latestDate+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}):'';
+  const main='<div class="ref-home-hero dc-home-hero"><div class="dc-home-ghost" aria-hidden="true"><div class="dc-home-ghost-track">'+ghost+'</div></div><h1>Daegon Charts</h1>'+socialLinks('dc-home-social')+'</div>'+
+    '<div class="dc-week-bar"><span>Week of '+esc(weekLabel)+'</span><details class="dc-all-charts"><summary>All Charts</summary><div class="dc-all-charts-menu">'+
+      ids.map(id=>'<a href="'+appHref(chartPath(id,latest(id).date||latestDate))+'">'+esc(charts[id].title)+'</a>').join('')+
+    '</div></details></div>'+
+    '<div id="dcHomeLeaders">'+numberOnes(true)+'</div>'+
+    '<div id="refTopCharts">'+topSection('songs')+'</div>'+
     yec2026Promo('Explore 2026')+
-    '<div id="refTopCharts">'+topSection('songs')+'</div><div id="dcHomeLeaders">'+numberOnes(true)+'</div>'+first+'<div id="dcHomeBeat"><section class="ref-home-section"><div class="ref-section-banner"><span>Chart Beat</span><a href="'+appHref('/chart-beat')+'">View All <i class="fas fa-arrow-right"></i></a></div><p class="portal-empty" role="status">Loading articles…</p></section></div>'+
-    '<a href="'+appHref('/chart-battle')+'" data-portal-link="/chart-battle" class="ref-battle-float"><span>VS</span><div><small>New Mini-Game!</small><strong>Play Chart Battle 🏆</strong></div></a>';
+    '<div class="dc-home-promos">'+
+      '<a class="dc-home-promo" href="'+appHref('/awards/2026')+'" data-portal-link="/awards/2026"><small>Daegon Awards 2026</small><strong>105 nominees</strong><span>19 categories, winners to be announced.</span></a>'+
+      '<a class="dc-home-promo" href="'+appHref('/building/')+'"><small>Building Chart</small><strong>Week of Jan 2, 2027</strong><span>The next chart week, forming live.</span></a>'+
+    '</div>'+
+    first+
+    '<section class="ref-home-section dc-on-week-section"><div class="ref-section-banner"><span>On This Week</span></div><div id="refOnThisWeek"></div></section>'+
+    '<div id="dcHomeBeat"><section class="ref-home-section dc-beat-section"><div class="dc-beat-head"><div><h2>Chart Beat</h2><p>Latest chart stories</p></div><a href="'+appHref('/chart-beat')+'">More</a></div><p class="portal-empty" role="status">Loading articles…</p></section></div>'+
+    '<details class="dc-home-about"><summary><span>About this section</span><span class="dc-home-about-plus" aria-hidden="true">+</span></summary>'+
+      '<h2>An independent weekly music chart and historical archive</h2>'+
+      '<p>Daegon Charts follows songs, albums and artists week by week, preserving movement, peaks, weeks charted and long-term chart runs in one continuous archive. The main rankings are original Daegon Charts outputs rather than copies of a commercial chart.</p>'+
+      '<p>Beyond the current week, the site generates year-end and all-time rankings from the underlying weekly history. That means the archive can be explored from several angles while keeping the same underlying chart record.</p>'+
+      '<div class="editorial-links"><a href="'+appHref('/methodology')+'">Read the methodology <i class="fas fa-arrow-right"></i></a><a href="'+appHref('/about')+'">About the project <i class="fas fa-arrow-right"></i></a></div>'+
+    '</details>'+
+    '<a href="'+appHref('/chart-battle')+'" data-portal-link="/chart-battle" class="ref-battle-float dc-battle-quiet"><span>VS</span><div><small>Mini-Game</small><strong>Play Chart Battle</strong></div></a>'+
+    socialLinks('dc-home-social dc-home-social-footer');
 
   if(routeStamp!==routeEpoch)return;
   setMode(true);portalEl.innerHTML=shellHtml(main,true);setMeta('Daegon Charts - Weekly Music Charts & Historical Archive','Weekly music charts, year-end rankings and greatest of all time lists.','/',true);
@@ -118,7 +153,7 @@ async function renderHome(){
       if(routeStamp!==routeEpoch||!beatNode.isConnected)return;
       beatNode.innerHTML=buildBeat(bundle);bindLinks();hydrateChartBeatDeezer(beatNode);
     }).catch(()=>{
-      if(routeStamp===routeEpoch&&beatNode.isConnected)beatNode.innerHTML='<section class="ref-home-section"><div class="ref-section-banner"><span>Chart Beat</span><a href="'+appHref('/chart-beat')+'">View All</a></div><p class="portal-empty">Articles temporarily unavailable.</p></section>';
+      if(routeStamp===routeEpoch&&beatNode.isConnected)beatNode.innerHTML='<section class="ref-home-section dc-beat-section"><div class="dc-beat-head"><div><h2>Chart Beat</h2><p>Latest chart stories</p></div><a href="'+appHref('/chart-beat')+'">More</a></div><p class="portal-empty">Articles temporarily unavailable.</p></section>';
     });
   }));
 
@@ -141,7 +176,7 @@ async function renderHome(){
     const drawOn=()=>{
       const items=onWeekByYear.get(selected);
       const destination=items.find(item=>item.e);
-      on.innerHTML='<div class="ref-side-section ref-on-week"><div class="ref-side-title">On This Week</div><div class="ref-year-scroll">'+years.map(y=>'<button data-on-year="'+y+'" class="'+(y===selected?'active':'')+'">'+y+'</button>').join('')+'</div><div class="ref-on-list">'+items.filter(x=>x.e).map(x=>'<div class="ref-on-item">'+refThumb(x.e,charts[x.id].kind)+'<div><div class="ref-no1-chart">'+esc(charts[x.id].title)+'</div><div class="ref-on-title">'+entityLink(x.e,charts[x.id].kind)+'</div>'+(charts[x.id].kind!=='artist'?'<div class="ref-on-artist">'+artistLink(x.e.artist)+'</div>':'')+'</div></div>').join('')+'</div><a class="ref-on-view" href="'+appHref(chartPath(destination.id,destination.date))+'">View Full Chart <i class="fas fa-arrow-right"></i></a></div>';
+      on.innerHTML='<div class="dc-on-week"><div class="ref-year-scroll">'+years.map(y=>'<button data-on-year="'+y+'" class="'+(y===selected?'active':'')+'">'+y+'</button>').join('')+'</div><div class="ref-on-list">'+items.filter(x=>x.e).map(x=>'<div class="ref-on-item">'+refThumb(x.e,charts[x.id].kind)+'<div><div class="ref-no1-chart">'+esc(charts[x.id].title)+'</div><div class="ref-on-title">'+entityLink(x.e,charts[x.id].kind)+'</div>'+(charts[x.id].kind!=='artist'?'<div class="ref-on-artist">'+artistLink(x.e.artist)+'</div>':'')+'</div></div>').join('')+'</div><a class="ref-on-view" href="'+appHref(chartPath(destination.id,destination.date))+'">View Full Chart <i class="fas fa-arrow-right"></i></a></div>';
       bindLinks();hydratePortalImages();on.querySelectorAll('[data-on-year]').forEach(b=>b.onclick=()=>{selected=Number(b.dataset.onYear);drawOn()});
     };
     drawOn();

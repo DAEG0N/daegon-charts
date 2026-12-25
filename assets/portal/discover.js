@@ -91,6 +91,7 @@ async function renderSearch(){
   setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Search','Search the Daegon Charts archive.','/search');
 
   const inp=document.getElementById('globalSearch'),rows=document.getElementById('searchRows');
+  inp.value=new URLSearchParams(location.search).get('q')||'';
   let all=null,loadingPromise=null,timer=null;
 
   const ensureData=()=>{
@@ -124,6 +125,7 @@ async function renderSearch(){
     bindLinks();
   };
 
+  if(inp.value.trim())setTimeout(draw,0);
   inp.oninput=()=>{
     clearTimeout(timer);
     if(!inp.value.trim()){rows.className='portal-empty';rows.innerHTML='Start typing to search.';return}

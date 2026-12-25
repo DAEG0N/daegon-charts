@@ -41,11 +41,26 @@ function ensureShell(){
     const mobileMenu=document.createElement('div');
     mobileMenu.id='portalMobileMenu';
     mobileMenu.className='portal-mobile-drawer';
-    mobileMenu.innerHTML=[
+    mobileMenu.innerHTML=
+      '<form class="dc-drawer-search" role="search"><label class="dc-drawer-search-label" for="dcDrawerSearch">Search</label>'+
+      '<div class="dc-drawer-search-row"><input id="dcDrawerSearch" type="search" placeholder="Artists, songs and albums" autocomplete="off">'+
+      '<button type="submit" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></button></div></form>'+
+      [
       ['DAEGON 100','/chart/daegon-100'],['CHART BEAT','/chart-beat'],['YEAR-END CHARTS','/year-end'],
       ['DECADE-END','/decade-end'],['GREATEST OF ALL TIME','/goat'],['STATS','/stats'],
       ['AWARDS','/awards'],["#1'S",'/number-ones'],['ABOUT','/about']
-    ].map(([l,p])=>'<a href="'+appHref(p)+'"'+(isStaticRoute(p)?'':' data-portal-link="'+p+'"')+'>'+l+'</a>').join('');
+    ].map(([l,p])=>'<a href="'+appHref(p)+'"'+(isStaticRoute(p)?'':' data-portal-link="'+p+'"')+'>'+l+'</a>').join('')+
+      '<div class="dc-drawer-social">'+
+      [['Instagram','https://www.instagram.com/daegoncharts','fab fa-instagram'],
+       ['Twitter','https://twitter.com/daegoncharts','fab fa-twitter'],
+       ['YouTube','https://www.youtube.com/@daegoncharts','fab fa-youtube']]
+      .map(([name,url,icon])=>'<a href="'+url+'" target="_blank" rel="noopener" aria-label="Daegon Charts on '+name+'"><i class="'+icon+'" aria-hidden="true"></i><span>@daegoncharts</span></a>').join('')+'</div>';
+    mobileMenu.querySelector('.dc-drawer-search').addEventListener('submit',e=>{
+      e.preventDefault();
+      const q=mobileMenu.querySelector('#dcDrawerSearch').value.trim();
+      closePortalMenu();
+      go('/search'+(q?'?q='+encodeURIComponent(q):''));
+    });
     mobileBtn.setAttribute('aria-expanded','false');
     mobileMenu.setAttribute('aria-hidden','true');
     mobileMenu.style.display='none';
@@ -181,7 +196,6 @@ function sideHtml(){
       '<a href="'+appHref('/year-end/songs')+'" data-portal-link="/year-end/songs">Daegon 100</a><a href="'+appHref('/year-end/artists')+'" data-portal-link="/year-end/artists">Top Artists</a><a href="'+appHref('/year-end/albums')+'" data-portal-link="/year-end/albums">Top 100 Albums</a>'+
     '</div></div>'+
     '<a href="'+appHref('/stats')+'" data-portal-link="/stats" class="ref-side-section ref-side-stat"><div class="ref-side-title">Stats</div></a>'+
-    '<div id="refOnThisWeek"></div>'+
   '</aside>';
 }
 function shellHtml(main,withSidebar=false){
@@ -192,11 +206,19 @@ function shellHtml(main,withSidebar=false){
 function bindHomeSidebar(){
   const search=document.getElementById('refSideSearch'),results=document.getElementById('refSideResults');
   if(search&&results){
+    let catalogPromise=null;
     const draw=async()=>{
       const q=search.value.trim().toLowerCase();
       if(!q){results.innerHTML='';return}
-      const data=await loadWeekly('artists'),items=aggregateCatalog(data,'artist').filter(x=>x.name.toLowerCase().includes(q)).slice(0,8);
-      results.innerHTML=items.map(x=>'<a href="'+appHref(entityPath(x,'artist'))+'" data-portal-link="'+entityPath(x,'artist')+'">'+esc(portalText(x.name))+'</a>').join('');
+      if(!catalogPromise)catalogPromise=Promise.all([loadWeekly('songs'),loadWeekly('albums'),loadWeekly('artists')]).then(([songs,albums,artists])=>[
+        ...aggregateCatalog(artists,'artist').map(x=>({...x,kind:'artist'})),
+        ...aggregateCatalog(songs,'song').map(x=>({...x,kind:'song'})),
+        ...aggregateCatalog(albums,'album').map(x=>({...x,kind:'album'}))
+      ]);
+      const all=await catalogPromise;
+      if(search.value.trim().toLowerCase()!==q)return;
+      const items=all.filter(x=>(x.name+' '+(x.artist||'')).toLowerCase().includes(q)).slice(0,8);
+      results.innerHTML=items.map(x=>'<a href="'+appHref(entityPath(x,x.kind))+'" data-portal-link="'+entityPath(x,x.kind)+'">'+esc(portalText(x.name))+'<small>'+labelFor(x.kind)+(x.kind!=='artist'?' · '+esc(portalText(x.artist||'')):'')+'</small></a>').join('')||'<div class="dc-side-noresults">No results.</div>';
       bindLinks();
     };
     search.oninput=draw;
