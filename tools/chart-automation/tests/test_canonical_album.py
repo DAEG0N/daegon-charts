@@ -93,6 +93,34 @@ class CanonicalAlbumTest(unittest.TestCase):
         self.assertEqual(rosie[0]["artist"], "ROSÉ")
         self.assertEqual(rosie[0]["sales"], 25)
 
+    def test_platform_display_preserves_counted_credit_and_key(self):
+        registry = registry_with([
+            ("Dua Lipa", "Barbie The Album", "Album", "2023-07-21"),
+            ("Billie Eilish", "Barbie The Album", "Single", None),
+        ])
+        registry.apply_overrides({"canonical_album": [{
+            "album": "Barbie The Album", "variants": ["Barbie The Album"],
+            "display": "Various Artists", "key_artist": "Dua Lipa",
+            "counted_credits": ["Dua Lipa"],
+            "release_date": "2023-07-21", "leads": None}]})
+        rows = [
+            ("2026-12-29", "Dance the Night", "Dua Lipa",
+             "Barbie The Album", 20),
+            ("2026-12-30", "What Was I Made For?", "Billie Eilish",
+             "Barbie The Album", 10),
+        ]
+        charts, _, _ = build(rows, registry)
+        barbie = [a for a in charts["top_100_albums"]
+                  if a["album"] == "Barbie The Album"]
+        self.assertEqual(len(barbie), 1)
+        self.assertEqual(barbie[0]["artist"], "Various Artists")
+        self.assertEqual(barbie[0]["counted_credits"], ["Dua Lipa"])
+        self.assertEqual(barbie[0]["key"], "barbie the album|dua lipa")
+        self.assertEqual(barbie[0]["sales"], 30)
+        artists = {a["artist"] for a in charts["artist_50"]}
+        self.assertIn("Dua Lipa", artists)
+        self.assertNotIn("Various Artists", artists)
+
 
 if __name__ == "__main__":
     unittest.main()

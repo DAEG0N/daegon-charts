@@ -280,7 +280,7 @@ async function loadOfficialPeriodWeekly(id){
     for(const d of Object.keys(entries)){
       const byKey=new Map();
       for(const e of entries[d]){
-        const lead=(typeof creditedArtists==='function'?creditedArtists(e.artist)[0]:e.artist)||e.artist;
+        const lead=(typeof countedCreditNames==='function'?countedCreditNames(e)[0]:e.artist)||e.artist;
         const k=creditNorm(e.name)+'|'+creditNorm(cfg.kind==='artist'?e.name:lead);
         const prev=byKey.get(k);
         if(!prev||e.position<prev.position)byKey.set(k,e);

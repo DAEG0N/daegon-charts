@@ -22,7 +22,7 @@ function ensureDetailStyle(){
 function detailWeekDistance(a,b){return Math.round((Date.parse(a+'T00:00:00Z')-Date.parse(b+'T00:00:00Z'))/604800000)}
 function detailRunInfo(data,slug,kind,id){
   const dates=[...(data?.dates||[])].sort(),runs=[];
-  for(const date of dates){const e=(data.entriesByDate[date]||[]).find(x=>entitySlug(x,kind)===slug);if(e)runs.push({...e,date})}
+  for(const date of dates){const e=(data.entriesByDate[date]||[]).find(x=>entitySlugMatches(x,kind,slug));if(e)runs.push({...e,date})}
   return detailSummarize(runs,id,dates);
 }
 function detailSummarize(runs,id,dates){
@@ -134,7 +134,7 @@ function detailArtistConsumptionTotals(songsData,albumsData,artistName){
     for(const date of data?.dates||[])for(const e of data.entriesByDate[date]||[]){
       if(!entryCreditRoles(e,kind).some(c=>creditNorm(c.name)===target))continue;
       const base=typeof creditBaseTitle==='function'?creditBaseTitle(e.name):e.name;
-      const leads=creditedArtists(e.artist).map(creditNorm).sort().join('&');
+      const leads=countedCreditNames(e).map(creditNorm).sort().join('&');
       const work=creditNorm(base)+'|'+leads,weekKey=date+'|'+work;
       if(seenWeeks.has(weekKey))continue;
       seenWeeks.add(weekKey);works.add(work);
@@ -529,7 +529,7 @@ function renderCreditedArtistPage(slug,name){
 async function renderDetail(kind,slug){
   const stamp=routeEpoch;loading(labelFor(kind),kind);
   const data=await loadWeekly(chartIdForKind(kind));if(stamp!==routeEpoch)return;
-  let found=null;for(let i=data.dates.length-1;i>=0&&!found;i--)found=(data.entriesByDate[data.dates[i]]||[]).find(e=>entitySlug(e,kind)===slug);
+  let found=null;for(let i=data.dates.length-1;i>=0&&!found;i--)found=(data.entriesByDate[data.dates[i]]||[]).find(e=>entitySlugMatches(e,kind,slug));
   if(!found&&kind!=='artist'){
     // Songs and albums that only charted on a component chart (Digital
     // Songs Sales, Top Album Sales, streaming or radio) still resolve:
@@ -541,7 +541,7 @@ async function renderDetail(kind,slug){
       if(stamp!==routeEpoch)return;
       for(const chartData of datasets){
         if(!chartData||found)continue;
-        for(let i=chartData.dates.length-1;i>=0&&!found;i--)found=(chartData.entriesByDate[chartData.dates[i]]||[]).find(e=>entitySlug(e,kind)===slug);
+        for(let i=chartData.dates.length-1;i>=0&&!found;i--)found=(chartData.entriesByDate[chartData.dates[i]]||[]).find(e=>entitySlugMatches(e,kind,slug));
       }
     }catch{}
   }
@@ -562,7 +562,7 @@ async function renderDetail(kind,slug){
       ids.forEach((id,ix)=>{
         const chartData=datasets[ix];if(!chartData)return;
         for(const date of chartData.dates||[])for(const e of chartData.entriesByDate[date]||[]){
-          for(const name of creditedArtists(e.artist))consider(name);
+          for(const name of countedCreditNames(e))consider(name);
           if(charts[id]?.kind==='song')for(const name of featuredArtistsFromTitle(e.name))consider(name);
         }
       });

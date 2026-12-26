@@ -476,9 +476,17 @@ function creditedArtists(artist){
   const names=splitCreditNames(raw);
   return names.length?names:[raw];
 }
+function countedCreditNames(entry){
+  // Platform display credit (Various Artists, cast) can differ from the
+  // artists who keep counting for Artist 50 and aggregates; counted
+  // credits preserve prior counting until a new editorial decision.
+  const counted=entry?.countedCredits||entry?.counted_credits;
+  if(Array.isArray(counted)&&counted.length)return counted.flatMap(name=>creditedArtists(name));
+  return creditedArtists(entry?.artist);
+}
 function isMainCredit(entry,artistName){
   const target=creditNorm(artistName);
-  return !!target&&creditedArtists(entry?.artist).some(name=>creditNorm(name)===target);
+  return !!target&&countedCreditNames(entry).some(name=>creditNorm(name)===target);
 }
 function entryCreditRoles(entry,kind){
   const roles=[],seen=new Set();
@@ -490,7 +498,7 @@ function entryCreditRoles(entry,kind){
     }
     return roles;
   }
-  for(const name of creditedArtists(entry?.artist)){
+  for(const name of countedCreditNames(entry)){
     const key=creditNorm(name);if(!key||seen.has(key))continue;seen.add(key);roles.push({name,role:'lead'});
   }
   if(kind==='song')for(const name of featuredArtistsFromTitle(entry?.name)){

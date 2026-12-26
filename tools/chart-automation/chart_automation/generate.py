@@ -218,12 +218,16 @@ def _build_charts(aggregates, registry, history, chart_date,
             peak, weeks, weeks1, total = (state["peak"], state["weeks"],
                                           state["weeks1"],
                                           state["total_units"])
-        return {"rank": rank, "key": "%s|%s" % key, "album": album,
+        entry = {"rank": rank, "key": "%s|%s" % key, "album": album,
                 "artist": artist, "lw": lw, "peak": peak, "weeks": weeks,
                 "weeks_at_1": weeks1, "sales": sales,
                 "presale": values["presale"], "streaming": streaming,
                 "units": units, "total_units": round(total, 3),
                 "certification": cert_album(total)}
+        counted = registry.canonical_album_counted_credits(album, artist)
+        if counted:
+            entry["counted_credits"] = counted
+        return entry
 
     def album_display_name(akey):
         info = registry.info(akey)
@@ -297,7 +301,7 @@ def _build_charts(aggregates, registry, history, chart_date,
 
     artist_pool = artist_points(
         [(row["song"], row["artist"], row["points"]) for row in daegon_100],
-        [(row["album"], row["artist"], row["units"]) for row in top_albums],
+        [(row["album"], " & ".join(row.get("counted_credits") or [row["artist"]]), row["units"]) for row in top_albums],
         [(row["song"], row["artist"], row["audience"])
          for row in radio_rows])
     artist_50 = [artist_entry(rank, row)
@@ -330,10 +334,14 @@ def _build_charts(aggregates, registry, history, chart_date,
                 ranked[:CHART_SIZES["top_streaming_albums"]], 1):
             album, artist = aggregates.display_album.get(key, (key[0], key[1]))
             artist = registry.canonical_album_artist(album, artist)
-            rows.append({"rank": rank, "key": "%s|%s" % key, "album": album,
-                         "artist": artist,
-                         field: (values["sales"] + values["presale"])
-                         if field == "sales" else values["streaming"]})
+            row = {"rank": rank, "key": "%s|%s" % key, "album": album,
+                   "artist": artist,
+                   field: (values["sales"] + values["presale"])
+                   if field == "sales" else values["streaming"]}
+            counted = registry.canonical_album_counted_credits(album, artist)
+            if counted:
+                row["counted_credits"] = counted
+            rows.append(row)
         return rows
 
     charts = {

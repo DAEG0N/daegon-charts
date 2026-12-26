@@ -156,12 +156,18 @@ Para corrigir um release (tipo errado, álbum vinculado errado, data errada):
 Trilha, elenco, coletânea, colaboração, feat que vira lead e alias de
 grafia (ex.: ROSÉ/Rosé no rosie) são cadastrados como `canonical_album`
 em `tools/chart-automation/data/releases_overrides.json`: os plays de
-todos os leads somam num álbum só, com o crédito composto de exibição.
-`leads: null` funde qualquer lead; uma lista de leads restringe a fusão
-para álbum homônimo de outro artista nunca entrar. A mesma lista de 45
-casos vale para o histórico recalculado em 26/12/2026 (backup do
-anterior em `data/charts/legacy/album-multi-lead-2026-12-26/`) e para as
-semanas automáticas de 2027 em diante.
+todos os leads somam num álbum só. O crédito de exibição é o das
+plataformas (Various Artists, elenco ou crédito oficial do lançamento,
+ex.: Barbie The Album, Wicked e Encanto). `leads: null` funde qualquer
+lead; uma lista de leads restringe a fusão para álbum homônimo de outro
+artista nunca entrar. Quando a troca para o crédito da plataforma
+mudaria quem conta, `counted_credits` preserva a contagem anterior no
+Artist 50 e nos agregados até decisão nova, e `key_artist` mantém a
+chave de identidade estável para pico, semanas e acumulado continuarem.
+A mesma lista de 45 casos vale para o histórico recalculado em
+26/12/2026 (backup do anterior em
+`data/charts/legacy/album-multi-lead-2026-12-26/`) e para as semanas
+automáticas de 2027 em diante.
 
 ## Reproduzir uma semana
 

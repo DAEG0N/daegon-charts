@@ -171,6 +171,13 @@ function entitySlug(e,kind){
   return slugify(e.name)+'--'+slugify(e.artist);
 }
 function entityPath(e,kind){return '/'+kind+'/'+entitySlug(e,kind)}
+function entitySlugMatches(e,kind,slug){
+  if(entitySlug(e,kind)===slug)return true;
+  if(kind==='artist')return false;
+  const counted=e?.countedCredits||e?.counted_credits;
+  if(!Array.isArray(counted))return false;
+  return counted.some(name=>slugify(e.name)+'--'+slugify(name)===slug);
+}
 function routeParts(){return cleanPath().split('/').filter(Boolean)}
 function isHandled(pathname=cleanPath()){
   const p=pathname.split('/').filter(Boolean);
