@@ -1,0 +1,2453 @@
+{
+ "rule": "Song of the Year nominees are the songwriters; Record of the Year nominees are the songwriters and producers. Applies to all editions.",
+ "credits": [
+  {
+   "title": "Easy On Me",
+   "artist": "Adele",
+   "songwriters": [
+    "Adele Adkins",
+    "Greg Kurstin"
+   ],
+   "producers": [
+    "Greg Kurstin"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Easy_on_Me",
+    "https://www.discogs.com/release/21038071-Adele-30"
+   ]
+  },
+  {
+   "title": "Envolver",
+   "artist": "Anitta",
+   "songwriters": [
+    "Larissa de Macedo Machado",
+    "Cristian Andrés Salazar",
+    "Freddy Montalvo",
+    "José Carlos Cruz",
+    "Julio Manuel González"
+   ],
+   "producers": [
+    "Subelo NEO"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Envolver",
+    "https://bpmcom.com.br/anitta/versions-of-me-anitta-lanca-novo-album/",
+    "https://www.qobuz.com/br-pt/album/versions-of-me-anitta/c9hfh4ld0ycra"
+   ]
+  },
+  {
+   "title": "7 rings",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Victoria Monét",
+    "Tayla Parx",
+    "Tommy Brown",
+    "Charles Anderson",
+    "Michael Foster",
+    "Njomza Vitia",
+    "Kimberly Krysiuk",
+    "Richard Rodgers",
+    "Oscar Hammerstein II"
+   ],
+   "producers": [
+    "Tommy Brown",
+    "Charles Anderson",
+    "Michael Foster"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/7_Rings",
+    "https://music.apple.com/cv/song/7-rings/1450330685"
+   ]
+  },
+  {
+   "title": "hate that i made you love me",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Max Martin",
+    "Ilya Salmanzadeh"
+   ],
+   "producers": [
+    "Ariana Grande",
+    "Ilya Salmanzadeh",
+    "Max Martin"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hate_That_I_Made_You_Love_Me",
+    "https://musicbrainz.org/release/74ac858d-29ee-4470-9d41-ca65d2ed6eda"
+   ]
+  },
+  {
+   "title": "in my head",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Andrew \"Pop\" Wansel",
+    "Nathan \"Happy\" Perez",
+    "Brittany \"Chi\" Coney",
+    "Denisia Andrews",
+    "Lindel Deon Nelson Jr.",
+    "Jameel Roberts"
+   ],
+   "producers": [
+    "Pop Wansel",
+    "Happy Perez",
+    "NOVA Wav"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/In_My_Head_(Ariana_Grande_song)",
+    "https://musicbrainz.org/release/87baffe5-3f19-4caa-aeb3-5daf7709ee1e"
+   ]
+  },
+  {
+   "title": "no tears left to cry",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Max Martin",
+    "Savan Kotecha",
+    "Ilya Salmanzadeh"
+   ],
+   "producers": [
+    "Max Martin",
+    "Ilya"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/No_Tears_Left_to_Cry",
+    "https://music.apple.com/us/song/no-tears-left-to-cry/1399204228",
+    "https://www.universalmusic.ca/2018/04/20/ariana-grande-releases-no-tears-left-cry-today/"
+   ]
+  },
+  {
+   "title": "Positions",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Angelina Barrett",
+    "Brian Vincent Bates",
+    "Nija Charles",
+    "James Jarvis",
+    "Tommy Brown",
+    "London on da Track",
+    "Mr. Franks"
+   ],
+   "producers": [
+    "London on da Track",
+    "Tommy Brown",
+    "Mr. Franks"
+   ],
+   "sources": [
+    "https://en.m.wikipedia.org/wiki/Positions_(song)",
+    "https://musicbrainz.org/release/cfef369e-5366-4a02-8f13-1f5d241d6f69"
+   ]
+  },
+  {
+   "title": "twilight zone",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Max Martin",
+    "Ilya Salmanzadeh"
+   ],
+   "producers": [
+    "Ariana Grande",
+    "Max Martin",
+    "Ilya Salmanzadeh"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Twilight_Zone_(Ariana_Grande_song)",
+    "https://music.apple.com/gb/song/twilight-zone/1800579242"
+   ]
+  },
+  {
+   "title": "we can't be friends (wait for your love)",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Max Martin",
+    "Ilya Salmanzadeh"
+   ],
+   "producers": [
+    "Ariana Grande",
+    "Max Martin",
+    "Ilya"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/We_Can%27t_Be_Friends_(Wait_for_Your_Love)",
+    "https://www.discogs.com/release/30824871-Ariana-Grande-We-Cant-Be-Friends-Wait-For-Your-Love?redirected=true"
+   ]
+  },
+  {
+   "title": "DtMF",
+   "artist": "Bad Bunny",
+   "songwriters": [
+    "Benito Antonio Martínez Ocasio",
+    "Marco Daniel Borrero",
+    "Scott Dittrich",
+    "Tyler Spry",
+    "Benjamin Falik",
+    "Roberto José Rosado Torres",
+    "Hugo René Sención Sanabria"
+   ],
+   "producers": [
+    "MAG",
+    "La Paciencia",
+    "Scotty Dittrich",
+    "JULiA LEWiS",
+    "Tyler Spry",
+    "Hydra Hitz"
+   ],
+   "sources": [
+    "https://www.grammy.com/songs/dtmf/",
+    "https://music.apple.com/cv/song/dtmf/1787023936",
+    "https://en.wikipedia.org/wiki/DTMF_(song)"
+   ]
+  },
+  {
+   "title": "Take a Bite",
+   "artist": "beabadoobee",
+   "songwriters": [
+    "Beatrice Laus"
+   ],
+   "producers": [
+    "Jacob Bugden",
+    "Rick Rubin"
+   ],
+   "sources": [
+    "https://musicbrainz.org/release/eb608568-313b-4a20-923b-1d6dfac44dc7",
+    "https://www.nme.com/news/music/beabadoobee-shares-pensive-new-single-take-a-bite-and-announces-new-album-this-is-how-tomorrow-moves-3754943"
+   ]
+  },
+  {
+   "title": "BREAK MY SOUL",
+   "artist": "Beyoncé",
+   "songwriters": [
+    "Beyoncé",
+    "Terius Nash",
+    "Christopher Stewart",
+    "Shawn Carter",
+    "Freddie Ross",
+    "Adam Pigott",
+    "Allen George",
+    "Fred McFarlane",
+    "Jens Christian Isaksen"
+   ],
+   "producers": [
+    "Beyoncé",
+    "The-Dream",
+    "Tricky Stewart",
+    "Isak Swing"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Break_My_Soul",
+    "https://simple.wikipedia.org/wiki/Renaissance_(Beyonc%C3%A9_album)"
+   ]
+  },
+  {
+   "title": "TEXAS HOLD 'EM",
+   "artist": "Beyoncé",
+   "songwriters": [
+    "Beyoncé Knowles",
+    "Brian Bates",
+    "Elizabeth Lowell Boland",
+    "Atia Boggs",
+    "Megan Bülow",
+    "Nathan Ferraro",
+    "Raphael Saadiq"
+   ],
+   "producers": [
+    "Beyoncé",
+    "Killah B",
+    "Nathan Ferraro",
+    "Raphael Saadiq",
+    "Hit-Boy",
+    "Stuart White",
+    "Mariel Gomerez"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Texas_Hold_%27Em_(song)",
+    "https://music.apple.com/gb/song/texas-hold-em/1738363782"
+   ]
+  },
+  {
+   "title": "bad guy",
+   "artist": "Billie Eilish",
+   "songwriters": [
+    "Billie Eilish",
+    "Finneas O'Connell"
+   ],
+   "producers": [
+    "Finneas O'Connell"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bad_Guy_(Billie_Eilish_song)",
+    "https://en.wikipedia.org/wiki/Grammy_Awards_of_2020"
+   ]
+  },
+  {
+   "title": "BIRDS OF A FEATHER",
+   "artist": "Billie Eilish",
+   "songwriters": [
+    "Billie Eilish",
+    "Finneas O'Connell"
+   ],
+   "producers": [
+    "Finneas O'Connell"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Birds_of_a_Feather_(Billie_Eilish_song)",
+    "https://musicbrainz.org/release/151819c2-46be-464d-a1b9-bcb9ab9253e3/disc/1"
+   ]
+  },
+  {
+   "title": "Happier Than Ever",
+   "artist": "Billie Eilish",
+   "songwriters": [
+    "Billie Eilish O'Connell",
+    "Finneas O'Connell"
+   ],
+   "producers": [
+    "FINNEAS"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Happier_Than_Ever_(song)",
+    "https://www.discogs.com/release/19677331-Billie-Eilish-Happier-Than-Ever"
+   ]
+  },
+  {
+   "title": "i love you",
+   "artist": "Billie Eilish",
+   "songwriters": [
+    "Billie Eilish",
+    "Finneas O'Connell"
+   ],
+   "producers": [
+    "Finneas O'Connell"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/I_Love_You_(Billie_Eilish_song)"
+   ]
+  },
+  {
+   "title": "DDU-DU DDU-DU",
+   "artist": "BLACKPINK",
+   "songwriters": [
+    "Teddy Park",
+    "24",
+    "R. Tee",
+    "Bekuh Boom"
+   ],
+   "producers": [
+    "Teddy Park",
+    "24",
+    "Bekuh Boom",
+    "R. Tee"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ddu-Du_Ddu-Du",
+    "https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Blackpink"
+   ]
+  },
+  {
+   "title": "How You Like That",
+   "artist": "BLACKPINK",
+   "songwriters": [
+    "Teddy",
+    "Danny Chung",
+    "R.Tee",
+    "24"
+   ],
+   "producers": [
+    "Teddy",
+    "R.Tee",
+    "24"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/How_You_Like_That",
+    "https://musicbrainz.org/release/0cc2ceec-ba8b-4ee1-a415-4fe91a162adf"
+   ]
+  },
+  {
+   "title": "KILL THIS LOVE",
+   "artist": "BLACKPINK",
+   "songwriters": [
+    "Teddy",
+    "Bekuh Boom",
+    "R.Tee",
+    "24"
+   ],
+   "producers": [
+    "Teddy",
+    "R.Tee",
+    "Bekuh Boom",
+    "24"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kill_This_Love_(song)",
+    "https://en.wikipedia.org/wiki/List_of_songs_recorded_by_Blackpink"
+   ]
+  },
+  {
+   "title": "Black Swan",
+   "artist": "BTS",
+   "songwriters": [
+    "Pdogg",
+    "RM",
+    "August Rigo",
+    "Vince Nantes",
+    "Clyde Kelly"
+   ],
+   "producers": [
+    "Pdogg"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Black_Swan_(song)",
+    "https://musicbrainz.org/release/ecd529c6-7702-4734-934a-a053dea46913"
+   ]
+  },
+  {
+   "title": "Louder than Bombs",
+   "artist": "BTS",
+   "songwriters": [
+    "Troye Sivan",
+    "Allie X",
+    "Leland",
+    "Bram Inscore",
+    "RM",
+    "Suga",
+    "J-Hope"
+   ],
+   "producers": [
+    "Bram Inscore"
+   ],
+   "sources": [
+    "https://musicbrainz.org/work/8474d6af-52a8-46cd-a1e6-9ca39451d9f1",
+    "https://bangtanfacts.com/bts-albums-discography/studio-albums/map-of-the-soul-7/louder-than-bombs/"
+   ]
+  },
+  {
+   "title": "Feels",
+   "artist": "Calvin Harris",
+   "songwriters": [
+    "Adam Wiles",
+    "Pharrell Williams",
+    "Brittany Hazzard",
+    "Katy Perry",
+    "Sean Anderson",
+    "Maurice White",
+    "Wayne Vaughn"
+   ],
+   "producers": [
+    "Calvin Harris"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Feels_(song)"
+   ]
+  },
+  {
+   "title": "Crying in the Club",
+   "artist": "Camila Cabello",
+   "songwriters": [
+    "Camila Cabello",
+    "Sia Furler",
+    "Benjamin Levin",
+    "Magnus August Høiberg",
+    "Nathan Perez",
+    "David Frank",
+    "Steve Kipner",
+    "Pamela Sheyne"
+   ],
+   "producers": [
+    "Benny Blanco",
+    "Cashmere Cat",
+    "Happy Perez"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crying_in_the_Club",
+    "https://www.qobuz.com/dk-en/album/crying-in-the-club-camila-cabello/0886446504209",
+    "https://musicbrainz.org/work/0c64e949-b470-4304-aa18-1bda9f597cf0"
+   ]
+  },
+  {
+   "title": "Havana",
+   "artist": "Camila Cabello",
+   "songwriters": [
+    "Camila Cabello",
+    "Jeffery Williams",
+    "Brittany Hazzard",
+    "Pharrell Williams",
+    "Adam Feeney",
+    "Brian Lee",
+    "Ali Tamposi",
+    "Andrew Watt",
+    "Louis Bell",
+    "Kaan Gunesberk"
+   ],
+   "producers": [
+    "Frank Dukes"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Havana_(Camila_Cabello_song)",
+    "https://www.discogs.com/release/11429916-Camila-Cabello-Camila"
+   ]
+  },
+  {
+   "title": "La Buena Vida",
+   "artist": "Camila Cabello",
+   "songwriters": [
+    "Camila Cabello",
+    "Cheche Alara",
+    "Edgar Barrera",
+    "Eric Frederic"
+   ],
+   "producers": [
+    "Cheche Alara",
+    "Ricky Reed"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/36555892-Camila-Cabello-Familia",
+    "https://www.qobuz.com/nz-en/album/familia-camila-cabello/lxe226d2e2sob"
+   ]
+  },
+  {
+   "title": "Liar",
+   "artist": "Camila Cabello",
+   "songwriters": [
+    "Camila Cabello",
+    "Alexandra Tamposi",
+    "Andrew Wotman",
+    "Jonathan Bellion",
+    "Jordan Johnson",
+    "Stefan Johnson",
+    "Jenny Berggren",
+    "Jonas Berggren",
+    "Malin Berggren",
+    "Ulf Ekberg",
+    "Lionel Richie"
+   ],
+   "producers": [
+    "Andrew Watt",
+    "The Monsters and the Strangerz",
+    "Jon Bellion"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Liar_(Camila_Cabello_song)",
+    "https://www.allmusic.com/song/liar-mt0057284584/"
+   ]
+  },
+  {
+   "title": "Never Be the Same",
+   "artist": "Camila Cabello",
+   "songwriters": [
+    "Camila Cabello",
+    "Adam Feeney",
+    "Leo Rami Dawod",
+    "Jacob Ludwig Olofsson",
+    "Noonie Bao",
+    "Sasha Yatchenko"
+   ],
+   "producers": [
+    "Frank Dukes",
+    "Jarami"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Never_Be_the_Same_(Camila_Cabello_song)",
+    "https://music.apple.com/cv/song/never-be-the-same/1321217021"
+   ]
+  },
+  {
+   "title": "Shameless",
+   "artist": "Camila Cabello",
+   "songwriters": [
+    "Camila Cabello",
+    "Andrew Wotman",
+    "Alexandra Tamposi",
+    "Stefan Johnson",
+    "Jordan K. Johnson",
+    "Jon Bellion"
+   ],
+   "producers": [
+    "Andrew Watt",
+    "The Monsters and Strangerz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romance_(Camila_Cabello_album)",
+    "https://www.qobuz.com/us-en/album/romance-camila-cabello/uxebf40z7viza",
+    "https://en.wikipedia.org/wiki/Shameless_(Camila_Cabello_song)"
+   ]
+  },
+  {
+   "title": "I Like It",
+   "artist": "Cardi B",
+   "songwriters": [
+    "Belcalis Almanzar",
+    "Benito Martínez",
+    "José Osorio",
+    "Jorden Thorpe",
+    "Klenord Raphael",
+    "Anthony White",
+    "Marcos Masis",
+    "Luian Malavé",
+    "Noah Assad",
+    "Edgar Machuca",
+    "Vincent Watson",
+    "Xavier Vargas",
+    "Edgar Vargas",
+    "Tony Pabón",
+    "Manny Rodriguez",
+    "Benny Bonilla"
+   ],
+   "producers": [
+    "J. White Did It",
+    "Tainy",
+    "Craig Kallman",
+    "Invincible"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/I_Like_It_(Cardi_B,_Bad_Bunny_and_J_Balvin_song)",
+    "https://www.discogs.com:443/release/13264648-Cardi-B-Invasion-Of-Privacy",
+    "https://www.qobuz.com/us-en/album/invasion-of-privacy-cardi-b/hs0bh0cqge1qc"
+   ]
+  },
+  {
+   "title": "Good Luck, Babe!",
+   "artist": "Chappell Roan",
+   "songwriters": [
+    "Chappell Roan",
+    "Justin Tranter",
+    "Dan Nigro"
+   ],
+   "producers": [
+    "Dan Nigro"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Good_Luck,_Babe!",
+    "https://www.musicweek.com/interviews/read/hitmakers-dan-nigro-on-the-making-of-chappell-roan-s-global-smash-good-luck-babe/091092"
+   ]
+  },
+  {
+   "title": "The Subway",
+   "artist": "Chappell Roan",
+   "songwriters": [
+    "Chappell Roan",
+    "Dan Nigro"
+   ],
+   "producers": [
+    "Dan Nigro"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Subway_(song)",
+    "https://www.discogs.com/release/35398897-Chappell-Roan-The-Subway/image/SW1hZ2U6MTMzMDQ4NjY5"
+   ]
+  },
+  {
+   "title": "girl, so confusing remix",
+   "artist": "Charli XCX",
+   "songwriters": [
+    "Charlotte Aitchison",
+    "Ella Yelich-O'Connor",
+    "Alexander Guy Cook",
+    "James Harmon Stack"
+   ],
+   "producers": [
+    "A. G. Cook"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Girl,_So_Confusing",
+    "https://musicbrainz.org/release/3909271c-a4c4-47f3-9e2a-afe415475d22",
+    "https://www.deezer.com/br/album/654424131"
+   ]
+  },
+  {
+   "title": "Wonder What She Thinks of Me",
+   "artist": "Chloe x Halle",
+   "songwriters": [
+    "Chloe Bailey",
+    "Halle Bailey"
+   ],
+   "producers": [
+    "Chloe Bailey",
+    "Halle Bailey"
+   ],
+   "sources": [
+    "https://www.shazam.com/ru-ru/song/1512284556/wonder-what-she-thinks-of-me",
+    "https://www.deezer.com/us/album/209856312",
+    "https://www.discogs.com/release/17588110-Chloe-x-Halle-Ungodly-Hour-Chrome-Edition"
+   ]
+  },
+  {
+   "title": "nada contra (ciúme)",
+   "artist": "Clarissa",
+   "songwriters": [
+    "Clarissa Müller"
+   ],
+   "producers": [
+    "Pepê Santos",
+    "Uiliam Pimenta",
+    "Julio Raposo"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Nada_Contra_(Ci%C3%BAme)",
+    "https://www.youtube.com/watch?v=Wjfirq-_IuE"
+   ]
+  },
+  {
+   "title": "Why Do You Feel So Down?",
+   "artist": "Declan McKenna",
+   "songwriters": [
+    "Declan McKenna"
+   ],
+   "producers": [
+    "James Ford"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/What_Do_You_Think_About_the_Car%3F",
+    "https://musicbrainz.org/release/9be91b4e-333a-4787-9ffa-a50e0b345b1c"
+   ]
+  },
+  {
+   "title": "Sorry Not Sorry",
+   "artist": "Demi Lovato",
+   "songwriters": [
+    "Demi Lovato",
+    "Sean Douglas",
+    "Warren \"Oak\" Felder",
+    "Trevor Brown",
+    "William Zaire Simmons"
+   ],
+   "producers": [
+    "Oak Felder",
+    "\"Downtown\" Trevor Brown",
+    "Zaire Koalo"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sorry_Not_Sorry_(Demi_Lovato_song)",
+    "https://music.apple.com/us/song/sorry-not-sorry/1405197239"
+   ]
+  },
+  {
+   "title": "What It Is (Block Boy)",
+   "artist": "Doechii",
+   "songwriters": [
+    "Jaylah Hickmon",
+    "Bill Kapri",
+    "Akil King",
+    "Bianca Atterberry",
+    "Anthony White",
+    "Brian Kennedy",
+    "Lawrence Edwards",
+    "Jamal Glaze",
+    "Donnell Prince",
+    "LaMarquis Jefferson",
+    "Craig Love",
+    "Jonathan Smith",
+    "Kevin Briggs",
+    "Kandi Burruss",
+    "Tameka Cottle",
+    "Maurice Simmonds"
+   ],
+   "producers": [
+    "J. White Did It",
+    "Brian Kennedy"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/What_It_Is_(Block_Boy)",
+    "https://music.apple.com/gb/song/what-it-is-block-boy-feat-kodak-black/1677242164"
+   ]
+  },
+  {
+   "title": "Paint the Town Red",
+   "artist": "Doja Cat",
+   "songwriters": [
+    "Amala Zandile Dlamini",
+    "Burt Bacharach",
+    "Hal David",
+    "Isaac Earl Bynum",
+    "Jean-Baptiste Kouame",
+    "Karl Rubin Brutus",
+    "Ryan Buendia"
+   ],
+   "producers": [
+    "Earl on the Beat",
+    "Karl Rubin",
+    "Jean-Baptiste",
+    "DJ Replay"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Paint_the_Town_Red_(Doja_Cat_song)",
+    "https://www.thefader.com/2023/09/22/doja-cat-new-album-scarlet-credits-stream",
+    "https://music.apple.com/us/song/paint-the-town-red/1707937665"
+   ]
+  },
+  {
+   "title": "Streets",
+   "artist": "Doja Cat",
+   "songwriters": [
+    "Amala Zandile Dlamini",
+    "Darius Logan",
+    "Dominique Logan",
+    "David Sprecher",
+    "Lydia Asrat",
+    "Theron Otis Feemster",
+    "Christopher Jefferies",
+    "Demarie Sheki",
+    "Omari Grandberry"
+   ],
+   "producers": [
+    "Blaq Tuxedo"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Streets_(song)",
+    "https://www.discogs.com/release/16390302-Doja-Cat-Hot-Pink-Japan-Version",
+    "https://musicbrainz.org/work/b81edcc7-5623-430e-94c6-ff061259d301"
+   ]
+  },
+  {
+   "title": "Vegas",
+   "artist": "Doja Cat",
+   "songwriters": [
+    "Amala Zandile Dlamini",
+    "Rogét Chahayed",
+    "David Sprecher",
+    "Jerry Leiber",
+    "Mike Stoller"
+   ],
+   "producers": [
+    "Rogét Chahayed",
+    "Yeti Beats"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vegas_(Doja_Cat_song)",
+    "https://www.discogs.com/release/24036197-Various-Elvis-Original-Motion-Picture-Soundtrack-"
+   ]
+  },
+  {
+   "title": "Boyfriend",
+   "artist": "Dove Cameron",
+   "songwriters": [
+    "Dove Cameron",
+    "Delacey",
+    "Evan Blair",
+    "Skyler Stonestreet"
+   ],
+   "producers": [
+    "Evan Blair"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boyfriend_(Dove_Cameron_song)"
+   ]
+  },
+  {
+   "title": "Break My Heart",
+   "artist": "Dua Lipa",
+   "songwriters": [
+    "Dua Lipa",
+    "Andrew Wotman",
+    "Ali Tamposi",
+    "Stefan Johnson",
+    "Jordan K. Johnson",
+    "Andrew Farriss",
+    "Michael Hutchence"
+   ],
+   "producers": [
+    "Andrew Watt",
+    "The Monsters & Strangerz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Break_My_Heart_(Dua_Lipa_song)",
+    "https://www.discogs.com/release/15044169-Dua-Lipa-Future-Nostalgia",
+    "https://music.apple.com/us/song/break-my-heart/1552269077"
+   ]
+  },
+  {
+   "title": "Don't Start Now",
+   "artist": "Dua Lipa",
+   "songwriters": [
+    "Dua Lipa",
+    "Caroline Ailin",
+    "Emily Warren",
+    "Ian Kirkpatrick"
+   ],
+   "producers": [
+    "Ian Kirkpatrick"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Don%27t_Start_Now",
+    "https://musicbrainz.org/release/0a92c838-fafb-4d09-b13d-69e5e547db52"
+   ]
+  },
+  {
+   "title": "Houdini",
+   "artist": "Dua Lipa",
+   "songwriters": [
+    "Dua Lipa",
+    "Kevin Parker",
+    "Danny L Harle",
+    "Caroline Ailin",
+    "Tobias Jesso Jr."
+   ],
+   "producers": [
+    "Kevin Parker",
+    "Danny L Harle"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Houdini_(Dua_Lipa_song)",
+    "https://www.discogs.com/release/30710342-Dua-Lipa-Radical-Optimism?redirected=true"
+   ]
+  },
+  {
+   "title": "New Rules",
+   "artist": "Dua Lipa",
+   "songwriters": [
+    "Caroline Ailin",
+    "Emily Warren",
+    "Ian Kirkpatrick"
+   ],
+   "producers": [
+    "Ian Kirkpatrick"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Rules",
+    "https://www.qobuz.com/us-en/album/new-rules-dua-lipa/ktdvpv2cosnhb"
+   ]
+  },
+  {
+   "title": "Physical",
+   "artist": "Dua Lipa",
+   "songwriters": [
+    "Dua Lipa",
+    "Jason Evigan",
+    "Clarence Coffee Jr.",
+    "Sarah Hudson"
+   ],
+   "producers": [
+    "Jason Evigan",
+    "Koz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Physical_(Dua_Lipa_song)",
+    "https://www.discogs.com/release/15044169-Dua-Lipa-Future-Nostalgia"
+   ]
+  },
+  {
+   "title": "Angel",
+   "artist": "Fifth Harmony",
+   "songwriters": [
+    "Sonny Moore",
+    "Jason Boyd"
+   ],
+   "producers": [
+    "Poo Bear",
+    "Skrillex"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angel_(Fifth_Harmony_song)",
+    "https://www.discogs.com/release/10753936-Fifth-Harmony-Fifth-Harmony"
+   ]
+  },
+  {
+   "title": "Agora Deixa",
+   "artist": "Fresno",
+   "songwriters": [
+    "Lucas Silveira",
+    "Mario Camelo"
+   ],
+   "producers": [
+    "Lucas Silveira"
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=jfBz3ska2gU",
+    "https://cdn.vagalu.me/fresno/agora-deixa.html"
+   ]
+  },
+  {
+   "title": "I know it won't work",
+   "artist": "Gracie Abrams",
+   "songwriters": [
+    "Gracie Abrams",
+    "Aaron Dessner"
+   ],
+   "producers": [
+    "Aaron Dessner",
+    "Matias Tellez"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/26232869-Gracie-Abrams-Good-Riddance",
+    "https://music.apple.com/cd/song/i-know-it-wont-work/1691828050"
+   ]
+  },
+  {
+   "title": "That's So True",
+   "artist": "Gracie Abrams",
+   "songwriters": [
+    "Gracie Abrams",
+    "Audrey Hobert"
+   ],
+   "producers": [
+    "Gracie Abrams",
+    "Aaron Dessner",
+    "Julian Bunetta"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/That%27s_So_True",
+    "https://www.officialcharts.com/songs/gracie-abrams-thats-so-true/"
+   ]
+  },
+  {
+   "title": "Pipe dream",
+   "artist": "guitarricadelafuente",
+   "songwriters": [
+    "Álvaro Lafuente Calvo",
+    "Carter Lang",
+    "Pablo Drexler",
+    "Raül Refree"
+   ],
+   "producers": [
+    "Álvaro Lafuente Calvo",
+    "Carter Lang",
+    "pablopablo",
+    "Raül Refree"
+   ],
+   "sources": [
+    "https://www.allmusic.com/song/pipe-dream-mt0065147939",
+    "https://audiomack.com/guitarricadelafuente/song/pipe-dream-1806055",
+    "https://www.deezer.com/es/album/742061651"
+   ]
+  },
+  {
+   "title": "POP",
+   "artist": "Harry Styles",
+   "songwriters": [
+    "Harry Styles",
+    "Kid Harpoon",
+    "Tyler Johnson"
+   ],
+   "producers": [
+    "Kid Harpoon",
+    "Tyler Johnson"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kiss_All_the_Time._Disco,_Occasionally",
+    "https://music.apple.com/gb/song/pop/1870984047"
+   ]
+  },
+  {
+   "title": "like JENNIE",
+   "artist": "JENNIE",
+   "songwriters": [
+    "Jennie",
+    "Tayla Parx",
+    "Amanda \"Kiddo A.I.\" Ibanez",
+    "Zico",
+    "Thomas Wesley Pentz",
+    "Jorge Alfonso Sr."
+   ],
+   "producers": [
+    "Diplo",
+    "Leclair",
+    "Jorge."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Like_Jennie",
+    "https://www.qobuz.com/au-en/album/ruby-jennie/ho2klb24a3rwa"
+   ]
+  },
+  {
+   "title": "ACORDA PEDRINHO",
+   "artist": "Jovem Dionisio",
+   "songwriters": [
+    "Bernardo Crisostomo Pasquali",
+    "Bernardo Derviche Hey",
+    "Gabriel Dunajski Mendes",
+    "Gustavo Pimentel Karam",
+    "Rafael Dunajski Mendes"
+   ],
+   "producers": [
+    "Lucas Cardoso Suckow",
+    "Gustavo Schirmer",
+    "Jovem Dionisio"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Acorda_Pedrinho",
+    "https://www.youtube.com/watch?v=ukPO8UtBAIk"
+   ]
+  },
+  {
+   "title": "Acontece",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Pedro Tófani"
+   ],
+   "producers": [
+    "Jão",
+    "Paul Ralphes",
+    "Zebu"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pirata_(J%C3%A3o_album)",
+    "https://www.qobuz.com/nz-en/album/pirata-jao/ieeqd7fgs3cmc",
+    "https://www.youtube.com/watch?v=mPabpnxID2w"
+   ]
+  },
+  {
+   "title": "Ainda Te Amo",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Pedro Tófani",
+    "Pedro Dash",
+    "Dan Valbusa",
+    "Marcelinho Ferraz"
+   ],
+   "producers": [
+    "Pedro Dash",
+    "Marcelinho Ferraz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lobos_(album)",
+    "https://pt.wikipedia.org/wiki/Lobos_(%C3%A1lbum)",
+    "https://www.deezer.com/en/track/540497112"
+   ]
+  },
+  {
+   "title": "Catedral",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Pedro Tófani"
+   ],
+   "producers": [
+    "Jão",
+    "Janluska",
+    "Gabriel Duarte"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Catedral_(can%C3%A7%C3%A3o_de_J%C3%A3o)",
+    "https://en.wikipedia.org/wiki/Mem%C3%B3rias_P%C3%B3stumas_(album)",
+    "https://www.letras.mus.br/jao/catedral/"
+   ]
+  },
+  {
+   "title": "Sinais",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Pedro Tófani",
+    "Zebu"
+   ],
+   "producers": [
+    "Jão",
+    "Zebu"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Super_(J%C3%A3o_album)",
+    "https://www.deezer.com/br/album/474461765",
+    "https://www.letras.mus.br/jao/sinais/significado.html"
+   ]
+  },
+  {
+   "title": "telepatía",
+   "artist": "Kali Uchis",
+   "songwriters": [
+    "Karly-Marina Loaiza",
+    "Cristina Chiluiza",
+    "Servando Primera",
+    "Manuel Lara",
+    "Albert Melendez",
+    "Marco Masís"
+   ],
+   "producers": [
+    "Tainy",
+    "Manuel Lara",
+    "Albert Hype"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Telepat%C3%ADa",
+    "https://www.discogs.com/release/21046153-Kali-Uchis-Sin-Miedo-del-Amor-y-Otros-Demonios-"
+   ]
+  },
+  {
+   "title": "Abracadabra",
+   "artist": "Lady Gaga",
+   "songwriters": [
+    "Lady Gaga",
+    "Andrew Watt",
+    "Henry Walter",
+    "Susan Janet Ballion",
+    "Peter Edward Clarke",
+    "Steven Severin",
+    "John McGeoch"
+   ],
+   "producers": [
+    "Lady Gaga",
+    "Andrew Watt",
+    "Cirkut"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abracadabra_(Lady_Gaga_song)",
+    "https://music.apple.com/gb/song/abracadabra/1824673710"
+   ]
+  },
+  {
+   "title": "Disease",
+   "artist": "Lady Gaga",
+   "songwriters": [
+    "Lady Gaga",
+    "Andrew Watt",
+    "Henry Walter",
+    "Michael Polansky"
+   ],
+   "producers": [
+    "Lady Gaga",
+    "Andrew Watt",
+    "Cirkut"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Disease_(Lady_Gaga_song)",
+    "https://music.apple.com/us/song/disease/1837310868",
+    "https://www.discogs.com/release/33380843-Lady-Gaga-Mayhem"
+   ]
+  },
+  {
+   "title": "MONTERO (Call Me By Your Name)",
+   "artist": "Lil Nas X",
+   "songwriters": [
+    "Montero Hill",
+    "Denzel Baptiste",
+    "David Biral",
+    "Omer Fedi",
+    "Roy Lenzo"
+   ],
+   "producers": [
+    "Take a Daytrip",
+    "Omer Fedi",
+    "Roy Lenzo"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Montero_(album)",
+    "https://radiox.cms.socastsrm.com/2021/04/07/the-players-behind-lil-nas-xs-montero-call-me-by-your-name-see-the-full-credits/"
+   ]
+  },
+  {
+   "title": "Pussy Palace",
+   "artist": "Lily Allen",
+   "songwriters": [
+    "Lily Allen",
+    "Blue May",
+    "Leroy Clampitt",
+    "Chloe Angelides"
+   ],
+   "producers": [
+    "Lily Allen",
+    "Blue May",
+    "Kito",
+    "Leroy Clampitt",
+    "Seb Chew"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pussy_Palace",
+    "https://muso.ai/track/1cfebee9-02ea-40d5-a5ed-4ae524345b9e"
+   ]
+  },
+  {
+   "title": "Home to Another One",
+   "artist": "Madison Beer",
+   "songwriters": [
+    "Madison Beer",
+    "Tim Sommers",
+    "Lucy Healey",
+    "Leroy Clampitt"
+   ],
+   "producers": [
+    "Madison Beer",
+    "Leroy Clampitt",
+    "One Love"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Silence_Between_Songs",
+    "https://music.apple.com/cv/song/home-to-another-one/1689300308",
+    "https://musicbrainz.org/release/5f5f8777-3b5f-4d9a-a162-29a95dc0b317"
+   ]
+  },
+  {
+   "title": "Desmistificar",
+   "artist": "Marina Sena",
+   "songwriters": [
+    "Marina Sena",
+    "Janluska"
+   ],
+   "producers": [
+    "Marina Sena",
+    "Janluska"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coisas_Naturais",
+    "https://www.qobuz.com/dk-en/album/coisas-naturais-marina-sena/djdpookguy1uc",
+    "https://www.letras.mus.br/marina-sena/desmistificar/significado.html"
+   ]
+  },
+  {
+   "title": "Por Supuesto",
+   "artist": "Marina Sena",
+   "songwriters": [
+    "Marina Sena",
+    "Iuri Rio Branco"
+   ],
+   "producers": [
+    "Iuri Rio Branco"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Por_Supuesto",
+    "https://www.youtube.com/watch?v=UIMddo8qzCY"
+   ]
+  },
+  {
+   "title": "River",
+   "artist": "Miley Cyrus",
+   "songwriters": [
+    "Miley Cyrus",
+    "Justin Tranter",
+    "Thomas Hull",
+    "Tyler Johnson"
+   ],
+   "producers": [
+    "Kid Harpoon",
+    "Tyler Johnson"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/River_(Miley_Cyrus_song)",
+    "https://www.discogs.com/release/26368439-Miley-Cyrus-Endless-Summer-Vacation"
+   ]
+  },
+  {
+   "title": "Slide Away",
+   "artist": "Miley Cyrus",
+   "songwriters": [
+    "Miley Cyrus",
+    "Alma Miettinen",
+    "Andrew Wyatt",
+    "Mike Will Made It"
+   ],
+   "producers": [
+    "Andrew Wyatt",
+    "Mike Will Made It"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Slide_Away_(Miley_Cyrus_song)"
+   ]
+  },
+  {
+   "title": "I Wrote the Book",
+   "artist": "Morgan Wallen",
+   "songwriters": [
+    "Morgan Wallen",
+    "Michael Hardy",
+    "Cameron Montgomery"
+   ],
+   "producers": [
+    "Joey Moi",
+    "Cameron Montgomery",
+    "Jacob Durrett"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/I_Wrote_the_Book_(Morgan_Wallen_song)",
+    "https://morganwallen.com/home/morgan-wallen-releases-highly-anticipated-third-studio-album-one-thing-at-a-time/"
+   ]
+  },
+  {
+   "title": "So Easy (To Fall In Love)",
+   "artist": "Olivia Dean",
+   "songwriters": [
+    "Olivia Dean",
+    "Amy Allen",
+    "John Ryan",
+    "Max Wolfgang"
+   ],
+   "producers": [
+    "Zach Nahome",
+    "John Ryan",
+    "Julian Bunetta",
+    "Amy Allen",
+    "Max Wolfgang"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/So_Easy_(To_Fall_in_Love)",
+    "https://en.wikipedia.org/wiki/The_Art_of_Loving_(album)",
+    "https://musicbrainz.org/release/13511198-3853-41af-8dda-f393af117f27"
+   ]
+  },
+  {
+   "title": "drivers license",
+   "artist": "Olivia Rodrigo",
+   "songwriters": [
+    "Olivia Rodrigo",
+    "Dan Nigro"
+   ],
+   "producers": [
+    "Dan Nigro"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Drivers_License_(song)",
+    "https://music.apple.com/lk/song/drivers-license/1560735480"
+   ]
+  },
+  {
+   "title": "good 4 u",
+   "artist": "Olivia Rodrigo",
+   "songwriters": [
+    "Olivia Rodrigo",
+    "Dan Nigro",
+    "Hayley Williams",
+    "Josh Farro"
+   ],
+   "producers": [
+    "Dan Nigro",
+    "Alexander 23"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Good_4_U"
+   ]
+  },
+  {
+   "title": "stupid song",
+   "artist": "Olivia Rodrigo",
+   "songwriters": [
+    "Olivia Rodrigo",
+    "Dan Nigro"
+   ],
+   "producers": [
+    "Dan Nigro"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stupid_Song",
+    "https://www.discogs.com/release/38530044-Olivia-Rodrigo-Stupid-Song"
+   ]
+  },
+  {
+   "title": "vampire",
+   "artist": "Olivia Rodrigo",
+   "songwriters": [
+    "Olivia Rodrigo",
+    "Dan Nigro"
+   ],
+   "producers": [
+    "Dan Nigro"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vampire_(Olivia_Rodrigo_song)",
+    "https://www.nme.com/news/music/olivia-rodirgo-shares-rock-opera-inspired-new-track-vampire-3463529"
+   ]
+  },
+  {
+   "title": "En El Olvido",
+   "artist": "Omar Apollo",
+   "songwriters": [
+    "Omar Velasco"
+   ],
+   "producers": [
+    "Manuel Barajas",
+    "Omar Apollo",
+    "Oscar Santander"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ivory_(Omar_Apollo_album)",
+    "https://www.discogs.com/release/24536885-Omar-Apollo-Ivory"
+   ]
+  },
+  {
+   "title": "Seu Crime",
+   "artist": "Pabllo Vittar",
+   "songwriters": [
+    "Diplo",
+    "King Henry",
+    "Jr. Blender",
+    "Maffalda",
+    "Zebu",
+    "Rodrigo Gorky",
+    "Pablo Bispo",
+    "Arthur Marques"
+   ],
+   "producers": [
+    "Rodrigo Gorky",
+    "Maffalda",
+    "Pablo Bispo",
+    "Zebu",
+    "Arthur Marques"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Seu_Crime",
+    "https://www.vagalume.com.br/pabllo-vittar/seu-crime.html",
+    "https://www.youtube.com/watch?v=qTEQ7ITxTs0",
+    "https://www.youtube.com/watch?v=NU2SoklK_rw"
+   ]
+  },
+  {
+   "title": "Fingías",
+   "artist": "Paloma Mami",
+   "songwriters": [
+    "Paloma Mami",
+    "Darell",
+    "Farruko",
+    "Sharo Towers",
+    "Jorge Fonseca",
+    "Franklin Jovani Martínez"
+   ],
+   "producers": [
+    "Sharo Towers"
+   ],
+   "sources": [
+    "https://www.deezer.com/es/album/90490072",
+    "https://es.wikipedia.org/wiki/Paloma_Mami",
+    "https://www.letras.com/paloma-mami/fingias/significado.html"
+   ]
+  },
+  {
+   "title": "JETSKI",
+   "artist": "PEDRO SAMPAIO",
+   "songwriters": [
+    "PEDRO SAMPAIO",
+    "MC Meno K",
+    "Pedro Breder",
+    "Carolzinha",
+    "Shylton",
+    "Cantini",
+    "Bella Angel",
+    "Rockwell"
+   ],
+   "producers": [
+    "PEDRO SAMPAIO",
+    "Pedro Breder"
+   ],
+   "sources": [
+    "https://www.deezer.com/pt/album/874612272",
+    "https://www.youtube.com/watch?v=Sbtd0rlORf8",
+    "https://muso.ai/track/28e1fc01-b6fb-4b4f-bb7c-97220fc30427"
+   ]
+  },
+  {
+   "title": "A Thousand Bad Times",
+   "artist": "Post Malone",
+   "songwriters": [
+    "Austin Post",
+    "Louis Bell",
+    "Adam Feeney",
+    "Billy Walsh",
+    "Kaan Gunesberk"
+   ],
+   "producers": [
+    "Louis Bell",
+    "Frank Dukes"
+   ],
+   "sources": [
+    "https://shop.postmalone.com/pages/credits",
+    "https://www.qobuz.com:443/nz-en/album/hollywoods-bleeding-post-malone/jgjvoqpvrvngc"
+   ]
+  },
+  {
+   "title": "Stay",
+   "artist": "Post Malone",
+   "songwriters": [
+    "Austin Post",
+    "Andrew Watt",
+    "Louis Bell"
+   ],
+   "producers": [
+    "Post Malone",
+    "Andrew Watt"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stay_(Post_Malone_song)",
+    "https://www.qobuz.com/au-en/album/beerbongs-bentleys-post-malone/bmaoeqzcumaqb"
+   ]
+  },
+  {
+   "title": "Would You Mind",
+   "artist": "PRETTYMUCH",
+   "songwriters": [
+    "Ilya",
+    "Jacob Kasher Hindlin",
+    "Peter Svensson",
+    "Savan Kotecha"
+   ],
+   "producers": [
+    "Ilya",
+    "Peter Karlsson"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/10596417-PRETTYMUCH-Would-You-Mind",
+    "https://www.qobuz.com/gb-en/album/would-you-mind-prettymuch/0886446602332",
+    "https://www.youtube.com/watch?v=kP_Rx01TykE"
+   ]
+  },
+  {
+   "title": "Love Me Not",
+   "artist": "Ravyn Lenae",
+   "songwriters": [
+    "Ravyn Lenae",
+    "Brandon Anderson",
+    "Sarah Aarons",
+    "Dacourey Natche",
+    "Brent Reynolds",
+    "Craig Balmoris",
+    "Julian Nixon",
+    "Spencer Stewart",
+    "Jaelen Irizarry",
+    "Christian Farlow",
+    "Dominic Angelella"
+   ],
+   "producers": [
+    "Craig Balmoris",
+    "DJ Dahi",
+    "Ritz Reynolds",
+    "Spencer Stewart",
+    "Ely Rise"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Love_Me_Not_(Ravyn_Lenae_song)",
+    "https://music.apple.com/cv/song/love-me-not/1743852427"
+   ]
+  },
+  {
+   "title": "Escapism.",
+   "artist": "RAYE",
+   "songwriters": [
+    "Rachel Keen",
+    "Mike Sabath",
+    "Danielle Balbuena"
+   ],
+   "producers": [
+    "Mike Sabath"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Escapism_(song)",
+    "https://musicbrainz.org/release/5981102e-5148-4a3a-8eb2-4ae835261d35"
+   ]
+  },
+  {
+   "title": "Red Flavor",
+   "artist": "Red Velvet",
+   "songwriters": [
+    "Kenzie",
+    "Daniel Caesar",
+    "Ludwig Lindell"
+   ],
+   "producers": [
+    "Daniel Caesar",
+    "Ludwig Lindell"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red_Flavor",
+    "https://en.wikipedia.org/wiki/The_Red_Summer_(EP)",
+    "https://music.apple.com/ph/song/red-flavor/1256504651"
+   ]
+  },
+  {
+   "title": "Send My Love to John",
+   "artist": "Rina Sawayama",
+   "songwriters": [
+    "Rina Sawayama",
+    "Lauren Aquilina",
+    "Marcus Andersson"
+   ],
+   "producers": [
+    "Marcus Andersson",
+    "Lauren Aquilina",
+    "Rina Sawayama",
+    "Jonathan Gilmore"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hold_the_Girl",
+    "https://www.discogs.com/release/24401381-Rina-Sawayama-Hold-The-Girl"
+   ]
+  },
+  {
+   "title": "Dolerme",
+   "artist": "ROSALÍA",
+   "songwriters": [
+    "Rosalía Vila Tobella",
+    "Pablo Díaz-Reixa",
+    "Frank Dukes",
+    "Matthew Tavares"
+   ],
+   "producers": [
+    "Frank Dukes"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dolerme",
+    "https://music.apple.com/cv/song/dolerme/1503995335"
+   ]
+  },
+  {
+   "title": "Espresso",
+   "artist": "Sabrina Carpenter",
+   "songwriters": [
+    "Sabrina Carpenter",
+    "Amy Allen",
+    "Steph Jones",
+    "Julian Bunetta"
+   ],
+   "producers": [
+    "Julian Bunetta"
+   ],
+   "sources": [
+    "https://www.musicweek.com:443/interviews/read/hitmakers-the-songwriting-secrets-behind-sabrina-carpenter-s-espresso/090901",
+    "https://musicbrainz.org/release/62b1131b-6841-4b79-bec4-7547c6d81e52/disc/1",
+    "https://www.officialcharts.com/songs/sabrina-carpenter-espresso/?output=1"
+   ]
+  },
+  {
+   "title": "My Man on Willpower",
+   "artist": "Sabrina Carpenter",
+   "songwriters": [
+    "Sabrina Carpenter",
+    "Amy Allen",
+    "Jack Antonoff",
+    "John Ryan"
+   ],
+   "producers": [
+    "Jack Antonoff",
+    "John Ryan",
+    "Sabrina Carpenter"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/My_Man_on_Willpower",
+    "https://music.apple.com/gb/song/my-man-on-willpower/1819861159"
+   ]
+  },
+  {
+   "title": "Tears",
+   "artist": "Sabrina Carpenter",
+   "songwriters": [
+    "Sabrina Carpenter",
+    "John Ryan",
+    "Amy Allen"
+   ],
+   "producers": [
+    "Sabrina Carpenter",
+    "John Ryan"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tears_(Sabrina_Carpenter_song)",
+    "https://credits.muso.ai/track/6002b0d7-420f-466c-84f7-98424234fec7"
+   ]
+  },
+  {
+   "title": "How Do You Sleep?",
+   "artist": "Sam Smith",
+   "songwriters": [
+    "Sam Smith",
+    "Savan Kotecha",
+    "Max Martin",
+    "Ilya Salmanzadeh"
+   ],
+   "producers": [
+    "Ilya"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/How_Do_You_Sleep%3F_%28Sam_Smith_song%29",
+    "https://www.qobuz.com/us-en/album/love-goes-sam-smith/n0x5yc5z5hgwb"
+   ]
+  },
+  {
+   "title": "Unholy",
+   "artist": "Sam Smith",
+   "songwriters": [
+    "Sam Smith",
+    "Kim Petras",
+    "James Napier",
+    "Ilya Salmanzadeh",
+    "Henry Walter",
+    "Blake Slatkin",
+    "Omer Fedi"
+   ],
+   "producers": [
+    "Sam Smith",
+    "Kim Petras",
+    "Ilya",
+    "Cirkut",
+    "Blake Slatkin",
+    "Omer Fedi",
+    "Jimmy Napes"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Unholy_(Sam_Smith_and_Kim_Petras_song)",
+    "https://www.officialcharts.com/songs/sam-smithkim-petras-unholy/"
+   ]
+  },
+  {
+   "title": "Great Expectation",
+   "artist": "Sienna Spiro",
+   "songwriters": [
+    "Sienna Spiro",
+    "Omer Fedi",
+    "Michael Pollack"
+   ],
+   "producers": [
+    "Omer Fedi"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Great_Expectation_(song)",
+    "https://music.apple.com/us/song/great-expectation/6769552411",
+    "https://www.officialcharts.com/songs/sienna-spiro-great-expectation/"
+   ]
+  },
+  {
+   "title": "DANCE...",
+   "artist": "Slayyyter",
+   "songwriters": [
+    "Slayyyter",
+    "Nate Campany",
+    "Kyle Shearer"
+   ],
+   "producers": [
+    "Valley Girl"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dance...",
+    "https://musicbrainz.org/release/fb57ba5e-0129-4cd2-bba7-59955ce7398d",
+    "https://www.grammy.com/news/2027-grammys-nominations-best-dance-pop-recording-nominees/"
+   ]
+  },
+  {
+   "title": "Buttons",
+   "artist": "Steve Lacy",
+   "songwriters": [
+    "Steve Lacy",
+    "Dacoury Natche",
+    "Ely Rise"
+   ],
+   "producers": [
+    "Steve Lacy",
+    "DJ Dahi"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gemini_Rights",
+    "https://www.discogs.com/release/24709877-Steve-Lacy-Gemini-Rights",
+    "https://www.qobuz.com/no-en/album/gemini-rights-steve-lacy/zbylnavz5biaa"
+   ]
+  },
+  {
+   "title": "Kill Bill",
+   "artist": "SZA",
+   "songwriters": [
+    "Solána Rowe",
+    "Rob Bisel",
+    "Carter Lang"
+   ],
+   "producers": [
+    "Rob Bisel",
+    "Carter Lang"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kill_Bill_(song)",
+    "https://www.qobuz.com/se-en/album/sos-sza/twhlc9hrprngb"
+   ]
+  },
+  {
+   "title": "Saturn",
+   "artist": "SZA",
+   "songwriters": [
+    "Solána Rowe",
+    "Rob Bisel",
+    "Carter Lang",
+    "Jared Solomon",
+    "Scott Zhang",
+    "Cian Ducrot"
+   ],
+   "producers": [
+    "Rob Bisel",
+    "Carter Lang",
+    "Monsune",
+    "Solomonophonic"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saturn_(SZA_song)",
+    "https://www.thefader.com/2024/12/20/sza-sos-deluxe-lana-album-credits",
+    "https://www.qobuz.com/us-en/album/saturn-sza/a6mwkshuca1ma"
+   ]
+  },
+  {
+   "title": "Snooze",
+   "artist": "SZA",
+   "songwriters": [
+    "Solána Rowe",
+    "Kenny B. Edmonds",
+    "Khris Riddick-Tynes",
+    "Leon Thomas",
+    "Blair Ferguson"
+   ],
+   "producers": [
+    "Babyface",
+    "The Rascals",
+    "BLK"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Snooze_(SZA_song)",
+    "https://music.apple.com/kw/song/snooze/1657869492",
+    "https://www.qobuz.com/se-en/album/sos-sza/twhlc9hrprngb"
+   ]
+  },
+  {
+   "title": "greedy",
+   "artist": "Tate McRae",
+   "songwriters": [
+    "Tate McRae",
+    "Amy Allen",
+    "Jasper Harris",
+    "Ryan Tedder"
+   ],
+   "producers": [
+    "Jasper Harris",
+    "Ryan Tedder",
+    "Grant Boutin"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Greedy_(Tate_McRae_song)",
+    "https://www.discogs.com/release/29197222-Tate-McRae-Think-Later",
+    "https://www.qobuz.com/no-en/album/greedy-tate-mcrae/ufr8p61w59pob"
+   ]
+  },
+  {
+   "title": "Housewife",
+   "artist": "Tate McRae",
+   "songwriters": [
+    "Tate McRae",
+    "Julia Michaels",
+    "Ryan Tedder",
+    "Jasper Harris",
+    "Pablo Díaz-Reixa",
+    "Grant Boutin"
+   ],
+   "producers": [
+    "Ryan Tedder",
+    "Grant Boutin",
+    "Jasper Harris",
+    "El Guincho",
+    "Cirkut",
+    "Aaron Shadrow"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Housewife_(Tate_McRae_song)",
+    "https://music.apple.com/gb/song/housewife/6822497774",
+    "https://musicbrainz.org/release/ad73a26b-3456-423a-87c7-4fc7bd1e30f9"
+   ]
+  },
+  {
+   "title": "Revolving door",
+   "artist": "Tate McRae",
+   "songwriters": [
+    "Tate McRae",
+    "Grant Boutin",
+    "Julia Michaels",
+    "Ryan Tedder"
+   ],
+   "producers": [
+    "Grant Boutin",
+    "Ryan Tedder"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Revolving_Door_(Tate_McRae_song)",
+    "https://www.qobuz.com/gb-en/album/so-close-to-what-tate-mcrae/eifbeca3m239b"
+   ]
+  },
+  {
+   "title": "Sports car",
+   "artist": "Tate McRae",
+   "songwriters": [
+    "Tate McRae",
+    "Julia Michaels",
+    "Ryan Tedder",
+    "Grant Boutin"
+   ],
+   "producers": [
+    "Ryan Tedder",
+    "Grant Boutin"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_Car_(song)",
+    "https://music.apple.com/gb/song/sports-car/1824673709"
+   ]
+  },
+  {
+   "title": "All of the Girls You Loved Before",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Louis Bell",
+    "Adam King Feeney"
+   ],
+   "producers": [
+    "Taylor Swift",
+    "Louis Bell",
+    "Frank Dukes"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/All_of_the_Girls_You_Loved_Before",
+    "https://music.apple.com/gb/song/all-of-the-girls-you-loved-before/1676967259?at=1010lrRg"
+   ]
+  },
+  {
+   "title": "Anti-Hero",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Jack Antonoff"
+   ],
+   "producers": [
+    "Taylor Swift",
+    "Jack Antonoff"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anti-Hero_(song)",
+    "https://www.discogs.com/release/24894176-Taylor-Swift-Midnights?redirected=true"
+   ]
+  },
+  {
+   "title": "Delicate",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Max Martin",
+    "Shellback"
+   ],
+   "producers": [
+    "Max Martin",
+    "Shellback"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delicate_(Taylor_Swift_song)",
+    "https://music.apple.com/us/song/delicate/1440934254"
+   ]
+  },
+  {
+   "title": "False God",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Jack Antonoff"
+   ],
+   "producers": [
+    "Taylor Swift",
+    "Jack Antonoff"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/False_God_(song)",
+    "https://www.thefader.com/2019/08/23/taylor-swift-lover-full-album-credits"
+   ]
+  },
+  {
+   "title": "The Fate of Ophelia",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Max Martin",
+    "Shellback"
+   ],
+   "producers": [
+    "Taylor Swift",
+    "Max Martin",
+    "Shellback"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Fate_of_Ophelia",
+    "https://musicbrainz.org/release/dd96344b-82de-4880-988e-15c54dc0891a"
+   ]
+  },
+  {
+   "title": "Softcore",
+   "artist": "The Neighbourhood",
+   "songwriters": [
+    "Jesse Rutherford",
+    "Brandon Fried",
+    "Jeremiah Freedman",
+    "Zachary Abels",
+    "Michael Margott",
+    "Lars Stalfors"
+   ],
+   "producers": [
+    "Lars Stalfors"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Softcore_(song)",
+    "https://music.apple.com/us/song/softcore/1691429531"
+   ]
+  },
+  {
+   "title": "Save Your Tears",
+   "artist": "The Weeknd",
+   "songwriters": [
+    "Abel Tesfaye",
+    "Ahmad Balshe",
+    "Jason Quenneville",
+    "Max Martin",
+    "Oscar Holter"
+   ],
+   "producers": [
+    "Max Martin",
+    "Oscar Holter",
+    "The Weeknd"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Save_Your_Tears",
+    "https://en.wikipedia.org/wiki/After_Hours_(The_Weeknd_album)"
+   ]
+  },
+  {
+   "title": "Midnight Sun",
+   "artist": "Zara Larsson",
+   "songwriters": [
+    "Zara Larsson",
+    "Helena Gao",
+    "Uzoechi Emenike",
+    "Margo Wildman"
+   ],
+   "producers": [
+    "Margo XS",
+    "MNEK"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Midnight_Sun_(Zara_Larsson_song)",
+    "https://music.apple.com/gb/song/midnight-sun/1817499251",
+    "https://www.qobuz.com:443/se-en/album/midnight-sun-zara-larsson/ai1gx7dm21g8b"
+   ]
+  }
+ ],
+ "review": [
+  {
+   "title": "Without Me",
+   "artist": "Halsey",
+   "songwriters": [
+    "Ashley Frangipane",
+    "Brittany Amaradio",
+    "Amy Allen",
+    "Louis Bell",
+    "Carl Rosen",
+    "Miles Ale",
+    "Justin Timberlake",
+    "Timothy Mosley",
+    "Scott Storch"
+   ],
+   "producers": [
+    "Louis Bell"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Without_Me_(Halsey_song)",
+    "https://music.apple.com/ae/song/without-me/1481418646",
+    "https://www.discogs.com/release/12659006-Halsey-Without-Me"
+   ],
+   "note": "Ashley Frangipane = Halsey; Brittany Amaradio = Delacey; Timothy Mosley = Timbaland. Timberlake/Mosley/Storch vêm da interpolação de 'Cry Me a River'. Divergência: Apple Music lista Carl Rosen sem Miles Ale, o single no Discogs lista Miles Ale sem Carl Rosen, e a descrição oficial no YouTube lista os dois (9 nomes, adotados aqui); o infobox atual da Wikipedia traz 'Kyle Burns' no lugar, sem respaldo nas outras fontes consultadas."
+  },
+  {
+   "title": "YES",
+   "artist": "Louisa",
+   "songwriters": [
+    "Andrew Bullimore",
+    "Camille Purcell",
+    "Chris Loco",
+    "Frank Nobel",
+    "Linus Nordstrom",
+    "Tauheed Epps"
+   ],
+   "producers": [
+    "Chris Loco",
+    "Goldfingers",
+    "Hal Ritson",
+    "Matt Rad",
+    "Richard Adlam"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/11725481-Louisa-Johnson-Ft-2-Chainz-Yes",
+    "https://www.OfficialCharts.com/chart-news/just-say-yes-to-louisa-johnsons-new-single-first-listen-preview__22087/",
+    "https://www.qobuz.com/us-en/album/yes-louisa-feat-2-chainz/kbmvd0stnt7vc"
+   ],
+   "note": "Feat. 2 Chainz (Tauheed Epps); Andrew Bullimore = Bully; Camille Purcell = Kamille; Goldfingers é a dupla Frank Nobel e Linus Nordstrom. A imprensa da época resume a produção a Chris Loco, Goldfingers e Matt Rad, mas os créditos completos do single acrescentam Hal Ritson e Richard Adlam. Qobuz/Deezer expandem os nomes legais (Christopher Crowhurst, Victor Bolander, Carl Nordström) e acrescentam Matthew Radosevich (Matt Rad) como compositor, que o Discogs não lista entre os compositores."
+  },
+  {
+   "title": "Despedida",
+   "artist": "Mc Tha",
+   "songwriters": [
+    "MC Tha",
+    "Pedrowl",
+    "Jaloo"
+   ],
+   "producers": [
+    "Pedrowl",
+    "Jaloo",
+    "Malka"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Rito_de_Pass%C3%A1",
+    "https://www.deezer.com/en/track/2652641022",
+    "https://www.discogs.com/pt_BR/release/15457244-MC-Tha-Rito-De-Pass%C3%A1"
+   ],
+   "note": "Divergência: encarte/vinil e Wikipedia creditam composição só a MC Tha e produção de Pedrowl com coprodução de Jaloo e Malka; Deezer/Qobuz/ECAD (publishing) creditam composição a Thais Dayane da Silva (MC Tha), Pedro Lima (Pedrowl) e Jaime de Souza Melo Júnior (Jaloo). Lista segue o publishing; revisar se o Awards quer só MC Tha como compositora."
+  },
+  {
+   "title": "Savage",
+   "artist": "Megan Thee Stallion",
+   "songwriters": [
+    "Megan Pete",
+    "Anthony White",
+    "Bobby Session Jr."
+   ],
+   "producers": [
+    "J. White Did It"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Savage_Remix",
+    "https://music.apple.com/kh/song/savage/1501739781"
+   ],
+   "note": "Versão original, sem o remix com Beyoncé. O texto da Wikipedia e derivados citam também Akeasha Boodie como compositora, mas infobox, Apple Music e partitura oficial creditam só os três listados; Akeasha ficou de fora e o caso está marcado incerto."
+  },
+  {
+   "title": "XS",
+   "artist": "Rina Sawayama",
+   "songwriters": [
+    "Rina Sawayama",
+    "Kyle Shearer",
+    "Chris Lyon",
+    "Nate Campany"
+   ],
+   "producers": [
+    "Kyle Shearer",
+    "Chris Lyon",
+    "Valley Girl",
+    "Clarence Clarity",
+    "Rina Sawayama"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XS_(song)",
+    "https://www.discogs.com/release/17534314-Rina-Sawayama-Sawayama?redirected=true",
+    "https://www.youtube.com/watch?v=_AtCqXjg_cM"
+   ],
+   "note": "Produtores divergem por fonte: infobox da Wikipedia traz Kyle Shearer, Chris Lyon e Valley Girl; metadados oficiais do YouTube e vinil trazem os cinco listados; o CD credita só Kyle Shearer na faixa. Lista segue metadados oficiais/vinil."
+  },
+  {
+   "title": "TRELLAS",
+   "artist": "Bad Bunny",
+   "songwriters": [
+    "Benito Antonio Martínez Ocasio",
+    "Marco Daniel Borrero",
+    "Mick Coogan"
+   ],
+   "producers": [
+    "Mag"
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/El_%C3%BAltimo_tour_del_mundo",
+    "https://muso.ai/track/0b0dfdb6-16f6-4b64-af61-52c0f5e225e2",
+    "https://www.letras.com/bad-bunny/trellas/significado.html"
+   ],
+   "note": "Faixa de El Último Tour Del Mundo (não de YHLQMDLG). Tracklist da Wikipedia e publishing ECAD creditam só Martínez e Borrero (Mag); bases de créditos de streaming acrescentam Mick Coogan como compositor e o Muso também La Paciencia. Lista inclui Coogan e está marcada incerta."
+  },
+  {
+   "title": "Ultra Som",
+   "artist": "Pabllo Vittar",
+   "songwriters": [
+    "Maxsandro",
+    "Vanda Ravelly"
+   ],
+   "producers": [
+    "Victor Gabriel Weber",
+    "BMT"
+   ],
+   "sources": [
+    "https://www.qobuz.com/us-en/album/batidao-tropical-pabllo-vittar/g9o9r7wzwcepc",
+    "https://www.letras.mus.br/pabllo-vittar/ultra-som/"
+   ],
+   "note": "Regravação da Banda Ravelly. Streaming credita Maxsandro e Vanda/Sandra Raveli; registro ECAD/UBC traz Israel Ravelly (Alexsandro Diogo da Silva) e Vanda Ravelly (Vandenira de Nazare Oliveira Alves). BMT = Brabo Music Team."
+  },
+  {
+   "title": "Woman",
+   "artist": "Doja Cat",
+   "songwriters": [
+    "Amala Zandile Dlamini",
+    "Jidenna Mobisson",
+    "Lydia Asrat",
+    "David Sprecher",
+    "Linden Jay",
+    "Aaron Horn",
+    "Ainsley Jones",
+    "Łukasz Gottwald"
+   ],
+   "producers": [
+    "Linden Jay",
+    "Yeti Beats",
+    "Crate Classics",
+    "Aynzli Jones"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Woman_(Doja_Cat_song)",
+    "https://www.qobuz.com/gb-en/album/planet-her-deluxe-doja-cat/ctgbr0tvyr2wc",
+    "https://musicbrainz.org/release/1a3e39b4-562a-43d4-ac12-b1bf466abb11"
+   ],
+   "note": "Wikipedia/Qobuz listam 7 compositores sem Łukasz Gottwald; MusicBrainz (dados de publishing) inclui Gottwald como 8º. Aynzli/Ainsley Jones é co-produtora; Crate Classics inclui Aaron Horn."
+  },
+  {
+   "title": "X",
+   "artist": "Tinashe",
+   "songwriters": [
+    "Tinashe Jorgensen Kachingwe",
+    "Jeremy Felton",
+    "Drew Love"
+   ],
+   "producers": [
+    "Hitmaka",
+    "Chrishan",
+    "Mari Beatz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/333_(Tinashe_album)",
+    "https://music.apple.com/cv/song/x-feat-jeremih/1840969295",
+    "https://muso.ai/track/3fa8a34d-7969-4b14-8acb-1818f8d76e88"
+   ],
+   "note": "Feat. Jeremih (Jeremy Felton). Wikipedia (créditos Tidal) e Apple Music listam 3 compositores; Muso adiciona Hitmaka, Go Grizzly, Chrishan e Marii Beatz como compositores."
+  },
+  {
+   "title": "melhor sozinha",
+   "artist": "Luísa Sonza",
+   "songwriters": [
+    "Luísa Sonza",
+    "Carol Biazin",
+    "Vitão",
+    "Douglas Moda",
+    "Nave"
+   ],
+   "producers": [
+    "Douglas Moda",
+    "Nave"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Melhor_Sozinha",
+    "https://music.apple.com/gb/song/melhor-sozinha/1582190502",
+    "https://observatoriodosfamosos.com.br/musica/luisa-sonza-lanca-clipes-de-melhor-sozinha-e-vip"
+   ],
+   "note": "Apple Music e imprensa creditam Douglas Moda e Nave na produção; Wikipedia credita We4 Music. Nave = Nave Beatz."
+  },
+  {
+   "title": "Cê me viu ontem",
+   "artist": "Jovem Dionisio",
+   "songwriters": [
+    "Bernardo Crisostomo Pasquali",
+    "Bernardo Derviche Hey",
+    "Gabriel Dunajski Mendes",
+    "Gustavo Pimentel Karam",
+    "Rafael Dunajski Mendes"
+   ],
+   "producers": [
+    "Lucas Cardoso Suckow",
+    "Gustavo Schirmer"
+   ],
+   "sources": [
+    "https://www.vagalume.com.br/jovem-dionisio/ce-me-viu-ontem.html",
+    "https://www.qobuz.com/br-pt/album/acorda-pedrinho-jovem-dionisio/isstc1dhhnida"
+   ],
+   "note": "Registro ECAD/UBC lista os 5 integrantes como compositores; créditos de streaming (Deezer/Qobuz) listam só Gabriel Dunajski Mendes. Produtores segundo Qobuz."
+  },
+  {
+   "title": "Alibi",
+   "artist": "Sevdaliza",
+   "songwriters": [
+    "Sevda Alizadeh",
+    "Pabllo Vittar",
+    "Yseult Onguenet",
+    "Mathias Janmaat",
+    "Rodrigo Gorky",
+    "Number Teddie",
+    "Nilusi Nissanka",
+    "Eyelar Mirzazadeh",
+    "Will Knox",
+    "Summer Disbray",
+    "Mucky",
+    "Raf Rubens"
+   ],
+   "producers": [
+    "Sevdaliza",
+    "Mathias Janmaat",
+    "Mucky"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alibi_(Sevdaliza,_Pabllo_Vittar_and_Yseult_song)",
+    "https://sevdaliza.bandcamp.com/track/alibi-ft-pabllo-vittar-yseult",
+    "https://www.deezer.com/us/track/3001247661",
+    "https://credits.fm/isrc/NL47E2400004"
+   ],
+   "note": "Com Pabllo Vittar e Yseult. Divergência: Bandcamp oficial e Deezer listam 11 compositores (sem Raf Rubens); o registro ISWC (credits.fm) e o Muso incluem Raf Rubens, por isso ele entra na lista marcado como incerto. Mucky = Reynard Bargmann, produção adicional no Bandcamp; Number Teddie = Geovanne Lucas da Silva Aranha; Rodrigo Gorky = Rodrigo Pereira Vilela Antunes."
+  },
+  {
+   "title": "16 CARRIAGES",
+   "artist": "Beyoncé",
+   "songwriters": [
+    "Beyoncé",
+    "Atia Boggs",
+    "Dave Hamelin",
+    "Raphael Saadiq"
+   ],
+   "producers": [
+    "Beyoncé",
+    "Ink",
+    "Dave Hamelin",
+    "Raphael Saadiq",
+    "Stuart White"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/16_Carriages",
+    "https://music.beyonce.com/",
+    "https://www.qobuz.com/us-en/album/16-carriages-beyonce/y5d2pyos9ne9a"
+   ],
+   "note": "Site oficial da Beyoncé (créditos de Cowboy Carter) e Qobuz creditam 4 compositores; o infobox atual da Wikipedia adiciona Stephanie Mensah sem respaldo nessas fontes, por isso ela ficou fora e o item está marcado como incerto. Ink = Atia Boggs; Raphael Saadiq e Stuart White são produção adicional."
+  },
+  {
+   "title": "Austin",
+   "artist": "Dasha",
+   "songwriters": [
+    "Anna Dasha Novotny",
+    "Adam Wendler",
+    "Cheyenne Rose Arnspiger",
+    "Kenneth Travis Heidelman",
+    "David Le Roy",
+    "Jean-Christophe Belval"
+   ],
+   "producers": [
+    "Travis Heidelman"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Austin_(Dasha_song)",
+    "https://www.deezer.com/en/artist/427388"
+   ],
+   "note": "Créditos de streaming (Deezer) listam só os 4 primeiros compositores; a Wikipedia inclui também David Le Roy e Jean-Christophe Belval (provável crédito de interpolação), incluídos aqui com incerteza marcada. Título completo: 'Austin (Boots Stop Workin')'."
+  },
+  {
+   "title": "Stateside",
+   "artist": "PinkPantheress",
+   "songwriters": [
+    "PinkPantheress",
+    "Caroline Ailin",
+    "Harrison Patrick Smith",
+    "Karen Poole",
+    "William Orbit",
+    "Kenna",
+    "Keisha Buchanan",
+    "Mutya Buena",
+    "Heidi Range"
+   ],
+   "producers": [
+    "PinkPantheress",
+    "Aksel Arvid",
+    "Harrison Patrick Smith",
+    "Jkarri",
+    "Count Baldor",
+    "Phil"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stateside_(song)",
+    "https://portal.themlc.com/catalog/work/1051960137",
+    "https://credits.muso.ai/track/2b99efd0-1ec6-4214-814b-ca0f620fd401",
+    "https://musicbrainz.org/release/e606731f-00fa-4c15-80d3-f1fe0f0729e6"
+   ],
+   "note": "Versão original solo de Fancy That (2025), conforme o artista da lista. A Wikipedia lista só os 4 compositores principais (PinkPantheress, Ailin, Smith, Poole); o registro da obra no MLC e os créditos de streaming trazem também Orbit, Kenna e as Sugababes (Buchanan, Buena, Range) pela interpolação. Count Baldor e Phil são produtores adicionais. Atenção: se a indicação for pela versão 'Stateside + Zara Larsson', entram Zara Larsson e MNEK na composição e Oscar Scheller e Glasear na produção. Indicacao traz feat. Zara Larsson; creditos levantados sao da versao solo, revisar versao indicada."
+  }
+ ]
+}

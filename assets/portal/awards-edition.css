@@ -57,3 +57,10 @@ html body .aw2-media>.aw2-img[data-kind="artist"]{position:absolute!important;in
 .aw-split-slice{flex:1 1 0;min-width:0;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:var(--muted);color:var(--muted-foreground)}
 .aw-split-slice+.aw-split-slice{border-left:2px solid var(--background,#fff)}
 .aw-split-slice img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+/* Song/Record of the Year credits: songwriters, and producers on Record. */
+.aw2-credits{margin-top:8px;padding-top:8px;border-top:1px solid var(--border);font-size:12.5px;line-height:1.5;color:var(--muted-foreground);overflow-wrap:anywhere}
+.aw2-credit-line span{font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-right:4px}
+.aw2-credit-line a{color:inherit;text-decoration:none}
+.aw2-credit-line a:hover{color:var(--accent)}
+.aw2-credits-pending{font-style:italic}
+.aw2-winner-work .aw2-credits{font-weight:400}

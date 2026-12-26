@@ -7,6 +7,49 @@ const AWARD_GIDS={2017:'0',2018:'912023648',2019:'221365296',2020:'1123138246',2
 const AWARD_YEARS=Object.keys(AWARD_GIDS).map(Number).sort((a,b)=>b-a);
 const awardCache=new Map(),awardInflight=new Map();
 let awardsAllPromise=null,awardsArtistsCache=null;
+/* Song and Record of the Year credit rule (all editions): Song of the Year
+   nominees are the songwriters; Record of the Year nominees are the
+   songwriters and producers. Verified credits live in
+   data/awards-credits.json; a song without verified credits shows
+   "Credits to be confirmed" and credits nobody by guess. */
+let awardCreditsMap=null,awardCreditsPromise=null;
+const awardIsSongCat=cat=>/^song of the year$/i.test(String(cat||'').trim());
+const awardIsRecordCat=cat=>/^record of the year$/i.test(String(cat||'').trim());
+const awardCreditKey=n=>creditNorm(n.item)+'|'+creditNorm(n.artist);
+function awardLoadCredits(){
+  if(awardCreditsMap)return Promise.resolve(awardCreditsMap);
+  if(!awardCreditsPromise){
+    awardCreditsPromise=fetch(appHref('/data/awards-credits.json')).then(r=>r.ok?r.json():{credits:[]}).then(data=>{
+      awardCreditsMap=new Map();
+      for(const c of data.credits||[])awardCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
+      return awardCreditsMap;
+    }).catch(()=>{awardCreditsMap=new Map();return awardCreditsMap});
+  }
+  return awardCreditsPromise;
+}
+const awardCreditsFor=n=>awardCreditsMap?awardCreditsMap.get(awardCreditKey(n))||null:null;
+/* People nominated for a Song/Record entry, with their role. Empty when the
+   credits are not verified yet. */
+function awardNomineePeople(cat,n){
+  if(!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return null;
+  const c=awardCreditsFor(n);if(!c)return [];
+  const people=new Map();
+  const add=(name,role)=>{const key=creditNorm(name);if(!key)return;
+    if(people.has(key)){if(!people.get(key).role.includes(role))people.get(key).role+=' & '+role}
+    else people.set(key,{name,role})};
+  (c.songwriters||[]).forEach(x=>add(x,'Songwriter'));
+  if(awardIsRecordCat(cat))(c.producers||[]).forEach(x=>add(x,'Producer'));
+  return [...people.values()];
+}
+function awardCreditLines(cat,n){
+  if(!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return '';
+  const c=awardCreditsFor(n);
+  if(!c||(!(c.songwriters||[]).length&&!(c.producers||[]).length))
+    return '<div class="aw2-credits aw2-credits-pending">Credits to be confirmed</div>';
+  const line=(label,names)=>names&&names.length?'<div class="aw2-credit-line"><span>'+label+'</span> '+joinCreditNames(names.map(x=>awardLink('/artist/'+awardSlug(x),esc(x))))+'</div>':'';
+  return '<div class="aw2-credits">'+line('Songwriters',c.songwriters)+
+    (awardIsRecordCat(cat)?line('Producers',c.producers):'')+'</div>';
+}
 const awardsPath=()=>cleanPath().replace(/\/+$/,'');
 const awardLink=(to,label,cls='')=>'<a class="'+cls+'" data-portal-link="'+to+'" href="'+appHref(to)+'">'+label+'</a>';
 const awardSlug=name=>String(name||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -61,6 +104,7 @@ async function awardAll(){
           try{results.push(await awardEdition(year))}catch(e){console.warn('Awards edition '+year,e)}
         }
       }));
+      await awardLoadCredits();
       return results.sort((a,b)=>b.year-a.year);
     })().finally(()=>{awardsAllPromise=null});
   }
@@ -81,6 +125,8 @@ function awardArtists(editions){
         a.seen.add(unique);a.nominations++;if(n.status==='Winner')a.wins++;
         a.entries.push({...n,role});
       };
+      const people=awardNomineePeople(category,n);
+      if(people){people.forEach(x=>add(x.name,x.role));continue}
       creditedArtists(n.artist).forEach(x=>add(x,'Main Artist'));
       if(n.feature)splitCreditNames(n.feature).forEach(x=>add(x,'Featured Artist'));
     }
@@ -100,7 +146,9 @@ function awardForArtist(editions,name){
   for(const ed of editions||[])for(const [category,nominees] of Object.entries(ed.categories||{}))
     for(const n of nominees){
       const roles=[];
-      if(creditedArtists(n.artist).some(x=>creditNorm(x)===target))roles.push('Main Artist');
+      const people=awardNomineePeople(category,n);
+      if(people){const me=people.find(x=>creditNorm(x.name)===target);if(me)roles.push(me.role)}
+      else if(creditedArtists(n.artist).some(x=>creditNorm(x)===target))roles.push('Main Artist');
       else if(n.feature&&splitCreditNames(n.feature).some(x=>creditNorm(x)===target))roles.push('Featured Artist');
       for(const role of roles){
         const unique=[n.year,category,n.item,role].join('|');
@@ -164,7 +212,7 @@ function aw2Card(cat,n){
   return '<article class="aw2-card"><div class="aw2-media">'+media+
     (winner?'<div class="aw2-winner">WINNER</div>':'')+'</div>'+
     (n.item?'<div class="aw2-title">&quot;'+esc(n.item)+'&quot;</div><div class="aw2-artist">'+aw2ArtistLine(n)+'</div>'
-           :'<div class="aw2-title aw2-title-artist">'+aw2ArtistLine(n)+'</div>')+'</article>';
+           :'<div class="aw2-title aw2-title-artist">'+aw2ArtistLine(n)+'</div>')+awardCreditLines(cat,n)+'</article>';
 }
 function aw2Edition(data){
   const cats=(data.order.length?data.order:Object.keys(data.categories)).filter(cat=>(data.categories[cat]||[]).length);
@@ -175,7 +223,7 @@ function aw2Edition(data){
   const rows=cats.map(cat=>{
     const w=data.categories[cat].find(n=>n.status==='Winner')||data.categories[cat][0];
     return '<div class="aw2-winner-row"><div class="aw2-winner-cat">'+esc(cat)+'</div><div class="aw2-winner-artist">'+aw2ArtistLine(w)+'</div>'+
-      '<div class="aw2-winner-work">'+(w.item?'&quot;'+esc(w.item)+'&quot;':esc(formatArtistCredit(w.artist)))+'</div>'+
+      '<div class="aw2-winner-work">'+(w.item?'&quot;'+esc(w.item)+'&quot;':esc(formatArtistCredit(w.artist)))+awardCreditLines(cat,w)+'</div>'+
       '<button type="button" class="aw2-all-nominees" data-aw2-target="aw2-cat-'+awardSlug(cat)+'">ALL NOMINEES &rarr;</button></div>';
   }).join('');
   return sections+'<section class="aw2-category aw2-winners"><h2>WINNERS</h2><div class="aw2-winner-list">'+rows+'</div></section>';
@@ -222,7 +270,7 @@ function awardStatsView(all){
     '<div><strong>'+x[0].toLocaleString('en-US')+'</strong><span>'+x[1]+'</span></div>').join('')+'</div><div class="aw-stat-lists"><section><h3><i class="fas fa-trophy"></i> Most Wins</h3>'+ranked(mostWins)+'</section><section><h3><i class="fas fa-list"></i> Most Nominations</h3>'+ranked(mostNoms)+'</section></div>';
 }
 function awardAbout(){
-  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2026.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
+  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Song and Record of the Year</h3><p>In Song of the Year the nominees are the songwriters. In Record of the Year the nominees are the songwriters and producers. This credit rule applies to every edition, and verified credits are listed with each nomination.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2026.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
 }
 const awardArtistArtCache=new Map();
 function awardArtistArtwork(artistName){
@@ -326,7 +374,7 @@ async function renderAwards(){
   if(section==='about'||(main&&!AWARD_GIDS[editionYear]))return;
   const route=awardsPath();
   try{
-    const data=main?await awardEdition(editionYear):await awardAll();
+    const data=main?(await Promise.all([awardEdition(editionYear),awardLoadCredits()]))[0]:await awardAll();
     if(route!==awardsPath())return;
     const content=portalEl.querySelector('#awContent');if(!content)return;
     content.innerHTML=main?aw2Frame(editionYear,aw2Edition(data)):
