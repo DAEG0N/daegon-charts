@@ -151,6 +151,18 @@ Para corrigir um release (tipo errado, álbum vinculado errado, data errada):
 2. Rode o workflow **Chart Building** manualmente em dry-run e confira no log se a faixa passou a contar no chart certo.
 3. Se a correção afeta uma semana oficial já publicada, reproduza a semana como na seção seguinte, primeiro em dry-run, conferindo a diferença antes de publicar.
 
+## Álbuns com vários leads
+
+Trilha, elenco, coletânea, colaboração, feat que vira lead e alias de
+grafia (ex.: ROSÉ/Rosé no rosie) são cadastrados como `canonical_album`
+em `tools/chart-automation/data/releases_overrides.json`: os plays de
+todos os leads somam num álbum só, com o crédito composto de exibição.
+`leads: null` funde qualquer lead; uma lista de leads restringe a fusão
+para álbum homônimo de outro artista nunca entrar. A mesma lista de 45
+casos vale para o histórico recalculado em 26/12/2026 (backup do
+anterior em `data/charts/legacy/album-multi-lead-2026-12-26/`) e para as
+semanas automáticas de 2027 em diante.
+
 ## Reproduzir uma semana
 
 Para regenerar uma semana oficial, por exemplo depois de corrigir um release:

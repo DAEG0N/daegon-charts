@@ -73,6 +73,7 @@ def _build_charts(aggregates, registry, history, chart_date,
                   sales_start, sales_end, stream_start, stream_end,
                   provisional):
     warnings = list(aggregates.warnings)
+    aggregates.remap_canonical_albums(registry)
     detections = _observe_metadata(aggregates, registry)
     metrics = aggregates.metrics(sales_start, sales_end,
                                  stream_start, stream_end)

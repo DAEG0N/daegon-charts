@@ -127,6 +127,55 @@ class ScrobbleAggregates:
                 agg.combos.append(combo)
         return agg
 
+    def remap_canonical_albums(self, registry):
+        """Fold multi-lead album fragments into their canonical key.
+
+        Plays scrobbled under each lead (including fragments the seed calls
+        Single) sum into one album with the composite display credit, so
+        album_metrics, pre-sale and debut detection see the whole album.
+        Idempotent: canonical keys map to themselves."""
+        if not getattr(registry, "canonical_albums", None):
+            return
+        # display_album keys carry the raw lead; resolve each fragment
+        remap = {}
+        for akey, (album, artist) in list(self.display_album.items()):
+            ckey = registry.canonical_album_key(album, artist)
+            if ckey is not None and ckey != akey:
+                remap[akey] = ckey
+        if not remap:
+            # still fix display for canonical keys already present
+            for entry in registry.canonical_albums:
+                if entry["key"] in self.display_album:
+                    self.display_album[entry["key"]] = (
+                        entry["album"], entry["display"])
+            return
+        for day, counter in self.album.items():
+            folded = collections.Counter()
+            for akey, n in counter.items():
+                folded[remap.get(akey, akey)] += n
+            self.album[day] = folded
+        for day, counter in self.track_album.items():
+            folded = collections.Counter()
+            for (t, ar, al), n in counter.items():
+                # album component is the normalized title; a fragment key
+                # is (title_norm, artist_norm) and track artist may differ
+                # from the album lead, so match by title against variants
+                ckey = None
+                for entry in registry.canonical_albums:
+                    if al in entry["variants"] and (
+                            entry["leads"] is None
+                            or ar in entry["leads"]
+                            or ar == norm(entry["display"])):
+                        ckey = entry["key"]
+                        break
+                folded[(t, ar, ckey[0] if ckey else al)] += n
+            self.track_album[day] = folded
+        for akey in remap:
+            self.display_album.pop(akey, None)
+        for entry in registry.canonical_albums:
+            self.display_album[entry["key"]] = (entry["album"],
+                                                entry["display"])
+
     # -- coverage --------------------------------------------------------
     @property
     def dates(self):

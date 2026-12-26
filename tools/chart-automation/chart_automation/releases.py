@@ -48,6 +48,7 @@ class ReleaseRegistry:
         self.track_display = {}  # (track_norm, artist_norm) -> display title
         self.artist_display = {}  # (track_norm, artist_norm) -> duet credit
         self.album_artist_display = {}  # (album_norm, artist_norm) -> credit
+        self.canonical_albums = []  # multi-lead albums: one canonical key
         self.review_queue = []
         self._review_seen = set()
         self.resolver = None       # callable(album, artist) -> dict|None
@@ -134,6 +135,38 @@ class ReleaseRegistry:
             if key in self.albums:
                 self.albums[key]["release_date"] = parse_date(
                     item["release_date"])
+        for item in data.get("canonical_album", []):
+            # Multi-lead album (soundtrack, cast, compilation, collaboration,
+            # feat-as-lead, spelling alias): plays under every lead sum into
+            # one canonical album key with the composite display credit.
+            # leads=None means every lead; a list restricts the merge so a
+            # same-title album by another artist never joins.
+            ckey = (norm(clean_album_name(item["album"])),
+                    norm(item["display"]))
+            entry = {
+                "key": ckey,
+                "album": item["album"],
+                "display": item["display"],
+                "variants": {norm(clean_album_name(v))
+                             for v in item.get("variants", [])}
+                            | {norm(clean_album_name(item["album"]))},
+                "leads": ({norm(x) for x in item["leads"]}
+                          if item.get("leads") else None),
+                "release_date": parse_date(item.get("release_date")),
+            }
+            self.canonical_albums.append(entry)
+            existing = self.albums.get(ckey)
+            if existing is None:
+                self.albums[ckey] = {
+                    "artist": item["display"], "album": item["album"],
+                    "type": "Album", "release_date": entry["release_date"],
+                    "tracks": set(), "source": "canonical_album"}
+            else:
+                existing["type"] = "Album"
+                existing["artist"] = item["display"]
+                existing["album"] = item["album"]
+                if entry["release_date"]:
+                    existing["release_date"] = entry["release_date"]
 
     def canonical_track(self, track, artist):
         """Display title with full credit for a track scrobbled under a
@@ -145,6 +178,22 @@ class ReleaseRegistry:
     def canonical_artist(self, track, artist):
         """Duet/co-lead credit for a track scrobbled under one artist."""
         return self.artist_display.get((norm(track), norm(artist)), artist)
+
+    def canonical_album_key(self, album, artist):
+        """Canonical key for a multi-lead album, or None. Title must match
+        a registered variant and, when leads are restricted, the track
+        artist must be one of them. The display credit itself always
+        matches, so already-canonical plays stay canonical."""
+        title_norm = norm(clean_album_name(album))
+        artist_norm = norm(artist)
+        for entry in self.canonical_albums:
+            if title_norm not in entry["variants"]:
+                continue
+            if artist_norm == norm(entry["display"]):
+                return entry["key"]
+            if entry["leads"] is None or artist_norm in entry["leads"]:
+                return entry["key"]
+        return None
 
     def canonical_album_artist(self, album, artist):
         """Full album credit (duet, cast, soundtrack) for an album whose
@@ -201,6 +250,8 @@ class ReleaseRegistry:
         incoming scrobbles. Returns a detection dict or None."""
         if not album_field:
             return None
+        if self.canonical_album_key(album_field, artist) is not None:
+            return None  # multi-lead canonical album: no link, no review
         akey = (norm(album_field), norm(artist))
         tkey = (norm(track), norm(artist))
         if norm(album_field) == norm(track) or self.is_single(akey):
