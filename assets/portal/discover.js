@@ -97,7 +97,10 @@ async function renderSearch(){
   const ensureData=()=>{
     if(all)return Promise.resolve(all);
     if(loadingPromise)return loadingPromise;
-    loadingPromise=Promise.all([loadWeekly('songs'),loadWeekly('albums'),loadWeekly('artists')]).then(([songs,albums,artists])=>{
+    // Full static history first, so search works the same from weekly
+    // legacy pages as from the home; the sheet stays as fallback.
+    const loadSearchChart=id=>loadStaticWeekly(id).catch(()=>loadWeekly(id));
+    loadingPromise=Promise.all([loadSearchChart('songs'),loadSearchChart('albums'),loadSearchChart('artists')]).then(([songs,albums,artists])=>{
       const artistItems=aggregateCatalog(artists,'artist').map(x=>({...x,kind:'artist'}));
       const knownArtists=new Set(artistItems.map(x=>creditNorm(x.name)));
       for(const [key,x] of aggregateFeaturedArtists(songs)){

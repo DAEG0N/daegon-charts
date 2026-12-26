@@ -42,9 +42,10 @@ function ensureShell(){
     mobileMenu.id='portalMobileMenu';
     mobileMenu.className='portal-mobile-drawer';
     mobileMenu.innerHTML=
-      '<form class="dc-drawer-search" role="search"><label class="dc-drawer-search-label" for="dcDrawerSearch">Search</label>'+
-      '<div class="dc-drawer-search-row"><input id="dcDrawerSearch" type="search" placeholder="Artists, songs and albums" autocomplete="off">'+
-      '<button type="submit" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></button></div></form>'+
+      '<form class="dc-drawer-search" role="search" action="'+appHref('/search')+'" method="get"><label class="dc-drawer-search-label" for="dcDrawerSearch">Search</label>'+
+      '<div class="dc-drawer-search-row"><input id="dcDrawerSearch" name="q" type="search" placeholder="Artists, songs and albums" autocomplete="off" autocapitalize="off" enterkeyhint="search">'+
+      '<button type="submit" aria-label="Search"><i class="fas fa-search" aria-hidden="true"></i></button></div>'+
+      '<div class="dc-drawer-search-results" id="dcDrawerSearchResults" hidden></div></form>'+
       [
       ['DAEGON 100','/chart/daegon-100'],['CHART BEAT','/chart-beat'],['YEAR-END CHARTS','/year-end'],
       ['DECADE-END','/decade-end'],['GREATEST OF ALL TIME','/goat'],['STATS','/stats'],
@@ -55,11 +56,60 @@ function ensureShell(){
        ['Twitter','https://twitter.com/daegoncharts','fab fa-twitter'],
        ['YouTube','https://www.youtube.com/@daegoncharts','fab fa-youtube']]
       .map(([name,url,icon])=>'<a href="'+url+'" target="_blank" rel="noopener" aria-label="Daegon Charts on '+name+'"><i class="'+icon+'" aria-hidden="true"></i><span>@daegoncharts</span></a>').join('')+'</div>';
-    mobileMenu.querySelector('.dc-drawer-search').addEventListener('submit',e=>{
+    const drawerSearchForm=mobileMenu.querySelector('.dc-drawer-search');
+    const drawerSearchInput=mobileMenu.querySelector('#dcDrawerSearch');
+    const drawerSearchResults=mobileMenu.querySelector('#dcDrawerSearchResults');
+    drawerSearchForm.addEventListener('submit',e=>{
       e.preventDefault();
-      const q=mobileMenu.querySelector('#dcDrawerSearch').value.trim();
+      const q=drawerSearchInput.value.trim();
       closePortalMenu();
       go('/search'+(q?'?q='+encodeURIComponent(q):''));
+    });
+    // Suggestions while typing, from the current-year static data the home
+    // already loads, so the drawer stays light. Submitting opens the full
+    // archive search. Tapping a suggestion goes straight to its page.
+    let drawerCatalogPromise=null,drawerSearchTimer=null;
+    const loadDrawerCatalog=()=>{
+      // Static partial data directly: weekly pages run the legacy profile,
+      // where loadWeekly would go back to the spreadsheet for suggestions.
+      if(!drawerCatalogPromise)drawerCatalogPromise=Promise.allSettled([
+        loadStaticWeekly('songs',{partial:true}),loadStaticWeekly('albums',{partial:true}),loadStaticWeekly('artists',{partial:true})
+      ]).then(results=>{
+        const [songs,albums,artists]=results.map(r=>r.status==='fulfilled'?r.value:{dates:[],entriesByDate:{}});
+        const artistItems=aggregateCatalog(artists,'artist').map(x=>({...x,kind:'artist'}));
+        const knownArtists=new Set(artistItems.map(x=>creditNorm(x.name)));
+        for(const [key,x] of aggregateFeaturedArtists(songs)){
+          if(!knownArtists.has(key))artistItems.push({...x,kind:'artist'});
+        }
+        return [
+          ...aggregateCatalog(songs,'song').map(x=>({...x,kind:'song'})),
+          ...aggregateCatalog(albums,'album').map(x=>({...x,kind:'album'})),
+          ...artistItems
+        ];
+      }).catch(()=>{drawerCatalogPromise=null;return []});
+      return drawerCatalogPromise;
+    };
+    const drawDrawerSuggestions=async()=>{
+      const q=creditNorm(drawerSearchInput.value);
+      if(q.length<2){drawerSearchResults.hidden=true;drawerSearchResults.innerHTML='';return}
+      const all=await loadDrawerCatalog();
+      if(creditNorm(drawerSearchInput.value)!==q)return;
+      const hits=all
+        .filter(x=>creditNorm(x.name+' '+(x.artist||'')).includes(q))
+        .sort((a,b)=>(creditNorm(b.name).startsWith(q)-creditNorm(a.name).startsWith(q))||b.weeks-a.weeks||a.peak-b.peak)
+        .slice(0,6);
+      drawerSearchResults.innerHTML=hits.map(x=>{
+        const p=entityPath(x,x.kind);
+        return '<a href="'+appHref(p)+'" data-portal-link="'+p+'"><span>'+esc(portalEntityName(x,x.kind))+'</span>'+
+          '<small>'+labelFor(x.kind)+(x.kind!=='artist'?' · '+esc(portalArtist(x.artist||'')):'')+'</small></a>';
+      }).join('')+(hits.length
+        ? '<button type="submit" class="dc-drawer-search-all">See all results</button>'
+        : '<div class="dc-drawer-search-none">No matches this year. Tap search for the full archive.</div>');
+      drawerSearchResults.hidden=false;
+    };
+    drawerSearchInput.addEventListener('input',()=>{
+      clearTimeout(drawerSearchTimer);
+      drawerSearchTimer=setTimeout(drawDrawerSuggestions,180);
     });
     mobileBtn.setAttribute('aria-expanded','false');
     mobileMenu.setAttribute('aria-hidden','true');
@@ -70,8 +120,12 @@ function ensureShell(){
       else openPortalMenu();
     };
     mobileMenu.addEventListener('click',e=>{
-      const link=e.target.closest('a[data-portal-link]');
-      if(!link||isStaticRoute(link.dataset.portalLink)){closePortalMenu();return}
+      // Only link taps navigate or close the drawer. Taps on the search
+      // field, its button or anywhere else must leave the menu open,
+      // otherwise the field can never take focus or open the keyboard.
+      const link=e.target.closest('a');
+      if(!link)return;
+      if(!link.dataset.portalLink||isStaticRoute(link.dataset.portalLink)){closePortalMenu();return}
       e.preventDefault();
       e.stopPropagation();
       closePortalMenu();

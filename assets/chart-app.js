@@ -563,6 +563,10 @@ async function loadSecondaryFromSupabase(chartId){
 // and are triggered by calendar, detail expansion, older weeks and the
 // aggregate routes that need complete history.
 const STATIC_GENERATED_KEYS={songs:'daegon_100',albums:'top_100_albums',artists:'artist_50',radioSongs:'radio_songs',streamingSongs:'streaming_songs',digitalSongsSales:'digital_songs_sales',topStreamingAlbums:'top_streaming_albums',topAlbumSales:'top_album_sales'};
+// History folders do not all match the route slugs: albums and artists
+// live under top-100-albums and artist-50, so the route slug 404s and
+// those charts silently fell back to the spreadsheet.
+const STATIC_HISTORY_DIRS={songs:'daegon-100',albums:'top-100-albums',artists:'artist-50',radioSongs:'radio-songs',streamingSongs:'streaming-songs',digitalSongsSales:'digital-songs-sales',topStreamingAlbums:'top-streaming-albums',topAlbumSales:'top-album-sales'};
 let staticStatePromise=null;
 let staticGeneratedPromise=null;
 const staticYearJobs=new Map();
@@ -619,7 +623,7 @@ function loadStaticYear(chartId,year){
   const key=chartId+'|'+year;
   if(staticYearJobs.has(key))return staticYearJobs.get(key);
   const cfg=charts[chartId];
-  const job=staticJson('/data/charts/history/'+chartSlugs[chartId]+'/'+year+'.json').then(data=>{
+  const job=staticJson('/data/charts/history/'+(STATIC_HISTORY_DIRS[chartId]||chartSlugs[chartId])+'/'+year+'.json').then(data=>{
     const entriesByDate={};
     for(const week of data.weeks||[]){
       entriesByDate[week.date]=(week.entries||[]).map(e=>staticEntry(e,cfg)).sort((a,b)=>a.position-b.position);
