@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daegon: White-Label Ranking & Chart Videos for YouTube</title>
+<meta name="description" content="Ready-to-post ranking, chart race and battle videos for faceless YouTube channels. Verified data, thumbnail, title and description included. Delivered in 48–72 hours.">
+<link rel="canonical" href="https://daegoncharts.com.br/work/">
+<meta property="og:url" content="https://daegoncharts.com.br/work/">
+<script src="/assets/analytics.js"></script>
+<link rel="icon" type="image/png" href="/data/chart-beat/work-assets/daegon-icon.png">
+<link rel="apple-touch-icon" href="/data/chart-beat/work-assets/daegon-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daegon: White-Label Ranking &amp; Chart Videos for YouTube">
+<meta property="og:description" content="Ready-to-post ranking, chart race and battle videos for faceless YouTube channels. Verified data, thumbnail, title and description included. Delivered in 48–72 hours.">
+<meta property="og:image" content="https://daegoncharts.com.br/data/chart-beat/work-assets/daegon-work-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daegon: White-Label Ranking &amp; Chart Videos for YouTube">
+<meta name="twitter:description" content="Ready-to-post ranking, chart race and battle videos for faceless YouTube channels. Delivered in 48–72 hours.">
+<meta name="twitter:image" content="https://daegoncharts.com.br/data/chart-beat/work-assets/daegon-work-og.jpg">
+<style>
+:root{
+  --bg:#faf7f2; --surface:#ffffff; --surface-2:#f3ede3;
+  --ink:#191512; --muted:#6f675c; --line:#e5ddd0;
+  --accent:#ff6d00; --accent-ink:#c24e00; --gold:#ffb300;
+  --shadow:0 18px 45px rgba(60,40,10,.08);
+  --radius:18px;
+}
+html[data-theme="dark"]{
+  --bg:#12100e; --surface:#1b1815; --surface-2:#241f1a;
+  --ink:#f5efe6; --muted:#b3a898; --line:#332c25;
+  --accent:#ff7a1a; --accent-ink:#ffa25e;
+  --shadow:0 18px 45px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.65;font-size:16.5px;-webkit-font-smoothing:antialiased;
+  transition:background .35s ease,color .35s ease}
+::selection{background:var(--accent);color:#fff}
+a{color:var(--accent-ink);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- layout: sticky identity column + scrolling story ---------- */
+.layout{max-width:1180px;margin:0 auto;padding:0 28px;
+  display:grid;grid-template-columns:340px minmax(0,1fr);gap:72px}
+aside{position:sticky;top:0;height:100vh;padding:64px 0 40px;
+  display:flex;flex-direction:column}
+main{padding:64px 0 24px;min-width:0}
+section{padding:34px 0 44px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+
+/* ---------- identity / hero ---------- */
+.avatar{width:76px;height:76px;flex:0 0 auto;border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);background:#121419}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-size:clamp(38px,4.6vw,54px);line-height:1.04;letter-spacing:-.02em;margin:26px 0 10px;font-weight:850}
+.role{font-size:19px;font-weight:650;margin:0 0 14px}
+.role em{color:var(--accent-ink);font-style:normal}
+.lede{color:var(--muted);margin:0 0 26px;font-size:16px}
+.side-nav{display:flex;flex-direction:column;gap:4px;margin:8px 0 30px}
+.side-nav a{color:var(--muted);font-weight:600;font-size:14.5px;letter-spacing:.06em;
+  text-transform:uppercase;padding:7px 0;display:flex;align-items:center;gap:12px}
+.side-nav a::before{content:"";width:26px;height:1px;background:var(--line);transition:all .25s ease}
+.side-nav a:hover,.side-nav a.active{color:var(--ink);text-decoration:none}
+.side-nav a:hover::before,.side-nav a.active::before{width:46px;background:var(--accent)}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.socials a{border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:999px;padding:8px 16px;font-size:14px;font-weight:650}
+.socials a:hover{border-color:var(--accent);text-decoration:none}
+.theme-toggle{margin-top:18px;align-self:flex-start;background:none;border:1px solid var(--line);
+  color:var(--muted);border-radius:999px;padding:7px 15px;font:inherit;font-size:13.5px;
+  font-weight:600;cursor:pointer}
+.theme-toggle:hover{color:var(--ink);border-color:var(--accent)}
+
+/* ---------- section headings ---------- */
+.kicker{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 8px}
+h2{font-size:clamp(27px,3.4vw,36px);letter-spacing:-.015em;line-height:1.15;margin:0 0 14px;font-weight:820}
+.sub{color:var(--muted);margin:0 0 30px;max-width:640px}
+p{margin:0 0 16px}
+.muted{color:var(--muted)}
+
+/* ---------- stats strip ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:12px;margin:30px 0 6px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.stat b{display:block;font-size:23px;letter-spacing:-.01em}
+.stat span{color:var(--muted);font-size:13.5px;line-height:1.4;display:block;margin-top:2px}
+
+/* ---------- timeline entries (experience / process / pricing) ---------- */
+.entry{display:grid;grid-template-columns:150px minmax(0,1fr);gap:26px;
+  padding:24px 22px;margin:0 -22px;border-radius:var(--radius);
+  transition:background .25s ease,transform .25s ease}
+.entry:hover{background:var(--surface);box-shadow:var(--shadow);transform:translateY(-2px)}
+.entry .when{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;
+  color:var(--muted);letter-spacing:.05em;text-transform:uppercase;padding-top:5px;line-height:1.5}
+.entry h3{margin:0 0 6px;font-size:19px;letter-spacing:-.01em}
+.entry h3 .at{color:var(--accent-ink)}
+.entry p{color:var(--muted);margin:0 0 10px;font-size:15.5px}
+.entry ul{margin:8px 0 0;padding-left:19px;color:var(--muted);font-size:15.5px}
+.entry li{margin:4px 0}
+.price{font-size:34px;font-weight:850;letter-spacing:-.02em;margin:4px 0 2px}
+.price small{font-size:14.5px;color:var(--muted);font-weight:550}
+.badge{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:750;
+  letter-spacing:.07em;text-transform:uppercase;border-radius:999px;padding:3px 11px;margin-bottom:10px}
+
+/* ---------- project cards ---------- */
+.channel-line{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:20px;margin-top:8px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.cover{aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;
+  background:linear-gradient(140deg,#2a2118,#14100c 62%);border-bottom:3px solid var(--accent);color:#f5efe6}
+.cover b{font-size:20px;line-height:1.22;letter-spacing:.01em}
+.cover span{color:var(--gold);font-weight:700;font-size:14px;margin-top:7px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.card .body{padding:18px;display:flex;flex-direction:column;flex:1}
+.meta{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;
+  color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin-bottom:8px}
+.card h3{margin:0 0 7px;font-size:17.5px;line-height:1.35;letter-spacing:-.01em}
+.card p{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.tags span{font-size:12.5px;font-weight:600;color:var(--accent-ink);
+  background:var(--surface-2);border-radius:999px;padding:4px 11px}
+.more{margin-top:14px;font-weight:700;font-size:14.5px}
+.more::after{content:" →";transition:margin .2s ease}
+.more:hover::after{margin-left:4px}
+
+/* ---------- sample ---------- */
+.sample-flex{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:center}
+video.sample{width:100%;border-radius:22px;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:block;background:#000}
+
+/* ---------- skills list ---------- */
+.skills{list-style:none;margin:0;padding:0}
+.skills li{display:grid;grid-template-columns:190px minmax(0,1fr);gap:22px;
+  padding:15px 0;border-bottom:1px solid var(--line)}
+.skills li:last-child{border-bottom:0}
+.skills b{font-size:15px}
+.skills span{color:var(--muted);font-size:15px}
+
+/* ---------- faq / cta / footer ---------- */
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:17px 20px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer}
+details p{color:var(--muted);margin:10px 0 0}
+.cta{background:var(--ink);color:var(--bg);border-radius:24px;padding:44px 36px;text-align:left}
+.cta h2{color:var(--bg)}
+.cta p{color:var(--muted);max-width:560px}
+html[data-theme="dark"] .cta{background:var(--surface-2);color:var(--ink)}
+html[data-theme="dark"] .cta h2{color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:800;
+  padding:14px 27px;border-radius:999px;margin:8px 10px 0 0;transition:transform .2s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:inherit;border:1px solid var(--line)}
+footer{padding:36px 0 54px;color:var(--muted);font-size:14px}
+footer .layout{display:block}
+
+/* ---------- reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:920px){
+  .layout{grid-template-columns:1fr;gap:0;padding:0 22px}
+  aside{position:static;height:auto;padding:44px 0 8px}
+  main{padding:10px 0 16px}
+  .side-nav{flex-direction:row;flex-wrap:wrap;gap:2px 20px;margin:14px 0 22px}
+  .side-nav a::before{display:none}
+  .socials{margin-top:6px}
+  .entry{grid-template-columns:1fr;gap:6px;margin:0 -14px;padding:20px 14px}
+  .sample-flex{grid-template-columns:1fr;gap:26px}
+  video.sample{max-width:330px;margin:0 auto}
+  .skills li{grid-template-columns:1fr;gap:3px}
+  .cta{padding:34px 24px}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <!-- ================= identity column ================= -->
+  <aside>
+    <div class="avatar"><img src="/data/chart-beat/work-assets/daegon-icon.png" alt="Daegon logo, black D on a tilted orange square with a yellow layer behind" width="76" height="76"></div>
+    <h1>Daegon</h1>
+    <p class="role">Ranking &amp; chart videos, <em>ready to post</em></p>
+    <p class="lede">I produce chart races, rankings and head-to-head battles for faceless YouTube channels, with verified data and your branding only. Behind the scenes, no face on camera, delivered in 48–72 hours.</p>
+
+    <nav class="side-nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#work">Selected work</a>
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="socials">
+      <a href="https://www.youtube.com/@daegoncharts">YouTube</a>
+      <a href="https://www.instagram.com/daegoncharts/">Instagram</a>
+      <a href="https://daegoncharts.com.br/">Website</a>
+    </div>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">☾ Dark</button>
+  </aside>
+
+  <!-- ================= story column ================= -->
+  <main>
+
+    <section id="about" class="reveal">
+      <p class="kicker">About</p>
+      <h2>Hi, I'm Daegon. I turn data into videos people finish.</h2>
+      <p>Since 2017 I publish music charts every week, eight of them, with the same care a newsroom gives a front page: every number checked, every credit right. That obsession became two YouTube channels, <a href="https://www.youtube.com/@daegoncharts">Daegon Charts</a> for music chart histories and Ranked Eras for rankings across gaming, sports, business and cinema.</p>
+      <p>Now I produce the same format white-label for other faceless channels. You get the video, thumbnail, title, description with chapters and tags, in your identity and with none of my branding. No filming, no voiceover, no trend of the week. Just data, pacing and a payoff saved for the final position.</p>
+      <div class="stats">
+        <div class="stat"><b>48–72h</b><span>typical delivery</span></div>
+        <div class="stat"><b>20+</b><span>ranking videos produced</span></div>
+        <div class="stat"><b>9.3K</b><span>views on a recent chart video</span></div>
+        <div class="stat"><b>Since 2017</b><span>publishing charts weekly</span></div>
+        <div class="stat"><b>100%</b><span>white label, your brand only</span></div>
+      </div>
+    </section>
+
+    <section id="work" class="reveal">
+      <p class="kicker">Selected work</p>
+      <div class="channel-line">
+        <div>
+          <h2>Daegon Charts on YouTube</h2>
+          <p class="sub" style="margin-bottom:0">My music channel: Billboard chart histories and era battles, published almost daily in December 2026. Real videos, real views, checked on Dec 25, 2026.</p>
+        </div>
+        <a class="more" href="https://www.youtube.com/@daegoncharts">Visit the channel</a>
+      </div>
+      <div class="grid" style="margin-top:26px">
+        <article class="card"><img src="/data/chart-beat/work-assets/billie-olivia-sabrina-billboard-200.jpg" alt="Billie Eilish, Olivia Rodrigo and Sabrina Carpenter Billboard 200 chart history battle video thumbnail" loading="lazy" width="1170" height="658"><div class="body"><p class="meta">Dec 2026 · Music · 9.3K views · 5 days</p><h3>Billie vs Olivia vs Sabrina: Billboard 200 Chart History (2015–2026)</h3><p>Three pop eras racing album by album. The strongest recent video on the channel.</p><div class="tags"><span>Chart battle</span><span>Billboard 200</span></div></div></article>
+        <article class="card"><img src="/data/chart-beat/work-assets/taylor-swift-billboard-200.jpg" alt="Taylor Swift Billboard 200 chart history 2006 to 2026 video thumbnail" loading="lazy" width="1170" height="658"><div class="body"><p class="meta">Dec 2026 · Music · 2.1K views · 6 days</p><h3>Taylor Swift: Billboard 200 Chart History (2006–2026)</h3><p>Every album, every era, twenty years of chart movement in one video.</p><div class="tags"><span>Chart history</span><span>Billboard 200</span></div></div></article>
+        <article class="card"><img src="/data/chart-beat/work-assets/ariana-grande-billboard-200.jpg" alt="Ariana Grande Billboard 200 chart history 2013 to 2026 video thumbnail" loading="lazy" width="1170" height="658"><div class="body"><p class="meta">Dec 2026 · Music · 1.2K views · 2 days</p><h3>Ariana Grande: Billboard 200 Chart History (2013–2026)</h3><p>All album eras from debut to the latest release, week by week.</p><div class="tags"><span>Chart history</span><span>Billboard 200</span></div></div></article>
+        <article class="card"><img src="/data/chart-beat/work-assets/mariah-carey-billboard-200.jpg" alt="Mariah Carey Billboard 200 chart history 1990 to 2026 video thumbnail" loading="lazy" width="1170" height="658"><div class="body"><p class="meta">Dec 2026 · Music · 918 views · 9 hours</p><h3>Mariah Carey: Billboard 200 Chart History (1990–2026)</h3><p>Published on Christmas Day and already moving. Seasonal timing, built in.</p><div class="tags"><span>Chart history</span><span>Seasonal</span></div></div></article>
+        <article class="card"><img src="/data/chart-beat/work-assets/beyonce-billboard-200.jpg" alt="Beyoncé Billboard 200 chart history including Destiny's Child video thumbnail" loading="lazy" width="1170" height="658"><div class="body"><p class="meta">Dec 2026 · Music · 595 views · 4 days</p><h3>Beyoncé: Billboard 200 Chart History (1998–2026)</h3><p>Solo career plus Destiny's Child, one continuous chart story.</p><div class="tags"><span>Chart history</span><span>Billboard 200</span></div></div></article>
+        <article class="card"><img src="/data/chart-beat/work-assets/weeknd-bruno-bieber-billboard-200.jpg" alt="The Weeknd, Bruno Mars and Justin Bieber Billboard 200 chart history battle video thumbnail" loading="lazy" width="1170" height="658"><div class="body"><p class="meta">Dec 2026 · Music · 573 views · 3 days</p><h3>The Weeknd vs Bruno Mars vs Justin Bieber: Billboard 200 Battle (2009–2026)</h3><p>Three male pop stars disputing the lead across seventeen years.</p><div class="tags"><span>Chart battle</span><span>Billboard 200</span></div></div></article>
+        <article class="card"><img src="/data/chart-beat/work-assets/christmas-albums-billboard-200.jpg" alt="Christmas albums by pop stars Billboard 200 chart history video thumbnail" loading="lazy" width="1170" height="658"><div class="body"><p class="meta">Dec 2026 · Music · 468 views</p><h3>Christmas Albums Billboard 200 Chart History</h3><p>Holiday albums by pop stars racing through the season, timed for December search.</p><div class="tags"><span>Chart history</span><span>Seasonal</span></div></div></article>
+      </div>
+      <p class="muted" style="margin-top:22px">Older era battles on the same channel passed 14K, 17K and 18K views. <a href="https://www.youtube.com/@daegoncharts">See all videos on YouTube</a>.</p>
+    </section>
+
+    <section class="reveal">
+      <p class="kicker">Selected work</p>
+      <h2>Ranked Eras</h2>
+      <p class="sub">My general-topics channel: rankings across music, gaming, sports, business and cinema. The same production, rebranded for your channel. No client work is shown here yet, and I won't pretend otherwise.</p>
+      <div class="grid">
+        <article class="card"><img loading="lazy" src="/data/chart-beat/work-assets/thumbnail-grammy.jpg" alt="Most Awarded Artists Grammy Wins ranking video thumbnail"><div class="body"><p class="meta">Music · Chart race</p><h3>Most Awarded Artists: Grammy Wins 1959–2026</h3><p>67 years of Grammy history in one animated leaderboard, with era cards and milestones.</p><div class="tags"><span>Chart race</span><span>Long form</span></div></div></article>
+        <article class="card"><img loading="lazy" src="/data/chart-beat/work-assets/thumbnail-consoles.jpg" alt="Best-Selling Game Consoles ranking video thumbnail"><div class="body"><p class="meta">Gaming · Ranking</p><h3>Best-Selling Game Consoles 1977–2026</h3><p>Every console generation racing year by year, with product cutouts beside the bars.</p><div class="tags"><span>Ranking</span><span>Gaming</span></div></div></article>
+        <article class="card"><img loading="lazy" src="/data/chart-beat/work-assets/thumbnail-empresas.jpg" alt="Most Valuable Companies ranking video thumbnail"><div class="body"><p class="meta">Business · Chart race</p><h3>Most Valuable Companies 1990–2026</h3><p>Market-cap leaders changing across three decades, built for retention to the final year.</p><div class="tags"><span>Chart race</span><span>Business</span></div></div></article>
+        <article class="card"><img loading="lazy" src="/data/chart-beat/work-assets/thumbnail-f1.jpg" alt="Most F1 Wins by Driver ranking video thumbnail"><div class="body"><p class="meta">Sports · Ranking</p><h3>Most F1 Wins by Driver 1950–2026</h3><p>Driver cutouts with colored outlines, season-by-season movement and record moments.</p><div class="tags"><span>Ranking</span><span>Sports</span></div></div></article>
+        <article class="card"><img loading="lazy" src="/data/chart-beat/work-assets/thumbnail-filmes-long.jpg" alt="Highest-Grossing Movies ranking video thumbnail"><div class="body"><p class="meta">Cinema · Long form</p><h3>Highest-Grossing Movies 1977–2026</h3><p>Monthly long-form version, 6+ minutes, with each film's own artwork in the chart.</p><div class="tags"><span>Ranking</span><span>Cinema</span></div></div></article>
+        <article class="card"><img loading="lazy" src="/data/chart-beat/work-assets/thumbnail-youtube.jpg" alt="Most Subscribed YouTube Channels ranking video thumbnail"><div class="body"><p class="meta">Internet · Chart race</p><h3>Most Subscribed YouTube Channels 2006–2026</h3><p>The subscriber race everyone argues about in the comments, with channel thumbnails included.</p><div class="tags"><span>Chart race</span><span>Internet</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <p class="kicker">Sample</p>
+      <div class="sample-flex">
+        <div>
+          <h2>Short-form, viral pattern</h2>
+          <p class="sub" style="margin-bottom:0">42-second vertical cut: hook in the first 3 seconds, bold captions, open loop until the end, call to action last. This is the cut your long video gets for Shorts and Reels, with your branding instead of mine.</p>
+        </div>
+        <video class="sample" controls preload="metadata" poster="/data/chart-beat/work-assets/sample-poster.jpg" src="/data/chart-beat/work-assets/sample-grammy-race-vertical.mp4"></video>
+      </div>
+    </section>
+
+    <section id="services" class="reveal">
+      <p class="kicker">Services</p>
+      <h2>What I make for you</h2>
+      <p class="sub">Faceless formats built on data, so they never depend on filming, trends of the week or your face on camera.</p>
+
+      <article class="entry">
+        <div class="when">Format 01</div>
+        <div><h3>Chart race</h3><p>Animated bars racing through years or months. The format viewers watch to the end to see who finishes No. 1.</p>
+        <div class="tags"><span>Bar chart race</span><span>Verified data</span><span>Thumbnail included</span></div></div>
+      </article>
+      <article class="entry">
+        <div class="when">Format 02</div>
+        <div><h3>Ranking / Top 10</h3><p>Countdowns with a hook up front, dynamic captions and a payoff saved for the final position.</p>
+        <div class="tags"><span>Countdown</span><span>Captions</span><span>Chapters</span></div></div>
+      </article>
+      <article class="entry">
+        <div class="when">Format 03</div>
+        <div><h3>Head-to-head battle</h3><p>Two artists, teams, brands or eras disputing the lead week by week. Built to start arguments in the comments.</p>
+        <div class="tags"><span>Versus</span><span>Era battle</span><span>Comment bait, honestly earned</span></div></div>
+      </article>
+      <article class="entry">
+        <div class="when">Format 04</div>
+        <div><h3>Shorts &amp; Reels cuts</h3><p>Vertical versions with hook captions and loop-friendly endings, cut from the long video or made standalone.</p>
+        <div class="tags"><span>9:16</span><span>Hook captions</span><span>Loop ending</span></div></div>
+      </article>
+    </section>
+
+    <section id="process" class="reveal">
+      <p class="kicker">Process</p>
+      <h2>How it works</h2>
+      <p class="sub">Simple, async, no calls required.</p>
+
+      <article class="entry">
+        <div class="when">Step 1</div>
+        <div><h3>Pick a topic <span class="at">· you or me</span></h3><p>Send a topic, or I propose one that fits your channel and hasn't been covered to death.</p></div>
+      </article>
+      <article class="entry">
+        <div class="when">Step 2</div>
+        <div><h3>Free sample <span class="at">· before paying</span></h3><p>You receive a 20-second sample with your channel's branding before paying anything.</p></div>
+      </article>
+      <article class="entry">
+        <div class="when">Step 3</div>
+        <div><h3>Production <span class="at">· 48–72 hours</span></h3><p>Verified data, edit, thumbnail, title, description with chapters and tags.</p></div>
+      </article>
+      <article class="entry">
+        <div class="when">Step 4</div>
+        <div><h3>Post and repeat <span class="at">· weekly slot</span></h3><p>You publish as your own. Happy with it, we set a monthly pack and a fixed slot in my week.</p></div>
+      </article>
+    </section>
+
+    <section id="pricing" class="reveal">
+      <p class="kicker">Pricing</p>
+      <h2>Introductory pricing</h2>
+      <p class="sub">While I build my client list, locked in for your first pack. Payment in USD, details agreed before the first paid video.</p>
+
+      <article class="entry">
+        <div class="when">Trial</div>
+        <div>
+          <div class="price">US$ 49</div>
+          <p>First video, to test the fit.</p>
+          <ul><li>1 ranking or chart race video</li><li>Thumbnail, title, description, tags</li><li>Your branding, white label</li><li>2 revision rounds</li><li>48–72h delivery</li></ul>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="when">Monthly pack</div>
+        <div>
+          <span class="badge">Most popular</span>
+          <div class="price">US$ 399<small> / month</small></div>
+          <p>4 videos a month, one a week.</p>
+          <ul><li>4 ready-to-post videos</li><li>Topic ideas included</li><li>1 Shorts cut per video</li><li>Priority slot every week</li><li>Cancel anytime</li></ul>
+        </div>
+      </article>
+      <article class="entry">
+        <div class="when">Single video</div>
+        <div>
+          <div class="price">US$ 149</div>
+          <p>One-off, no commitment.</p>
+          <ul><li>1 long-form video up to ~7 min</li><li>Full publishing package</li><li>2 revision rounds</li><li>48–72h delivery</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="reveal">
+      <p class="kicker">Skills &amp; tools</p>
+      <h2>What goes into every video</h2>
+      <ul class="skills">
+        <li><b>Data</b><span>Public, verifiable sources, checked before production. Weekly charts published since 2017.</span></li>
+        <li><b>Formats</b><span>Chart race, ranking countdown, head-to-head battle, Shorts and Reels cuts.</span></li>
+        <li><b>Packaging</b><span>Thumbnail, title, description with chapters and tags, ready to post.</span></li>
+        <li><b>Branding</b><span>Your colors, logo and intro style. My name appears nowhere.</span></li>
+        <li><b>Turnaround</b><span>48–72 hours per video, async, no calls required.</span></li>
+        <li><b>Languages</b><span>English titles and captions for international channels; Portuguese on request.</span></li>
+      </ul>
+    </section>
+
+    <section id="faq" class="reveal">
+      <p class="kicker">FAQ</p>
+      <h2>Questions, answered straight</h2>
+      <details><summary>Is it really white label?</summary><p>Yes. Your colors, your logo, your intro style. My name appears nowhere in the video, thumbnail or description.</p></details>
+      <details><summary>Where does the data come from?</summary><p>Public, verifiable sources, checked before production. I publish my own charts weekly since 2017, so data hygiene is the whole job.</p></details>
+      <details><summary>What do you need from me?</summary><p>A topic or a niche, your logo and colors, and approval on the free sample. No footage, no voiceover, no filming.</p></details>
+      <details><summary>What if I don't like the sample?</summary><p>Then you pay nothing and we stop there. The sample exists so you never buy blind.</p></details>
+      <details><summary>How do I pay?</summary><p>International payment in USD, details agreed by e-mail before the first paid video. Trial first, pack after.</p></details>
+    </section>
+
+    <section id="contact" class="reveal">
+      <div class="cta">
+        <p class="kicker">Contact</p>
+        <h2>Want the free sample with your branding?</h2>
+        <p>Tell me your channel and one topic you have in mind. I reply with the sample plan within one business day.</p>
+        <a class="btn" href="https://www.instagram.com/daegoncharts/">Message @daegoncharts</a>
+        <a class="btn ghost" href="https://www.youtube.com/@daegoncharts">Watch Daegon Charts</a>
+        <a class="btn ghost" href="https://daegoncharts.com.br/">See the site</a>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="layout">
+    Daegon Charts · Ranking and chart videos, produced behind the scenes ·
+    <a href="https://www.youtube.com/@daegoncharts">YouTube</a> ·
+    <a href="https://www.instagram.com/daegoncharts/">Instagram</a> ·
+    <a href="https://daegoncharts.com.br/">daegoncharts.com.br</a>
+  </div>
+</footer>
+
+<script>
+// theme toggle, remembers choice, defaults to system preference
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeToggle');
+  var saved=null;
+  try{saved=localStorage.getItem('daegon-portfolio-theme')}catch(e){}
+  var initial=saved||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  function apply(t){
+    root.setAttribute('data-theme',t);
+    btn.textContent=t==='dark'?'☀ Light':'☾ Dark';
+    try{localStorage.setItem('daegon-portfolio-theme',t)}catch(e){}
+  }
+  apply(initial);
+  btn.addEventListener('click',function(){
+    apply(root.getAttribute('data-theme')==='dark'?'light':'dark');
+  });
+})();
+
+// reveal on scroll
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}
+    });
+  },{threshold:.08});
+  els.forEach(function(e){io.observe(e)});
+})();
+
+// active section in side nav
+(function(){
+  var links={};
+  document.querySelectorAll('.side-nav a').forEach(function(a){
+    links[a.getAttribute('href').slice(1)]=a;
+  });
+  if(!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting&&links[en.target.id]){
+        Object.values(links).forEach(function(a){a.classList.remove('active')});
+        links[en.target.id].classList.add('active');
+      }
+    });
+  },{rootMargin:'-30% 0px -60% 0px'});
+  Object.keys(links).forEach(function(id){
+    var s=document.getElementById(id); if(s)io.observe(s);
+  });
+})();
+</script>
+</body>
+</html>
