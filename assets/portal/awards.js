@@ -7,48 +7,74 @@ const AWARD_GIDS={2017:'0',2018:'912023648',2019:'221365296',2020:'1123138246',2
 const AWARD_YEARS=Object.keys(AWARD_GIDS).map(Number).sort((a,b)=>b-a);
 const awardCache=new Map(),awardInflight=new Map();
 let awardsAllPromise=null,awardsArtistsCache=null;
-/* Song and Record of the Year credit rule (all editions): Song of the Year
-   nominees are the songwriters; Record of the Year nominees are the
-   songwriters and producers. Verified credits live in
-   data/awards-credits.json; a song without verified credits shows
-   "Credits to be confirmed" and credits nobody by guess. */
-let awardCreditsMap=null,awardCreditsPromise=null;
+/* Credit rule (all editions): Song of the Year nominees are the
+   songwriters; Record of the Year nominees are the songwriters and
+   producers; Album of the Year lists the album songwriters and producers
+   alongside the artist. Verified credits live in data/awards-credits.json
+   (credits for songs, albumCredits for albums); a work without verified
+   credits shows "Credits to be confirmed" and credits nobody by guess. */
+let awardCreditsMap=null,awardAlbumCreditsMap=null,awardCreditsPromise=null;
 const awardIsSongCat=cat=>/^song of the year$/i.test(String(cat||'').trim());
 const awardIsRecordCat=cat=>/^record of the year$/i.test(String(cat||'').trim());
+const awardIsAlbumCat=cat=>/^album of the year$/i.test(String(cat||'').trim());
 const awardCreditKey=n=>creditNorm(n.item)+'|'+creditNorm(n.artist);
 function awardLoadCredits(){
   if(awardCreditsMap)return Promise.resolve(awardCreditsMap);
   if(!awardCreditsPromise){
     awardCreditsPromise=fetch(appHref('/data/awards-credits.json')).then(r=>r.ok?r.json():{credits:[]}).then(data=>{
-      awardCreditsMap=new Map();
+      awardCreditsMap=new Map();awardAlbumCreditsMap=new Map();
       for(const c of data.credits||[])awardCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
+      for(const c of data.albumCredits||[])awardAlbumCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
       return awardCreditsMap;
-    }).catch(()=>{awardCreditsMap=new Map();return awardCreditsMap});
+    }).catch(()=>{awardCreditsMap=new Map();awardAlbumCreditsMap=new Map();return awardCreditsMap});
   }
   return awardCreditsPromise;
 }
 const awardCreditsFor=n=>awardCreditsMap?awardCreditsMap.get(awardCreditKey(n))||null:null;
+const awardAlbumCreditsFor=n=>awardAlbumCreditsMap?awardAlbumCreditsMap.get(awardCreditKey(n))||null:null;
+/* Every verified credited person (songwriters and producers, songs and
+   albums), for credited-only artist pages. */
+function awardCreditedPeople(){
+  const names=new Map();
+  for(const map of [awardCreditsMap,awardAlbumCreditsMap])if(map)
+    for(const c of map.values())for(const name of [...(c.songwriters||[]),...(c.producers||[])])
+      if(name&&!names.has(creditNorm(name)))names.set(creditNorm(name),name);
+  return [...names.values()];
+}
 /* People nominated for a Song/Record entry, with their role. Empty when the
    credits are not verified yet. */
 function awardNomineePeople(cat,n){
-  if(!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return null;
-  const c=awardCreditsFor(n);if(!c)return [];
+  const album=awardIsAlbumCat(cat);
+  if(!album&&!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return null;
+  const c=album?awardAlbumCreditsFor(n):awardCreditsFor(n);
   const people=new Map();
   const add=(name,role)=>{const key=creditNorm(name);if(!key)return;
     if(people.has(key)){if(!people.get(key).role.includes(role))people.get(key).role+=' & '+role}
     else people.set(key,{name,role})};
+  if(album){
+    /* Album of the Year belongs to the artist and the credited
+       songwriters and producers; without verified credits the artist
+       still counts and nobody else is guessed. */
+    creditedArtists(n.artist).forEach(x=>add(x,'Main Artist'));
+    if(n.feature)splitCreditNames(n.feature).forEach(x=>add(x,'Featured Artist'));
+    if(c){(c.songwriters||[]).forEach(x=>add(x,'Songwriter'));
+      (c.producers||[]).forEach(x=>add(x,'Producer'))}
+    return [...people.values()];
+  }
+  if(!c)return [];
   (c.songwriters||[]).forEach(x=>add(x,'Songwriter'));
   if(awardIsRecordCat(cat))(c.producers||[]).forEach(x=>add(x,'Producer'));
   return [...people.values()];
 }
 function awardCreditLines(cat,n){
-  if(!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return '';
-  const c=awardCreditsFor(n);
+  const album=awardIsAlbumCat(cat);
+  if(!album&&!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return '';
+  const c=album?awardAlbumCreditsFor(n):awardCreditsFor(n);
   if(!c||(!(c.songwriters||[]).length&&!(c.producers||[]).length))
     return '<div class="aw2-credits aw2-credits-pending">Credits to be confirmed</div>';
   const line=(label,names)=>names&&names.length?'<div class="aw2-credit-line"><span>'+label+'</span> '+joinCreditNames(names.map(x=>awardLink('/artist/'+awardSlug(x),esc(x))))+'</div>':'';
   return '<div class="aw2-credits">'+line('Songwriters',c.songwriters)+
-    (awardIsRecordCat(cat)?line('Producers',c.producers):'')+'</div>';
+    (album||awardIsRecordCat(cat)?line('Producers',c.producers):'')+'</div>';
 }
 const awardsPath=()=>cleanPath().replace(/\/+$/,'');
 const awardLink=(to,label,cls='')=>'<a class="'+cls+'" data-portal-link="'+to+'" href="'+appHref(to)+'">'+label+'</a>';
@@ -270,7 +296,7 @@ function awardStatsView(all){
     '<div><strong>'+x[0].toLocaleString('en-US')+'</strong><span>'+x[1]+'</span></div>').join('')+'</div><div class="aw-stat-lists"><section><h3><i class="fas fa-trophy"></i> Most Wins</h3>'+ranked(mostWins)+'</section><section><h3><i class="fas fa-list"></i> Most Nominations</h3>'+ranked(mostNoms)+'</section></div>';
 }
 function awardAbout(){
-  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Song and Record of the Year</h3><p>In Song of the Year the nominees are the songwriters. In Record of the Year the nominees are the songwriters and producers. This credit rule applies to every edition, and verified credits are listed with each nomination.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2026.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
+  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Song, Record and Album of the Year</h3><p>In Song of the Year the nominees are the songwriters. In Record of the Year the nominees are the songwriters and producers. Album of the Year lists the album songwriters and producers alongside the artist. This credit rule applies to every edition, and verified credits are listed with each nomination. Credited songwriters and producers have their own artist page, with an Awards tab even when they have no chart entries.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2026.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
 }
 const awardArtistArtCache=new Map();
 function awardArtistArtwork(artistName){

@@ -1,5 +1,5 @@
 {
- "rule": "Song of the Year nominees are the songwriters; Record of the Year nominees are the songwriters and producers. Applies to all editions.",
+ "rule": "Song of the Year nominees are the songwriters; Record of the Year nominees are the songwriters and producers; Album of the Year lists album songwriters and producers alongside the artist. Applies to all editions.",
  "credits": [
   {
    "title": "Easy On Me",
@@ -2112,6 +2112,37 @@
     "https://music.apple.com/gb/song/midnight-sun/1817499251",
     "https://www.qobuz.com:443/se-en/album/midnight-sun-zara-larsson/ai1gx7dm21g8b"
    ]
+  },
+  {
+   "title": "Stateside",
+   "artist": "PinkPantheress",
+   "songwriters": [
+    "PinkPantheress",
+    "Caroline Ailin",
+    "Harrison Patrick Smith",
+    "Karen Poole",
+    "William Orbit",
+    "Kenna",
+    "Keisha Buchanan",
+    "Mutya Buena",
+    "Heidi Range",
+    "Zara Larsson"
+   ],
+   "producers": [
+    "PinkPantheress",
+    "Aksel Arvid",
+    "Harrison Patrick Smith",
+    "Jkarri",
+    "Count Baldor",
+    "Phil"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stateside_(song)",
+    "https://portal.themlc.com/catalog/work/1051960137",
+    "https://credits.muso.ai/track/2b99efd0-1ec6-4214-814b-ca0f620fd401",
+    "https://musicbrainz.org/release/e606731f-00fa-4c15-80d3-f1fe0f0729e6"
+   ],
+   "note": "Zara Larsson added as songwriter per Daegon decision 2026-12-26; other credits as verified for the song."
   }
  ],
  "review": [
@@ -2418,36 +2449,2542 @@
     "https://www.deezer.com/en/artist/427388"
    ],
    "note": "Créditos de streaming (Deezer) listam só os 4 primeiros compositores; a Wikipedia inclui também David Le Roy e Jean-Christophe Belval (provável crédito de interpolação), incluídos aqui com incerteza marcada. Título completo: 'Austin (Boots Stop Workin')'."
-  },
+  }
+ ],
+ "albumCredits": [
   {
-   "title": "Stateside",
-   "artist": "PinkPantheress",
+   "title": "Dua Lipa",
+   "artist": "Dua Lipa",
    "songwriters": [
-    "PinkPantheress",
+    "Dua Lipa",
+    "Sarah Hudson",
+    "Coffee",
+    "Miguel",
+    "Rick Nowels",
+    "Lucy Taylor",
+    "Digital Farm Animals",
+    "MNEK",
+    "Jon Levine",
+    "Lauren Christy",
+    "Greg Wells",
+    "Sean Douglas",
     "Caroline Ailin",
-    "Harrison Patrick Smith",
-    "Karen Poole",
-    "William Orbit",
-    "Kenna",
-    "Keisha Buchanan",
-    "Mutya Buena",
-    "Heidi Range"
+    "Emily Warren",
+    "Ian Kirkpatrick",
+    "Chris Martin"
    ],
    "producers": [
-    "PinkPantheress",
-    "Aksel Arvid",
-    "Harrison Patrick Smith",
-    "Jkarri",
-    "Count Baldor",
-    "Phil"
+    "Axident",
+    "Miguel",
+    "Stephen \"Koz\" Kozmeniuk",
+    "Digital Farm Animals",
+    "Larzz Principato",
+    "Jon Levine",
+    "Greg Wells",
+    "Grades",
+    "Ian Kirkpatrick",
+    "James Flannigan",
+    "Bill Rahko"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Stateside_(song)",
-    "https://portal.themlc.com/catalog/work/1051960137",
-    "https://credits.muso.ai/track/2b99efd0-1ec6-4214-814b-ca0f620fd401",
-    "https://musicbrainz.org/release/e606731f-00fa-4c15-80d3-f1fe0f0729e6"
+    "https://en.wikipedia.org/wiki/Dua_Lipa_(album)"
    ],
-   "note": "Versão original solo de Fancy That (2025), conforme o artista da lista. A Wikipedia lista só os 4 compositores principais (PinkPantheress, Ailin, Smith, Poole); o registro da obra no MLC e os créditos de streaming trazem também Orbit, Kenna e as Sugababes (Buchanan, Buena, Range) pela interpolação. Count Baldor e Phil são produtores adicionais. Atenção: se a indicação for pela versão 'Stateside + Zara Larsson', entram Zara Larsson e MNEK na composição e Oscar Scheller e Glasear na produção. Indicacao traz feat. Zara Larsson; creditos levantados sao da versao solo, revisar versao indicada."
+   "note": "Edição standard (12 faixas). Lista completa de compositores passa de 25 nomes; usados a compositora recorrente (Dua Lipa, 10 das 12 faixas) e os compositores principais/das faixas de destaque. Produtores principais e co-produtores da edição standard; produção vocal/adicional e faixas deluxe/Complete Edition omitidas."
+  },
+  {
+   "title": "Funk Wav Bounces, Vol. 1",
+   "artist": "Calvin Harris",
+   "songwriters": [
+    "Calvin Harris",
+    "Frank Ocean",
+    "Offset",
+    "Takeoff",
+    "Quavo",
+    "Starrah",
+    "ScHoolboy Q",
+    "Rogét Chahayed",
+    "Shelley Massenburg-Smith",
+    "Young Thug",
+    "Pharrell Williams",
+    "Khalid",
+    "Future",
+    "Travis Scott",
+    "Snoop Dogg",
+    "John Legend",
+    "Nicki Minaj",
+    "Katy Perry",
+    "Big Sean",
+    "Lil Yachty",
+    "Jessie Reyez"
+   ],
+   "producers": [
+    "Calvin Harris"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/10746298-Calvin-Harris-Funk-Wav-Bounces-Vol-1",
+    "https://www.qobuz.com/ca-en/album/funk-wav-bounces-vol1-calvin-harris/0886446500355"
+   ],
+   "note": "Compositores de todas as 10 faixas conforme créditos do encarte (Discogs) e Qobuz, com nomes artísticos no lugar dos nomes legais creditados (ex.: Adam Wiles = Calvin Harris, Brittany Hazzard = Starrah). Calvin Harris produz todas as faixas; Pharrell Williams tem apenas produção vocal adicional em Heatstroke."
+  },
+  {
+   "title": "reputation",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Max Martin",
+    "Shellback",
+    "Ali Payami",
+    "Ed Sheeran",
+    "Future",
+    "Jack Antonoff",
+    "Richard Fairbrass",
+    "Fred Fairbrass",
+    "Rob Manzoli",
+    "Oscar Görres",
+    "Oscar Holter"
+   ],
+   "producers": [
+    "Taylor Swift",
+    "Max Martin",
+    "Shellback",
+    "Jack Antonoff",
+    "Ali Payami",
+    "Oscar Görres",
+    "Oscar Holter"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Reputation_(Taylor_Swift_album)"
+   ],
+   "note": "Compositores e produtores de todas as 15 faixas conforme track listing/personnel. Ilya Salmanzadeh tem apenas produção vocal adicional em End Game e foi omitido dos produtores principais."
+  },
+  {
+   "title": "The Red Summer",
+   "artist": "Red Velvet",
+   "songwriters": [
+    "Kenzie",
+    "Daniel Caesar",
+    "Ludwig Lindell",
+    "Lee Seu-ran",
+    "JQ",
+    "Choi Ji-hye",
+    "Becky Jerams",
+    "Pontus Persson",
+    "Kanata Okajima",
+    "Greg Bonnick",
+    "Hayden Chapman",
+    "Courtney Jenaé Stahl",
+    "Alice Penrose",
+    "Hyun Ji-won",
+    "Johannes \"Josh\" Jørgensen",
+    "Lars Halvor Jensen",
+    "Marissa Jack",
+    "Hwang Hyun"
+   ],
+   "producers": [
+    "Kenzie",
+    "Caesar & Loui",
+    "Becky Jerams",
+    "Pontus Persson",
+    "Kanata Okajima",
+    "LDN Noise",
+    "Courtney Jenaé Stahl",
+    "Alice Penrose",
+    "Johannes Josh Jorgensen",
+    "Lars Halvor Jensen",
+    "Hwang-hyun"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Red_Summer_(EP)"
+   ],
+   "note": "EP de 5 faixas; compositores unem créditos de letra e música do track listing (adaptado do encarte). Produtores conforme infobox da Wikipedia; Lee Soo-man consta no personnel como producer e a S.M. Entertainment como executive producer, fora da lista de produtores das faixas."
+  },
+  {
+   "title": "Camila",
+   "artist": "Camila Cabello",
+   "songwriters": [
+    "Camila Cabello",
+    "Adam Feeney",
+    "Leo Rami Dawod",
+    "Jacob Ludwig Olofsson",
+    "Noonie Bao",
+    "Sasha Yatchenko",
+    "Kaan Gunesberk",
+    "Mustafa Ahmed",
+    "Louis Bell",
+    "Brittany Hazzard",
+    "Brian Lee",
+    "James Abrahart"
+   ],
+   "producers": [
+    "Frank Dukes",
+    "Jarami",
+    "Louis Bell",
+    "Skrillex",
+    "Matt Beckley",
+    "T-Minus",
+    "Bart Schoudel",
+    "The Futuristics",
+    "SickDrumz",
+    "Kuk Harrell"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Camila_(album)"
+   ],
+   "note": "Edição standard. Lista completa de compositores passa de 25 nomes; usados os compositores recorrentes (creditados em 2 ou mais faixas; Adam Feeney é o Frank Dukes, produtor executivo). Produtores incluem co-produtores e produtores vocais creditados; Jesse Shatkin, só da faixa bônus japonesa, omitido."
+  },
+  {
+   "title": "EL MAL QUERER",
+   "artist": "ROSALÍA",
+   "songwriters": [
+    "ROSALÍA",
+    "Pablo Díaz-Reixa",
+    "Antón Álvarez",
+    "Antonio Gallardo Molina",
+    "Nicolás Sánchez Ortega",
+    "Jesús Carmona González",
+    "Rossy de Palma",
+    "Ferran Echegaray",
+    "Luis Troquel",
+    "Leticia Sala",
+    "Justin Timberlake",
+    "Timothy Mosley",
+    "Scott Storch",
+    "Arthur Russell"
+   ],
+   "producers": [
+    "El Guincho",
+    "ROSALÍA"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/El_mal_querer",
+    "https://www.deezer.com/en/album/73227952",
+    "https://www.discogs.com/release/15927957-Rosalía-El-Mal-Querer"
+   ],
+   "note": "Todas as faixas produzidas por El Guincho (Pablo Díaz-Reixa) e ROSALÍA. Compositores unem letra e música das 11 faixas; Reniego e Di mi nombre também creditam material tradicional/domínio público, omitido da lista de nomes."
+  },
+  {
+   "title": "Invasion of Privacy",
+   "artist": "Cardi B",
+   "songwriters": [
+    "Cardi B",
+    "Pardison Fontaine",
+    "Klenord Raphael",
+    "Quavo",
+    "Offset",
+    "Takeoff",
+    "Chance the Rapper",
+    "Bad Bunny",
+    "J Balvin",
+    "Kehlani",
+    "21 Savage",
+    "YG",
+    "SZA",
+    "Justin Tranter",
+    "Ali Tamposi"
+   ],
+   "producers": [
+    "DJ SwanQo",
+    "Matt Allen",
+    "Cassius Jay",
+    "Nonstop da Hitman",
+    "Ayo",
+    "Keyz",
+    "NES",
+    "J. White Did It",
+    "Boi-1da",
+    "Frank Dukes",
+    "Vinylz",
+    "Allen Ritter",
+    "Craig Kallman",
+    "Tainy",
+    "Invincible",
+    "Scribz Riley",
+    "Needlz",
+    "30 Roc",
+    "Cheeze Beatz",
+    "DJ Mustard",
+    "DJ Official",
+    "Andrew Watt",
+    "Benny Blanco",
+    "Murda Beatz",
+    "Cubeatz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Invasion_of_Privacy_(album)",
+    "https://www.discogs.com:443/release/13264648-Cardi-B-Invasion-Of-Privacy"
+   ],
+   "note": "Track listing creditado ao Tidal na Wikipedia. Lista completa de compositores passa muito de 25 nomes (inclui autores de samples/interpolações); usados os compositores principais/recorrentes (Cardi B em todas as faixas, Pardison Fontaine e Klenord Raphael recorrentes) e os artistas convidados creditados como compositores. Produtores de todas as faixas, incluindo co-produtores principais; produção adicional pontual omitida."
+  },
+  {
+   "title": "LOBOS",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Pedro Tófani",
+    "Pedro Dash",
+    "Dan Valbusa",
+    "Marcelinho Ferraz",
+    "Diogo Piçarra"
+   ],
+   "producers": [
+    "Marcelinho Ferraz",
+    "Pedro Dash",
+    "Jão"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Lobos_(%C3%A1lbum)",
+    "https://music.apple.com/br/album/lobos/1423346695",
+    "https://www.universalmusic.com.br/2018/12/13/jao-lanca-o-videoclipe-de-me-beija-com-raiva/"
+   ],
+   "note": "Edição padrão (10 faixas); compositores de todas as faixas conforme track listing. A Wikipedia credita a produção a Marcelinho Ferraz e Pedro Dash, mas Universal Music e Apple Music afirmam que Jão coproduziu todas as músicas, por isso ele entra também como produtor."
+  },
+  {
+   "title": "Não Para Não",
+   "artist": "Pabllo Vittar",
+   "songwriters": [
+    "Pabllo Vittar",
+    "Rodrigo Gorky",
+    "Maffalda",
+    "Zebu",
+    "Pablo Bispo",
+    "Arthur Marques",
+    "Diplo",
+    "King Henry",
+    "Jr Blender",
+    "Alice Caymmi",
+    "Noize Men",
+    "Diego Timbó",
+    "Filip Nikolic",
+    "Ludmilla",
+    "Rafa Dias",
+    "Kika Boom",
+    "Junior Fernandes"
+   ],
+   "producers": [
+    "Rodrigo Gorky",
+    "Maffalda",
+    "Zebu",
+    "Pablo Bispo",
+    "Arthur Marques",
+    "Filip Nikolic",
+    "Noize Men",
+    "Junior Fernandes"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Não_Para_Não",
+    "https://www.deezer.com/br/album/74027002"
+   ],
+   "note": "Compositores de todas as 10 faixas conforme créditos por faixa da Deezer; produtores conforme infobox da Wikipedia (Brabo Music Team e colaboradores). A grafia Filip Nikovic da infobox foi normalizada para Filip Nikolic, forma dos créditos por faixa."
+  },
+  {
+   "title": "Sweetener",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Bob Gaudio",
+    "Ariana Grande",
+    "Pharrell Williams",
+    "Maxine Ashley",
+    "Nicki Minaj",
+    "Savan Kotecha",
+    "Ilya Salmanzadeh",
+    "Max Martin",
+    "Rickard Göransson",
+    "Peter Svensson",
+    "Missy Elliott",
+    "Brian Malik Baptiste",
+    "Hit-Boy",
+    "Kimberly Anne Krysiuk",
+    "Tommy Brown",
+    "Charles Anderson",
+    "Michael Foster",
+    "Victoria Monét"
+   ],
+   "producers": [
+    "Charles Anderson",
+    "Brian Malik Baptiste",
+    "Tommy Brown",
+    "Michael Foster",
+    "Hit-Boy",
+    "Ilya",
+    "Max Martin",
+    "Pharrell Williams"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sweetener_(album)",
+    "https://www.soundpedia.com/artist/ariana-grande/album/sweetener"
+   ],
+   "note": "Compositores e produtores das 15 faixas da edição standard; Grande co-escreveu todas menos a faixa de abertura, de Bob Gaudio. Victoria Monét creditada pelo nome legal Victoria McCants nos créditos do encarte."
+  },
+  {
+   "title": "The Neighbourhood",
+   "artist": "The Neighbourhood",
+   "songwriters": [
+    "Jesse Rutherford",
+    "Brandon Fried",
+    "Jeremiah Freedman",
+    "Zachary Abels",
+    "Michael Margott",
+    "Lars Stalfors",
+    "Mike McGarity",
+    "Benjamin Levin",
+    "Frank Dukes",
+    "Jesse St. John Geller",
+    "Dylan Brady",
+    "Sarah Hudson",
+    "David Andrew Sitek",
+    "Matthew Schwartz",
+    "Tony DeMatteo",
+    "Jon Bates",
+    "Evan Bogart",
+    "Lewis Hughes",
+    "Nicholas Audino"
+   ],
+   "producers": [
+    "Jon Bates",
+    "Dylan Brady",
+    "Tony DeMatteo",
+    "Lewis Hughes",
+    "Mighty Mike",
+    "Dave Sitek",
+    "Lars Stalfors"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/The_Neighbourhood_(album)"
+   ],
+   "note": "Edição standard (12 faixas), sem os EPs nem a edição Hard to Imagine the Neighbourhood Ever Changing. Compositores unem os cinco integrantes, o produtor Lars Stalfors e os coautores externos creditados por faixa."
+  },
+  {
+   "title": "What Do You Think About the Car?",
+   "artist": "Declan McKenna",
+   "songwriters": [
+    "Declan McKenna",
+    "Rostam Batmanglij"
+   ],
+   "producers": [
+    "Rostam Batmanglij",
+    "Neil Comber",
+    "James Ford",
+    "Max Marlow"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/What_Do_You_Think_About_the_Car%3F",
+    "https://www.qobuz.com/us-en/album/what-do-you-think-about-the-car-declan-mckenna/0886446197173"
+   ],
+   "note": "Personnel adaptado do encarte: McKenna escreveu todas as 11 faixas, com Rostam Batmanglij coautor apenas em Listen to Your Friends, que ele também produziu; James Ford produziu as faixas 1 e 3 a 9, Max Marlow a 2 e Neil Comber a 10."
+  },
+  {
+   "title": "Cuz I Love You",
+   "artist": "Lizzo",
+   "songwriters": [
+    "Melissa Jefferson",
+    "Sam Harris",
+    "Casey Harris",
+    "Adam Levin",
+    "Russ Flynn",
+    "Warren Felder",
+    "Sean Douglas",
+    "Eric Frederic",
+    "Theron Thomas",
+    "Sam Sumser",
+    "Sean Small",
+    "Charles Hinshaw Jr.",
+    "Nate Mercereau",
+    "Dan Farber",
+    "Tobias Wincorn",
+    "Antonio Cuna",
+    "Raymond Scott",
+    "Melissa Elliott",
+    "Mike Sabath",
+    "Radric Davis",
+    "Michael Pollack",
+    "Trevor Brown",
+    "William Zaire Simmons"
+   ],
+   "producers": [
+    "X Ambassadors",
+    "Oak",
+    "Ricky Reed",
+    "Nate Mercereau",
+    "Sweater Beats",
+    "Dan Farber",
+    "Tobias Wincorn",
+    "Lizzo",
+    "Mike Sabath",
+    "Trevor Brown",
+    "Zaire Koalo"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/13939521-Lizzo-Cuz-I-Love-You",
+    "https://www.qobuz.com:443/ie-en/album/cuz-i-love-you-lizzo/tcm1t7snrhpuc"
+   ],
+   "note": "Edição padrão original (11 faixas); faixas bônus da edição deluxe ('Boys', 'Truth Hurts', 'Water Me') excluídas. Trevor Brown e Zaire Koalo são co-produtores de 'Better in Color'."
+  },
+  {
+   "title": "Hollywood's Bleeding",
+   "artist": "Post Malone",
+   "songwriters": [
+    "Austin Post",
+    "Louis Bell",
+    "Billy Walsh",
+    "Adam Feeney",
+    "Brian Lee",
+    "Kaan Gunesberk",
+    "Andrew Watt",
+    "Carter Lang"
+   ],
+   "producers": [
+    "Louis Bell",
+    "Brian Lee",
+    "Frank Dukes",
+    "Jahaan Sweet",
+    "Wallis Lane",
+    "Post Malone",
+    "Andrew Watt",
+    "Happy Perez",
+    "Nick Mira",
+    "Matt Tavares",
+    "Carter Lang",
+    "DJ Dahi",
+    "BloodPop",
+    "Emile Haynie"
+   ],
+   "sources": [
+    "https://shop.postmalone.com/pages/credits"
+   ],
+   "note": "Créditos oficiais faixa a faixa da loja oficial do artista. Lista completa de compositores passa de 25 nomes; listados os recorrentes (creditados em 2+ faixas). Convidados e compositores de uma única faixa excluídos pelo critério."
+  },
+  {
+   "title": "Lover",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Louis Bell",
+    "Adam King Feeney",
+    "Jack Antonoff",
+    "Annie Clark",
+    "Joel Little",
+    "Cautious Clay",
+    "Mark Anthony Spears",
+    "Brendon Urie"
+   ],
+   "producers": [
+    "Taylor Swift",
+    "Jack Antonoff",
+    "Joel Little",
+    "Louis Bell",
+    "Frank Dukes",
+    "Sounwave"
+   ],
+   "sources": [
+    "https://simple.wikipedia.org/wiki/Lover_(Taylor_Swift_album)",
+    "https://www.discogs.com/release/29051002-Taylor-Swift-Lover"
+   ],
+   "note": "Edição padrão (18 faixas). Sounwave é co-produtor de 'London Boy'."
+  },
+  {
+   "title": "Romance",
+   "artist": "Camila Cabello",
+   "songwriters": [
+    "Camila Cabello",
+    "Andrew Wotman",
+    "Alexandra Tamposi",
+    "Stefan Johnson",
+    "Jordan K. Johnson",
+    "Jon Bellion",
+    "Justin Tranter",
+    "Mattias Larsson",
+    "Robin Fredriksson",
+    "Louis Bell",
+    "Adam Feeney",
+    "Amy Wadge"
+   ],
+   "producers": [
+    "Louis Bell",
+    "Jon Bellion",
+    "Benny Blanco",
+    "Cashmere Cat",
+    "DJ HardWerk",
+    "Frank Dukes",
+    "Finneas",
+    "German",
+    "John Hill",
+    "Carter Lang",
+    "Mattman & Robin",
+    "Nate Mercereau",
+    "Jordan Reynolds",
+    "Ricky Reed",
+    "RØMANS",
+    "Rush Hr",
+    "Bart Schoudel",
+    "Matthew Tavares",
+    "The Monsters and the Strangerz",
+    "Andrew Watt",
+    "Westen Weiss"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Romance_(Camila_Cabello_album)",
+    "https://www.qobuz.com/us-en/album/romance-camila-cabello/uxebf40z7viza"
+   ],
+   "note": "Personnel adaptado de AllMusic e Tidal. Lista completa de compositores passa de 25 nomes; listados os recorrentes (2+ faixas), incluindo créditos de interpolação apenas quando recorrentes. Produtores incluem produção adicional/misc. e vocal (Bart Schoudel) conforme personnel."
+  },
+  {
+   "title": "thank u, next",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Andrew Wansel",
+    "Nathan Perez",
+    "Priscilla Renea",
+    "Jameel Roberts",
+    "Victoria Monét",
+    "Tayla Parx",
+    "Tommy Brown",
+    "Charles Anderson",
+    "Max Martin",
+    "Ilya Salmanzadeh",
+    "Savan Kotecha",
+    "Michael Foster",
+    "Njomza Vitia",
+    "Kimberly Krysiuk"
+   ],
+   "producers": [
+    "Charles Anderson",
+    "Brian Baptiste",
+    "Tommy Brown",
+    "Michael Foster",
+    "Ilya",
+    "Max Martin",
+    "Happy Perez",
+    "Pop Wansel",
+    "Nova Wav"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thank_U,_Next"
+   ],
+   "note": "Edição padrão (12 faixas); personnel adaptado do Tidal e do encarte. Lista completa de compositores passa de 25 nomes; listados os recorrentes (2+ faixas). Nova Wav é co-produtor de 'in my head'."
+  },
+  {
+   "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+   "artist": "Billie Eilish",
+   "songwriters": [
+    "Billie Eilish O'Connell",
+    "Finneas O'Connell"
+   ],
+   "producers": [
+    "Finneas O'Connell",
+    "Billie Eilish"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/When_We_All_Fall_Asleep,_Where_Do_We_Go%3F",
+    "https://www.discogs.com/release/13414611-Billie-Eilish-When-We-All-Fall-Asleep-Where-Do-We-Go"
+   ],
+   "note": "Créditos adaptados do encarte. Finneas produz todas as faixas; Billie Eilish tem produção adicional em 'bad guy' e não é creditada como compositora em 'when the party's over' e 'my strange addiction' (só Finneas)."
+  },
+  {
+   "title": "After Hours",
+   "artist": "The Weeknd",
+   "songwriters": [
+    "Abel Tesfaye",
+    "Jason Quenneville",
+    "Carlo Montagnese",
+    "Adam Feeney",
+    "Eric Frederic",
+    "Max Martin",
+    "Oscar Holter",
+    "Ahmad Balshe",
+    "Daniel Lopatin",
+    "Elton John",
+    "Bernie Taupin",
+    "Leland Wayne",
+    "Mike McTaggart",
+    "Andre Proctor",
+    "Kevin Parker",
+    "Mario Winans",
+    "Mejdi Rhars",
+    "Notinbed"
+   ],
+   "producers": [
+    "The Weeknd",
+    "DaHeala",
+    "Illangelo",
+    "Max Martin",
+    "Oscar Holter",
+    "Metro Boomin",
+    "Ricky Reed",
+    "Kevin Parker",
+    "OPN",
+    "Prince 85",
+    "Notinbed",
+    "Frank Dukes",
+    "Nate Mercereau",
+    "Dre Moon",
+    "Mario Winans"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/After_Hours_(The_Weeknd_album)",
+    "https://www.discogs.com/release/15966947-The-Weeknd-After-Hours"
+   ],
+   "note": "Edição padrão (14 faixas), sem remixes/deluxe. Frank Dukes e Dre Moon são co-produtores; Nate Mercereau e Mario Winans, produção adicional."
+  },
+  {
+   "title": "EL ULTIMO TOUR DEL MUNDO",
+   "artist": "Bad Bunny",
+   "songwriters": [
+    "Benito Martínez",
+    "Marco Borrero",
+    "Martin Coogan",
+    "Marco Masís",
+    "Gabriel Mora",
+    "Hector Lopez",
+    "Carlos Ortiz Rivera",
+    "Juan Rivera",
+    "José Ortiz Rivera"
+   ],
+   "producers": [
+    "Mag",
+    "Tainy",
+    "Chris Jedi",
+    "Gaby Music",
+    "Mora",
+    "Maux",
+    "Caleb Calloway",
+    "Mr. NaisGai",
+    "Súbelo Neo",
+    "Elikai",
+    "La Paciencia",
+    "Hazen",
+    "De la Cruz",
+    "Foreign Teck",
+    "Bass Charity",
+    "Lara Project",
+    "Nino Segarra",
+    "Bad Bunny",
+    "Jhay Cortez",
+    "Trio Vegabajeño"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/El_%C3%9Altimo_Tour_Del_Mundo"
+   ],
+   "note": "Lista completa de compositores passa de 25 nomes; listados os recorrentes (2+ faixas). Convidados de uma faixa (Rosalía, Jhay Cortez, Abra) e autores de 'Cantares de Navidad' excluídos pelo critério. Bad Bunny e Jhay Cortez têm crédito de beats adicionais em 'Dákiti'; La Paciencia, Hazen e Maux são co-produtores não creditados em 'Hoy Cobré' segundo a fonte."
+  },
+  {
+   "title": "Fetch the Bolt Cutters",
+   "artist": "Fiona Apple",
+   "songwriters": [
+    "Fiona Apple",
+    "Sebastian Steinberg",
+    "Davíd Garza"
+   ],
+   "producers": [
+    "Fiona Apple",
+    "Amy Aileen Wood",
+    "Sebastian Steinberg",
+    "Davíd Garza"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fetch_the_Bolt_Cutters",
+    "https://www.discogs.com/release/32826735-Fiona-Apple-Fetch-The-Bolt-Cutters"
+   ],
+   "note": "Todas as faixas escritas por Fiona Apple, exceto 'Ladies' (letra de Apple; música de Sebastian Steinberg e Davíd Garza), daí os três nomes. Steinberg e Garza constam como co-produtores no encarte."
+  },
+  {
+   "title": "folklore",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Aaron Dessner",
+    "William Bowery",
+    "Justin Vernon",
+    "Jack Antonoff"
+   ],
+   "producers": [
+    "Aaron Dessner",
+    "Jack Antonoff",
+    "Taylor Swift",
+    "Joe Alwyn"
+   ],
+   "sources": [
+    "https://www.thefader.com/2020/07/24/taylor-swift-folklore-credits-nationl-bon-iver-jack-antonoff",
+    "https://www.discogs.com/release/15755758-Taylor-Swift-Folklore"
+   ],
+   "note": "Edição padrão (16 faixas); bônus 'the lakes' excluída (mesmos compositores/produtores principais). Joe Alwyn (William Bowery) consta entre os produtores creditados do álbum."
+  },
+  {
+   "title": "Future Nostalgia",
+   "artist": "Dua Lipa",
+   "songwriters": [
+    "Dua Lipa",
+    "Clarence Coffee Jr.",
+    "Caroline Ailin",
+    "Ian Kirkpatrick",
+    "Sarah Hudson",
+    "Jason Evigan",
+    "Stephen Kozmeniuk"
+   ],
+   "producers": [
+    "Jeff Bhasker",
+    "Ian Kirkpatrick",
+    "TMS",
+    "Stuart Price",
+    "Jason Evigan",
+    "Koz",
+    "SG Lewis",
+    "The Monsters & Strangerz",
+    "Andrew Watt",
+    "Lindgren",
+    "Take a Daytrip"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/15044169-Dua-Lipa-Future-Nostalgia",
+    "https://kiwix.presumenothing.net/content/wikipedia_en_top1m_maxi_2025-07/Future_Nostalgia"
+   ],
+   "note": "Edição padrão (11 faixas). Lista completa de compositores passa de 25 nomes (inclui créditos de sample/interpolação); listados os recorrentes (2+ faixas). Produtores vocais e adicionais excluídos."
+  },
+  {
+   "title": "Hot Pink",
+   "artist": "Doja Cat",
+   "songwriters": [
+    "Amala Zandile Dlamini",
+    "Lydia Asrat",
+    "David Sprecher",
+    "Kurtis McKenzie",
+    "Lukasz Gottwald",
+    "Theron Thomas"
+   ],
+   "producers": [
+    "Tyson Trax",
+    "Yeti Beats",
+    "Doja Cat",
+    "Kool Kojak",
+    "Tizhimself",
+    "Kurtis McKenzie",
+    "Ben Billions",
+    "Salaam Remi",
+    "Mike Crook",
+    "Fallen",
+    "Ari PenSmith",
+    "P2J",
+    "Blaq Tuxedo",
+    "Troy NöKA",
+    "Johng Beats",
+    "Madmax"
+   ],
+   "sources": [
+    "https://simple.wikipedia.org/wiki/Hot_Pink_(album)",
+    "https://www.discogs.com/release/15696068-Doja-Cat-Hot-Pink"
+   ],
+   "note": "Edição padrão (12 faixas); créditos adaptados do encarte e do Tidal. Lista completa de compositores passa de 25 nomes; listados os recorrentes (2+ faixas). Tyson Trax é pseudônimo de Dr. Luke."
+  },
+  {
+   "title": "Positions",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Tommy Brown",
+    "Steven Franks",
+    "Victoria Monét",
+    "Tayla Parx",
+    "Travis Sayles",
+    "Peter Lee Johnson",
+    "Nija Charles",
+    "Courageous Xavier Herrera",
+    "Priscilla Renea",
+    "Shea Taylor",
+    "Dylan Teixeira",
+    "Leon Thomas III",
+    "Khristopher Riddick-Tynes"
+   ],
+   "producers": [
+    "Tommy Brown",
+    "Mr. Franks",
+    "Murda Beatz",
+    "Shea Taylor",
+    "Travis Sayles",
+    "Shintaro Yasuda",
+    "NAMI",
+    "The Rascals",
+    "Scott Storch",
+    "Tommy Parker",
+    "London on da Track",
+    "Oliver Frid",
+    "Courageous Xavier Herrera",
+    "Joseph L'Étranger",
+    "Anthony M. Jones",
+    "Scootie",
+    "Ammar Junedi"
+   ],
+   "sources": [
+    "https://www.soundpedia.com/artist/ariana-grande/album/positions",
+    "https://www.discogs.com/release/20843938-Ariana-Grande-Positions"
+   ],
+   "note": "Edição padrão (14 faixas), sem deluxe. Lista completa de compositores passa de 25 nomes; listados os recorrentes (2+ faixas) conforme créditos do encarte compilados na fonte. Produtores incluem co-produtores; produção vocal de Ariana Grande não listada."
+  },
+  {
+   "title": "Ungodly Hour",
+   "artist": "Chloe x Halle",
+   "songwriters": [
+    "Chloe Bailey",
+    "Halle Bailey",
+    "Nija Charles",
+    "India Perkins",
+    "Mark Spears",
+    "Victoria Monét",
+    "Scott Storch",
+    "Vincent van den Ende",
+    "Anton Kuehl-Joergensen",
+    "Guy Lawrence",
+    "Howard Lawrence",
+    "Jeff Gitelman",
+    "Nasri Atweh",
+    "Khalif Brown",
+    "Michael Williams II",
+    "Asheton Hogan",
+    "Adam Waldman",
+    "Paimon Jahanbin",
+    "Nima Jahanbin",
+    "Felicia Ferraro",
+    "Matthew Samuels",
+    "Anderson Hernandez",
+    "Jahaan Sweet"
+   ],
+   "producers": [
+    "Chloe Bailey",
+    "Halle Bailey",
+    "Sounwave",
+    "Jake One",
+    "Scott Storch",
+    "Avedon",
+    "Asoteric",
+    "Disclosure",
+    "Gitty",
+    "Nasri",
+    "Mike Will Made It",
+    "Pluss",
+    "Royal Z",
+    "Wallis Lane",
+    "Boi-1da",
+    "Vinylz",
+    "Jahaan Sweet"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ungodly_Hour",
+    "https://www.qobuz.com/us-en/album/ungodly-hour-chloe-x-halle/izv75xwzy4lpc"
+   ],
+   "note": "Edição padrão (13 faixas); faixas da Chrome Edition excluídas. Compositores unem créditos de letra e música da lista de faixas. Avedon, Asoteric e Wallis Lane são co-produtores; Jake One, produção adicional."
+  },
+  {
+   "title": "BAILE",
+   "artist": "FBC",
+   "songwriters": [
+    "FBC",
+    "VHOOR"
+   ],
+   "producers": [
+    "FBC",
+    "VHOOR"
+   ],
+   "sources": [
+    "https://vhoor.bandcamp.com/album/baile?t=5"
+   ],
+   "note": "Créditos oficiais no Bandcamp do VHOOR: 'Produced and Written by: FBC & VHOOR'. Participações vocais não entram como compositores/produtores principais."
+  },
+  {
+   "title": "De Primeira",
+   "artist": "Marina Sena",
+   "songwriters": [
+    "Marina Sena",
+    "Iuri Rio Branco"
+   ],
+   "producers": [
+    "Iuri Rio Branco"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/De_Primeira",
+    "https://www.discogs.com/release/23068631-Marina-Sena-De-Primeira"
+   ],
+   "note": "Todas as faixas escritas por Marina de Oliveira Sena e Iuri Rio Branco; produção musical de Iuri Rio Branco, confirmado também nos créditos do vinil."
+  },
+  {
+   "title": "DOCE 22",
+   "artist": "Luísa Sonza",
+   "songwriters": [
+    "Luísa Sonza",
+    "Douglas Moda",
+    "Carol Biazin",
+    "Day Limns",
+    "Vitão",
+    "André Jordão",
+    "Arthur Marques",
+    "Diego Timbó",
+    "Luccas Carlos",
+    "Hodari",
+    "Nave",
+    "Jenni Mosello",
+    "King"
+   ],
+   "producers": [
+    "We4 Music",
+    "Rafinha RSQ",
+    "TIN",
+    "DJ Thai",
+    "Arthur Marques",
+    "Rennan da Penha",
+    "Douglas Moda",
+    "Paiva Produções",
+    "Lucas Vaz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Doce_22",
+    "https://www.allmusic.com/album/doce-22-mw0003568324"
+   ],
+   "note": "Lista completa de compositores passa de 25 nomes; listados os recorrentes, creditados em 2 ou mais faixas da edição padrão. Produtores são a união dos créditos por faixa, que inclui We4 Music, Paiva Produções e Lucas Vaz, ausentes da lista resumida do infobox."
+  },
+  {
+   "title": "PIRATA",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Pedro Tófani",
+    "Zebu"
+   ],
+   "producers": [
+    "Jão",
+    "Paul Ralphes",
+    "Zebu"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pirata_(J%C3%A3o_album)"
+   ],
+   "note": "Edição padrão de 11 faixas. A faixa bônus física 'Amor Pirata' adicionaria Arthur Marques como compositor, fora da edição padrão."
+  },
+  {
+   "title": "Planet Her",
+   "artist": "Doja Cat",
+   "songwriters": [
+    "Doja Cat",
+    "David Sprecher",
+    "Ari Starace",
+    "Gerard A. Powell II",
+    "Kurtis McKenzie",
+    "Lukasz Gottwald",
+    "Sheldon Cheung",
+    "Linden Jay",
+    "Rogét Chahayed"
+   ],
+   "producers": [
+    "Yeti Beats",
+    "Linden Jay",
+    "Aynzli Jones",
+    "Crate Classics",
+    "Kurtis McKenzie",
+    "Al Shux",
+    "Y2K",
+    "Sully",
+    "Dr. Luke",
+    "Digi",
+    "Khaled Rohaim",
+    "Tizhimself",
+    "Aaron Bow",
+    "Mayer Hawthorne",
+    "Rogét Chahayed",
+    "Mike Hector",
+    "Troy Nöka",
+    "Carter Lang"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Planet_Her"
+   ],
+   "note": "Edição padrão. Lista completa de compositores passa de 25 nomes; listados os recorrentes, creditados em 2 ou mais faixas, com Doja Cat em todas. Produtores são a união dos créditos por faixa, incluindo co-produtores e produtores misc., e não só a lista resumida do infobox; Doja Cat e Yeti Beats também são produtores executivos."
+  },
+  {
+   "title": "Sin Miedo (del Amor y Otros Demonios)",
+   "artist": "Kali Uchis",
+   "songwriters": [
+    "Kali Uchis",
+    "Cristina Chiluiza",
+    "Marco Masís",
+    "Manuel Lara",
+    "Servando Primera",
+    "Albert Melendez",
+    "Jon Leone"
+   ],
+   "producers": [
+    "Albert Hype",
+    "Erik Bodin",
+    "Jahaan Sweet",
+    "Jon Leone",
+    "Josh Crocker",
+    "Kali Uchis",
+    "Kurtis McKenzie",
+    "Manuel Lara",
+    "Ray Nelson",
+    "Ricky Reed",
+    "Rogét Chahayed",
+    "RVNES",
+    "Sounwave",
+    "Supa Dups",
+    "Tainy"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sin_Miedo_(del_Amor_y_Otros_Demonios)"
+   ],
+   "note": "Edição padrão de 13 faixas, sem bônus de vinil ou deluxe. Lista completa de compositores, somando letra e música, passa de 25 nomes; listados os recorrentes, creditados em 2 ou mais faixas. Austen Jux-Chandler é produtor adicional em uma faixa e produtor vocal, fora da lista principal."
+  },
+  {
+   "title": "SOUR",
+   "artist": "Olivia Rodrigo",
+   "songwriters": [
+    "Olivia Rodrigo",
+    "Daniel Nigro",
+    "Taylor Swift",
+    "Jack Antonoff",
+    "Annie Clark",
+    "Hayley Williams",
+    "Josh Farro",
+    "Casey Smith"
+   ],
+   "producers": [
+    "Dan Nigro",
+    "Olivia Rodrigo",
+    "Alexander 23",
+    "Jam City"
+   ],
+   "sources": [
+    "https://simple.wikipedia.org/wiki/Sour_(album)",
+    "https://muso.ai/album/346c8ebe-366a-4c2b-a312-14f7744d2ee8"
+   ],
+   "note": "Créditos do encarte: Dan Nigro produz todas as faixas; Olivia Rodrigo e Alexander 23 são co-produtores em faixas específicas e Jam City faz produção adicional em uma faixa. Swift, Antonoff, Clark, Williams e Farro entram por interpolação/sample creditado."
+  },
+  {
+   "title": "Acorda, Pedrinho",
+   "artist": "Jovem Dionisio",
+   "songwriters": [
+    "Gabriel Dunajski Mendes",
+    "Bernardo Crisostomo Pasquali",
+    "Bernardo Derviche Hey",
+    "Gustavo Pimentel Karam",
+    "Rafael Dunajski Mendes"
+   ],
+   "producers": [
+    "Lucas Cardoso Suckow",
+    "Gustavo Schirmer",
+    "Jovem Dionisio"
+   ],
+   "sources": [
+    "https://www.qobuz.com/br-pt/album/acorda-pedrinho-jovem-dionisio/isstc1dhhnida",
+    "https://www.deezer.com/br/album/301422757"
+   ],
+   "note": "União dos créditos por faixa: a maioria das faixas é de Gabriel Dunajski Mendes, com Bernardo Crisostomo Pasquali em algumas e os cinco integrantes na faixa-título. Produção do álbum de Lucas Cardoso Suckow, Gustavo Schirmer e Jovem Dionisio."
+  },
+  {
+   "title": "Bronco",
+   "artist": "Orville Peck",
+   "songwriters": [
+    "Orville Peck",
+    "Christopher Stracey",
+    "Tobias Jesso Jr.",
+    "Kyle Connolly",
+    "Duncan Hay Jennings",
+    "Bria Salmena"
+   ],
+   "producers": [
+    "Jay Joyce"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/31718471-Orville-Peck-Bronco"
+   ],
+   "note": "Todas as faixas escritas por Orville Peck, com coautores apenas em faixas específicas, e produzidas por Jay Joyce, conforme créditos do vinil. Orville Peck é produtor executivo, não produtor musical."
+  },
+  {
+   "title": "Gemini Rights",
+   "artist": "Steve Lacy",
+   "songwriters": [
+    "Steve Lacy",
+    "John Carroll Kirby",
+    "Diana Gordon",
+    "Britanny Fousheé",
+    "Dacoury Natche",
+    "Ely Rise",
+    "Matthew Castellanos",
+    "Matthew Martin",
+    "Karriem Riggins"
+   ],
+   "producers": [
+    "Steve Lacy",
+    "Matt Martians",
+    "DJ Dahi"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gemini_Rights",
+    "https://www.qobuz.com/no-en/album/gemini-rights-steve-lacy/zbylnavz5biaa"
+   ],
+   "note": "Compositores são a união da tabela de faixas. Produtores principais do álbum são Steve Lacy, Matt Martians e DJ Dahi; Kirby e Rise aparecem como compositores e instrumentistas, não como produtores principais."
+  },
+  {
+   "title": "Midnights",
+   "artist": "Taylor Swift",
+   "songwriters": [
+    "Taylor Swift",
+    "Jack Antonoff",
+    "Jahaan Sweet",
+    "Mark Spears",
+    "Sam Dew",
+    "Zoë Kravitz",
+    "Lana Del Rey",
+    "Keanu Torres",
+    "William Bowery"
+   ],
+   "producers": [
+    "Taylor Swift",
+    "Jack Antonoff",
+    "Jahaan Sweet",
+    "Sounwave",
+    "Keanu Beats",
+    "Braxton Cook"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/25070524-Taylor-Swift-Midnights"
+   ],
+   "note": "Edição padrão de 13 faixas, sem 3am Edition nem bônus. Braxton Cook é produtor adicional em 'Lavender Haze'; Jahaan Sweet é co-produtor em 'Karma'."
+  },
+  {
+   "title": "MOTOMAMI",
+   "artist": "ROSALÍA",
+   "songwriters": [
+    "ROSALÍA",
+    "David Rodríguez",
+    "Noah Goldstein",
+    "Michael Uzowuru",
+    "Pablo Díaz-Reixa",
+    "Dylan Wiggins",
+    "Adam Feeney",
+    "Pharrell Williams"
+   ],
+   "producers": [
+    "ROSALÍA",
+    "Dylan Wiggins",
+    "El Guincho",
+    "Frank Dukes",
+    "Michael Uzowuru",
+    "Noah Goldstein",
+    "Pharrell Williams",
+    "Sky Rompiendo",
+    "Tainy",
+    "Teo Halm"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motomami"
+   ],
+   "note": "Edição padrão de 16 faixas, sem Motomami +. Créditos adaptados do site oficial da Rosalía. Lista completa de compositores, somando letra e música, passa de 25 nomes; listados os recorrentes principais, creditados em 3 ou mais faixas. Produtores são a lista principal do álbum, sem produtores adicionais e vocais por faixa."
+  },
+  {
+   "title": "RENAISSANCE",
+   "artist": "Beyoncé",
+   "songwriters": [
+    "Beyoncé",
+    "Terius \"The-Dream\" Gesteelde-Diamant",
+    "Mike Dean",
+    "Denisia \"Blu June\" Andrews",
+    "Brittany Coney",
+    "S. Carter"
+   ],
+   "producers": [
+    "Al Cres",
+    "A. G. Cook",
+    "BAH",
+    "Beam",
+    "Beyoncé",
+    "Boi-1da",
+    "Honey Dijon",
+    "Kelman Duran",
+    "Hit-Boy",
+    "Jameil Aossey",
+    "Leven Kali",
+    "Mike Dean",
+    "Neenyo",
+    "No I.D.",
+    "Nova Wav",
+    "P2J",
+    "Chris Penny",
+    "Luke Solomon",
+    "Syd",
+    "Skrillex",
+    "Tricky Stewart",
+    "Jahaan Sweet",
+    "Symbolyc One",
+    "Sevn Thomas",
+    "The-Dream"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Renaissance_(Beyonc%C3%A9_album)",
+    "https://www.grammy.com/albums/renaissance/"
+   ],
+   "note": "Lista completa de compositores passa muito de 25 nomes, incluindo créditos de sample; listados os recorrentes principais do álbum. Produtores são a lista principal; produtores adicionais por faixa, como Raphael Saadiq, Stuart White e Sol Was, ficam fora."
+  },
+  {
+   "title": "SOS",
+   "artist": "SZA",
+   "songwriters": [
+    "SZA",
+    "Rob Bisel",
+    "Carter Lang",
+    "ThankGod4Cody"
+   ],
+   "producers": [
+    "Aire Atlantica",
+    "Babyface",
+    "Beat Butcha",
+    "Blake Slatkin",
+    "Jeff Bhasker",
+    "Rob Bisel",
+    "Benny Blanco",
+    "BLK",
+    "Alessandro Buccellati",
+    "Matt Cohn",
+    "Darkchild",
+    "DJ Dahi",
+    "Freaky Rob",
+    "Teo Halm",
+    "Emile Haynie",
+    "Carter Lang",
+    "Los Hendrix",
+    "Will Miller",
+    "Nascent",
+    "Omer Fedi",
+    "The Rascals",
+    "Scum",
+    "Shellback",
+    "Sir Dylan",
+    "Skrrt",
+    "ThankGod4Cody",
+    "Michael Uzowuru",
+    "Jay Versace",
+    "Sammy Witte",
+    "Still Woozy",
+    "Yakob",
+    "Yuli"
+   ],
+   "sources": [
+    "https://ratedrnb.com/2022/12/sza-sos-album-production-songwriting-credits/",
+    "https://www.sonymusic.ca/press_release/szas-sos-out-now"
+   ],
+   "note": "Edição original de 23 faixas, sem Lana. Lista completa de compositores passa muito de 25 nomes; listados os âncoras recorrentes do álbum, SZA em todas as faixas, Rob Bisel e Carter Lang na maioria e ThankGod4Cody em sete faixas. Produtores são a união dos créditos por faixa."
+  },
+  {
+   "title": "Un Verano Sin Ti",
+   "artist": "Bad Bunny",
+   "songwriters": [
+    "Bad Bunny",
+    "Marco Borrero",
+    "Roberto Rosado",
+    "Marco Masís"
+   ],
+   "producers": [
+    "Bad Bunny",
+    "Albert Hype",
+    "Byrd",
+    "Bass Charity",
+    "C-Gutta",
+    "Cheo Legendary",
+    "Dahian el Apechao",
+    "De la Cruz",
+    "Demy & Clipz",
+    "Hassi",
+    "Haze",
+    "Hide Miyabi",
+    "Josh Conway",
+    "Jota Rosa",
+    "La Paciencia",
+    "Lennex",
+    "Luis del Valle",
+    "Mag",
+    "Magicenelbeat",
+    "Mick Coogan",
+    "Mvsis",
+    "Raquel Berríos",
+    "Richie",
+    "Scotty Dittrich",
+    "Súbelo NEO",
+    "Tainy",
+    "Zulia"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Un_Verano_Sin_Ti",
+    "https://www.qobuz.com/ie-en/album/un-verano-sin-ti-bad-bunny/wydacrjgur4ca"
+   ],
+   "note": "Lista completa de compositores passa muito de 25 nomes; listados os recorrentes principais, Bad Bunny em todas as faixas e o núcleo Mag, La Paciencia e Tainy, creditados pelos nomes Marco Borrero, Roberto Rosado e Marco Masís. Produtores são a lista principal do álbum."
+  },
+  {
+   "title": "AUSTIN",
+   "artist": "Post Malone",
+   "songwriters": [
+    "Post Malone",
+    "Andrew Watt",
+    "Louis Bell",
+    "Billy Walsh",
+    "Max Martin",
+    "Rami Yacoub"
+   ],
+   "producers": [
+    "Post Malone",
+    "Andrew Watt",
+    "Louis Bell",
+    "Max Martin",
+    "Rami Yacoub"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Austin_%28album%29"
+   ],
+   "note": "Edição padrão; compositores recorrentes/principais da track listing."
+  },
+  {
+   "title": "GUTS",
+   "artist": "Olivia Rodrigo",
+   "songwriters": [
+    "Olivia Rodrigo",
+    "Dan Nigro",
+    "Julia Michaels",
+    "Amy Allen"
+   ],
+   "producers": [
+    "Dan Nigro",
+    "Ryan Linvill",
+    "Alexander 23",
+    "Ian Kirkpatrick"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Guts_(Olivia_Rodrigo_album)"
+   ],
+   "note": "Edição padrão 12 faixas; Linvill é produtor adicional e Alexander 23/Ian Kirkpatrick coprodutores em faixas específicas."
+  },
+  {
+   "title": "MAÑANA SERÁ BONITO",
+   "artist": "KAROL G",
+   "songwriters": [
+    "KAROL G",
+    "Daniel Echavarría (Ovy on the Drums)",
+    "Kevyn Mauricio Cruz Moreno",
+    "Shakira",
+    "Romeo Santos",
+    "Quevedo",
+    "Justin Quiles",
+    "Edgar Barrera",
+    "Finneas O'Connell",
+    "Carla Morrison",
+    "Sech",
+    "Alba Farelo (Bad Gyal)",
+    "Sean Paul",
+    "Marco Masis (Tainy)"
+   ],
+   "producers": [
+    "Ovy on the Drums",
+    "Alejandro Jiménez",
+    "Dímelo Flow",
+    "DJ Maff",
+    "Edgar Barrera",
+    "Finneas O'Connell",
+    "Jowan",
+    "Juan Andrés Ospina",
+    "Linda Goldstein",
+    "Los Brasileros",
+    "Sech",
+    "Tainy",
+    "Wain",
+    "KAROL G"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ma%C3%B1ana_Ser%C3%A1_Bonito",
+    "https://www.qobuz.com/us-en/album/manana-sera-bonito-karol-g/qzs8kjw4jp5hc"
+   ],
+   "note": "Compositores: principais/recorrentes e convidados creditados; lista completa por faixa é maior. KAROL G aparece como produtora em faixas, embora fora da lista resumida do infobox."
+  },
+  {
+   "title": "One Thing At a Time",
+   "artist": "Morgan Wallen",
+   "songwriters": [
+    "Morgan Wallen",
+    "Ryan Vojtesak (Charlie Handsome)",
+    "Ashley Gorley",
+    "ERNEST",
+    "John Byron",
+    "Blake Pendergrass",
+    "Josh Miller",
+    "Michael Hardy (HARDY)",
+    "Jacob Kasher Hindlin",
+    "Rocky Block",
+    "Chase McGill",
+    "Mark Holman",
+    "Josh Thompson",
+    "Ben Johnson"
+   ],
+   "producers": [
+    "Joey Moi",
+    "Charlie Handsome",
+    "Jacob Durrett",
+    "Cameron Montgomery"
+   ],
+   "sources": [
+    "https://morganwallen.com/home/morgan-wallen-releases-highly-anticipated-third-studio-album-one-thing-at-a-time/"
+   ],
+   "note": "36 faixas e cerca de 49 compositores na fonte oficial; listados os recorrentes/principais. Joey Moi produz todo o álbum, demais são coprodutores em faixas."
+  },
+  {
+   "title": "SUPER",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Pedro Tófani",
+    "Zebu",
+    "Tropkillaz"
+   ],
+   "producers": [
+    "Jão",
+    "Zebu"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Super_(J%C3%A3o_album)"
+   ],
+   "note": "Edição padrão 2023, sem os créditos adicionais da reedição Supernova (2024)."
+  },
+  {
+   "title": "The Loveliest Time",
+   "artist": "Carly Rae Jepsen",
+   "songwriters": [
+    "Carly Rae Jepsen",
+    "Patrik Berger",
+    "Noonie Bao",
+    "Rostam Batmanglij",
+    "Kyle Shearer",
+    "Nate Cyphert",
+    "Nate Campany",
+    "Ethan Gruska",
+    "Jakob Hazell",
+    "Svante Halldin",
+    "Ben Romans",
+    "Bo Watson",
+    "June Watson Williams",
+    "John Hill",
+    "Jordan Palmer",
+    "Cole M.G.N.",
+    "Lewis OfMan",
+    "Jared Manierka",
+    "Markus Krunegård",
+    "Tavish Crowe"
+   ],
+   "producers": [
+    "Patrik Berger",
+    "John Hill",
+    "Jack & Coke",
+    "Rostam Batmanglij",
+    "James Ford",
+    "Kyle Shearer",
+    "Cole M.G.N.",
+    "Jordan Palmer",
+    "Lewis OfMan",
+    "Oliver Lundström",
+    "Ethan Gruska"
+   ],
+   "sources": [
+    "https://www.qobuz.com/fi-en/album/the-loveliest-time-carly-rae-jepsen/locdttqub52oa",
+    "https://musicbrainz.org/release/b7e9cc4b-f8cf-4330-b743-0ba22ff3e151"
+   ],
+   "note": "Edição padrão; créditos por faixa agregados."
+  },
+  {
+   "title": "THINK LATER",
+   "artist": "Tate McRae",
+   "songwriters": [
+    "Tate McRae",
+    "Ryan Tedder",
+    "Amy Allen",
+    "Jasper Harris",
+    "Grant Boutin",
+    "Brittany Amaradio (Delacey)",
+    "Ido Zmishlany",
+    "Andrew DeRoberts",
+    "Tyler Spry",
+    "Rob Bisel",
+    "Thomas LaRosa",
+    "Skyler Stonestreet",
+    "Ilya Salmanzadeh",
+    "Savan Kotecha",
+    "Ryan Vojtesak (Charlie Handsome)",
+    "Greg Kurstin",
+    "Sarah Aarons"
+   ],
+   "producers": [
+    "Ryan Tedder",
+    "Jasper Harris",
+    "Grant Boutin",
+    "Andrew DeRoberts",
+    "Luka Kloser",
+    "Myles Avery",
+    "Tyler Spry",
+    "Rob Bisel",
+    "Thomas LaRosa",
+    "Ilya Salmanzadeh",
+    "Greg Kurstin"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/29197222-Tate-McRae-Think-Later",
+    "https://www.qobuz.com/ca-en/album/think-later-tate-mcrae/nhmgkq9u4y9ma"
+   ],
+   "note": "Produtores principais; produção vocal/adicional de Amy Allen, Tyler Spry, Luka Kloser e Myles Avery em faixas específicas não listada separadamente além dos nomes já incluídos."
+  },
+  {
+   "title": "BRAT",
+   "artist": "Charli XCX",
+   "songwriters": [
+    "Charli XCX (Charlotte Aitchison)",
+    "A. G. Cook",
+    "Finn Keane",
+    "Cirkut (Henry Walter)",
+    "Omer Fedi",
+    "Blake Slatkin",
+    "George Daniel",
+    "Jon Shave",
+    "Gesaffelstein (Mike Lévy)",
+    "Hudson Mohawke (Ross Birchard)",
+    "El Guincho (Pablo Díaz-Reixa)",
+    "Linus Wiklund",
+    "Noonie Bao"
+   ],
+   "producers": [
+    "A. G. Cook",
+    "Cirkut",
+    "George Daniel",
+    "Charli XCX",
+    "Gesaffelstein",
+    "Finn Keane",
+    "Hudson Mohawke",
+    "El Guincho",
+    "Jon Shave",
+    "Linus Wiklund",
+    "Omer Fedi"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Brat_(album)"
+   ],
+   "note": "Edição padrão 15 faixas, sem bônus deluxe/remixes; produtores adicionais de faixa omitidos do resumo principal."
+  },
+  {
+   "title": "eternal sunshine",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Max Martin",
+    "Ilya Salmanzadeh",
+    "Shintaro Yasuda",
+    "Nick Lee",
+    "Aaron Paris",
+    "Davidior",
+    "Oscar Görres",
+    "Will Loftis",
+    "Diana Garland",
+    "Peter Kahm",
+    "Luka Kloser",
+    "Marjorie Grande (Nonna)"
+   ],
+   "producers": [
+    "Ariana Grande",
+    "Max Martin",
+    "Ilya Salmanzadeh",
+    "Davidior",
+    "Aaron Paris",
+    "Shintaro Yasuda",
+    "Nick Lee",
+    "Will Loftis",
+    "Luka Kloser",
+    "Oscar Görres"
+   ],
+   "sources": [
+    "https://simple.wikipedia.org/wiki/Eternal_Sunshine_(album)",
+    "https://www.discogs.com/release/30061627-Ariana-Grande-Eternal-Sunshine"
+   ],
+   "note": "Edição padrão 13 faixas, sem remixes/deluxe. Peter Kahm é compositor; algumas fontes de encarte também o listam como produtor em Imperfect for You."
+  },
+  {
+   "title": "HIT ME HARD AND SOFT",
+   "artist": "Billie Eilish",
+   "songwriters": [
+    "Billie Eilish",
+    "Finneas O'Connell"
+   ],
+   "producers": [
+    "Finneas O'Connell"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hit_Me_Hard_and_Soft",
+    "https://www.qobuz.com/gb-en/album/hit-me-hard-and-soft-billie-eilish/gvcirtodd95kc"
+   ],
+   "note": "Álbum inteiro escrito pelos dois e produzido por Finneas."
+  },
+  {
+   "title": "Radical Optimism",
+   "artist": "Dua Lipa",
+   "songwriters": [
+    "Dua Lipa",
+    "Kevin Parker",
+    "Danny L Harle",
+    "Caroline Ailin",
+    "Tobias Jesso Jr.",
+    "Andrew Wyatt",
+    "Billy Walsh",
+    "Ali Tamposi",
+    "Ian Kirkpatrick",
+    "Emily Warren",
+    "Julia Michaels",
+    "Nick Gale",
+    "Martina Sorbara",
+    "Shaun Frank",
+    "Yaakov Gruzman",
+    "Steve Francis Richard Mastroianni"
+   ],
+   "producers": [
+    "Danny L Harle",
+    "Ian Kirkpatrick",
+    "Kevin Parker",
+    "Andrew Wyatt"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Radical_Optimism"
+   ],
+   "note": "Produtores principais do infobox/encarte; produção vocal de Cameron Gower Poole e Caroline Ailin e produção adicional de Danny L Harle em faixas não entram como produtores principais. Últimos cinco compositores são por sample em Training Season."
+  },
+  {
+   "title": "Short n' Sweet",
+   "artist": "Sabrina Carpenter",
+   "songwriters": [
+    "Sabrina Carpenter",
+    "Amy Allen",
+    "Julia Michaels",
+    "John Ryan",
+    "Ian Kirkpatrick",
+    "Jack Antonoff",
+    "Julian Bunetta",
+    "Steph Jones"
+   ],
+   "producers": [
+    "Jack Antonoff",
+    "Julian Bunetta",
+    "Ian Kirkpatrick",
+    "John Ryan"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Short_n%27_Sweet",
+    "https://musicbrainz.org/release/8a478577-6901-4ed2-9eaf-268ae3f12098"
+   ],
+   "note": "Edição padrão 12 faixas, sem bônus/deluxe."
+  },
+  {
+   "title": "The Rise and Fall of a Midwest Princess",
+   "artist": "Chappell Roan",
+   "songwriters": [
+    "Chappell Roan",
+    "Dan Nigro",
+    "Lisa Hickox",
+    "Amy Kuney",
+    "Annie Schindel",
+    "Casey Smith",
+    "Eric Leva",
+    "Maya Kurchner",
+    "Morgan St. Jean",
+    "Annika Bennett",
+    "Jonah Shy",
+    "Justin Tranter",
+    "Skyler Stonestreet",
+    "Marcus Andersson",
+    "Nate Campany"
+   ],
+   "producers": [
+    "Dan Nigro",
+    "Mike Wise",
+    "Noah Conrad",
+    "Lixa",
+    "Ryan Linvill",
+    "Jonah Shy"
+   ],
+   "sources": [
+    "https://www.iamchappellroan.com/albumcredits/",
+    "https://www.qobuz.com/us-en/album/artist/agcrn2c7b6v7b"
+   ],
+   "note": "Créditos oficiais do site da artista; Nigro produz todo o álbum e os demais são produção adicional/coprodução em faixas específicas. Kaleidoscope é solo de Roan."
+  },
+  {
+   "title": "Addison",
+   "artist": "Addison Rae",
+   "songwriters": [
+    "Addison Rae",
+    "Elvira Anderfjärd",
+    "Luka Kloser",
+    "Tove Burman"
+   ],
+   "producers": [
+    "Elvira Anderfjärd",
+    "Luka Kloser"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Addison_(album)",
+    "https://www.qobuz.com/ca-en/album/addison-addison-rae/d9jbuk2z2f18b"
+   ],
+   "note": "Edição 2025. Rae, Anderfjärd e Kloser escrevem todas as faixas; Tove Burman é coautora adicional em 2 faixas. Créditos adaptados do Tidal na Wikipedia e conferidos no Qobuz."
+  },
+  {
+   "title": "DeBÍ TiRAR MáS FOToS",
+   "artist": "Bad Bunny",
+   "songwriters": [
+    "Benito Martínez",
+    "Roberto Rosado",
+    "Marco Borrero",
+    "Marcos Masís",
+    "Jay Nuñez",
+    "Luis Irizarry",
+    "Scott Dittrich"
+   ],
+   "producers": [
+    "Jonathan \"Yoni\" Asperil",
+    "Bassy",
+    "Big Jay",
+    "Eduardo Cabra",
+    "the Change",
+    "Mick Coogan",
+    "Aidan Cullen",
+    "De la Cruz",
+    "Digital Jet",
+    "Scotty Dittrich",
+    "Don Oskar",
+    "Dysbit",
+    "Elikai",
+    "Evrgrn",
+    "Foreign Teck",
+    "Julito Gastón",
+    "Hydra Hitz",
+    "Luis Irizarry",
+    "KarBeats",
+    "Frank King",
+    "Julia Lewis",
+    "Richie López",
+    "Mag",
+    "Mvsis",
+    "the Osakis",
+    "La Paciencia",
+    "Saox",
+    "Smash David",
+    "Tyler Spry",
+    "Tainy",
+    "Uv Killin Em",
+    "Wilfredo Aldarondo",
+    "Wester Aldarondo"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Deb%C3%AD_Tirar_M%C3%A1s_Fotos"
+   ],
+   "note": "Edição 2025, vencedor. Lista completa de compositores passa de 25 nomes (inclui muitos créditos de sample/interpolação); listados só os recorrentes com 3 ou mais faixas, conforme critério pedido. Créditos da lista de faixas adaptados de Apple Music e Tidal. Wilfredo e Wester Aldarondo produzem 'Weltita' na lista de faixas, embora não estejam no infobox."
+  },
+  {
+   "title": "Man's Best Friend",
+   "artist": "Sabrina Carpenter",
+   "songwriters": [
+    "Sabrina Carpenter",
+    "Amy Allen",
+    "Jack Antonoff",
+    "John Ryan"
+   ],
+   "producers": [
+    "Jack Antonoff",
+    "Sabrina Carpenter",
+    "John Ryan"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Man's_Best_Friend_(Sabrina_Carpenter_album)",
+    "https://en.wikipedia.org/wiki/68th_Annual_Grammy_Awards"
+   ],
+   "note": "Edição 2025. Álbum escrito só por Carpenter, Allen, Antonoff e Ryan; produção de Antonoff, Carpenter e Ryan, confirmado também nos créditos de Album of the Year do Grammy."
+  },
+  {
+   "title": "MAYHEM",
+   "artist": "Lady Gaga",
+   "songwriters": [
+    "Lady Gaga",
+    "Andrew Watt",
+    "Henry Walter",
+    "Michael Polansky",
+    "Susan Janet Ballion",
+    "Peter Edward Clarke",
+    "Steven Severin",
+    "John McGeoch",
+    "Mike Lévy",
+    "James Fauntleroy",
+    "Bruno Mars",
+    "Dernst Emile II"
+   ],
+   "producers": [
+    "Lady Gaga",
+    "Andrew Watt",
+    "Cirkut",
+    "Gesaffelstein",
+    "D'Mile",
+    "Bruno Mars"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mayhem_(Lady_Gaga_album)",
+    "https://www.discogs.com/release/33336662-Lady-Gaga-Mayhem"
+   ],
+   "note": "Edição 2025, edição padrão de 14 faixas. Ballion, Clarke, Severin e McGeoch entram pela interpolação de 'Spellbound' em 'Abracadabra'. Personnel adaptado do Tidal; lista de faixas conferida com o encarte via Discogs."
+  },
+  {
+   "title": "Ruby",
+   "artist": "JENNIE",
+   "songwriters": [
+    "Jennie",
+    "Bibi Bourelly",
+    "Jelli Dorman",
+    "Dwayne Abernathy Jr.",
+    "Asheton Hogan",
+    "Carly Gibert",
+    "Michael Williams II",
+    "Alexis Andrea Boyd",
+    "Sorana Pacurar",
+    "Ariowa Irosogie",
+    "Christopher Newlin"
+   ],
+   "producers": [
+    "Mike Will Made It",
+    "Dem Jointz",
+    "Pluss",
+    "Jelli Dorman",
+    "Gage",
+    "Jennie",
+    "Ido Zmishlany",
+    "30 Roc",
+    "Rob Bisel",
+    "Serban Cazan",
+    "Diplo",
+    "FKJ",
+    "El Guincho",
+    "Sam Homaee",
+    "Jonas Jeberg",
+    "Jorge",
+    "Jumpa",
+    "Leclair",
+    "Melz",
+    "MoneyGoForMyles",
+    "Resource",
+    "Rasmus Søegren",
+    "Truebeatz",
+    "Xeryus"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ruby_(Jennie_album)",
+    "https://www.qobuz.com/us-en/album/ruby-jennie/ho2klb24a3rwa"
+   ],
+   "note": "Edição 2025, edição padrão de 15 faixas. Lista completa de compositores passa de 25 nomes; listados só os recorrentes com 2 ou mais faixas. Produtores são os principais do infobox/lista de faixas; produtores vocais (Kuk Harrell, Chris O'Ryan, Delacey etc.) não incluídos. Personnel adaptado do Tidal."
+  },
+  {
+   "title": "So Close To What",
+   "artist": "Tate McRae",
+   "songwriters": [
+    "Tate McRae",
+    "Ryan Tedder",
+    "Blake Slatkin",
+    "Amy Allen",
+    "Peter Rycroft",
+    "Grant Boutin",
+    "Julia Michaels",
+    "Tamia Carter",
+    "Emile Haynie",
+    "Tyler Spry",
+    "Charlton Howard",
+    "Billy Walsh",
+    "Savan Kotecha",
+    "Ilya Salmanzadeh",
+    "Steven Michael Marsden",
+    "Robert Clark Bisel"
+   ],
+   "producers": [
+    "Rob Bisel",
+    "Grant Boutin",
+    "Emile Haynie",
+    "Ilya",
+    "Lostboy",
+    "Blake Slatkin",
+    "Tyler Spry",
+    "Ryan Tedder",
+    "Dopamine"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/So_Close_to_What",
+    "https://www.qobuz.com/nz-en/album/so-close-to-what-tate-mcrae/eifbeca3m239b"
+   ],
+   "note": "Edição 2025, edição padrão digital de 15 faixas (sem o deluxe So Close To What???). Dopamine é produtor adicional em 'I Know Love' e não aparece no infobox."
+  },
+  {
+   "title": "CONFESSIONS II",
+   "artist": "Madonna",
+   "songwriters": [
+    "Madonna",
+    "Stuart Price",
+    "Andrew Watt",
+    "Henry Walter"
+   ],
+   "producers": [
+    "Madonna",
+    "Stuart Price",
+    "Andrew Watt",
+    "Cirkut",
+    "Tainy",
+    "Martin Garrix",
+    "Osrin",
+    "Lanita Smith",
+    "Triangle Park",
+    "Mustapha LeBeau",
+    "Mirwais",
+    "Arca",
+    "PARISI"
+   ],
+   "sources": [
+    "https://www.madonna.com/products/confessions-ii"
+   ],
+   "note": "Edição 2026. Álbum real, lançado em 03/07/2026; créditos completos na página oficial da Madonna. Lista completa de compositores passa de 25 nomes (muitos de sample/interpolação, ex. Lou Reed, Erik Satie, Kevin Saunderson); listados só os recorrentes com 2 ou mais faixas: Madonna e Stuart Price em todas, Watt e Walter em 2. Arca e PARISI são produção adicional; Madonna e Price também são produtores executivos."
+  },
+  {
+   "title": "Kiss All The Time. Disco, Occasionally.",
+   "artist": "Harry Styles",
+   "songwriters": [
+    "Harry Styles",
+    "Thomas Hull",
+    "Tyler Johnson"
+   ],
+   "producers": [
+    "Kid Harpoon",
+    "Tyler Johnson"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kiss_All_The_Time._Disco,_Occasionally.",
+    "https://www.qobuz.com/us-en/album/kiss-all-the-time-disco-occasionally-harry-styles/yrpbt0lwm3g0y"
+   ],
+   "note": "Edição 2026. Álbum real, lançado em 06/03/2026. Thomas Hull é o nome de compositor de Kid Harpoon, produtor de todas as faixas e coautor de 11 das 12; Tyler Johnson coescreve 8. Personnel adaptado do Tidal."
+  },
+  {
+   "title": "Memórias Póstumas",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Pedro Tófani"
+   ],
+   "producers": [
+    "Jão",
+    "Zebu",
+    "Janluska",
+    "Gabriel Duarte",
+    "Marco Mazzola"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mem%C3%B3rias_P%C3%B3stumas_(album)",
+    "https://www.musicontheroad.com.br/2026/07/materia-especial-jao-page-size-a4.html"
+   ],
+   "note": "Edição 2026. Álbum real, lançado em 26/07/2026. Jão assina 13 das 14 faixas, 8 com Pedro Tófani, que escreve 'João' sozinho. Infobox resume a produção a Jão, mas a lista de faixas e a ficha técnica creditam também Zebu (maioria), Janluska, Gabriel Duarte e Marco Mazzola ('O Amor')."
+  },
+  {
+   "title": "petal",
+   "artist": "Ariana Grande",
+   "songwriters": [
+    "Ariana Grande",
+    "Ilya Salmanzadeh",
+    "Max Martin"
+   ],
+   "producers": [
+    "Ariana Grande",
+    "Ilya Salmanzadeh",
+    "Max Martin"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/39195897-Ariana-Grande-Petal-",
+    "https://www.soundpedia.com/artist/ariana-grande/album/petal"
+   ],
+   "note": "Edição 2026. Álbum real, lançado em 31/07/2026. Letras todas de Grande; música e produção de Grande e Ilya em todas as 12 faixas, com Max Martin em 3 ('hate that i made you love me', 'petal', 'stay'), conforme encarte via Discogs."
+  },
+  {
+   "title": "West End Girl",
+   "artist": "Lily Allen",
+   "songwriters": [
+    "Lily Allen",
+    "Hayley Gene Penner",
+    "Alessandro Buccellati",
+    "Blue May",
+    "Violet Skies",
+    "Leroy Clampitt",
+    "Maaike Kito Lebbing",
+    "Chloe Angelides",
+    "Chaz Carter",
+    "Jeremy Malvin",
+    "Oscar Scheller",
+    "Amos Herman",
+    "Jason Evigan",
+    "Lumidee Cedeño",
+    "Steven Marsden",
+    "Teddy Mendez",
+    "Edwin Perez",
+    "Micah Grossman"
+   ],
+   "producers": [
+    "Lily Allen",
+    "Alessandro Buccellati",
+    "Seb Chew",
+    "Leroy Clampitt",
+    "Chrome Sparks",
+    "Jason Evigan",
+    "Micah Jasper",
+    "Kito",
+    "Blue May",
+    "Oscar Scheller",
+    "Leon Vynehall"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/West_End_Girl"
+   ],
+   "note": "Edição 2026 do Daegon Awards; álbum real lançado em 24/10/2025. Compositores unem créditos de letra e música da lista de faixas, incluindo os autores do sample de 'Never Leave You' em 'Beg for Me'. Produtores são os principais do infobox; produtores adicionais/vocais da lista de faixas (Penner, Angelides, Violet Skies, Albert Hammond Jr.) não incluídos. Personnel adaptado de Tidal e Apple Music."
+  },
+  {
+   "title": "you seem pretty sad for a girl so in love",
+   "artist": "Olivia Rodrigo",
+   "songwriters": [
+    "Olivia Rodrigo",
+    "Daniel Nigro",
+    "Amy Allen",
+    "Steph Jones",
+    "Sasha Alex Sloan"
+   ],
+   "producers": [
+    "Daniel Nigro",
+    "Jim-E Stack",
+    "Noah Conrad",
+    "Mike Wise"
+   ],
+   "sources": [
+    "https://www.discogs.com/release/37605921-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love",
+    "https://www.qobuz.com/us-en/album/you-seem-pretty-sad-for-a-girl-so-in-love-olivia-rodrigo/mgr5l4z0z3r5u"
+   ],
+   "note": "Edição 2026. Álbum real, lançado em 12/06/2026. Rodrigo escreve todas as faixas; Nigro produz todas, Jim-E Stack coproduz 'purple', Noah Conrad é coprodutor de 'less' e Mike Wise de 'expectations', conforme encarte via Discogs e créditos do Qobuz."
+  }
+ ],
+ "albumReview": [
+  {
+   "title": "Rainbow",
+   "artist": "Kesha",
+   "songwriters": [
+    "Kesha",
+    "James Newman",
+    "Stuart Crichton",
+    "Drew Pearson",
+    "Stephen Wrabel",
+    "Cara Salimando",
+    "Eric Frederic",
+    "Jonny Price",
+    "Pebe Sebert",
+    "Ryan Lewis",
+    "Andrew Joslyn",
+    "Ben Abraham",
+    "Justin Tranter",
+    "Rick Nowels",
+    "Hugh Moffatt"
+   ],
+   "producers": [
+    "Kesha",
+    "Brody Brown",
+    "Rogét Chahayed",
+    "Stuart Crichton",
+    "Ben Folds",
+    "Ryan Lewis",
+    "Nate Mercereau",
+    "Rick Nowels",
+    "Drew Pearson",
+    "Jonny Price",
+    "Ricky Reed",
+    "Pebe Sebert"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rainbow_(Kesha_album)",
+    "https://www.qobuz.com/us-en/album/rainbow-kesha/ba4h2x03jdqaa"
+   ],
+   "note": "Produtores confirmados na infobox da Wikipedia. Compositores principais confirmados por faixa nas fontes acessadas (Kesha co-escreveu todas menos uma), mas a lista completa por faixa de Boots, Godzilla e Spaceship não foi confirmada integralmente nas fontes consultadas; revisar contra o encarte antes de fechar."
+  },
+  {
+   "title": "ANTI-HERÓI",
+   "artist": "Jão",
+   "songwriters": [
+    "Jão",
+    "Los Brasileiros",
+    "Pedro Tófani",
+    "André Jordão",
+    "Pedro Calais"
+   ],
+   "producers": [
+    "Jão",
+    "Los Brasileiros",
+    "Paul Ralphes"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Anti-Her%C3%B3i_(%C3%A1lbum)",
+    "https://boomerangmusic.com.br/jao-lanca-anti-heroi-seu-segundo-album/"
+   ],
+   "note": "Edição padrão (10 faixas). Divergência: a ficha técnica divulgada pela Universal/Head Media credita autores adicionais em algumas faixas (ex.: Pedro Tófani e Los Brasileiros em 'Fim de Festa', onde a Wikipedia lista só Jão; membros dos Los Brasileiros nomeados individualmente em 'Essa Eu Fiz pro Nosso Amor'). Lista acima segue a lista de faixas da Wikipedia."
+  },
+  {
+   "title": "Rito de Passá",
+   "artist": "Mc Tha",
+   "songwriters": [
+    "MC Tha"
+   ],
+   "producers": [
+    "Pedrowl",
+    "Tide DJ",
+    "Jaloo",
+    "MU540",
+    "Malka",
+    "Ubunto"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Rito_de_Pass%C3%A1",
+    "https://www.discogs.com/release/15457244-MC-Tha-Rito-De-Pass%C3%A1"
+   ],
+   "note": "Encarte do vinil (via Discogs) e Wikipedia creditam todas as faixas a MC Tha. Porém metadados de streaming (Deezer/Qobuz) listam compositores adicionais em algumas faixas (ex.: Aristides Augusto do Nascimento Junior na faixa-título; Pedro Lima, Jaime de Souza Melo Júnior e Felipe Cordeiro em outras), divergência não resolvida. Produtores incluem co-produtores creditados no encarte."
+  },
+  {
+   "title": "Roteiro Pra Aïnouz, Vol. 2",
+   "artist": "Don L",
+   "songwriters": [
+    "Don L",
+    "Tasha & Tracie"
+   ],
+   "producers": [
+    "Don L",
+    "Nave",
+    "Gp",
+    "808 Luke",
+    "Bruno Britto",
+    "Daniel Ganjaman",
+    "Lorentz",
+    "WillsBife",
+    "Deryck Cabrera",
+    "Mahmundi"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Roteiro_Pra_A%C3%AFnouz,_Vol._2",
+    "https://www.qobuz.com/ie-en/album/roteiro-pra-ainouz-don-l/l1jec9gfqpfga"
+   ],
+   "note": "Divergência de fonte: a tabela de faixas da Wikipedia PT, referenciada ao Spotify, credita composição quase só a Don L, com Tasha & Tracie em uma faixa, enquanto os metadados do Qobuz creditam também Nave, Gp, Daniel Ganjaman, Bruno Britto e 808 Luke como compositores em faixas específicas. Produtores seguem a tabela de faixas. Revisar contra encarte ou créditos oficiais por faixa antes de fechar compositores."
+  },
+  {
+   "title": "Escândalo Íntimo",
+   "artist": "Luísa Sonza",
+   "songwriters": [
+    "Luísa Sonza",
+    "Carolzinha",
+    "Jenni Mosello",
+    "Douglas Moda",
+    "Roy Lenzo",
+    "Jonathan \"Yoni\" Asperil",
+    "Jahnei Clarke",
+    "Ariana Wong",
+    "Tk Kayembe",
+    "Mason Sacks",
+    "Bruno Caliman",
+    "Aisha",
+    "André Jordão",
+    "Dan Ferreira",
+    "Carlos Bezerra"
+   ],
+   "producers": [
+    "Douglas Moda",
+    "Tommy Brown",
+    "Roy Lenzo",
+    "Jonathan \"Yoni\" Asperil",
+    "Jahnei Clarke",
+    "Mason Sacks",
+    "Ariana Wong",
+    "Tk Kayembe",
+    "Papatinho",
+    "Carlos Bezerra"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Esc%C3%A2ndalo_%C3%8Dntimo",
+    "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_%C3%8Dntimo",
+    "https://www.deezer.com/br/album/480890205"
+   ],
+   "note": "Lista completa de compositores/produtores por faixa passa de 25 nomes; listados recorrentes/principais da edição padrão. Divergência: infobox EN/PT traz só 5 produtores e omite produtores de faixa (ex. Mason Sacks, Papatinho); edição deluxe posterior adiciona faixas/créditos. Confirmar se o Awards usa padrão ou deluxe."
+  },
+  {
+   "title": "COWBOY CARTER",
+   "artist": "Beyoncé",
+   "songwriters": [
+    "Beyoncé",
+    "Camaron Ochs",
+    "Raphael Saadiq",
+    "Atia Boggs (Ink)",
+    "The-Dream",
+    "Jay-Z",
+    "Tyler Johnson",
+    "Derek Dixie",
+    "Jon Batiste",
+    "Dolly Parton",
+    "John Lennon",
+    "Paul McCartney",
+    "Miley Cyrus",
+    "No I.D. (Ernest Wilson)"
+   ],
+   "producers": [
+    "Beyoncé",
+    "070 Shake",
+    "BAH",
+    "Jon Batiste",
+    "Cadenza",
+    "Cam",
+    "Miley Cyrus",
+    "D.A. Got That Dope",
+    "Derek Dixie",
+    "Dixson",
+    "Ian Fitchuk",
+    "Harry Edwards",
+    "Shawn Everett",
+    "Nathan Ferraro",
+    "Ink",
+    "Tyler Johnson",
+    "Paul McCartney",
+    "No I.D.",
+    "Nova Wav",
+    "Dave Hamelin",
+    "Killah B",
+    "Nick Kobe",
+    "Mamii",
+    "Simon Mårtensson",
+    "Pharrell Williams",
+    "Jack Ro",
+    "Raphael Saadiq",
+    "Sean Solymar",
+    "Sounwave",
+    "Swizz Beatz",
+    "The-Dream",
+    "Khirye Tyler"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cowboy_Carter",
+    "https://uproxx.com/music/beyonce-cowboy-carter-credits-producers-features/"
+   ],
+   "note": "27 faixas, dezenas de compositores (covers, samples e interpolações) e produtores; compositores listados são principais/recorrentes. Divergência: créditos por faixa incluem produtores fora do infobox (ex. Hit-Boy, Stuart White, Kuk Harrell, Jack Rochon). Revisar critério antes de publicar como lista fechada."
+  },
+  {
+   "title": "Funk Generation",
+   "artist": "Anitta",
+   "songwriters": [
+    "Anitta (Larissa de Macedo Machado)",
+    "Melony Nathalie Redondo",
+    "Samantha María Camara",
+    "Gorky",
+    "Zebu",
+    "Maffalda",
+    "Pablo Bispo",
+    "Márcio Arantes",
+    "DJ Gabriel do Borel",
+    "Diplo",
+    "Laudz",
+    "Zegon",
+    "Sam Smith",
+    "DENNIS",
+    "Pedro Sampaio"
+   ],
+   "producers": [
+    "Márcio Arantes",
+    "Botlok",
+    "Brabo",
+    "DENNIS",
+    "Diplo",
+    "DJ GBR",
+    "DJ Gabriel do Borel",
+    "Jason Evigan",
+    "Rafael Fadul",
+    "Jacob Gago",
+    "Leclair",
+    "Julia Lewis",
+    "Taylor Ross",
+    "Pedro Sampaio",
+    "Stargate",
+    "Tropkillaz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Funk_Generation",
+    "https://www.anittafunkgenerationcredits.com/"
+   ],
+   "note": "Compositores completos por faixa passam de 25; listados principais/recorrentes. Divergência menor: créditos por faixa incluem produção adicional/vocal fora do infobox (ex. Dee Mad, Jean Rodriguez). Confirmar se entram no crédito principal."
+  },
+  {
+   "title": "Coisas Naturais",
+   "artist": "Marina Sena",
+   "songwriters": [
+    "Marina Sena",
+    "Janluska",
+    "André Oliva",
+    "Matheus Bragança",
+    "Gaia",
+    "Nenny",
+    "Epico",
+    "Kidonov",
+    "Adieu",
+    "Enzo Di Carlo",
+    "Angela",
+    "Benito Muñoz",
+    "Charlie",
+    "Gabriel Duarte",
+    "Jose Barbosa",
+    "Luis Ángel",
+    "Omar Roldán",
+    "Tino Gomes"
+   ],
+   "producers": [
+    "Janluska",
+    "Gabriel Duarte",
+    "Marina Sena",
+    "Epico",
+    "Kidonov",
+    "Adieu",
+    "Enzo Di Carlo",
+    "Çantarmata",
+    "André Oliva"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Coisas_Naturais",
+    "https://www.discogs.com/release/34968116-Marina-Sena-Coisas-Naturais",
+    "https://www.qobuz.com/dk-en/album/coisas-naturais-marina-sena/djdpookguy1uc"
+   ],
+   "note": "Edição 2025. Divergência de nomes: a Wikipedia lista 'André Oliveira' e 'Matheus Guimarães', enquanto encarte/Discogs e Qobuz creditam André Oliva e Matheus Bragança; adotados os do encarte. Infobox resume produtores a Janluska, Gabriel Duarte e Marina Sena, mas a lista de faixas credita também Epico, Kidonov, Adieu, Enzo Di Carlo, Çantarmata e André Oliva em faixas específicas."
+  },
+  {
+   "title": "Rock Doido",
+   "artist": "Gaby Amarantos",
+   "songwriters": [
+    "Gaby Amarantos",
+    "Baka",
+    "Cido",
+    "Dedé Santaklaus",
+    "Helô Duran",
+    "JV",
+    "André Fonseca Guimarães",
+    "Walter Ándre",
+    "Luiz Bonfá",
+    "Lucas Gouvêa",
+    "Edinho Moraes",
+    "Robertinho do Recife",
+    "Carlos Doidinho"
+   ],
+   "producers": [
+    "Gaby Amarantos",
+    "Guilherme Takshy",
+    "Naré",
+    "MGZD",
+    "Félix Robatto"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Rock_Doido_(%C3%A1lbum)",
+    "https://www.youtube.com/watch?v=g-SIWltur3A",
+    "https://www.bregapop.com/video/gaby-amarantos/12826-gaby-amarantos-carregador-de-aparelhagem-versao-um-pouco-estendida"
+   ],
+   "note": "Edição 2025. Divergência na forma de creditar a produção: Wikipedia infobox traz Gaby Amarantos, Guilherme Takshy e Naré (Altar Sonoro); a ficha técnica oficial do filme no YouTube credita 'Produção Musical: MGZD e Gaby Amarantos', e 'Carregador de Aparelhagem' adiciona Félix Robatto. Pode haver sobreposição entre MGZD e os nomes individuais, não resolvida pelas fontes. Lista de compositores da Wikipedia (referenciada ao Apple Music) também é estranha em 'Foguinho' (Helô Duran duplicada, sem Gotye), por isso review."
+  },
+  {
+   "title": "EQUILIBRIVM",
+   "artist": "Anitta",
+   "songwriters": [
+    "Anitta",
+    "KING Saints",
+    "Jenni Mosello",
+    "Bárbara Dias",
+    "Carolina Marcílio",
+    "Elana Dara",
+    "Iuri Rio Branco",
+    "Melly Araújo",
+    "Daramola",
+    "Daniel Rondón",
+    "Papatinho",
+    "Liliam Albuquerque"
+   ],
+   "producers": [
+    "Gabriel Duarte",
+    "Janluska",
+    "Julio Raposo",
+    "Uiliam Pimenta",
+    "Pepê Santos",
+    "Magary Lord",
+    "Paulo Bass",
+    "Samir Trindade",
+    "Iuri Rio Branco",
+    "Daramola",
+    "John Leone",
+    "Mazzarri",
+    "Richard Camacho",
+    "Robert Molina",
+    "Carlos do Complexo",
+    "Papatinho",
+    "DJ 2F",
+    "Shakira",
+    "Los Brasileros",
+    "Marcelo Delamare"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Equilibrium_(%C3%A1lbum_de_Anitta)",
+    "https://www.deezer.com/br/album/961097241"
+   ],
+   "note": "Edição 2026. Álbum real, lançado em 16/04/2026. Lista completa de compositores passa de 25 nomes; listados só os recorrentes com 3 ou mais faixas. Review porque a lista de faixas da Wikipedia usa nomes abreviados/ambíguos (Saints, Duarte, Branco, Marcílio) e diverge dos créditos adaptados do Tidal em pontos como DJ 2F (só nos créditos, faixas 11-12) e a numeração da faixa com Shakira; produtores seguem a seção de créditos do Tidal."
+  },
+  {
+   "title": "WOR$T GIRL IN AMERICA",
+   "artist": "Slayyyter",
+   "songwriters": [
+    "Slayyyter",
+    "Nate Campany",
+    "Kyle Shearer",
+    "Austin Corona",
+    "Wyatt Bernard",
+    "Jacob Rabitsch",
+    "Marvy Ayy",
+    "Jordan Palmer",
+    "Jeremy Malvin",
+    "Jean Baptiste",
+    "Karl Rubin",
+    "Ryan Buendia",
+    "Christian Astrop",
+    "Nicolas DiPietrantonio",
+    "Owen Jackson",
+    "Callie Reiff",
+    "Miles Comaskey",
+    "Philip von Boch Scully",
+    "Ben Darwish",
+    "Tobias Wincorn"
+   ],
+   "producers": [
+    "Valley Girl",
+    "Austin Corona",
+    "Wyatt Bernard",
+    "Yakob",
+    "Marvy Ayy",
+    "Jordan Palmer",
+    "Chrome Sparks",
+    "Beau Nox",
+    "Jean Baptiste",
+    "Karl Rubin",
+    "Ryan Buendia",
+    "Nicopop",
+    "Owen Jackson",
+    "Jawn Legend",
+    "Callie Reiff",
+    "Miles Comaskey",
+    "Ben Darwish",
+    "Phil Scully"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Worst_Girl_in_America",
+    "https://musicbrainz.org/release/cef90e91-c3a9-4868-aa2e-d956584b5a90"
+   ],
+   "note": "Edição 2026. Álbum real, lançado em 27/03/2026. Review por divergência: o infobox da Wikipedia resume produtores a Austin Corona, Hamish, Owen Jackson, Valley Girl, Wyatt Bernard e Yakob, mas a lista de faixas credita muitos outros e não inclui Hamish; o MusicBrainz ainda adiciona Hamish, Medasin e Myles Martin em 'Cannibalism!'. Listas acima seguem a lista de faixas da Wikipedia."
   }
  ]
 }

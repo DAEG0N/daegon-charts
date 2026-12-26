@@ -492,6 +492,40 @@ async function renderArtistDetailExact(slug,found,primaryData){
     }).catch(()=>{if(live())page.querySelector('[data-detail-totals]').innerHTML=detailMetric('Units','—','Could not load totals')+detailMetric('Sales','—')+detailMetric('Streaming','—')+detailMetric('Total Artist Points','—')});
   }));
 }
+/* Credited-only artist page: songwriters and producers from the Daegon
+   Awards credits who have no chart entries still get their own page,
+   with only the Awards tab. No photo is guessed for them; the hero
+   shows their initial in the site pattern instead. */
+function renderCreditedArtistPage(slug,name){
+  ensureDetailStyle();setMode(true);
+  if(!document.getElementById('dc-credited-style')){
+    const style=document.createElement('style');style.id='dc-credited-style';
+    style.textContent='.dc-credited-initial{font-size:clamp(64px,14vw,104px);font-weight:700;color:#ffffffd9;line-height:1}'
+      +'.dc-artist-tabs.dc-tabs-single .dc-artist-tab-indicator{width:calc(100% - 8px)}'
+      +'.dc-artist-tabs.dc-tabs-single[data-active=awards] .dc-artist-tab-indicator{transform:none}';
+    document.head.appendChild(style);
+  }
+  const initial=esc((name.trim()[0]||'?').toUpperCase());
+  const hero='<section class="dc-detail-hero"><div class="dc-detail-backdrop" aria-hidden="true"></div>'
+    +'<div class="dc-detail-hero-top">'+detailLink('/awards','<i class="fas fa-arrow-left" aria-hidden="true"></i> Daegon Awards','dc-detail-back')+'</div>'
+    +'<div class="dc-detail-hero-grid"><div class="dc-detail-art" role="img" aria-label="'+escAttr(name)+'"><span class="dc-credited-initial" aria-hidden="true">'+initial+'</span></div>'
+    +'<div class="dc-detail-identity"><div class="dc-detail-eyebrow">Songwriter &amp; Producer</div>'
+    +'<h1 class="dc-detail-title'+(name.length>24?' long':'')+'">'+esc(name)+'</h1>'
+    +'<div class="dc-detail-release">Daegon Awards credited artist</div></div></div></section>';
+  const tablist='<div class="dc-artist-tabs dc-tabs-single" role="tablist" aria-label="Artist sections" data-active="awards">'
+    +'<span class="dc-artist-tab-indicator" aria-hidden="true"></span>'
+    +'<button type="button" role="tab" id="dc-tab-awards" class="dc-artist-tab" aria-selected="true" aria-controls="dc-panel-awards">Awards</button></div>';
+  const panel='<div class="dc-artist-tabpanel" id="dc-panel-awards" role="tabpanel" aria-labelledby="dc-tab-awards">'
+    +'<section class="dc-detail-panel dc-awards-panel" data-detail-awards aria-label="Daegon Awards">'
+    +'<div class="dc-awards-head"><div class="dc-awards-eyebrow">Daegon Awards</div><h2>Daegon Awards</h2><p>Loading awards\u2026</p></div></section></div>';
+  portalEl.innerHTML=shellHtml('<main class="dc-detail-page">'+hero+tablist+panel+'</main>');
+  const page=portalEl.querySelector('.dc-detail-page');
+  setMeta(name+' - Daegon Awards',name+' Daegon Awards wins and nominations on Daegon Charts.','/artist/'+slug);
+  bindLinks();
+  const stamp=routeEpoch;
+  detailLoadArtistAwards(page,name,()=>stamp===routeEpoch&&page.isConnected);
+  window.scrollTo(0,0);
+}
 async function renderDetail(kind,slug){
   const stamp=routeEpoch;loading(labelFor(kind),kind);
   const data=await loadWeekly(chartIdForKind(kind));if(stamp!==routeEpoch)return;
@@ -534,6 +568,16 @@ async function renderDetail(kind,slug){
       });
       const best=[...variants.entries()].sort((a,b)=>b[1]-a[1])[0];
       if(best)found={name:best[0],artist:best[0]};
+    }catch{}
+  }
+  if(!found&&kind==='artist'&&typeof awardLoadCredits==='function'){
+    // Credited songwriters and producers without chart entries get an
+    // Awards-only artist page instead of a 404.
+    try{
+      await awardLoadCredits();if(stamp!==routeEpoch)return;
+      const creditedName=(typeof awardCreditedPeople==='function'?awardCreditedPeople():[])
+        .find(name=>slugify(name)===slug||(typeof awardSlug==='function'&&awardSlug(name)===slug));
+      if(creditedName){renderCreditedArtistPage(slug,creditedName);return}
     }catch{}
   }
   if(!found){renderNotFound();return}
