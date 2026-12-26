@@ -2181,3 +2181,36 @@ html.dark .chart-image-status.is-error{color:#ffb27a}
     max-height:none!important;
   }
 }
+
+/* title-gap-fix 2026-12-26: user still sees space under the album/song
+   title. Boxes already touched; the visible gap is font leading
+   (measured ~7.9px between title glyph bottom and artist cap top at
+   390px). Tighten both line-heights and pull the artist line up with
+   a stronger negative title margin so the glyphs sit ~3px apart,
+   Billboard-compact. Descender room stays via padding-bottom, and
+   padding-top with a compensating negative margin-top keeps accented
+   capitals inside the artist clip box. Card height does not grow. */
+.entry-title{line-height:1.02!important;margin-bottom:-.22em!important}
+.artist{line-height:1.04!important;padding-top:.08em!important;margin-top:-.08em!important}
+.orig-top5-title,.orig-top5-artist,.orig-summary-name,.orig-summary-artist,
+.orig-period-artist,.ref-on-title,.ref-on-artist,.exact-podium-title,.exact-podium-artist,
+.exact-mobile-title,.exact-mobile-artist{
+  line-height:1.06!important;
+  margin-bottom:-.24em!important;
+}
+@media(max-width:767px){
+  .m-title,.yec-cat-page .chart-card .m-title{
+    line-height:.98!important;
+    margin-bottom:-.28em!important;
+  }
+  .m-artist,.yec-cat-page .chart-card .m-artist{
+    line-height:1.0!important;
+    padding-top:.08em!important;
+    margin-top:-.08em!important;
+  }
+}
+@media(max-width:767px){
+  /* YEC entry is display:block, so title/artist margins collapse
+     instead of adding; compensate so YEC matches weekly. */
+  .yec-cat-page .chart-card .m-title{margin-bottom:-.36em!important}
+}
