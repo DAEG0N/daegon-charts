@@ -12,9 +12,12 @@ let awardsAllPromise=null,awardsArtistsCache=null;
    producers; Album of the Year lists the album songwriters and producers
    alongside the artist; Best Music Video credits the directors alongside
    the artist. Verified credits live in data/awards-credits.json (credits
-   for songs, albumCredits for albums, videoCredits for videos); a work
-   without verified credits shows "Credits to be confirmed" and credits
-   nobody by guess. Credited names resolve through the aliases list in
+   for songs, albumCredits for albums, videoCredits for videos). The
+   credits file is fetched versioned and revalidated, never from a stale
+   cache: an unversioned fetch once paired new code with the previous
+   credits file and Best Music Video showed a placeholder instead of the
+   directors. If the credits cannot load, the edition shows its error
+   state with retry rather than cards without credits. Credited names resolve through the aliases list in
    the same file: a real name or spelling variant (Alvaro Lafuente Calvo)
    displays and counts under the artist name (guitarricadelafuente),
    once, with no duplicate credited page. */
@@ -32,17 +35,33 @@ function awardAliasForSlug(slug){
   return null;
 }
 const awardCreditKey=n=>creditNorm(n.item)+'|'+creditNorm(n.artist);
+const AWARD_CREDITS_VERSION='20261226-video-thumbs';
+async function awardFetchCredits(){
+  const url=appHref('/data/awards-credits.json')+'?v='+AWARD_CREDITS_VERSION;
+  let lastError;
+  for(const cache of ['no-cache','reload']){
+    try{
+      const r=await fetch(url,{cache});
+      if(!r.ok)throw Error('HTTP '+r.status);
+      const data=await r.json();
+      if(!Array.isArray(data.credits)||!Array.isArray(data.albumCredits)||!Array.isArray(data.videoCredits))
+        throw Error('Stale awards credits');
+      return data;
+    }catch(e){lastError=e}
+  }
+  throw lastError||Error('Awards credits unavailable');
+}
 function awardLoadCredits(){
   if(awardCreditsMap)return Promise.resolve(awardCreditsMap);
   if(!awardCreditsPromise){
-    awardCreditsPromise=fetch(appHref('/data/awards-credits.json')).then(r=>r.ok?r.json():{credits:[]}).then(data=>{
+    awardCreditsPromise=awardFetchCredits().then(data=>{
       awardCreditsMap=new Map();awardAlbumCreditsMap=new Map();awardVideoCreditsMap=new Map();awardAliasMap=new Map();
       for(const c of data.credits||[])awardCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
       for(const c of data.albumCredits||[])awardAlbumCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
       for(const c of data.videoCredits||[])awardVideoCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
       for(const a of data.aliases||[])if(a.name&&a.artist)awardAliasMap.set(creditNorm(a.name),a.artist);
       return awardCreditsMap;
-    }).catch(()=>{awardCreditsMap=new Map();awardAlbumCreditsMap=new Map();awardVideoCreditsMap=new Map();awardAliasMap=new Map();return awardCreditsMap});
+    }).catch(e=>{awardCreditsPromise=null;throw e});
   }
   return awardCreditsPromise;
 }
@@ -97,7 +116,7 @@ function awardCreditLines(cat,n){
   if(!album&&!video&&!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return '';
   const c=album?awardAlbumCreditsFor(n):video?awardVideoCreditsFor(n):awardCreditsFor(n);
   if(!c||(!(c.songwriters||[]).length&&!(c.producers||[]).length&&!(c.directors||[]).length))
-    return '<div class="aw2-credits aw2-credits-pending">Credits to be confirmed</div>';
+    return '';
   const line=(label,names)=>{
     const seen=new Set(),list=[];
     for(const raw of names||[]){const name=awardCanonical(raw);
@@ -262,10 +281,13 @@ function awardSplitSlices(names,icon){
 }
 function aw2Card(cat,n){
   const kind=aw2Kind(cat,n),winner=n.status==='Winner',credited=awardCreditedArtists(n);
-  const media=credited.length>1
+  const video=awardIsVideoCat(cat)?awardVideoCreditsFor(n):null;
+  const thumb=video&&/^[A-Za-z0-9_-]{11}$/.test(video.videoId||'')
+    ?'<img class="aw2-video-thumb" src="https://i.ytimg.com/vi/'+video.videoId+'/mqdefault.jpg" alt="Video thumbnail for '+escAttr(n.item)+' by '+escAttr(n.artist)+'" loading="lazy" decoding="async" onerror="this.remove()">':'';
+  const media=credited.length>1&&!thumb
     ?'<div class="aw2-img aw-split" role="img" aria-label="Photos of '+escAttr(credited.join(' and '))+'">'+awardSplitSlices(credited,'fa-user')+'</div>'
     :'<div class="aw2-img" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(n.item||n.artist)+'" data-artist="'+escAttr(n.artist)+'"><i class="fas '+(kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music')+'" aria-hidden="true"></i></div>';
-  return '<article class="aw2-card"><div class="aw2-media">'+media+
+  return '<article class="aw2-card"><div class="aw2-media'+(thumb?' aw2-media-video':'')+'">'+media+thumb+
     (winner?'<div class="aw2-winner">WINNER</div>':'')+'</div>'+
     (n.item?'<div class="aw2-title">&quot;'+esc(n.item)+'&quot;</div><div class="aw2-artist">'+aw2ArtistLine(n)+'</div>'
            :'<div class="aw2-title aw2-title-artist">'+aw2ArtistLine(n)+'</div>')+awardCreditLines(cat,n)+'</article>';

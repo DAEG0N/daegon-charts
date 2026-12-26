@@ -62,5 +62,9 @@ html body .aw2-media>.aw2-img[data-kind="artist"]{position:absolute!important;in
 .aw2-credit-line span{font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-right:4px}
 .aw2-credit-line a{color:inherit;text-decoration:none}
 .aw2-credit-line a:hover{color:var(--accent)}
-.aw2-credits-pending{font-style:italic}
 .aw2-winner-work .aw2-credits{font-weight:400}
+
+/* Best Music Video: official video thumbnail in 16:9 over the cover
+   fallback; if the thumbnail fails it removes itself and the cover shows. */
+.aw2-media-video{aspect-ratio:16/9}
+.aw2-video-thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}

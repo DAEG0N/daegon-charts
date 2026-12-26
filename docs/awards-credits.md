@@ -55,8 +55,21 @@ credits against publishing registrations (ECAD/UBC, ISWC, MLC,
 ASCAP/BMI); each entry note records the decision. The `review`,
 `albumReview` and `videoReview` lists are empty and stay as the place
 for a future work whose credits genuinely cannot be confirmed: such a
-work shows "Credits to be confirmed" on the Awards page and credits
-nobody by guess until the credits are verified and added to that file.
+work credits nobody by guess until the credits are verified and added
+to that file. No placeholder text is shown on the Awards page.
+
+Best Music Video cards show the official video thumbnail in 16:9, from
+the `videoId` of the official YouTube video recorded in each
+`videoCredits` entry, with the cover as fallback if the thumbnail
+fails to load.
+
+The page fetches `data/awards-credits.json` versioned and revalidated
+(`AWARD_CREDITS_VERSION` in `assets/portal/awards.js`); bump that
+version whenever the credits file changes. An unversioned fetch once
+paired new code with a cached previous credits file and Best Music
+Video showed a placeholder instead of the directors. If the credits
+cannot load, the edition shows its error state with retry instead of
+cards without credits.
 
 Nominees, winners and categories are unchanged by this rule; it only
 defines who the nomination belongs to.
