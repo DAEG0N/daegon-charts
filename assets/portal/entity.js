@@ -509,7 +509,7 @@ function renderCreditedArtistPage(slug,name){
   const hero='<section class="dc-detail-hero"><div class="dc-detail-backdrop" aria-hidden="true"></div>'
     +'<div class="dc-detail-hero-top">'+detailLink('/awards','<i class="fas fa-arrow-left" aria-hidden="true"></i> Daegon Awards','dc-detail-back')+'</div>'
     +'<div class="dc-detail-hero-grid"><div class="dc-detail-art" role="img" aria-label="'+escAttr(name)+'"><span class="dc-credited-initial" aria-hidden="true">'+initial+'</span></div>'
-    +'<div class="dc-detail-identity"><div class="dc-detail-eyebrow">Songwriter &amp; Producer</div>'
+    +'<div class="dc-detail-identity"><div class="dc-detail-eyebrow">Songwriter, Producer &amp; Director</div>'
     +'<h1 class="dc-detail-title'+(name.length>24?' long':'')+'">'+esc(name)+'</h1>'
     +'<div class="dc-detail-release">Daegon Awards credited artist</div></div></div></section>';
   const tablist='<div class="dc-artist-tabs dc-tabs-single" role="tablist" aria-label="Artist sections" data-active="awards">'
@@ -575,6 +575,17 @@ async function renderDetail(kind,slug){
     // Awards-only artist page instead of a 404.
     try{
       await awardLoadCredits();if(stamp!==routeEpoch)return;
+      /* A credited real name or spelling variant (Alvaro Lafuente
+         Calvo) redirects to the artist page (guitarricadelafuente)
+         instead of opening a duplicate credited page. */
+      const aliasArtist=(typeof awardAliasForSlug==='function')?awardAliasForSlug(slug):null;
+      if(aliasArtist){
+        const target=(typeof awardSlug==='function'?awardSlug(aliasArtist):slugify(aliasArtist));
+        if(target&&target!==slug){
+          try{history.replaceState({},'',appHref('/artist/'+target))}catch{}
+          return renderDetail(kind,target);
+        }
+      }
       const creditedName=(typeof awardCreditedPeople==='function'?awardCreditedPeople():[])
         .find(name=>slugify(name)===slug||(typeof awardSlug==='function'&&awardSlug(name)===slug));
       if(creditedName){renderCreditedArtistPage(slug,creditedName);return}

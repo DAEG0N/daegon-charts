@@ -1,5 +1,5 @@
 {
- "rule": "Song of the Year nominees are the songwriters; Record of the Year nominees are the songwriters and producers; Album of the Year lists album songwriters and producers alongside the artist. Applies to all editions.",
+ "rule": "Song of the Year nominees are the songwriters; Record of the Year nominees are the songwriters and producers; Album of the Year lists album songwriters and producers alongside the artist; Best Music Video credits the directors alongside the artist. Applies to all editions. Credited names resolve through the aliases list: a real name or spelling variant displays and counts under the artist name.",
  "credits": [
   {
    "title": "Easy On Me",
@@ -2143,43 +2143,43 @@
     "https://musicbrainz.org/release/e606731f-00fa-4c15-80d3-f1fe0f0729e6"
    ],
    "note": "Zara Larsson added as songwriter per Daegon decision 2026-12-26; other credits as verified for the song."
-  }
- ],
- "review": [
+  },
   {
    "title": "Without Me",
    "artist": "Halsey",
    "songwriters": [
-    "Ashley Frangipane",
-    "Brittany Amaradio",
+    "Halsey",
+    "Delacey",
     "Amy Allen",
     "Louis Bell",
     "Carl Rosen",
     "Miles Ale",
     "Justin Timberlake",
-    "Timothy Mosley",
+    "Timbaland",
     "Scott Storch"
    ],
    "producers": [
     "Louis Bell"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Without_Me_(Halsey_song)",
+    "https://www.youtube.com/watch?v=G8F-9bjxY4g",
+    "https://www.musicbusinessworldwide.com/who-is-the-biggest-hit-songwriter-working-today-2/",
     "https://music.apple.com/ae/song/without-me/1481418646",
     "https://www.discogs.com/release/12659006-Halsey-Without-Me"
    ],
-   "note": "Ashley Frangipane = Halsey; Brittany Amaradio = Delacey; Timothy Mosley = Timbaland. Timberlake/Mosley/Storch vêm da interpolação de 'Cry Me a River'. Divergência: Apple Music lista Carl Rosen sem Miles Ale, o single no Discogs lista Miles Ale sem Carl Rosen, e a descrição oficial no YouTube lista os dois (9 nomes, adotados aqui); o infobox atual da Wikipedia traz 'Kyle Burns' no lugar, sem respaldo nas outras fontes consultadas."
+   "note": "Resolved 2026-12-26: Carl Rosen and Miles Ale both credited (official publishing list has the 9 names); Kyle Burns, only in a Wikipedia infobox, excluded. Ashley Frangipane displays as Halsey, Brittany Amaradio as Delacey, Timothy Mosley as Timbaland."
   },
   {
    "title": "YES",
    "artist": "Louisa",
    "songwriters": [
-    "Andrew Bullimore",
-    "Camille Purcell",
+    "Bully",
+    "Kamille",
     "Chris Loco",
     "Frank Nobel",
     "Linus Nordstrom",
-    "Tauheed Epps"
+    "Matt Rad",
+    "2 Chainz"
    ],
    "producers": [
     "Chris Loco",
@@ -2189,11 +2189,11 @@
     "Richard Adlam"
    ],
    "sources": [
-    "https://www.discogs.com/release/11725481-Louisa-Johnson-Ft-2-Chainz-Yes",
-    "https://www.OfficialCharts.com/chart-news/just-say-yes-to-louisa-johnsons-new-single-first-listen-preview__22087/",
-    "https://www.qobuz.com/us-en/album/yes-louisa-feat-2-chainz/kbmvd0stnt7vc"
+    "https://www.qobuz.com/us-en/album/yes-louisa-feat-2-chainz/kbmvd0stnt7vc",
+    "https://www.deezer.com/us/album/58036522",
+    "https://www.discogs.com/release/11725481-Louisa-Johnson-Ft-2-Chainz-Yes"
    ],
-   "note": "Feat. 2 Chainz (Tauheed Epps); Andrew Bullimore = Bully; Camille Purcell = Kamille; Goldfingers é a dupla Frank Nobel e Linus Nordstrom. A imprensa da época resume a produção a Chris Loco, Goldfingers e Matt Rad, mas os créditos completos do single acrescentam Hal Ritson e Richard Adlam. Qobuz/Deezer expandem os nomes legais (Christopher Crowhurst, Victor Bolander, Carl Nordström) e acrescentam Matthew Radosevich (Matt Rad) como compositor, que o Discogs não lista entre os compositores."
+   "note": "Resolved 2026-12-26: Matt Rad is a songwriter (publishing credits as Matthew Radosevich). Andrew Bullimore displays as Bully, Camille Purcell as Kamille, Tauheed Epps as 2 Chainz."
   },
   {
    "title": "Despedida",
@@ -2209,28 +2209,29 @@
     "Malka"
    ],
    "sources": [
-    "https://pt.wikipedia.org/wiki/Rito_de_Pass%C3%A1",
-    "https://www.deezer.com/en/track/2652641022",
-    "https://www.discogs.com/pt_BR/release/15457244-MC-Tha-Rito-De-Pass%C3%A1"
+    "https://www.letras.mus.br/mc-tha/despedida/significado.html",
+    "https://www.qobuz.com/us-en/album/rito-de-passa-mc-tha/ho2rzewu3zwja",
+    "https://www.discogs.com/release/15457244-MC-Tha-Rito-De-Pass%C3%A1"
    ],
-   "note": "Divergência: encarte/vinil e Wikipedia creditam composição só a MC Tha e produção de Pedrowl com coprodução de Jaloo e Malka; Deezer/Qobuz/ECAD (publishing) creditam composição a Thais Dayane da Silva (MC Tha), Pedro Lima (Pedrowl) e Jaime de Souza Melo Júnior (Jaloo). Lista segue o publishing; revisar se o Awards quer só MC Tha como compositora."
+   "note": "Resolved 2026-12-26: registered authorship (ECAD/UBC) credits MC Tha, Pedrowl and Jaloo; the simplified liner note credits lyrics to MC Tha alone."
   },
   {
    "title": "Savage",
    "artist": "Megan Thee Stallion",
    "songwriters": [
-    "Megan Pete",
-    "Anthony White",
+    "Megan Thee Stallion",
+    "J. White Did It",
     "Bobby Session Jr."
    ],
    "producers": [
     "J. White Did It"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Savage_Remix",
-    "https://music.apple.com/kh/song/savage/1501739781"
+    "https://music.apple.com/kh/song/savage/1501734796",
+    "https://www.grammy.com/songs/savage/",
+    "https://en.wikipedia.org/wiki/Savage_Remix"
    ],
-   "note": "Versão original, sem o remix com Beyoncé. O texto da Wikipedia e derivados citam também Akeasha Boodie como compositora, mas infobox, Apple Music e partitura oficial creditam só os três listados; Akeasha ficou de fora e o caso está marcado incerto."
+   "note": "Resolved 2026-12-26: original version. Akeasha Boodie excluded, absent from official credits and the Grammy songwriter list. Megan Pete displays as Megan Thee Stallion, Anthony White as J. White Did It."
   },
   {
    "title": "XS",
@@ -2242,36 +2243,35 @@
     "Nate Campany"
    ],
    "producers": [
-    "Kyle Shearer",
-    "Chris Lyon",
-    "Valley Girl",
+    "Rina Sawayama",
     "Clarence Clarity",
-    "Rina Sawayama"
+    "Chris Lyon",
+    "Kyle Shearer",
+    "Valley Girl"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/XS_(song)",
-    "https://www.discogs.com/release/17534314-Rina-Sawayama-Sawayama?redirected=true",
-    "https://www.youtube.com/watch?v=_AtCqXjg_cM"
+    "https://www.discogs.com/release/17534314",
+    "https://en.wikipedia.org/wiki/Sawayama"
    ],
-   "note": "Produtores divergem por fonte: infobox da Wikipedia traz Kyle Shearer, Chris Lyon e Valley Girl; metadados oficiais do YouTube e vinil trazem os cinco listados; o CD credita só Kyle Shearer na faixa. Lista segue metadados oficiais/vinil."
+   "note": "Resolved 2026-12-26: full liner credits (vinyl/deluxe) with Clarence Clarity and Rina Sawayama producing, over the truncated CD and infobox lists."
   },
   {
    "title": "TRELLAS",
    "artist": "Bad Bunny",
    "songwriters": [
-    "Benito Antonio Martínez Ocasio",
-    "Marco Daniel Borrero",
-    "Mick Coogan"
+    "Bad Bunny",
+    "Mag",
+    "La Paciencia"
    ],
    "producers": [
     "Mag"
    ],
    "sources": [
-    "https://es.wikipedia.org/wiki/El_%C3%BAltimo_tour_del_mundo",
+    "https://www.easysong.com/search/songs/song-copyright-holder-information.aspx?s=2494522",
     "https://muso.ai/track/0b0dfdb6-16f6-4b64-af61-52c0f5e225e2",
-    "https://www.letras.com/bad-bunny/trellas/significado.html"
+    "https://en.wikipedia.org/wiki/El_%C3%9Altimo_Tour_Del_Mundo"
    ],
-   "note": "Faixa de El Último Tour Del Mundo (não de YHLQMDLG). Tracklist da Wikipedia e publishing ECAD creditam só Martínez e Borrero (Mag); bases de créditos de streaming acrescentam Mick Coogan como compositor e o Muso também La Paciencia. Lista inclui Coogan e está marcada incerta."
+   "note": "Resolved 2026-12-26: publishing registration lists Benito Antonio Martínez Ocasio, Marco Daniel Borrero (Mag) and Roberto José Rosado Torres (La Paciencia). Mick Coogan, guitarist, is not a registered author."
   },
   {
    "title": "Ultra Som",
@@ -2285,23 +2285,24 @@
     "BMT"
    ],
    "sources": [
+    "https://www.letras.mus.br/pabllo-vittar/ultra-som/",
     "https://www.qobuz.com/us-en/album/batidao-tropical-pabllo-vittar/g9o9r7wzwcepc",
-    "https://www.letras.mus.br/pabllo-vittar/ultra-som/"
+    "https://www.discogs.com/pt_BR/release/28356448-Banda-Ravelly-Banda-Ravelly-Ao-Vivo"
    ],
-   "note": "Regravação da Banda Ravelly. Streaming credita Maxsandro e Vanda/Sandra Raveli; registro ECAD/UBC traz Israel Ravelly (Alexsandro Diogo da Silva) e Vanda Ravelly (Vandenira de Nazare Oliveira Alves). BMT = Brabo Music Team."
+   "note": "Resolved 2026-12-26: Maxsandro (registered as Israel Ravelly) and Vanda Ravelly; 'Sandra Raveli' in streaming metadata is a wrong variant."
   },
   {
    "title": "Woman",
    "artist": "Doja Cat",
    "songwriters": [
-    "Amala Zandile Dlamini",
-    "Jidenna Mobisson",
+    "Doja Cat",
+    "Jidenna",
     "Lydia Asrat",
-    "David Sprecher",
+    "Yeti Beats",
     "Linden Jay",
     "Aaron Horn",
-    "Ainsley Jones",
-    "Łukasz Gottwald"
+    "Aynzli Jones",
+    "Dr. Luke"
    ],
    "producers": [
     "Linden Jay",
@@ -2310,31 +2311,36 @@
     "Aynzli Jones"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Woman_(Doja_Cat_song)",
-    "https://www.qobuz.com/gb-en/album/planet-her-deluxe-doja-cat/ctgbr0tvyr2wc",
-    "https://musicbrainz.org/release/1a3e39b4-562a-43d4-ac12-b1bf466abb11"
+    "https://www.qobuz.com/us-en/album/planet-her-explicit-doja-cat/bav6na7fengpb",
+    "https://metadata.usethirdchair.com/works/WB8IVZ",
+    "https://www.ascap.com/news-events/awards/2023/pop-awards",
+    "https://musicbrainz.org/release/a2cb268e-bb53-4276-9f23-9d37f138c270"
    ],
-   "note": "Wikipedia/Qobuz listam 7 compositores sem Łukasz Gottwald; MusicBrainz (dados de publishing) inclui Gottwald como 8º. Aynzli/Ainsley Jones é co-produtora; Crate Classics inclui Aaron Horn."
+   "note": "Resolved 2026-12-26: release credits and publishing registries each omit one name; the union of 8 songwriters is the registered authorship, including Dr. Luke (Łukasz Gottwald) and Lydia Asrat."
   },
   {
    "title": "X",
    "artist": "Tinashe",
    "songwriters": [
-    "Tinashe Jorgensen Kachingwe",
-    "Jeremy Felton",
-    "Drew Love"
+    "Tinashe",
+    "Jeremih",
+    "Drew Love",
+    "Hitmaka",
+    "Go Grizzly",
+    "Chrishan",
+    "Marii Beatz"
    ],
    "producers": [
     "Hitmaka",
     "Chrishan",
-    "Mari Beatz"
+    "Marii Beatz"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/333_(Tinashe_album)",
-    "https://music.apple.com/cv/song/x-feat-jeremih/1840969295",
-    "https://muso.ai/track/3fa8a34d-7969-4b14-8acb-1818f8d76e88"
+    "https://www.astrorights.com/iswc/T3096235988",
+    "https://muso.ai/track/3fa8a34d-7969-4b14-8acb-1818f8d76e88",
+    "https://music.apple.com/cv/song/x-feat-jeremih/1840969295"
    ],
-   "note": "Feat. Jeremih (Jeremy Felton). Wikipedia (créditos Tidal) e Apple Music listam 3 compositores; Muso adiciona Hitmaka, Go Grizzly, Chrishan e Marii Beatz como compositores."
+   "note": "Resolved 2026-12-26: ISWC registration lists the 7 authors; streaming credits name only the 3 lead authors and list the rest as producers."
   },
   {
    "title": "melhor sozinha",
@@ -2351,11 +2357,11 @@
     "Nave"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Melhor_Sozinha",
     "https://music.apple.com/gb/song/melhor-sozinha/1582190502",
-    "https://observatoriodosfamosos.com.br/musica/luisa-sonza-lanca-clipes-de-melhor-sozinha-e-vip"
+    "https://www.we4music.com.br/en/music/producers/douglas-moda",
+    "https://en.wikipedia.org/wiki/Doce_22"
    ],
-   "note": "Apple Music e imprensa creditam Douglas Moda e Nave na produção; Wikipedia credita We4 Music. Nave = Nave Beatz."
+   "note": "Resolved 2026-12-26: producers are Douglas Moda and Nave; We4 Music is their production company, not a credited person."
   },
   {
    "title": "Cê me viu ontem",
@@ -2373,17 +2379,18 @@
    ],
    "sources": [
     "https://www.vagalume.com.br/jovem-dionisio/ce-me-viu-ontem.html",
-    "https://www.qobuz.com/br-pt/album/acorda-pedrinho-jovem-dionisio/isstc1dhhnida"
+    "https://www.qobuz.com/br-pt/album/acorda-pedrinho-jovem-dionisio/isstc1dhhnida",
+    "https://www.deezer.com/en/album/273274162"
    ],
-   "note": "Registro ECAD/UBC lista os 5 integrantes como compositores; créditos de streaming (Deezer/Qobuz) listam só Gabriel Dunajski Mendes. Produtores segundo Qobuz."
+   "note": "Resolved 2026-12-26: ECAD/UBC registration credits the 5 band members as authors; streaming metadata naming only Gabriel is a distribution omission."
   },
   {
    "title": "Alibi",
    "artist": "Sevdaliza",
    "songwriters": [
-    "Sevda Alizadeh",
+    "Sevdaliza",
     "Pabllo Vittar",
-    "Yseult Onguenet",
+    "Yseult",
     "Mathias Janmaat",
     "Rodrigo Gorky",
     "Number Teddie",
@@ -2400,19 +2407,18 @@
     "Mucky"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Alibi_(Sevdaliza,_Pabllo_Vittar_and_Yseult_song)",
-    "https://sevdaliza.bandcamp.com/track/alibi-ft-pabllo-vittar-yseult",
-    "https://www.deezer.com/us/track/3001247661",
-    "https://credits.fm/isrc/NL47E2400004"
+    "https://www.letras.mus.br/pabllo-vittar/alibi-feat-sevdaliza-e-yseult/significado.html",
+    "https://credits.fm/isrc/NL47E2400004",
+    "https://en.wikipedia.org/wiki/Alibi_(Sevdaliza,_Pabllo_Vittar_and_Yseult_song)"
    ],
-   "note": "Com Pabllo Vittar e Yseult. Divergência: Bandcamp oficial e Deezer listam 11 compositores (sem Raf Rubens); o registro ISWC (credits.fm) e o Muso incluem Raf Rubens, por isso ele entra na lista marcado como incerto. Mucky = Reynard Bargmann, produção adicional no Bandcamp; Number Teddie = Geovanne Lucas da Silva Aranha; Rodrigo Gorky = Rodrigo Pereira Vilela Antunes."
+   "note": "Resolved 2026-12-26: ECAD and ISWC registrations list the 12 authors including Raf Rubens; the 11-name streaming list is a metadata omission."
   },
   {
    "title": "16 CARRIAGES",
    "artist": "Beyoncé",
    "songwriters": [
     "Beyoncé",
-    "Atia Boggs",
+    "Ink",
     "Dave Hamelin",
     "Raphael Saadiq"
    ],
@@ -2424,33 +2430,33 @@
     "Stuart White"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/16_Carriages",
-    "https://music.beyonce.com/",
-    "https://www.qobuz.com/us-en/album/16-carriages-beyonce/y5d2pyos9ne9a"
+    "http://www.vagalume.com.br/beyonce/16-carriages.html",
+    "https://hiphopmagz.com/beyonce-shares-full-credits-for-new-album-cowboy-carter/",
+    "https://en.wikipedia.org/wiki/16_Carriages"
    ],
-   "note": "Site oficial da Beyoncé (créditos de Cowboy Carter) e Qobuz creditam 4 compositores; o infobox atual da Wikipedia adiciona Stephanie Mensah sem respaldo nessas fontes, por isso ela ficou fora e o item está marcado como incerto. Ink = Atia Boggs; Raphael Saadiq e Stuart White são produção adicional."
+   "note": "Resolved 2026-12-26: official album credits and ECAD registration list the 4 songwriters; Stephanie Mensah, only in a Wikipedia infobox, excluded. Ink is Atia Boggs."
   },
   {
    "title": "Austin",
    "artist": "Dasha",
    "songwriters": [
-    "Anna Dasha Novotny",
+    "Dasha",
     "Adam Wendler",
     "Cheyenne Rose Arnspiger",
-    "Kenneth Travis Heidelman",
-    "David Le Roy",
-    "Jean-Christophe Belval"
+    "Travis Heidelman"
    ],
    "producers": [
     "Travis Heidelman"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Austin_(Dasha_song)",
-    "https://www.deezer.com/en/artist/427388"
+    "https://isrc.fm/USWB12401403",
+    "https://music.apple.com/us/song/austin/1795717458",
+    "https://www.officialcharts.com/songs/dasha-austin/"
    ],
-   "note": "Créditos de streaming (Deezer) listam só os 4 primeiros compositores; a Wikipedia inclui também David Le Roy e Jean-Christophe Belval (provável crédito de interpolação), incluídos aqui com incerteza marcada. Título completo: 'Austin (Boots Stop Workin')'."
+   "note": "Resolved 2026-12-26: ISWC registration and release credits list the 4 songwriters; David Le Roy and Jean-Christophe Belval have no official interpolation credit and are excluded."
   }
  ],
+ "review": [],
  "albumCredits": [
   {
    "title": "Dua Lipa",
@@ -4566,9 +4572,7 @@
     "https://www.qobuz.com/us-en/album/you-seem-pretty-sad-for-a-girl-so-in-love-olivia-rodrigo/mgr5l4z0z3r5u"
    ],
    "note": "Edição 2026. Álbum real, lançado em 12/06/2026. Rodrigo escreve todas as faixas; Nigro produz todas, Jim-E Stack coproduz 'purple', Noah Conrad é coprodutor de 'less' e Mike Wise de 'expectations', conforme encarte via Discogs e créditos do Qobuz."
-  }
- ],
- "albumReview": [
+  },
   {
    "title": "Rainbow",
    "artist": "Kesha",
@@ -4579,7 +4583,7 @@
     "Drew Pearson",
     "Stephen Wrabel",
     "Cara Salimando",
-    "Eric Frederic",
+    "Ricky Reed",
     "Jonny Price",
     "Pebe Sebert",
     "Ryan Lewis",
@@ -4587,7 +4591,10 @@
     "Ben Abraham",
     "Justin Tranter",
     "Rick Nowels",
-    "Hugh Moffatt"
+    "Rogét Chahayed",
+    "Hugh Moffatt",
+    "Claire Wilkinson",
+    "Nathan Chapman"
    ],
    "producers": [
     "Kesha",
@@ -4604,31 +4611,32 @@
     "Pebe Sebert"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Rainbow_(Kesha_album)",
-    "https://www.qobuz.com/us-en/album/rainbow-kesha/ba4h2x03jdqaa"
+    "https://www.qobuz.com/us-en/album/rainbow-kesha/ba4h2x03jdqaa",
+    "http://www.deezer.com/en/album/45834592",
+    "https://www.discogs.com/release/10677082-Kesha-Rainbow"
    ],
-   "note": "Produtores confirmados na infobox da Wikipedia. Compositores principais confirmados por faixa nas fontes acessadas (Kesha co-escreveu todas menos uma), mas a lista completa por faixa de Boots, Godzilla e Spaceship não foi confirmada integralmente nas fontes consultadas; revisar contra o encarte antes de fechar."
+   "note": "Resolved 2026-12-26: complete songwriter list of the 14 standard tracks, including Boots, Godzilla and Spaceship. Eric Frederic displays as Ricky Reed."
   },
   {
    "title": "ANTI-HERÓI",
    "artist": "Jão",
    "songwriters": [
     "Jão",
-    "Los Brasileiros",
+    "Los Brasileros",
     "Pedro Tófani",
     "André Jordão",
     "Pedro Calais"
    ],
    "producers": [
     "Jão",
-    "Los Brasileiros",
+    "Los Brasileros",
     "Paul Ralphes"
    ],
    "sources": [
-    "https://pt.wikipedia.org/wiki/Anti-Her%C3%B3i_(%C3%A1lbum)",
-    "https://boomerangmusic.com.br/jao-lanca-anti-heroi-seu-segundo-album/"
+    "https://boomerangmusic.com.br/jao-lanca-anti-heroi-seu-segundo-album/",
+    "https://pt.wikipedia.org/wiki/Anti-Her%C3%B3i_(%C3%A1lbum)"
    ],
-   "note": "Edição padrão (10 faixas). Divergência: a ficha técnica divulgada pela Universal/Head Media credita autores adicionais em algumas faixas (ex.: Pedro Tófani e Los Brasileiros em 'Fim de Festa', onde a Wikipedia lista só Jão; membros dos Los Brasileiros nomeados individualmente em 'Essa Eu Fiz pro Nosso Amor'). Lista acima segue a lista de faixas da Wikipedia."
+   "note": "Resolved 2026-12-26: Universal/Head Media technical sheet of the 10 standard tracks; Dan Valbusa, Pedro Dash and Marcelinho Ferraz are the members of Los Brasileros, credited collectively."
   },
   {
    "title": "Rito de Passá",
@@ -4645,17 +4653,27 @@
     "Ubunto"
    ],
    "sources": [
+    "https://www.discogs.com/pt_BR/release/15457244-MC-Tha-Rito-De-Pass%C3%A1",
     "https://pt.wikipedia.org/wiki/Rito_de_Pass%C3%A1",
-    "https://www.discogs.com/release/15457244-MC-Tha-Rito-De-Pass%C3%A1"
+    "https://www.qobuz.com/us-en/album/rito-de-passa-mc-tha/ho2rzewu3zwja"
    ],
-   "note": "Encarte do vinil (via Discogs) e Wikipedia creditam todas as faixas a MC Tha. Porém metadados de streaming (Deezer/Qobuz) listam compositores adicionais em algumas faixas (ex.: Aristides Augusto do Nascimento Junior na faixa-título; Pedro Lima, Jaime de Souza Melo Júnior e Felipe Cordeiro em outras), divergência não resolvida. Produtores incluem co-produtores creditados no encarte."
+   "note": "Resolved 2026-12-26: liner and official credits name MC Tha as sole songwriter of the 10 tracks; extra names in streaming metadata are editorial splits naming the producers."
   },
   {
    "title": "Roteiro Pra Aïnouz, Vol. 2",
    "artist": "Don L",
    "songwriters": [
     "Don L",
-    "Tasha & Tracie"
+    "Nave",
+    "Gp",
+    "808 Luke",
+    "Bruno Britto",
+    "Daniel Ganjaman",
+    "Tasha & Tracie",
+    "Lorentz",
+    "WillsBife",
+    "Deryck Cabrera",
+    "Mahmundi"
    ],
    "producers": [
     "Don L",
@@ -4670,10 +4688,10 @@
     "Mahmundi"
    ],
    "sources": [
-    "https://pt.wikipedia.org/wiki/Roteiro_Pra_A%C3%AFnouz,_Vol._2",
-    "https://www.qobuz.com/ie-en/album/roteiro-pra-ainouz-don-l/l1jec9gfqpfga"
+    "https://www.qobuz.com/ie-en/album/roteiro-pra-ainouz-don-l/l1jec9gfqpfga",
+    "https://pt.wikipedia.org/wiki/Roteiro_Pra_A%C3%AFnouz,_Vol._2"
    ],
-   "note": "Divergência de fonte: a tabela de faixas da Wikipedia PT, referenciada ao Spotify, credita composição quase só a Don L, com Tasha & Tracie em uma faixa, enquanto os metadados do Qobuz creditam também Nave, Gp, Daniel Ganjaman, Bruno Britto e 808 Luke como compositores em faixas específicas. Produtores seguem a tabela de faixas. Revisar contra encarte ou créditos oficiais por faixa antes de fechar compositores."
+   "note": "Resolved 2026-12-26: official per-track author credits include the beatmakers as songwriters, beyond the lyrics-only column."
   },
   {
    "title": "Escândalo Íntimo",
@@ -4692,8 +4710,7 @@
     "Bruno Caliman",
     "Aisha",
     "André Jordão",
-    "Dan Ferreira",
-    "Carlos Bezerra"
+    "Lucas Vaz"
    ],
    "producers": [
     "Douglas Moda",
@@ -4701,97 +4718,97 @@
     "Roy Lenzo",
     "Jonathan \"Yoni\" Asperil",
     "Jahnei Clarke",
-    "Mason Sacks",
     "Ariana Wong",
     "Tk Kayembe",
+    "Mason Sacks",
     "Papatinho",
     "Carlos Bezerra"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Esc%C3%A2ndalo_%C3%8Dntimo",
+    "https://www.qobuz.com/be-nl/album/escandalo-intimo-luisa-sonza/l1tyd709ht39b",
     "https://pt.wikipedia.org/wiki/Esc%C3%A2ndalo_%C3%8Dntimo",
     "https://www.deezer.com/br/album/480890205"
    ],
-   "note": "Lista completa de compositores/produtores por faixa passa de 25 nomes; listados recorrentes/principais da edição padrão. Divergência: infobox EN/PT traz só 5 produtores e omite produtores de faixa (ex. Mason Sacks, Papatinho); edição deluxe posterior adiciona faixas/créditos. Confirmar se o Awards usa padrão ou deluxe."
+   "note": "Resolved 2026-12-26: standard 24-track edition, without the 2024 deluxe. Full songwriter list passes 50 names; recurring songwriters in 3 or more tracks are listed."
   },
   {
    "title": "COWBOY CARTER",
    "artist": "Beyoncé",
    "songwriters": [
     "Beyoncé",
-    "Camaron Ochs",
-    "Raphael Saadiq",
-    "Atia Boggs (Ink)",
     "The-Dream",
     "Jay-Z",
-    "Tyler Johnson",
+    "Camaron Ochs",
+    "Dave Hamelin",
+    "Ryan Beatty",
+    "Raphael Saadiq",
+    "Leah Nardos Takele",
     "Derek Dixie",
-    "Jon Batiste",
+    "Mamii",
+    "Tyler Johnson",
+    "Dixson",
+    "Ink",
+    "Jack Rochon",
+    "Elizabeth Lowell Boland",
     "Dolly Parton",
-    "John Lennon",
-    "Paul McCartney",
-    "Miley Cyrus",
-    "No I.D. (Ernest Wilson)"
+    "Chuck Berry",
+    "Khirye Tyler",
+    "Jeff Gitelman",
+    "Shaboozey",
+    "Sounwave"
    ],
    "producers": [
     "Beyoncé",
-    "070 Shake",
-    "BAH",
-    "Jon Batiste",
-    "Cadenza",
-    "Cam",
-    "Miley Cyrus",
-    "D.A. Got That Dope",
-    "Derek Dixie",
-    "Dixson",
-    "Ian Fitchuk",
-    "Harry Edwards",
-    "Shawn Everett",
-    "Nathan Ferraro",
-    "Ink",
-    "Tyler Johnson",
-    "Paul McCartney",
-    "No I.D.",
-    "Nova Wav",
     "Dave Hamelin",
-    "Killah B",
-    "Nick Kobe",
-    "Mamii",
-    "Simon Mårtensson",
-    "Pharrell Williams",
-    "Jack Ro",
-    "Raphael Saadiq",
-    "Sean Solymar",
-    "Sounwave",
-    "Swizz Beatz",
     "The-Dream",
-    "Khirye Tyler"
+    "Jack Rochon",
+    "Mamii",
+    "No I.D.",
+    "Jon Batiste",
+    "Paul McCartney",
+    "Ink",
+    "Killah B",
+    "Nathan Ferraro",
+    "Raphael Saadiq",
+    "Cam",
+    "Simon Mårtensson",
+    "Swizz Beatz",
+    "Shawn Everett",
+    "Michael Pollack",
+    "Miley Cyrus",
+    "BAH",
+    "Marcus Reddick",
+    "D.A. Got That Dope",
+    "Pharrell Williams"
    ],
    "sources": [
+    "https://hiphopmagz.com/beyonce-shares-full-credits-for-new-album-cowboy-carter/",
     "https://en.wikipedia.org/wiki/Cowboy_Carter",
-    "https://uproxx.com/music/beyonce-cowboy-carter-credits-producers-features/"
+    "https://www.grammy.com/news/2025-grammys-nominations-full-winners-nominees-list/"
    ],
-   "note": "27 faixas, dezenas de compositores (covers, samples e interpolações) e produtores; compositores listados são principais/recorrentes. Divergência: créditos por faixa incluem produtores fora do infobox (ex. Hit-Boy, Stuart White, Kuk Harrell, Jack Rochon). Revisar critério antes de publicar como lista fechada."
+   "note": "Resolved 2026-12-26: dozens of songwriters across 27 tracks; recurring songwriters in 2 or more tracks are listed. Producers are the main production credits; co-production, additional and vocal production excluded."
   },
   {
    "title": "Funk Generation",
    "artist": "Anitta",
    "songwriters": [
-    "Anitta (Larissa de Macedo Machado)",
+    "Anitta",
     "Melony Nathalie Redondo",
     "Samantha María Camara",
+    "DJ Gabriel do Borel",
+    "Márcio Arantes",
     "Gorky",
     "Zebu",
     "Maffalda",
     "Pablo Bispo",
-    "Márcio Arantes",
-    "DJ Gabriel do Borel",
-    "Diplo",
     "Laudz",
     "Zegon",
-    "Sam Smith",
-    "DENNIS",
-    "Pedro Sampaio"
+    "Pedro Wider Malcher",
+    "Diplo",
+    "Liana Banks",
+    "Benjamin Falik",
+    "Jorge Luis Perez Jr.",
+    "Elvin Jesus Roubert Rodríguez"
    ],
    "producers": [
     "Márcio Arantes",
@@ -4812,10 +4829,11 @@
     "Tropkillaz"
    ],
    "sources": [
+    "https://www.anittafunkgenerationcredits.com/",
     "https://en.wikipedia.org/wiki/Funk_Generation",
-    "https://www.anittafunkgenerationcredits.com/"
+    "https://www.discogs.com/release/31066721-Anitta-Funk-Generation"
    ],
-   "note": "Compositores completos por faixa passam de 25; listados principais/recorrentes. Divergência menor: créditos por faixa incluem produção adicional/vocal fora do infobox (ex. Dee Mad, Jean Rodriguez). Confirmar se entram no crédito principal."
+   "note": "Resolved 2026-12-26: full songwriter list passes 25 names; recurring songwriters in 2 or more tracks are listed. Additional and vocal production excluded from producers."
   },
   {
    "title": "Coisas Naturais",
@@ -4827,36 +4845,36 @@
     "Matheus Bragança",
     "Gaia",
     "Nenny",
-    "Epico",
     "Kidonov",
-    "Adieu",
-    "Enzo Di Carlo",
-    "Angela",
-    "Benito Muñoz",
-    "Charlie",
+    "Epico",
     "Gabriel Duarte",
-    "Jose Barbosa",
-    "Luis Ángel",
     "Omar Roldán",
-    "Tino Gomes"
+    "Benito Muñoz",
+    "Luis Ángel",
+    "Tino Gomes",
+    "Charlie",
+    "Angela",
+    "Jose Barbosa",
+    "Enzo Di Carlo",
+    "Adieu"
    ],
    "producers": [
     "Janluska",
     "Gabriel Duarte",
     "Marina Sena",
-    "Epico",
-    "Kidonov",
     "Adieu",
     "Enzo Di Carlo",
-    "Çantarmata",
+    "Epico",
+    "Kidonov",
+    "Çantamarta",
     "André Oliva"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Coisas_Naturais",
+    "https://www.qobuz.com/gb-en/album/coisas-naturais-marina-sena/djdpookguy1uc",
     "https://www.discogs.com/release/34968116-Marina-Sena-Coisas-Naturais",
-    "https://www.qobuz.com/dk-en/album/coisas-naturais-marina-sena/djdpookguy1uc"
+    "https://www.deezer.com/br/album/730003741"
    ],
-   "note": "Edição 2025. Divergência de nomes: a Wikipedia lista 'André Oliveira' e 'Matheus Guimarães', enquanto encarte/Discogs e Qobuz creditam André Oliva e Matheus Bragança; adotados os do encarte. Infobox resume produtores a Janluska, Gabriel Duarte e Marina Sena, mas a lista de faixas credita também Epico, Kidonov, Adieu, Enzo Di Carlo, Çantarmata e André Oliva em faixas específicas."
+   "note": "Resolved 2026-12-26: complete list of 18 songwriters; André Oliva and Matheus Bragança confirmed by liner and streaming credits against Wikipedia variants. Group spelling is Çantamarta."
   },
   {
    "title": "Rock Doido",
@@ -4869,7 +4887,7 @@
     "Helô Duran",
     "JV",
     "André Fonseca Guimarães",
-    "Walter Ándre",
+    "Gotye",
     "Luiz Bonfá",
     "Lucas Gouvêa",
     "Edinho Moraes",
@@ -4878,17 +4896,18 @@
    ],
    "producers": [
     "Gaby Amarantos",
-    "Guilherme Takshy",
-    "Naré",
     "MGZD",
+    "DJ Baby Plus Size",
+    "DJ Meury",
+    "DJ Iran",
     "Félix Robatto"
    ],
    "sources": [
-    "https://pt.wikipedia.org/wiki/Rock_Doido_(%C3%A1lbum)",
+    "https://www.qobuz.com/us-en/album/rock-doido-gaby-amarantos/opvqm278ykieb",
     "https://www.youtube.com/watch?v=g-SIWltur3A",
-    "https://www.bregapop.com/video/gaby-amarantos/12826-gaby-amarantos-carregador-de-aparelhagem-versao-um-pouco-estendida"
+    "https://www.deezer.com/br/album/808026301"
    ],
-   "note": "Edição 2025. Divergência na forma de creditar a produção: Wikipedia infobox traz Gaby Amarantos, Guilherme Takshy e Naré (Altar Sonoro); a ficha técnica oficial do filme no YouTube credita 'Produção Musical: MGZD e Gaby Amarantos', e 'Carregador de Aparelhagem' adiciona Félix Robatto. Pode haver sobreposição entre MGZD e os nomes individuais, não resolvida pelas fontes. Lista de compositores da Wikipedia (referenciada ao Apple Music) também é estranha em 'Foguinho' (Helô Duran duplicada, sem Gotye), por isso review."
+   "note": "Resolved 2026-12-26: complete list of 13 songwriters; Gotye is credited as Walter Ándre in Foguinho. MGZD is the trio Baka, Dedé Santaklaus and Cido, credited collectively as producer; Guilherme Takshy and Naré are audiovisual direction, not track producers."
   },
   {
    "title": "EQUILIBRIVM",
@@ -4898,7 +4917,7 @@
     "KING Saints",
     "Jenni Mosello",
     "Bárbara Dias",
-    "Carolina Marcílio",
+    "Carolina Marcilio",
     "Elana Dara",
     "Iuri Rio Branco",
     "Melly Araújo",
@@ -4910,30 +4929,30 @@
    "producers": [
     "Gabriel Duarte",
     "Janluska",
-    "Julio Raposo",
-    "Uiliam Pimenta",
     "Pepê Santos",
+    "Uiliam Pimenta",
+    "Julio Raposo",
     "Magary Lord",
-    "Paulo Bass",
     "Samir Trindade",
+    "Paulo Bass",
     "Iuri Rio Branco",
     "Daramola",
-    "John Leone",
+    "JonTheProducer",
     "Mazzarri",
     "Richard Camacho",
     "Robert Molina",
-    "Carlos do Complexo",
     "Papatinho",
-    "DJ 2F",
+    "Carlos do Complexo",
     "Shakira",
     "Los Brasileros",
     "Marcelo Delamare"
    ],
    "sources": [
-    "https://pt.wikipedia.org/wiki/Equilibrium_(%C3%A1lbum_de_Anitta)",
-    "https://www.deezer.com/br/album/961097241"
+    "https://www.qobuz.com/nz-en/album/equilibrivm-anitta/znxnu7tidj2vq",
+    "https://www.deezer.com/en/album/961097241",
+    "https://en.wikipedia.org/wiki/Equilibrium_(Anitta_album)"
    ],
-   "note": "Edição 2026. Álbum real, lançado em 16/04/2026. Lista completa de compositores passa de 25 nomes; listados só os recorrentes com 3 ou mais faixas. Review porque a lista de faixas da Wikipedia usa nomes abreviados/ambíguos (Saints, Duarte, Branco, Marcílio) e diverge dos créditos adaptados do Tidal em pontos como DJ 2F (só nos créditos, faixas 11-12) e a numeração da faixa com Shakira; produtores seguem a seção de créditos do Tidal."
+   "note": "Resolved 2026-12-26: dozens of per-track songwriters; recurring songwriters in 3 or more tracks are listed. DJ 2F is mixing engineer only, not a producer; John Leone displays as JonTheProducer."
   },
   {
    "title": "WOR$T GIRL IN AMERICA",
@@ -4944,7 +4963,10 @@
     "Kyle Shearer",
     "Austin Corona",
     "Wyatt Bernard",
-    "Jacob Rabitsch",
+    "Matthew Benthall",
+    "Medasin",
+    "Myles Martin",
+    "Jakob Rabitsch",
     "Marvy Ayy",
     "Jordan Palmer",
     "Jeremy Malvin",
@@ -4964,6 +4986,7 @@
     "Valley Girl",
     "Austin Corona",
     "Wyatt Bernard",
+    "Hamish",
     "Yakob",
     "Marvy Ayy",
     "Jordan Palmer",
@@ -4976,15 +4999,1611 @@
     "Owen Jackson",
     "Jawn Legend",
     "Callie Reiff",
-    "Miles Comaskey",
     "Ben Darwish",
     "Phil Scully"
    ],
    "sources": [
-    "https://en.wikipedia.org/wiki/Worst_Girl_in_America",
-    "https://musicbrainz.org/release/cef90e91-c3a9-4868-aa2e-d956584b5a90"
+    "https://www.discogs.com/release/36896418-Slayyyter-Wort-Girl-In-America",
+    "https://www.qobuz.com/ca-en/album/wort-girl-in-america-slayyyter/voi6vtydrimou",
+    "https://musicbrainz.org/release/fb57ba5e-0129-4cd2-bba7-59955ce7398d"
    ],
-   "note": "Edição 2026. Álbum real, lançado em 27/03/2026. Review por divergência: o infobox da Wikipedia resume produtores a Austin Corona, Hamish, Owen Jackson, Valley Girl, Wyatt Bernard e Yakob, mas a lista de faixas credita muitos outros e não inclui Hamish; o MusicBrainz ainda adiciona Hamish, Medasin e Myles Martin em 'Cannibalism!'. Listas acima seguem a lista de faixas da Wikipedia."
+   "note": "Resolved 2026-12-26: complete list of 23 songwriters from liner and streaming credits, including Matthew Benthall, Medasin and Myles Martin on CANNIBALISM!. Hamish is Matthew Benthall's stage name; Miles Comaskey is not a producer."
+  }
+ ],
+ "albumReview": [],
+ "videoCredits": [
+  {
+   "title": "Angel",
+   "artist": "Fifth Harmony",
+   "directors": [
+    "David Camarena"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Angel_(Fifth_Harmony_song)",
+    "https://www.justjared.com/2017/08/11/fifth-harmony-debut-angel-music-video-watch-here/"
+   ]
+  },
+  {
+   "title": "Havana",
+   "artist": "Camila Cabello",
+   "directors": [
+    "Dave Meyers"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Havana_(Camila_Cabello_song)",
+    "https://www.thefader.com/2017/10/24/camila-cabello-havana-video-young-thug"
+   ],
+   "note": "Official video; the later vertical video by Sam Lecca is a separate piece."
+  },
+  {
+   "title": "Look What You Made Me Do",
+   "artist": "Taylor Swift",
+   "directors": [
+    "Joseph Kahn"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taylor_Swift_videography",
+    "https://www.nme.com/news/music/watch-taylor-swifts-new-music-video-for-look-what-you-made-me-do-2129560"
+   ]
+  },
+  {
+   "title": "New Rules",
+   "artist": "Dua Lipa",
+   "directors": [
+    "Henry Scholfield"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/New_Rules",
+    "https://www.wmg.com/news/breakthrough-artist-dua-lipa-lands-first-number-one-single-uk-ireland-new-rules-27631"
+   ]
+  },
+  {
+   "title": "Sua Cara",
+   "artist": "Major Lazer",
+   "directors": [
+    "Bruno Ilogti"
+   ],
+   "sources": [
+    "https://imvdb.com/video/major-lazer/sua-cara",
+    "https://pt.wikipedia.org/wiki/Sua_Cara"
+   ],
+   "note": "Giovanni Bianco is art direction, not co-direction."
+  },
+  {
+   "title": "DDU-DU DDU-DU",
+   "artist": "BLACKPINK",
+   "directors": [
+    "Seo Hyun-seung"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/How_You_Like_That",
+    "https://www.soompi.com/article/1280793wpp/blackpink-korean-artist-make-rolling-stones-10-best-music-videos-2018-list"
+   ]
+  },
+  {
+   "title": "FAKE LOVE",
+   "artist": "BTS",
+   "directors": [
+    "Yong Seok Choi"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fake_Love_(BTS_song)",
+    "https://www.youtube.com/watch?v=7C2z4GqqS5E"
+   ],
+   "note": "Credited as YongSeok Choi (Lumpens)."
+  },
+  {
+   "title": "no tears left to cry",
+   "artist": "Ariana Grande",
+   "directors": [
+    "Dave Meyers"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/No_Tears_Left_to_Cry",
+    "https://www.universalmusic.ca/2018/04/20/ariana-grande-releases-no-tears-left-cry-today/"
+   ]
+  },
+  {
+   "title": "Problema Seu",
+   "artist": "Pabllo Vittar",
+   "directors": [
+    "João Monteiro",
+    "Fernando Moraes"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Problema_Seu",
+    "https://www.youtube.com/watch?v=VAgE9p-1zpo"
+   ],
+   "note": "Directed by the duo Os Primos."
+  },
+  {
+   "title": "thank u, next",
+   "artist": "Ariana Grande",
+   "directors": [
+    "Hannah Lux Davis"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thank_U,_Next_(song)",
+    "https://imvdb.com/video/ariana-grande/thank-u-next"
+   ]
+  },
+  {
+   "title": "7 rings",
+   "artist": "Ariana Grande",
+   "directors": [
+    "Hannah Lux Davis"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/7_Rings",
+    "https://www.grammy.com/news/ariana-grandes-7-rings-video-earns-biggest-youtube-debut-2019"
+   ]
+  },
+  {
+   "title": "bad guy",
+   "artist": "Billie Eilish",
+   "directors": [
+    "Dave Meyers"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bad_Guy_(Billie_Eilish_song)",
+    "https://www.universalmusic.ca/2019/03/29/billie-eilish-releases-debut-album-when-we-all-fall-asleep-where-do-we-go-new-single-and-video-for-bad-guy-today/"
+   ]
+  },
+  {
+   "title": "KILL THIS LOVE",
+   "artist": "BLACKPINK",
+   "directors": [
+    "Seo Hyun-seung"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kill_This_Love_(song)",
+    "https://hypebeast.com/2019/4/blackpink-kill-this-love-music-video-track-release-listen-now"
+   ]
+  },
+  {
+   "title": "Shameless",
+   "artist": "camila Cabello",
+   "directors": [
+    "Henry Scholfield"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shameless_(Camila_Cabello_song)",
+    "https://lbbonline.com/news/camila-cabello-explores-burning-desire-in-promo-from-henry-scholfield"
+   ]
+  },
+  {
+   "title": "Truth Hurts",
+   "artist": "Lizzo",
+   "directors": [
+    "Quinn Wilson",
+    "Asha Efia"
+   ],
+   "sources": [
+    "https://vimeo.com/247498433",
+    "https://imvdb.com/list/artist/lizzo",
+    "https://en.wikipedia.org/wiki/Truth_Hurts_(song)"
+   ],
+   "note": "Official 2017 video; no new video was made for the 2019 relaunch. Video credits name Asha Efia and Quinn Wilson as directors."
+  },
+  {
+   "title": "Break My Heart",
+   "artist": "Dua Lipa",
+   "directors": [
+    "Henry Scholfield"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Break_My_Heart_(Dua_Lipa_song)",
+    "https://www.promonews.tv/videos/2020/04/08/dua-lipa-break-my-heart-henry-scholfield/64256"
+   ]
+  },
+  {
+   "title": "Dynamite",
+   "artist": "BTS",
+   "directors": [
+    "Yong Seok Choi"
+   ],
+   "sources": [
+    "https://consequence.net/2020/08/stream-bts-dynamite-single-video/?new=true"
+   ],
+   "note": "Official credits: Director Yong Seok Choi (Lumpens); Jihye Yoon is assistant director."
+  },
+  {
+   "title": "How You Like That",
+   "artist": "BLACKPINK",
+   "directors": [
+    "Seo Hyun-seung"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/How_You_Like_That",
+    "https://www.filmaffinity.com/us/film882661.html"
+   ]
+  },
+  {
+   "title": "Positions",
+   "artist": "Ariana Grande",
+   "directors": [
+    "Dave Meyers"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ariana_Grande_videography",
+    "https://imvdb.com/video/ariana-grande/positions"
+   ]
+  },
+  {
+   "title": "XS",
+   "artist": "Rina Sawayama",
+   "directors": [
+    "Ali Kurr"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/XS_(song)",
+    "https://www.youtube.com/watch?v=TO2c06p6m5w"
+   ]
+  },
+  {
+   "title": "Have Mercy",
+   "artist": "Chlöe",
+   "directors": [
+    "Karena Evans"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Have_Mercy_(Chl%C3%B6e_song)",
+    "https://www.youtube.com/watch?v=FfesqRkdSEk"
+   ]
+  },
+  {
+   "title": "good 4 u",
+   "artist": "Olivia Rodrigo",
+   "directors": [
+    "Petra Collins"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Good_4_U",
+    "https://www.universalmusic.ca/2021/05/14/olivia-rodrigo-shares-new-song-good-4-u-from-debut-album-sour-out-friday-may-21/"
+   ]
+  },
+  {
+   "title": "Love Again",
+   "artist": "Dua Lipa",
+   "directors": [
+    "Lope Serrano"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Love_Again_(Dua_Lipa_song)",
+    "https://www.promonews.tv/interviews/lope-serrano-canada-dua-lipas-love-again-i-tried-find-way-escape-clich%C3%A9s/72624"
+   ],
+   "note": "Credited as Lope Serrano aka CANADA."
+  },
+  {
+   "title": "MONTERO",
+   "artist": "Lil Nas X",
+   "directors": [
+    "Tanu Muiño",
+    "Lil Nas X"
+   ],
+   "sources": [
+    "https://www.nme.com/news/music/lil-nas-x-drops-new-single-montero-call-me-by-your-name-2908466",
+    "https://www.sonymusic.co.uk/lil-nas-x-tops-the-uk-singles-chart-with-montero-call-me-by-your-name/"
+   ],
+   "note": "Co-directed by Tanu Muino and Lil Nas X."
+  },
+  {
+   "title": "Woman",
+   "artist": "Doja Cat",
+   "directors": [
+    "child."
+   ],
+   "sources": [
+    "https://houndcontent.com/special-projects",
+    "https://lbbonline.com/news/hound-nominated-at-grammy-awards-for-doja-cats-stunning-music-video-woman"
+   ]
+  },
+  {
+   "title": "Envolver",
+   "artist": "Anitta",
+   "directors": [
+    "Anitta"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Envolver",
+    "https://en.wikipedia.org/wiki/2022_Multishow_Brazilian_Music_Awards"
+   ],
+   "note": "Self-directed by Anitta."
+  },
+  {
+   "title": "Moscow Mule",
+   "artist": "Bad Bunny",
+   "directors": [
+    "Stillz"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moscow_Mule_(song)",
+    "https://www.nme.com/news/music/bad-bunny-goes-on-a-carefree-road-trip-in-music-video-for-moscow-mule-3219831"
+   ]
+  },
+  {
+   "title": "Pink Venom",
+   "artist": "BLACKPINK",
+   "directors": [
+    "Seo Hyun-seung"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pink_Venom",
+    "https://en.wikipedia.org/wiki/Blackpink_videography"
+   ]
+  },
+  {
+   "title": "SAOKO",
+   "artist": "ROSALÍA",
+   "directors": [
+    "Valentin Petit"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saoko",
+    "https://www.musicweek.com/talent/read/uk-music-video-awards-little-simz-campaign-honoured-with-more-trophies/086826"
+   ]
+  },
+  {
+   "title": "Vegas",
+   "artist": "Doja Cat",
+   "directors": [
+    "child."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vegas_(Doja_Cat_song)",
+    "https://imvdb.com/video/doja-cat/vegas"
+   ]
+  },
+  {
+   "title": "greedy",
+   "artist": "Tate McRae",
+   "directors": [
+    "Aerin Moreno"
+   ],
+   "sources": [
+    "https://www.sonymusic.ca/press_release/tate-mcrae-release-new-single-and-video",
+    "https://imvdb.com/video/tate-mcrae/greedy"
+   ],
+   "note": "Bradley J. Calder is creative director, not co-director."
+  },
+  {
+   "title": "Houdini",
+   "artist": "Dua Lipa",
+   "directors": [
+    "Manu Cossu"
+   ],
+   "sources": [
+    "https://www.warnermusic.ie/news/2023/global-pop-superstar-dua-lipa-releases-new-single-and-new-video-houdini-out-now",
+    "https://blog.youtube/news-and-events/dua-lipa-houdini-premiere/"
+   ]
+  },
+  {
+   "title": "Paint the Town Red",
+   "artist": "Doja Cat",
+   "directors": [
+    "Doja Cat",
+    "Nina McNeely"
+   ],
+   "sources": [
+    "https://www.sonymusic.ca/press_release/doja-cat-releases-new-single-paint-the-town-red",
+    "https://imvdb.com/video/doja-cat/paint-the-town-red"
+   ],
+   "note": "Co-directed by Doja Cat and Nina McNeely."
+  },
+  {
+   "title": "TQG",
+   "artist": "KAROL G",
+   "directors": [
+    "Pedro Artola"
+   ],
+   "sources": [
+    "https://www.metropolitana.net/news/karol-g-mtv-vma-2023/",
+    "https://imvdb.com/video/karol-g/tqg"
+   ]
+  },
+  {
+   "title": "vampire",
+   "artist": "Olivia Rodrigo",
+   "directors": [
+    "Petra Collins"
+   ],
+   "sources": [
+    "https://www.umcroster.com/2023/06/30/3x-grammy-winner-olivia-rodrigo-returns-with-vampire-the-first-new-single-from-her-forthcoming-album-guts/",
+    "https://en.wikipedia.org/wiki/Vampire_(Olivia_Rodrigo_song)"
+   ]
+  },
+  {
+   "title": "Alibi",
+   "artist": "Sevdaliza",
+   "directors": [
+    "Nogari"
+   ],
+   "sources": [
+    "https://www.broadwayworld.com/bwwmusic/article/Sevdaliza-Returns-With-New-Single-Alibi-Feat-Pabllo-Vitar-and-Yseult-20240628",
+    "https://imvdb.com/video/sevdaliza/alibi"
+   ],
+   "note": "Credited as Nogari (Fernando Nogari)."
+  },
+  {
+   "title": "Espresso",
+   "artist": "Sabrina Carpenter",
+   "directors": [
+    "Dave Meyers"
+   ],
+   "sources": [
+    "https://www.officialcharts.com/songs/sabrina-carpenter-espresso/",
+    "https://en.wikipedia.org/wiki/Espresso_(song)"
+   ]
+  },
+  {
+   "title": "Illusion",
+   "artist": "Dua Lipa",
+   "directors": [
+    "Tanu Muiño"
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=a9cyG_yfh1k",
+    "https://imvdb.com/video/dua-lipa/illusion"
+   ]
+  },
+  {
+   "title": "it's ok i'm ok",
+   "artist": "Tate McRae",
+   "directors": [
+    "Hannah Lux Davis"
+   ],
+   "sources": [
+    "https://www.sonymusic.ca/press_release/tate-mcrae-releases-its-ok-im-ok",
+    "https://en.wikipedia.org/wiki/It%27s_OK_I%27m_OK"
+   ]
+  },
+  {
+   "title": "we can't be friends (wait for your love)",
+   "artist": "Ariana Grande",
+   "directors": [
+    "Christian Breslauer"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/We_Can%27t_Be_Friends_(Wait_for_Your_Love)",
+    "https://www.filmaffinity.com/ie/film908909.html"
+   ]
+  },
+  {
+   "title": "brighter days ahead",
+   "artist": "Ariana Grande",
+   "directors": [
+    "Christian Breslauer",
+    "Ariana Grande"
+   ],
+   "sources": [
+    "https://en.m.wikipedia.org/wiki/Brighter_Days_Ahead",
+    "https://www.avclub.com/ariana-grande-brighter-days-ahead-short-film"
+   ],
+   "note": "Short film written and directed by Christian Breslauer and Ariana Grande."
+  },
+  {
+   "title": "Gabriela",
+   "artist": "KATSEYE",
+   "directors": [
+    "Andrew Thomas Huang"
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=CjnB56tSCQI",
+    "https://imvdb.com/video/katseye/gabriela",
+    "https://en.wikipedia.org/wiki/Gabriela_(song)"
+   ]
+  },
+  {
+   "title": "Revolving door",
+   "artist": "Tate McRae",
+   "directors": [
+    "Aerin Moreno"
+   ],
+   "sources": [
+    "https://www.sonymusic.ca/press_release/tate-mcrae-releases-so-close-to-what",
+    "https://en.wikipedia.org/wiki/Revolving_Door_(Tate_McRae_song)"
+   ]
+  },
+  {
+   "title": "Rock Doido",
+   "artist": "Gaby Amarantos",
+   "directors": [
+    "Guilherme Takshy",
+    "Naré",
+    "Gaby Amarantos"
+   ],
+   "sources": [
+    "https://www.bregapop.com/video/gaby-amarantos/11061-gaby-amarantos-rock-doido-o-filme",
+    "https://pt.wikipedia.org/wiki/Rock_Doido_(%C3%A1lbum)",
+    "https://filmow.com/rock-doido-o-filme-t391661/ficha-tecnica/"
+   ],
+   "note": "Visual film direction credit."
+  },
+  {
+   "title": "The Fate of Ophelia",
+   "artist": "Taylor Swift",
+   "directors": [
+    "Taylor Swift"
+   ],
+   "sources": [
+    "https://www.taylorswift.com/directed-projects/",
+    "https://en.wikipedia.org/wiki/The_Fate_of_Ophelia"
+   ],
+   "note": "Written and directed by Taylor Swift."
+  },
+  {
+   "title": "Aurora",
+   "artist": "Jão",
+   "directors": [
+    "Pedro Tófani"
+   ],
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Aurora_(can%C3%A7%C3%A3o)",
+    "https://www.instagram.com/p/DducpimiX5D/"
+   ],
+   "note": "Director credit corroborated by production agency behind-the-scenes post."
+  },
+  {
+   "title": "hate that i made you love me",
+   "artist": "Ariana Grande",
+   "directors": [
+    "Christian Breslauer"
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=qXG89-0Hy8o",
+    "https://people.com/watch-justin-long-escape-death-in-new-ariana-grande-music-video-11988324"
+   ],
+   "note": "Official video credits name Christian Breslauer as sole director."
+  },
+  {
+   "title": "Housewife",
+   "artist": "Tate McRae",
+   "directors": [
+    "Pierre-Ange Carlotti"
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=I-eO5h7Z2bk",
+    "https://www.sonymusic.ca/press_release/tate-mcrae-releases-housewife",
+    "https://imvdb.com/video/tate-mcrae/housewife"
+   ]
+  },
+  {
+   "title": "JETSKI",
+   "artist": "PEDRO SAMPAIO",
+   "directors": [
+    "Bella Fernandes",
+    "GIGS",
+    "Jhuan Martins"
+   ],
+   "sources": [
+    "https://molabe.tv/jetski",
+    "https://videoblogs.com/people-blogs/pedro-sampaio-pedro-sampaio-melody-mc-meno-k-jetski"
+   ],
+   "note": "Pedro Sampaio and Vito Soares are creative direction, not video direction."
+  },
+  {
+   "title": "PINKY UP",
+   "artist": "KATSEYE",
+   "directors": [
+    "Bardia Zeinali"
+   ],
+   "sources": [
+    "https://www.youtube.com/watch?v=7F1ET2XHQfk",
+    "https://www.universalmusic.ca/2026/04/09/katseye-drops-new-single-pinky-up-on-the-eve-of-their-coachella-debut/",
+    "https://en.wikipedia.org/wiki/Pinky_Up"
+   ]
+  }
+ ],
+ "videoReview": [],
+ "aliases": [
+  {
+   "name": "Álvaro Lafuente Calvo",
+   "artist": "guitarricadelafuente",
+   "source": "Daegon, 2026-12-26"
+  },
+  {
+   "name": "Adele Adkins",
+   "artist": "Adele",
+   "source": "https://en.wikipedia.org/wiki/Adele"
+  },
+  {
+   "name": "Austin Post",
+   "artist": "Post Malone",
+   "source": "https://en.wikipedia.org/wiki/Post_Malone"
+  },
+  {
+   "name": "Beyoncé Knowles",
+   "artist": "Beyoncé",
+   "source": "https://en.wikipedia.org/wiki/Beyonc%C3%A9"
+  },
+  {
+   "name": "Billie Eilish O'Connell",
+   "artist": "Billie Eilish",
+   "source": "https://www.britannica.com/biography/Billie-Eilish"
+  },
+  {
+   "name": "Charli XCX (Charlotte Aitchison)",
+   "artist": "Charli xcx",
+   "source": "https://en.wikipedia.org/wiki/Charli_XCX"
+  },
+  {
+   "name": "Charlotte Aitchison",
+   "artist": "Charli xcx",
+   "source": "https://en.wikipedia.org/wiki/Charli_XCX"
+  },
+  {
+   "name": "Chloe Bailey",
+   "artist": "Chlöe",
+   "source": "https://en.wikipedia.org/wiki/Chloe_Bailey"
+  },
+  {
+   "name": "Halle Bailey",
+   "artist": "Halle",
+   "source": "https://en.wikipedia.org/wiki/Halle_Bailey"
+  },
+  {
+   "name": "Clarissa Müller",
+   "artist": "Clarissa",
+   "source": "https://pt.wikipedia.org/wiki/Clarissa_M%C3%BCller"
+  },
+  {
+   "name": "Omar Velasco",
+   "artist": "Omar Apollo",
+   "source": "https://en.wikipedia.org/wiki/Omar_Apollo"
+  },
+  {
+   "name": "Rosalía Vila Tobella",
+   "artist": "ROSALÍA",
+   "source": "https://en.wikipedia.org/wiki/Rosal%C3%ADa"
+  },
+  {
+   "name": "Benito Martínez",
+   "artist": "Bad Bunny",
+   "source": "https://en.wikipedia.org/wiki/Bad_Bunny"
+  },
+  {
+   "name": "Benito Antonio Martínez Ocasio",
+   "artist": "Bad Bunny",
+   "source": "https://en.wikipedia.org/wiki/Bad_Bunny"
+  },
+  {
+   "name": "Ella Yelich-O'Connor",
+   "artist": "Lorde",
+   "source": "https://en.wikipedia.org/wiki/Lorde"
+  },
+  {
+   "name": "Montero Hill",
+   "artist": "Lil Nas X",
+   "source": "https://en.wikipedia.org/wiki/Lil_Nas_X"
+  },
+  {
+   "name": "Karly-Marina Loaiza",
+   "artist": "Kali Uchis",
+   "source": "https://www.allmusic.com/artist/uchis-mn0003446629"
+  },
+  {
+   "name": "Sia Furler",
+   "artist": "Sia",
+   "source": "https://en.wikipedia.org/wiki/Sia"
+  },
+  {
+   "name": "Finneas O'Connell",
+   "artist": "FINNEAS",
+   "source": "https://en.wikipedia.org/wiki/Finneas_O%27Connell"
+  },
+  {
+   "name": "Alma Miettinen",
+   "artist": "Alma",
+   "source": "https://musicfinland.fi/en/news/i-will-float-until-i-learn-how-to-swim-almas-crazy-summer"
+  },
+  {
+   "name": "Leon Thomas III",
+   "artist": "Leon Thomas",
+   "source": "https://en.wikipedia.org/wiki/Leon_Thomas"
+  },
+  {
+   "name": "Nija Charles",
+   "artist": "Nija",
+   "source": "https://www.allmusic.com/artist/nija-mn0000926119"
+  },
+  {
+   "name": "Mustafa Ahmed",
+   "artist": "Mustafa",
+   "source": "https://en.wikipedia.org/wiki/Mustafa_the_Poet"
+  },
+  {
+   "name": "Jonathan Bellion",
+   "artist": "Jon Bellion",
+   "source": "https://en.wikipedia.org/wiki/Jon_Bellion"
+  },
+  {
+   "name": "Melissa Elliott",
+   "artist": "Missy Elliott",
+   "source": "https://en.wikipedia.org/wiki/Missy_Elliott"
+  },
+  {
+   "name": "Annie Clark",
+   "artist": "St. Vincent",
+   "source": "https://en.wikipedia.org/wiki/St._Vincent_(musician)"
+  },
+  {
+   "name": "Jeffery Williams",
+   "artist": "Young Thug",
+   "source": "https://en.wikipedia.org/wiki/Young_Thug"
+  },
+  {
+   "name": "Khalif Brown",
+   "artist": "Swae Lee",
+   "source": "https://en.wikipedia.org/wiki/Swae_Lee"
+  },
+  {
+   "name": "Radric Davis",
+   "artist": "Gucci Mane",
+   "source": "https://en.wikipedia.org/wiki/Gucci_Mane"
+  },
+  {
+   "name": "Sonny Moore",
+   "artist": "Skrillex",
+   "source": "https://www.ebsco.com/research-starters/biography/skrillex/"
+  },
+  {
+   "name": "Leland Wayne",
+   "artist": "Metro Boomin",
+   "source": "https://en.wikipedia.org/wiki/Metro_Boomin"
+  },
+  {
+   "name": "Mark Spears",
+   "artist": "Sounwave",
+   "source": "https://en.wikipedia.org/wiki/Sounwave"
+  },
+  {
+   "name": "Mark Anthony Spears",
+   "artist": "Sounwave",
+   "source": "https://en.wikipedia.org/wiki/Sounwave"
+  },
+  {
+   "name": "Shawn Carter",
+   "artist": "Jay-Z",
+   "source": "https://www.britannica.com/biography/JAY-Z"
+  },
+  {
+   "name": "S. Carter",
+   "artist": "Jay-Z",
+   "source": "https://www.britannica.com/biography/JAY-Z"
+  },
+  {
+   "name": "Marco Masis (Tainy)",
+   "artist": "Tainy",
+   "source": "https://www.grammy.com/news/behind-board-tainy-traces-his-path-selling-his-first-beat-working-j-balvin/"
+  },
+  {
+   "name": "Marco Masís",
+   "artist": "Tainy",
+   "source": "https://www.bmi.com/press-release/release-bmi-to-present-how-i-wrote-that-song-as-part-of-billboard-latin-mus"
+  },
+  {
+   "name": "Marcos Masis",
+   "artist": "Tainy",
+   "source": "https://www.bmi.com/news/top_latin_songwriters_honored_at_19th_annual_bmi_latin_music_awards"
+  },
+  {
+   "name": "Daniel Echavarría (Ovy on the Drums)",
+   "artist": "Ovy On The Drums",
+   "source": "https://en.wikipedia.org/wiki/Ovy_on_the_Drums"
+  },
+  {
+   "name": "Ovy on the Drums",
+   "artist": "Ovy On The Drums",
+   "source": "https://en.wikipedia.org/wiki/Ovy_on_the_Drums"
+  },
+  {
+   "name": "Alba Farelo (Bad Gyal)",
+   "artist": "Bad Gyal",
+   "source": "https://en.wikipedia.org/wiki/Bad_Gyal"
+  },
+  {
+   "name": "El Guincho (Pablo Díaz-Reixa)",
+   "artist": "El Guincho",
+   "source": "https://en.wikipedia.org/wiki/El_Guincho"
+  },
+  {
+   "name": "Pablo Díaz-Reixa",
+   "artist": "El Guincho",
+   "source": "https://en.wikipedia.org/wiki/El_Guincho"
+  },
+  {
+   "name": "Gesaffelstein (Mike Lévy)",
+   "artist": "Gesaffelstein",
+   "source": "https://en.wikipedia.org/wiki/Gesaffelstein"
+  },
+  {
+   "name": "Mike Lévy",
+   "artist": "Gesaffelstein",
+   "source": "https://en.wikipedia.org/wiki/Gesaffelstein"
+  },
+  {
+   "name": "Terius Nash",
+   "artist": "The-Dream",
+   "source": "https://www.allmusic.com/artist/dream-mn0001028077"
+  },
+  {
+   "name": "Terius \"The-Dream\" Gesteelde-Diamant",
+   "artist": "The-Dream",
+   "source": "https://www.allmusic.com/artist/dream-mn0001028077"
+  },
+  {
+   "name": "Harrison Patrick Smith",
+   "artist": "The Dare",
+   "source": "https://en.wikipedia.org/wiki/The_Dare_(musician)"
+  },
+  {
+   "name": "Shelley Massenburg-Smith",
+   "artist": "DRAM",
+   "source": "https://en.wikipedia.org/wiki/DRAM_(musician)"
+  },
+  {
+   "name": "Marjorie Grande (Nonna)",
+   "artist": "Nonna",
+   "source": "https://stereogum.com/2256138/ariana-grandes-98-year-old-grandma-breaks-record-for-oldest-person-to-hit-the-hot-100/news"
+  },
+  {
+   "name": "Priscilla Renea",
+   "artist": "Muni Long",
+   "source": "https://en.wikipedia.org/wiki/Muni_Long"
+  },
+  {
+   "name": "Gabriel Mora",
+   "artist": "Mora",
+   "source": "https://en.wikipedia.org/wiki/Mora_(singer)"
+  },
+  {
+   "name": "Michael Hardy",
+   "artist": "HARDY",
+   "source": "https://en.wikipedia.org/wiki/Hardy_(singer)"
+  },
+  {
+   "name": "Michael Hardy (HARDY)",
+   "artist": "HARDY",
+   "source": "https://en.wikipedia.org/wiki/Hardy_(singer)"
+  },
+  {
+   "name": "Cirkut (Henry Walter)",
+   "artist": "Cirkut",
+   "source": "https://en.wikipedia.org/wiki/Cirkut"
+  },
+  {
+   "name": "Henry Walter",
+   "artist": "Cirkut",
+   "source": "https://en.wikipedia.org/wiki/Cirkut"
+  },
+  {
+   "name": "Hudson Mohawke (Ross Birchard)",
+   "artist": "Hudson Mohawke",
+   "source": "https://en.wikipedia.org/wiki/Hudson_Mohawke"
+  },
+  {
+   "name": "Brittany Amaradio (Delacey)",
+   "artist": "Delacey",
+   "source": "https://en.wikipedia.org/wiki/Delacey"
+  },
+  {
+   "name": "Brittany Amaradio",
+   "artist": "Delacey",
+   "source": "https://en.wikipedia.org/wiki/Delacey"
+  },
+  {
+   "name": "Ryan Vojtesak (Charlie Handsome)",
+   "artist": "Charlie Handsome",
+   "source": "https://en.wikipedia.org/wiki/Charlie_Handsome"
+  },
+  {
+   "name": "Trevor Brown",
+   "artist": "\"Downtown\" Trevor Brown",
+   "source": "https://en.wikipedia.org/wiki/Sorry_Not_Sorry_(Demi_Lovato_song)"
+  },
+  {
+   "name": "Denisia Andrews",
+   "artist": "Denisia \"Blu June\" Andrews",
+   "source": "https://www.guitarcenter.com/riffs/news/guitar-center-she-is-the-music-women-on-record-event-recap"
+  },
+  {
+   "name": "Brian Baptiste",
+   "artist": "Brian Malik Baptiste",
+   "source": "https://en.wikipedia.org/wiki/K_Bye_for_Now_(SWT_Live)"
+  },
+  {
+   "name": "Brian Bates",
+   "artist": "Killah B",
+   "source": "https://en.wikipedia.org/wiki/Killah_B"
+  },
+  {
+   "name": "Brian Vincent Bates",
+   "artist": "Killah B",
+   "source": "https://en.wikipedia.org/wiki/Killah_B"
+  },
+  {
+   "name": "Marco Borrero",
+   "artist": "Mag",
+   "source": "https://en.wikipedia.org/wiki/Mag_(music_producer)"
+  },
+  {
+   "name": "Marco Daniel Borrero",
+   "artist": "Mag",
+   "source": "https://en.wikipedia.org/wiki/Mag_(music_producer)"
+  },
+  {
+   "name": "Brittany Coney",
+   "artist": "Brittany \"Chi\" Coney",
+   "source": "https://www.ebony.com/giving-these-8-black-women-producers-their-flowers/"
+  },
+  {
+   "name": "Adam Feeney",
+   "artist": "Frank Dukes",
+   "source": "https://www.soundonsound.com/people/frank-dukes"
+  },
+  {
+   "name": "Adam King Feeney",
+   "artist": "Frank Dukes",
+   "source": "https://www.soundonsound.com/people/frank-dukes"
+  },
+  {
+   "name": "Oak Felder",
+   "artist": "Warren \"Oak\" Felder",
+   "source": "https://www.bmi.com/advice/grammy-nominated-oak-felder-gets-and-gives-advice"
+  },
+  {
+   "name": "Warren Felder",
+   "artist": "Warren \"Oak\" Felder",
+   "source": "https://www.bmi.com/advice/grammy-nominated-oak-felder-gets-and-gives-advice"
+  },
+  {
+   "name": "Oak",
+   "artist": "Warren \"Oak\" Felder",
+   "source": "https://en.wikipedia.org/wiki/Oak_Felder"
+  },
+  {
+   "name": "Jordan Johnson",
+   "artist": "Jordan K. Johnson",
+   "source": "https://en.wikipedia.org/wiki/The_Monsters_%26_The_Strangerz"
+  },
+  {
+   "name": "Stephen Kozmeniuk",
+   "artist": "Stephen \"Koz\" Kozmeniuk",
+   "source": "https://en.wikipedia.org/wiki/Koz_(musician)"
+  },
+  {
+   "name": "Koz",
+   "artist": "Stephen \"Koz\" Kozmeniuk",
+   "source": "https://en.wikipedia.org/wiki/Koz_(musician)"
+  },
+  {
+   "name": "Kimberly Krysiuk",
+   "artist": "Kimberly Anne Krysiuk",
+   "source": "https://musicbrainz.org/recording/060112c6-5c00-4a67-bfff-dd72cfe43f29"
+  },
+  {
+   "name": "Steven Marsden",
+   "artist": "Steven Michael Marsden",
+   "source": "https://en.wikipedia.org/wiki/Steven_Marsden"
+  },
+  {
+   "name": "Happy Perez",
+   "artist": "Nathan \"Happy\" Perez",
+   "source": "https://en.wikipedia.org/wiki/Happy_Perez"
+  },
+  {
+   "name": "Nathan Perez",
+   "artist": "Nathan \"Happy\" Perez",
+   "source": "https://en.wikipedia.org/wiki/Happy_Perez"
+  },
+  {
+   "name": "The Monsters and Strangerz",
+   "artist": "The Monsters & Strangerz",
+   "source": "https://en.wikipedia.org/wiki/Romance_(Camila_Cabello_album)"
+  },
+  {
+   "name": "The Monsters and the Strangerz",
+   "artist": "The Monsters & Strangerz",
+   "source": "https://en.wikipedia.org/wiki/Romance_(Camila_Cabello_album)"
+  },
+  {
+   "name": "Khristopher Riddick-Tynes",
+   "artist": "Khris Riddick-Tynes",
+   "source": "https://ratedrnb.com/2026/05/khris-riddick-tynes-kehlani-interview/"
+  },
+  {
+   "name": "Andrew Wansel",
+   "artist": "Andrew \"Pop\" Wansel",
+   "source": "https://en.wikipedia.org/wiki/Pop_Wansel"
+  },
+  {
+   "name": "Pop Wansel",
+   "artist": "Andrew \"Pop\" Wansel",
+   "source": "https://en.wikipedia.org/wiki/Pop_Wansel"
+  },
+  {
+   "name": "Amala Zandile Dlamini",
+   "artist": "Doja Cat",
+   "source": "https://en.wikipedia.org/wiki/Doja_Cat"
+  },
+  {
+   "name": "Solána Rowe",
+   "artist": "SZA",
+   "source": "https://en.wikipedia.org/wiki/SZA"
+  },
+  {
+   "name": "Abel Tesfaye",
+   "artist": "The Weeknd",
+   "source": "https://en.wikipedia.org/wiki/The_Weeknd"
+  },
+  {
+   "name": "Adam Wiles",
+   "artist": "Calvin Harris",
+   "source": "https://en.wikipedia.org/wiki/Calvin_Harris"
+  },
+  {
+   "name": "Belcalis Almanzar",
+   "artist": "Cardi B",
+   "source": "https://www.britannica.com/biography/Cardi-B"
+  },
+  {
+   "name": "Larissa de Macedo Machado",
+   "artist": "Anitta",
+   "source": "https://www.allmusic.com/artist/mn0003136437"
+  },
+  {
+   "name": "Melissa Jefferson",
+   "artist": "Lizzo",
+   "source": "https://en.wikipedia.org/wiki/Lizzo"
+  },
+  {
+   "name": "Rachel Keen",
+   "artist": "RAYE",
+   "source": "https://en.wikipedia.org/wiki/Raye"
+  },
+  {
+   "name": "Beatrice Laus",
+   "artist": "beabadoobee",
+   "source": "https://simple.wikipedia.org/wiki/Beabadoobee"
+  },
+  {
+   "name": "Antón Álvarez",
+   "artist": "C. Tangana",
+   "source": "https://en.wikipedia.org/wiki/C._Tangana"
+  },
+  {
+   "name": "Charlton Howard",
+   "artist": "The Kid LAROI",
+   "source": "https://en.wikipedia.org/wiki/The_Kid_Laroi"
+  },
+  {
+   "name": "Danielle Balbuena",
+   "artist": "070 Shake",
+   "source": "https://en.wikipedia.org/wiki/070_Shake"
+  },
+  {
+   "name": "Jaylah Hickmon",
+   "artist": "Doechii",
+   "source": "https://en.wikipedia.org/wiki/Doechii"
+  },
+  {
+   "name": "José Osorio",
+   "artist": "J Balvin",
+   "source": "https://en.wikipedia.org/wiki/J_Balvin"
+  },
+  {
+   "name": "Bill Kapri",
+   "artist": "Kodak Black",
+   "source": "https://en.wikipedia.org/wiki/Kodak_Black"
+  },
+  {
+   "name": "Sean Anderson",
+   "artist": "Big Sean",
+   "source": "https://en.wikipedia.org/wiki/Big_Sean"
+  },
+  {
+   "name": "Timothy Mosley",
+   "artist": "Timbaland",
+   "source": "https://www.songhall.org/profiles/timothy-mosley-p-k-a-timbaland"
+  },
+  {
+   "name": "Thomas Wesley Pentz",
+   "artist": "Diplo",
+   "source": "https://en.wikipedia.org/wiki/Diplo"
+  },
+  {
+   "name": "Uzoechi Emenike",
+   "artist": "MNEK",
+   "source": "https://en.wikipedia.org/wiki/MNEK"
+  },
+  {
+   "name": "Ilya",
+   "artist": "Ilya Salmanzadeh",
+   "source": "https://en.wikipedia.org/wiki/Ilya_Salmanzadeh"
+  },
+  {
+   "name": "Andrew Wotman",
+   "artist": "Andrew Watt",
+   "source": "https://en.wikipedia.org/wiki/Andrew_Watt"
+  },
+  {
+   "name": "Alexandra Tamposi",
+   "artist": "Ali Tamposi",
+   "source": "https://en.wikipedia.org/wiki/Ali_Tamposi"
+  },
+  {
+   "name": "Eric Frederic",
+   "artist": "Ricky Reed",
+   "source": "https://www.soundonsound.com/people/ricky-reed-producing-lizzo"
+  },
+  {
+   "name": "David Sprecher",
+   "artist": "Yeti Beats",
+   "source": "https://en.wikipedia.org/wiki/Yeti_Beats"
+  },
+  {
+   "name": "Kevin Parker",
+   "artist": "Tame Impala",
+   "source": "https://en.wikipedia.org/wiki/Tame_Impala"
+  },
+  {
+   "name": "Brittany Hazzard",
+   "artist": "Starrah",
+   "source": "https://en.wikipedia.org/wiki/Starrah"
+  },
+  {
+   "name": "Benjamin Levin",
+   "artist": "Benny Blanco",
+   "source": "https://en.wikipedia.org/wiki/Benny_Blanco"
+  },
+  {
+   "name": "Ahmad Balshe",
+   "artist": "Belly",
+   "source": "https://en.wikipedia.org/wiki/Belly_(rapper)"
+  },
+  {
+   "name": "Carlo Montagnese",
+   "artist": "Illangelo",
+   "source": "https://en.wikipedia.org/wiki/Illangelo"
+  },
+  {
+   "name": "Christopher Stewart",
+   "artist": "Tricky Stewart",
+   "source": "https://en.wikipedia.org/wiki/Tricky_Stewart"
+  },
+  {
+   "name": "Dacoury Natche",
+   "artist": "DJ Dahi",
+   "source": "https://en.wikipedia.org/wiki/DJ_Dahi"
+  },
+  {
+   "name": "Dave Sitek",
+   "artist": "David Andrew Sitek",
+   "source": "https://en.wikipedia.org/wiki/David_Andrew_Sitek"
+  },
+  {
+   "name": "Dernst Emile II",
+   "artist": "D'Mile",
+   "source": "https://en.wikipedia.org/wiki/D%27Mile"
+  },
+  {
+   "name": "Eduardo Cabra",
+   "artist": "Visitante",
+   "source": "https://en.wikipedia.org/wiki/Visitante"
+  },
+  {
+   "name": "Isaac Earl Bynum",
+   "artist": "Earl on the Beat",
+   "source": "https://americansongwriter.com/earl-on-the-beat-doja-cat-drake-interview/"
+  },
+  {
+   "name": "James Harmon Stack",
+   "artist": "Jim-E Stack",
+   "source": "https://en.wikipedia.org/wiki/Jim-E_Stack"
+  },
+  {
+   "name": "James Napier",
+   "artist": "Jimmy Napes",
+   "source": "https://en.wikipedia.org/wiki/Jimmy_Napes"
+  },
+  {
+   "name": "Jason Quenneville",
+   "artist": "DaHeala",
+   "source": "https://en.wikipedia.org/wiki/DaHeala"
+  },
+  {
+   "name": "Jean-Baptiste Kouame",
+   "artist": "Jean-Baptiste",
+   "source": "https://www.nme.com/news/music/madonna-228-1286520"
+  },
+  {
+   "name": "William Bowery",
+   "artist": "Joe Alwyn",
+   "source": "https://www.nme.com/news/music/taylor-swift-confirms-the-identity-of-folklore-song-co-writer-william-bowery-2825041"
+  },
+  {
+   "name": "Johannes Josh Jorgensen",
+   "artist": "Johannes \"Josh\" Jørgensen",
+   "source": "https://en.wikipedia.org/wiki/The_Red_Summer_(EP)"
+  },
+  {
+   "name": "Jonathan Smith",
+   "artist": "Lil Jon",
+   "source": "https://en.wikipedia.org/wiki/Lil_Jon"
+  },
+  {
+   "name": "Keanu Torres",
+   "artist": "Keanu Beats",
+   "source": "https://www.hotnewhiphop.com/66746-behind-the-beat-keanu-beats-news"
+  },
+  {
+   "name": "Kenny B. Edmonds",
+   "artist": "Babyface",
+   "source": "https://www.laphil.com/people/babyface"
+  },
+  {
+   "name": "Kevyn Mauricio Cruz Moreno",
+   "artist": "Keityn",
+   "source": "https://www.northcountrypublicradio.org/news/npr/1200196333/hitmaker-edgar-barrera-leads-the-2023-latin-grammy-nominations"
+  },
+  {
+   "name": "Maaike Kito Lebbing",
+   "artist": "Kito",
+   "source": "https://tapeop.com/interviews/173/kito"
+  },
+  {
+   "name": "Magnus August Høiberg",
+   "artist": "Cashmere Cat",
+   "source": "https://www.allmusic.com/artist/mn0003068662"
+  },
+  {
+   "name": "Matthew Samuels",
+   "artist": "Boi-1da",
+   "source": "https://en.wikipedia.org/wiki/Boi-1da"
+  },
+  {
+   "name": "Megan Bülow",
+   "artist": "Bülow",
+   "source": "https://en.wikipedia.org/wiki/B%C3%BClow_(singer)"
+  },
+  {
+   "name": "Nasri Atweh",
+   "artist": "Nasri",
+   "source": "https://en.wikipedia.org/wiki/Nasri_(musician)"
+  },
+  {
+   "name": "Nick Gale",
+   "artist": "Digital Farm Animals",
+   "source": "https://www.music-news.com/news/UK/146339/Anne-Marie-KSI-and-Digital-Farm-Animals-join-BRITs-lineup"
+  },
+  {
+   "name": "Omari Grandberry",
+   "artist": "Omarion",
+   "source": "https://en.wikipedia.org/wiki/Omarion"
+  },
+  {
+   "name": "Peter Rycroft",
+   "artist": "Lostboy",
+   "source": "https://en.wikipedia.org/wiki/Peter_Rycroft"
+  },
+  {
+   "name": "Roberto Rosado",
+   "artist": "La Paciencia",
+   "source": "https://en.wikipedia.org/wiki/Mag_(music_producer)"
+  },
+  {
+   "name": "Roberto José Rosado Torres",
+   "artist": "La Paciencia",
+   "source": "https://en.wikipedia.org/wiki/Mag_(music_producer)"
+  },
+  {
+   "name": "Robert Clark Bisel",
+   "artist": "Rob Bisel",
+   "source": "https://en.wikipedia.org/wiki/So_Close_to_What"
+  },
+  {
+   "name": "Scott Dittrich",
+   "artist": "Scotty Dittrich",
+   "source": "https://www.grammy.com/news/2026-grammys-nominations-full-winners-nominees-list/"
+  },
+  {
+   "name": "Steven Franks",
+   "artist": "Mr. Franks",
+   "source": "https://www.songwriteruniverse.com/mr-franks-producer-interview-2020/"
+  },
+  {
+   "name": "Teddy",
+   "artist": "Teddy Park",
+   "source": "https://www.koreajoongangdaily.com/entertainment/from-yg-to-kpop-demon-hunters-teddys-quiet-k-pop-revolution/12099774"
+  },
+  {
+   "name": "Theron Otis Feemster",
+   "artist": "Neff-U",
+   "source": "https://en.wikipedia.org/wiki/Theron_Feemster"
+  },
+  {
+   "name": "William Zaire Simmons",
+   "artist": "Zaire Koalo",
+   "source": "https://en.wikipedia.org/wiki/Sue_Me_(Sabrina_Carpenter_song)"
+  },
+  {
+   "name": "Zachary Abels",
+   "artist": "Zach Abels",
+   "source": "https://en.wikipedia.org/wiki/The_Neighbourhood"
+  },
+  {
+   "name": "Alexander Guy Cook",
+   "artist": "A. G. Cook",
+   "source": "https://en.wikipedia.org/wiki/A._G._Cook"
+  },
+  {
+   "name": "Clarence Coffee Jr.",
+   "artist": "Coffee",
+   "source": "https://aaminc.com/client/coffee/"
+  },
+  {
+   "name": "Daniel Nigro",
+   "artist": "Dan Nigro",
+   "source": "https://en.wikipedia.org/wiki/Dan_Nigro"
+  },
+  {
+   "name": "Jacob Kasher Hindlin",
+   "artist": "Jacob Kasher",
+   "source": "https://www.allmusic.com/artist/mn0001028960"
+  },
+  {
+   "name": "Ashley Frangipane",
+   "artist": "Halsey",
+   "source": "https://en.wikipedia.org/wiki/Halsey"
+  },
+  {
+   "name": "Tauheed Epps",
+   "artist": "2 Chainz",
+   "source": "https://en.wikipedia.org/wiki/2_Chainz"
+  },
+  {
+   "name": "Camille Purcell",
+   "artist": "Kamille",
+   "source": "https://en.wikipedia.org/wiki/Kamille_(singer)"
+  },
+  {
+   "name": "Andrew Bullimore",
+   "artist": "Bully",
+   "source": "https://en.wikipedia.org/wiki/Bully_(songwriter)"
+  },
+  {
+   "name": "Megan Pete",
+   "artist": "Megan Thee Stallion",
+   "source": "https://en.wikipedia.org/wiki/Megan_Thee_Stallion"
+  },
+  {
+   "name": "Anthony White",
+   "artist": "J. White Did It",
+   "source": "https://en.wikipedia.org/wiki/J._White_Did_It"
+  },
+  {
+   "name": "Sevda Alizadeh",
+   "artist": "Sevdaliza",
+   "source": "https://en.wikipedia.org/wiki/Sevdaliza"
+  },
+  {
+   "name": "Yseult Onguenet",
+   "artist": "Yseult",
+   "source": "https://en.wikipedia.org/wiki/Yseult"
+  },
+  {
+   "name": "Atia Boggs",
+   "artist": "Ink",
+   "source": "https://en.wikipedia.org/wiki/Ink_(singer)"
+  },
+  {
+   "name": "Atia Boggs (Ink)",
+   "artist": "Ink",
+   "source": "https://en.wikipedia.org/wiki/Ink_(singer)"
+  },
+  {
+   "name": "Anna Dasha Novotny",
+   "artist": "Dasha",
+   "source": "https://en.wikipedia.org/wiki/Dasha_(singer)"
+  },
+  {
+   "name": "Tinashe Jorgensen Kachingwe",
+   "artist": "Tinashe",
+   "source": "https://en.wikipedia.org/wiki/Tinashe"
+  },
+  {
+   "name": "Jeremy Felton",
+   "artist": "Jeremih",
+   "source": "https://en.wikipedia.org/wiki/Jeremih"
+  },
+  {
+   "name": "Jidenna Mobisson",
+   "artist": "Jidenna",
+   "source": "https://en.wikipedia.org/wiki/Jidenna"
+  },
+  {
+   "name": "Łukasz Gottwald",
+   "artist": "Dr. Luke",
+   "source": "https://en.wikipedia.org/wiki/Dr._Luke"
+  },
+  {
+   "name": "Lukasz Gottwald",
+   "artist": "Dr. Luke",
+   "source": "https://en.wikipedia.org/wiki/Dr._Luke"
+  },
+  {
+   "name": "Ainsley Jones",
+   "artist": "Aynzli Jones",
+   "source": "https://www.qobuz.com/gb-en/album/planet-her-deluxe-doja-cat/ctgbr0tvyr2wc"
+  },
+  {
+   "name": "Kenneth Travis Heidelman",
+   "artist": "Travis Heidelman",
+   "source": "https://en.wikipedia.org/wiki/Austin_(Dasha_song)"
+  },
+  {
+   "name": "Camaron Ochs",
+   "artist": "Cam",
+   "source": "https://en.wikipedia.org/wiki/Cam_(singer)"
+  },
+  {
+   "name": "Ernest Wilson",
+   "artist": "No I.D.",
+   "source": "https://en.wikipedia.org/wiki/No_I.D."
+  },
+  {
+   "name": "No I.D. (Ernest Wilson)",
+   "artist": "No I.D.",
+   "source": "https://en.wikipedia.org/wiki/No_I.D."
+  },
+  {
+   "name": "Anitta (Larissa de Macedo Machado)",
+   "artist": "Anitta",
+   "source": "https://www.allmusic.com/artist/mn0003136437"
+  },
+  {
+   "name": "Gorky",
+   "artist": "Rodrigo Gorky",
+   "source": "https://www.letras.mus.br/pabllo-vittar/alibi-feat-sevdaliza-e-yseult/significado.html"
+  },
+  {
+   "name": "Los Brasileiros",
+   "artist": "Los Brasileros",
+   "source": "https://boomerangmusic.com.br/jao-lanca-anti-heroi-seu-segundo-album/"
+  },
+  {
+   "name": "Gabriel Duarte Mendes",
+   "artist": "Gabriel Duarte",
+   "source": "https://www.qobuz.com/gb-en/album/coisas-naturais-marina-sena/djdpookguy1uc"
+  },
+  {
+   "name": "Omar Roldán Molina",
+   "artist": "Omar Roldán",
+   "source": "https://www.qobuz.com/gb-en/album/coisas-naturais-marina-sena/djdpookguy1uc"
+  },
+  {
+   "name": "Benito Casado Muñoz",
+   "artist": "Benito Muñoz",
+   "source": "https://www.qobuz.com/gb-en/album/coisas-naturais-marina-sena/djdpookguy1uc"
+  },
+  {
+   "name": "Luis Ángel Lozano Acosta",
+   "artist": "Luis Ángel",
+   "source": "https://www.qobuz.com/gb-en/album/coisas-naturais-marina-sena/djdpookguy1uc"
+  },
+  {
+   "name": "José Barbosa dos Santos",
+   "artist": "Jose Barbosa",
+   "source": "https://www.qobuz.com/gb-en/album/coisas-naturais-marina-sena/djdpookguy1uc"
+  },
+  {
+   "name": "Walter Ándre",
+   "artist": "Gotye",
+   "source": "https://en.wikipedia.org/wiki/Gotye"
+  },
+  {
+   "name": "Walter Andre",
+   "artist": "Gotye",
+   "source": "https://en.wikipedia.org/wiki/Gotye"
+  },
+  {
+   "name": "John Leone",
+   "artist": "JonTheProducer",
+   "source": "https://www.qobuz.com/nz-en/album/equilibrivm-anitta/znxnu7tidj2vq"
+  },
+  {
+   "name": "Matthew Benthall",
+   "artist": "Hamish",
+   "source": "https://www.discogs.com/release/36896418-Slayyyter-Wort-Girl-In-America"
+  },
+  {
+   "name": "Jacob Rabitsch",
+   "artist": "Jakob Rabitsch",
+   "source": "https://www.discogs.com/release/36896418-Slayyyter-Wort-Girl-In-America"
+  },
+  {
+   "name": "Philip von Boch Scully",
+   "artist": "Phil Scully",
+   "source": "https://www.discogs.com/release/36896418-Slayyyter-Wort-Girl-In-America"
+  },
+  {
+   "name": "JULiA LEWiS",
+   "artist": "Julia Lewis",
+   "source": "https://www.anittafunkgenerationcredits.com/"
+  },
+  {
+   "name": "Çantarmata",
+   "artist": "Çantamarta",
+   "source": "https://www.discogs.com/release/34968116-Marina-Sena-Coisas-Naturais"
+  },
+  {
+   "name": "YongSeok Choi",
+   "artist": "Yong Seok Choi",
+   "source": "https://en.wikipedia.org/wiki/Fake_Love_(BTS_song)"
+  },
+  {
+   "name": "Choi Yongseok",
+   "artist": "Yong Seok Choi",
+   "source": "https://en.wikipedia.org/wiki/Dynamite_(BTS_song)"
+  },
+  {
+   "name": "Tanu Muino",
+   "artist": "Tanu Muiño",
+   "source": "https://www.youtube.com/watch?v=a9cyG_yfh1k"
+  },
+  {
+   "name": "Fernando Nogari",
+   "artist": "Nogari",
+   "source": "https://imvdb.com/video/sevdaliza/alibi"
+  },
+  {
+   "name": "Hyun Seung Seo",
+   "artist": "Seo Hyun-seung",
+   "source": "https://en.wikipedia.org/wiki/How_You_Like_That"
+  }
+ ],
+ "aliasReview": [
+  {
+   "name": "Pedro Breder",
+   "candidate": "PEDRO SAMPAIO",
+   "note": "Refuted 2026-12-26: Pedro Breder is a producer/songwriter partner credited alongside Pedro Sampaio, not the same person. Kept separate.",
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Pedro_Sampaio"
+   ]
+  },
+  {
+   "name": "De la Cruz",
+   "candidate": "La Cruz",
+   "note": "Refuted 2026-12-26: De la Cruz is Puerto Rican producer Misael de la Cruz; La Cruz is Venezuelan singer Alfonso La Cruz. Kept separate.",
+   "sources": [
+    "https://www.image-line.com/artists/de-la-cruz",
+    "https://en.wikipedia.org/wiki/La_Cruz_(singer)"
+   ]
+  },
+  {
+   "name": "Dacourey Natche",
+   "candidate": "DJ Dahi",
+   "note": "Spelling with e not found in a reliable source; only Dacoury Natche is documented. Kept separate until a literal source appears.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/DJ_Dahi"
+   ]
+  },
+  {
+   "name": "Matt Tavares",
+   "candidate": "Matthew Tavares",
+   "note": "Sources confirm Matthew Tavares, but none with the literal Matt Tavares credit form. Kept separate until a literal source appears.",
+   "sources": [
+    "https://factoryrecords.com/products/matty-pops-clear-clear-vinyl-180-gram"
+   ]
+  },
+  {
+   "name": "Priscilla",
+   "candidate": "Muni Long",
+   "note": "Refuted 2026-12-26: the mononym Priscilla belongs to Brazilian singer Priscilla Alcântara; Priscilla Renea became Muni Long and never used the mononym. Kept separate.",
+   "sources": [
+    "https://pt.wikipedia.org/wiki/Priscilla_(cantora)",
+    "https://en.wikipedia.org/wiki/Muni_Long"
+   ]
   }
  ]
 }

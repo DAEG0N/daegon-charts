@@ -10,45 +10,63 @@ let awardsAllPromise=null,awardsArtistsCache=null;
 /* Credit rule (all editions): Song of the Year nominees are the
    songwriters; Record of the Year nominees are the songwriters and
    producers; Album of the Year lists the album songwriters and producers
-   alongside the artist. Verified credits live in data/awards-credits.json
-   (credits for songs, albumCredits for albums); a work without verified
-   credits shows "Credits to be confirmed" and credits nobody by guess. */
-let awardCreditsMap=null,awardAlbumCreditsMap=null,awardCreditsPromise=null;
+   alongside the artist; Best Music Video credits the directors alongside
+   the artist. Verified credits live in data/awards-credits.json (credits
+   for songs, albumCredits for albums, videoCredits for videos); a work
+   without verified credits shows "Credits to be confirmed" and credits
+   nobody by guess. Credited names resolve through the aliases list in
+   the same file: a real name or spelling variant (Alvaro Lafuente Calvo)
+   displays and counts under the artist name (guitarricadelafuente),
+   once, with no duplicate credited page. */
+let awardCreditsMap=null,awardAlbumCreditsMap=null,awardVideoCreditsMap=null,awardAliasMap=null,awardCreditsPromise=null;
 const awardIsSongCat=cat=>/^song of the year$/i.test(String(cat||'').trim());
 const awardIsRecordCat=cat=>/^record of the year$/i.test(String(cat||'').trim());
 const awardIsAlbumCat=cat=>/^album of the year$/i.test(String(cat||'').trim());
+const awardIsVideoCat=cat=>/^best music video$/i.test(String(cat||'').trim());
+const awardSlug=name=>String(name||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const awardCanonical=name=>awardAliasMap&&awardAliasMap.get(creditNorm(name))||name;
+function awardAliasForSlug(slug){
+  if(!awardAliasMap)return null;
+  for(const [alias,artist] of awardAliasMap)
+    if(awardSlug(alias)===slug)return artist;
+  return null;
+}
 const awardCreditKey=n=>creditNorm(n.item)+'|'+creditNorm(n.artist);
 function awardLoadCredits(){
   if(awardCreditsMap)return Promise.resolve(awardCreditsMap);
   if(!awardCreditsPromise){
     awardCreditsPromise=fetch(appHref('/data/awards-credits.json')).then(r=>r.ok?r.json():{credits:[]}).then(data=>{
-      awardCreditsMap=new Map();awardAlbumCreditsMap=new Map();
+      awardCreditsMap=new Map();awardAlbumCreditsMap=new Map();awardVideoCreditsMap=new Map();awardAliasMap=new Map();
       for(const c of data.credits||[])awardCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
       for(const c of data.albumCredits||[])awardAlbumCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
+      for(const c of data.videoCredits||[])awardVideoCreditsMap.set(creditNorm(c.title)+'|'+creditNorm(c.artist),c);
+      for(const a of data.aliases||[])if(a.name&&a.artist)awardAliasMap.set(creditNorm(a.name),a.artist);
       return awardCreditsMap;
-    }).catch(()=>{awardCreditsMap=new Map();awardAlbumCreditsMap=new Map();return awardCreditsMap});
+    }).catch(()=>{awardCreditsMap=new Map();awardAlbumCreditsMap=new Map();awardVideoCreditsMap=new Map();awardAliasMap=new Map();return awardCreditsMap});
   }
   return awardCreditsPromise;
 }
 const awardCreditsFor=n=>awardCreditsMap?awardCreditsMap.get(awardCreditKey(n))||null:null;
 const awardAlbumCreditsFor=n=>awardAlbumCreditsMap?awardAlbumCreditsMap.get(awardCreditKey(n))||null:null;
+const awardVideoCreditsFor=n=>awardVideoCreditsMap?awardVideoCreditsMap.get(awardCreditKey(n))||null:null;
 /* Every verified credited person (songwriters and producers, songs and
    albums), for credited-only artist pages. */
 function awardCreditedPeople(){
   const names=new Map();
-  for(const map of [awardCreditsMap,awardAlbumCreditsMap])if(map)
-    for(const c of map.values())for(const name of [...(c.songwriters||[]),...(c.producers||[])])
-      if(name&&!names.has(creditNorm(name)))names.set(creditNorm(name),name);
+  for(const map of [awardCreditsMap,awardAlbumCreditsMap,awardVideoCreditsMap])if(map)
+    for(const c of map.values())for(const raw of [...(c.songwriters||[]),...(c.producers||[]),...(c.directors||[])])
+      {const name=awardCanonical(raw);
+      if(name&&!names.has(creditNorm(name)))names.set(creditNorm(name),name)}
   return [...names.values()];
 }
 /* People nominated for a Song/Record entry, with their role. Empty when the
    credits are not verified yet. */
 function awardNomineePeople(cat,n){
-  const album=awardIsAlbumCat(cat);
-  if(!album&&!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return null;
-  const c=album?awardAlbumCreditsFor(n):awardCreditsFor(n);
+  const album=awardIsAlbumCat(cat),video=awardIsVideoCat(cat);
+  if(!album&&!video&&!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return null;
+  const c=album?awardAlbumCreditsFor(n):video?awardVideoCreditsFor(n):awardCreditsFor(n);
   const people=new Map();
-  const add=(name,role)=>{const key=creditNorm(name);if(!key)return;
+  const add=(raw,role)=>{const name=awardCanonical(raw);const key=creditNorm(name);if(!key)return;
     if(people.has(key)){if(!people.get(key).role.includes(role))people.get(key).role+=' & '+role}
     else people.set(key,{name,role})};
   if(album){
@@ -61,24 +79,36 @@ function awardNomineePeople(cat,n){
       (c.producers||[]).forEach(x=>add(x,'Producer'))}
     return [...people.values()];
   }
+  if(video){
+    /* Best Music Video belongs to the artist and the credited
+       directors; without verified credits the artist still counts. */
+    creditedArtists(n.artist).forEach(x=>add(x,'Main Artist'));
+    if(n.feature)splitCreditNames(n.feature).forEach(x=>add(x,'Featured Artist'));
+    if(c)(c.directors||[]).forEach(x=>add(x,'Director'));
+    return [...people.values()];
+  }
   if(!c)return [];
   (c.songwriters||[]).forEach(x=>add(x,'Songwriter'));
   if(awardIsRecordCat(cat))(c.producers||[]).forEach(x=>add(x,'Producer'));
   return [...people.values()];
 }
 function awardCreditLines(cat,n){
-  const album=awardIsAlbumCat(cat);
-  if(!album&&!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return '';
-  const c=album?awardAlbumCreditsFor(n):awardCreditsFor(n);
-  if(!c||(!(c.songwriters||[]).length&&!(c.producers||[]).length))
+  const album=awardIsAlbumCat(cat),video=awardIsVideoCat(cat);
+  if(!album&&!video&&!awardIsSongCat(cat)&&!awardIsRecordCat(cat))return '';
+  const c=album?awardAlbumCreditsFor(n):video?awardVideoCreditsFor(n):awardCreditsFor(n);
+  if(!c||(!(c.songwriters||[]).length&&!(c.producers||[]).length&&!(c.directors||[]).length))
     return '<div class="aw2-credits aw2-credits-pending">Credits to be confirmed</div>';
-  const line=(label,names)=>names&&names.length?'<div class="aw2-credit-line"><span>'+label+'</span> '+joinCreditNames(names.map(x=>awardLink('/artist/'+awardSlug(x),esc(x))))+'</div>':'';
+  const line=(label,names)=>{
+    const seen=new Set(),list=[];
+    for(const raw of names||[]){const name=awardCanonical(raw);
+      if(!seen.has(creditNorm(name))){seen.add(creditNorm(name));list.push(name)}}
+    return list.length?'<div class="aw2-credit-line"><span>'+label+'</span> '+joinCreditNames(list.map(x=>awardLink('/artist/'+awardSlug(x),esc(x))))+'</div>':''};
+  if(video)return '<div class="aw2-credits">'+line('Directors',c.directors)+'</div>';
   return '<div class="aw2-credits">'+line('Songwriters',c.songwriters)+
     (album||awardIsRecordCat(cat)?line('Producers',c.producers):'')+'</div>';
 }
 const awardsPath=()=>cleanPath().replace(/\/+$/,'');
 const awardLink=(to,label,cls='')=>'<a class="'+cls+'" data-portal-link="'+to+'" href="'+appHref(to)+'">'+label+'</a>';
-const awardSlug=name=>String(name||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const awardArtistLink=name=>joinCreditNames(creditedArtists(name||'Unknown').map(x=>awardLink('/artist/'+awardSlug(x),esc(x))));
 const awardLoading='<div class="aw-loading" role="status"><span class="aw-spinner"></span>Loading awards...</div>';
 const awardBack=()=>awardLink('/awards','<i class="fas fa-arrow-left"></i> Back to Home','aw-back');
@@ -142,8 +172,8 @@ function awardArtists(editions){
   for(const ed of editions)for(const [category,nominees] of Object.entries(ed.categories))
     for(const n of nominees){
       if(!n.artist)continue;
-      const add=(name,role)=>{
-        name=name.trim();if(!name)return;
+      const add=(raw,role)=>{
+        const name=awardCanonical(String(raw||'').trim());if(!name)return;
         const key=name.toLocaleLowerCase();let a=artists.get(key);
         if(!a){a={name,wins:0,nominations:0,entries:[],seen:new Set()};artists.set(key,a)}
         const unique=[n.year,category,n.item,role].join('|');
@@ -166,7 +196,7 @@ function awardArtists(editions){
    group names stay whole: "Chloe x Halle" never credits a solo member, and
    no fuzzy matching is used, so a prize is never attributed by guess. */
 function awardForArtist(editions,name){
-  const target=creditNorm(name);
+  const target=creditNorm(awardCanonical(name));
   if(!target)return{wins:0,nominations:0,entries:[]};
   const entries=[],seen=new Set();
   for(const ed of editions||[])for(const [category,nominees] of Object.entries(ed.categories||{}))
@@ -174,8 +204,8 @@ function awardForArtist(editions,name){
       const roles=[];
       const people=awardNomineePeople(category,n);
       if(people){const me=people.find(x=>creditNorm(x.name)===target);if(me)roles.push(me.role)}
-      else if(creditedArtists(n.artist).some(x=>creditNorm(x)===target))roles.push('Main Artist');
-      else if(n.feature&&splitCreditNames(n.feature).some(x=>creditNorm(x)===target))roles.push('Featured Artist');
+      else if(creditedArtists(n.artist).some(x=>creditNorm(awardCanonical(x))===target))roles.push('Main Artist');
+      else if(n.feature&&splitCreditNames(n.feature).some(x=>creditNorm(awardCanonical(x))===target))roles.push('Featured Artist');
       for(const role of roles){
         const unique=[n.year,category,n.item,role].join('|');
         if(seen.has(unique))continue;
@@ -296,7 +326,7 @@ function awardStatsView(all){
     '<div><strong>'+x[0].toLocaleString('en-US')+'</strong><span>'+x[1]+'</span></div>').join('')+'</div><div class="aw-stat-lists"><section><h3><i class="fas fa-trophy"></i> Most Wins</h3>'+ranked(mostWins)+'</section><section><h3><i class="fas fa-list"></i> Most Nominations</h3>'+ranked(mostNoms)+'</section></div>';
 }
 function awardAbout(){
-  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Song, Record and Album of the Year</h3><p>In Song of the Year the nominees are the songwriters. In Record of the Year the nominees are the songwriters and producers. Album of the Year lists the album songwriters and producers alongside the artist. This credit rule applies to every edition, and verified credits are listed with each nomination. Credited songwriters and producers have their own artist page, with an Awards tab even when they have no chart entries.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2026.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
+  return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Song, Record and Album of the Year</h3><p>In Song of the Year the nominees are the songwriters. In Record of the Year the nominees are the songwriters and producers. Album of the Year lists the album songwriters and producers alongside the artist, and Best Music Video credits the directors alongside the artist. This credit rule applies to every edition, and verified credits are listed with each nomination. A credited real name or spelling variant counts under the artist name. Credited songwriters, producers and directors have their own artist page, with an Awards tab even when they have no chart entries.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2026.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';
 }
 const awardArtistArtCache=new Map();
 function awardArtistArtwork(artistName){
