@@ -293,6 +293,50 @@ body.global-header-canonical.global-bars-weekly.global-site-shell .header-inner{
 .orig-stats-page{max-width:1152px;margin:0 auto;padding:0 24px 64px}
 .orig-stats-tools{position:sticky;top:68px;z-index:40;display:flex;gap:12px;align-items:center;margin:0 -24px 24px;padding:12px 24px;background:var(--background);border-bottom:1px solid var(--border)}
 .orig-stats-tools select{min-height:42px;padding:8px 12px;border:1px solid var(--border);background:var(--card);color:var(--foreground);font-size:14px;font-weight:700}
+/* Stats tabs: Charts and Awards, sliding indicator like the artist page. */
+.orig-stats-tabs{position:relative;display:flex;gap:4px;background:var(--muted);border:1px solid var(--border);border-radius:14px;padding:4px;margin:0 0 24px}
+.orig-stats-tab-indicator{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 6px);border-radius:10px;background:var(--card);border:1px solid var(--border);box-shadow:0 2px 8px rgba(0,0,0,.08);transition:transform .32s cubic-bezier(.22,1,.36,1)}
+.orig-stats-tabs[data-active=awards] .orig-stats-tab-indicator{transform:translateX(calc(100% + 4px))}
+.orig-stats-tab{position:relative;z-index:1;flex:1;min-height:44px;border:0;border-radius:10px;background:transparent;color:var(--muted-foreground);font:inherit;font-size:14px;font-weight:600;letter-spacing:.01em;cursor:pointer}
+.orig-stats-tab[aria-selected=true]{color:var(--foreground);font-weight:700}
+.orig-stats-tab[aria-selected=true]::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:7px;vertical-align:2px}
+.orig-stats-tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.orig-stats-page [role=tabpanel][hidden]{display:none}
+.orig-stats-loading{display:flex;align-items:center;justify-content:center;gap:12px;min-height:180px;color:var(--muted-foreground);font-size:14px}
+.orig-stats-error{padding:28px 16px;text-align:center;color:var(--muted-foreground);font-size:14px;line-height:1.6}
+.orig-stats-error button{min-height:44px;margin-left:10px;padding:8px 16px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--foreground);font:inherit;font-weight:700;cursor:pointer}
+.orig-stats-tools{flex-wrap:wrap}
+.orig-stats-tools select,.orig-stats-tools input{min-width:0;flex:1 1 170px;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--foreground);font:inherit}
+.orig-stats-tools input{flex:2 1 220px}
+.orig-stats-tools.orig-stats-tools-awards{position:static;margin:0 0 8px;padding:0;background:transparent;border-bottom:0}
+.orig-stats-count{margin:18px 0;color:var(--muted-foreground);font-size:13px}
+.orig-stats-pagination{display:flex;justify-content:center;align-items:center;gap:12px;margin:24px 0}
+.orig-stats-pagination button{min-height:44px;padding:10px 18px;border:1px solid var(--border);background:var(--card);color:inherit;border-radius:8px;cursor:pointer;font:inherit}
+.orig-stats-pagination button:disabled{opacity:.35;cursor:default}
+.orig-stats-awards-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.orig-stats-awards-summary>div{border:1px solid var(--border);background:var(--card);padding:18px 16px;min-width:0}
+.orig-stats-awards-summary strong{display:block;font-size:26px;font-weight:650;letter-spacing:-.02em;line-height:1.15;color:var(--foreground)}
+.orig-stats-awards-summary span{display:block;margin-top:4px;color:var(--muted-foreground);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;line-height:1.45}
+.orig-stats-note{margin:0 0 20px;color:var(--muted-foreground);font-size:13px;line-height:1.6;max-width:780px}
+.orig-stats-cat-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:18px 0 14px}
+.orig-stats-cat-head h2{margin:0;font-size:20px;font-weight:700;letter-spacing:-.01em;color:var(--foreground)}
+.orig-stats-cat-head h2 i{color:var(--accent);font-size:16px;margin-right:4px}
+.orig-stats-cat-head span{color:var(--muted-foreground);font-size:13px;white-space:nowrap}
+.orig-record-row .orig-stats-edition-thumb{display:flex;align-items:center;justify-content:center;background:var(--muted);color:var(--accent);font-size:20px}
+.orig-record-row .ref-thumb{background:var(--muted);display:flex;align-items:center;justify-content:center;color:var(--muted-foreground);overflow:hidden;position:relative}
+.orig-record-row .ref-thumb i{opacity:.45}
+.orig-record-row .ref-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:620px){
+  .orig-stats-tools select,.orig-stats-tools input{flex-basis:calc(50% - 6px)}
+  .orig-record-row{min-width:0}
+  .orig-stats-awards-summary{gap:8px}
+  .orig-stats-awards-summary>div{padding:14px 10px}
+  .orig-stats-awards-summary strong{font-size:21px}
+  .orig-stats-cat-head h2{font-size:17px}
+  .orig-stats-tools.orig-stats-tools-awards{flex-direction:row;align-items:stretch}
+  .orig-stats-tools-awards #awStatsType{flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){.orig-stats-tab-indicator{transition:none}}
 .orig-overview{margin-bottom:32px}
 .orig-eyebrow{margin-bottom:12px}
 .orig-summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}

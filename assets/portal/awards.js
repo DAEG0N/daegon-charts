@@ -35,7 +35,7 @@ function awardAliasForSlug(slug){
   return null;
 }
 const awardCreditKey=n=>creditNorm(n.item)+'|'+creditNorm(n.artist);
-const AWARD_CREDITS_VERSION='20261226-video-thumbs';
+const AWARD_CREDITS_VERSION='20261226-stats-awards';
 async function awardFetchCredits(){
   const url=appHref('/data/awards-credits.json')+'?v='+AWARD_CREDITS_VERSION;
   let lastError;
@@ -193,7 +193,7 @@ function awardArtists(editions){
       if(!n.artist)continue;
       const add=(raw,role)=>{
         const name=awardCanonical(String(raw||'').trim());if(!name)return;
-        const key=name.toLocaleLowerCase();let a=artists.get(key);
+        const key=creditNorm(name);let a=artists.get(key);
         if(!a){a={name,wins:0,nominations:0,entries:[],seen:new Set()};artists.set(key,a)}
         const unique=[n.year,category,n.item,role].join('|');
         if(a.seen.has(unique))return;
@@ -337,6 +337,239 @@ function awardArtistsView(all){
     awardLink('/artist/'+awardSlug(a.name),'<span class="aw-artist-photo" data-portal-image data-kind="artist" data-name="'+escAttr(a.name)+'" data-artist="'+escAttr(a.name)+'"><i class="fas fa-user"></i></span><span class="aw-artist-name">'+esc(a.name)+'</span><span class="aw-artist-totals"><span><b>'+a.wins+'</b> wins</span><span><b>'+a.nominations+'</b> noms</span></span>','aw-artist-card')
   ).join('')+'</div>';
 }
+/* Awards record categories for the Stats Awards tab. Every number derives
+   from the edition data plus the verified credits, with the same counting
+   as the artist pages: one nomination per credited person per category
+   entry, roles merged, aliases resolved to the artist name. Song of the
+   Year counts songwriters, Record of the Year songwriters and producers,
+   Album of the Year and Best Music Video the artist plus the credited
+   songwriters, producers and directors. */
+function awardStatsCategories(all){
+  const artists=awardArtists(all);
+  const editions=[...all].sort((a,b)=>a.year-b.year);
+  const years=editions.map(ed=>ed.year);
+  const personHref=name=>'/artist/'+awardSlug(name);
+  const plural=(n,one,many)=>n===1?one:many;
+  const byValue=(a,b)=>b.value-a.value||(b.tie||0)-(a.tie||0)||String(a.name).localeCompare(String(b.name));
+  const person=(a,value,unit,details,valueNote,tie)=>({name:a.name,artist:a.name,kind:'artist',href:personHref(a.name),value,unit,details,valueNote,tie});
+  /* People ranked by nominations or wins, optionally within one role or
+     one category. The other total rides along as context. */
+  const peopleRank=(metric,predicate)=>{
+    const rows=[];
+    for(const a of artists){
+      let noms=0,wins=0;
+      for(const e of a.entries){
+        if(predicate&&!predicate(e))continue;
+        noms++;if(e.status==='Winner')wins++;
+      }
+      const value=metric==='wins'?wins:noms;
+      if(value>0)rows.push(person(a,value,plural(value,metric==='wins'?'win':'nomination',metric==='wins'?'wins':'nominations'),
+        '',metric==='wins'?noms+' '+plural(noms,'nomination','nominations'):wins+' '+plural(wins,'win','wins'),
+        metric==='wins'?noms:wins));
+    }
+    return rows.sort(byValue);
+  };
+  const roleRank=(role,metric)=>peopleRank(metric,e=>String(e.role||'').split(' & ').includes(role));
+  const categoryRank=(category,metric)=>peopleRank(metric,e=>e.category===category);
+  /* People ranked by their best single edition. */
+  const editionRank=(metric)=>{
+    const rows=[];
+    for(const a of artists){
+      const perYear=new Map();
+      for(const e of a.entries){
+        if(!perYear.has(e.year))perYear.set(e.year,{noms:0,wins:0});
+        const y=perYear.get(e.year);y.noms++;if(e.status==='Winner')y.wins++;
+      }
+      let best=null;
+      for(const [year,y] of perYear){
+        const value=metric==='wins'?y.wins:y.noms,tie=metric==='wins'?y.noms:y.wins;
+        if(!best||value>best.value||(value===best.value&&(tie>best.tie||(tie===best.tie&&year>best.year))))
+          best={year,value,tie,noms:y.noms,wins:y.wins};
+      }
+      if(best&&best.value>0)rows.push(person(a,best.value,plural(best.value,metric==='wins'?'win':'nomination',metric==='wins'?'wins':'nominations'),
+        best.year+' edition',metric==='wins'?best.noms+' '+plural(best.noms,'nomination','nominations')+' that edition':best.wins+' '+plural(best.wins,'win','wins')+' that edition',best.tie));
+    }
+    return rows.sort(byValue);
+  };
+  const yearsOf=(a,predicate)=>[...new Set(a.entries.filter(e=>!predicate||predicate(e)).map(e=>e.year))].sort((x,y)=>x-y);
+  const editionsRank=()=>{
+    const rows=[];
+    for(const a of artists){
+      const ys=yearsOf(a);
+      if(ys.length)rows.push(person(a,ys.length,plural(ys.length,'edition','editions'),
+        ys.join(', '),a.wins+' '+plural(a.wins,'win','wins')+' · '+a.nominations+' '+plural(a.nominations,'nomination','nominations'),a.nominations));
+    }
+    return rows.sort(byValue);
+  };
+  const spanRank=()=>{
+    const rows=[];
+    for(const a of artists){
+      const ys=yearsOf(a);if(ys.length<2)continue;
+      const span=ys[ys.length-1]-ys[0]+1;
+      rows.push(person(a,span,'editions span',ys[0]+'–'+ys[ys.length-1],
+        ys.length+' '+plural(ys.length,'edition','editions')+' nominated',ys.length));
+    }
+    return rows.sort(byValue);
+  };
+  const streakRank=(metric)=>{
+    const rows=[];
+    for(const a of artists){
+      const ys=new Set(yearsOf(a,metric==='wins'?e=>e.status==='Winner':null));
+      let best=0,bestStart=0,run=0,runStart=0;
+      for(const year of years){
+        if(ys.has(year)){if(!run)runStart=year;run++;if(run>best){best=run;bestStart=runStart}}
+        else run=0;
+      }
+      if(best>=2)rows.push(person(a,best,'editions in a row',bestStart+'–'+(bestStart+best-1),
+        metric==='wins'?'with a win every edition':'nominated every edition',a.nominations));
+    }
+    return rows.sort(byValue);
+  };
+  const categoriesRank=()=>{
+    const rows=[];
+    for(const a of artists){
+      const cats=[...new Set(a.entries.map(e=>e.category))];
+      if(cats.length>=2)rows.push(person(a,cats.length,'categories',cats.sort().join(', '),
+        a.nominations+' '+plural(a.nominations,'nomination','nominations'),a.nominations));
+    }
+    return rows.sort(byValue);
+  };
+  /* Best single category for each person, and every person/category pair
+     is one row so the full ranking is searchable. */
+  const singleCategoryRank=(metric)=>{
+    const rows=[];
+    for(const a of artists){
+      const perCat=new Map();
+      for(const e of a.entries){
+        if(!perCat.has(e.category))perCat.set(e.category,{noms:0,wins:0});
+        const c=perCat.get(e.category);c.noms++;if(e.status==='Winner')c.wins++;
+      }
+      for(const [category,c] of perCat){
+        const value=metric==='wins'?c.wins:c.noms;
+        if(value>=(metric==='wins'?1:2))
+          rows.push(person(a,value,plural(value,metric==='wins'?'win':'nomination',metric==='wins'?'wins':'nominations'),
+            category,metric==='wins'?c.noms+' '+plural(c.noms,'nomination','nominations')+' in the category':c.wins+' '+plural(c.wins,'win','wins')+' in the category',
+            metric==='wins'?c.noms:c.wins));
+      }
+    }
+    return rows.sort(byValue);
+  };
+  const debutRank=()=>{
+    const rows=[];
+    for(const a of artists){
+      const first=Math.min(...a.entries.map(e=>e.year));
+      const debut=a.entries.filter(e=>e.year===first);
+      const wins=debut.filter(e=>e.status==='Winner').length;
+      rows.push(person(a,debut.length,plural(debut.length,'nomination','nominations'),
+        'First edition: '+first,wins+' '+plural(wins,'win','wins')+' on debut',wins));
+    }
+    return rows.sort(byValue);
+  };
+  const generalFieldRank=()=>{
+    const field=['Album of the Year','Song of the Year','Record of the Year'];
+    const rows=[];
+    for(const a of artists){
+      const perYear=new Map();
+      for(const e of a.entries){
+        if(e.status!=='Winner'||!field.includes(e.category))continue;
+        if(!perYear.has(e.year))perYear.set(e.year,new Set());
+        perYear.get(e.year).add(e.category);
+      }
+      for(const [year,cats] of perYear)
+        if(cats.size>=2)rows.push(person(a,cats.size,'general field wins',year+' edition',
+          [...cats].sort().join(' · '),year));
+    }
+    return rows.sort(byValue);
+  };
+  /* Works ranked by nominations or wins inside one edition. */
+  const workRank=(metric)=>{
+    const works=new Map();
+    for(const ed of editions)for(const [category,nominees] of Object.entries(ed.categories))
+      for(const n of nominees){
+        if(!n.item)continue;
+        /* An album and a song with the same title are different works. */
+        const album=/album/i.test(category);
+        const key=[ed.year,album?'album':'song',creditNorm(n.item),creditNorm(n.artist)].join('|');
+        if(!works.has(key))works.set(key,{name:n.item,artist:n.artist,year:ed.year,noms:0,wins:0,cats:[],album});
+        const w=works.get(key);w.noms++;if(n.status==='Winner')w.wins++;
+        if(!w.cats.includes(category))w.cats.push(category);
+      }
+    const rows=[];
+    for(const w of works.values()){
+      const value=metric==='wins'?w.wins:w.noms;
+      if(value<2)continue;
+      rows.push({name:w.name,artist:w.artist,kind:w.album?'album':'song',href:null,value,
+        unit:plural(value,metric==='wins'?'win':'nomination',metric==='wins'?'wins':'nominations'),
+        details:w.year+' · '+w.cats.join(', '),
+        valueNote:metric==='wins'?w.noms+' '+plural(w.noms,'nomination','nominations'):w.wins+' '+plural(w.wins,'win','wins'),
+        tie:metric==='wins'?w.noms:w.wins});
+    }
+    return rows.sort(byValue);
+  };
+  const firstYearOf=new Map();
+  for(const a of artists)firstYearOf.set(creditNorm(a.name),Math.min(...a.entries.map(e=>e.year)));
+  const editionRows=(metric)=>{
+    const rows=editions.map(ed=>{
+      const nominees=Object.values(ed.categories).flat();
+      const winners=nominees.filter(n=>n.status==='Winner').length;
+      const categories=Object.keys(ed.categories).length;
+      let value,unit,details,valueNote;
+      if(metric==='nominations'){value=nominees.length;unit='nominations';
+        details=categories+' categories';valueNote=winners?winners+' winners':'Winners to be announced'}
+      else if(metric==='winners'){value=winners;unit='winners';
+        details=categories+' categories';valueNote=nominees.length+' nominations'}
+      else{value=artists.filter(a=>firstYearOf.get(creditNorm(a.name))===ed.year).length;
+        unit='first-time nominees';details=nominees.length+' nominations that edition';
+        valueNote=categories+' categories'}
+      return{name:ed.year+' Edition',artist:'',kind:'edition',href:'/awards/'+ed.year,
+        value,unit,details,valueNote,tie:ed.year};
+    });
+    return rows.sort(byValue);
+  };
+  const cat=(group,title,icon,records)=>({group,title,icon,records});
+  const categories=[
+    cat('General','Most Nominations','fa-list',peopleRank('nominations')),
+    cat('General','Most Wins','fa-trophy',peopleRank('wins')),
+    cat('General','Most Nominations in a Single Edition','fa-calendar-days',editionRank('nominations')),
+    cat('General','Most Wins in a Single Edition','fa-crown',editionRank('wins')),
+    cat('General','Most Editions Nominated','fa-layer-group',editionsRank()),
+    cat('General','Longest Nomination Span','fa-clock',spanRank()),
+    cat('General','Most Consecutive Editions Nominated','fa-link',streakRank('nominations')),
+    cat('General','Most Consecutive Editions Winning','fa-fire',streakRank('wins')),
+    cat('General','Most Categories Nominated In','fa-shapes',categoriesRank()),
+    cat('General','Most Wins in a Single Category','fa-medal',singleCategoryRank('wins')),
+    cat('General','Most Nominations in a Single Category','fa-medal',singleCategoryRank('nominations')),
+    cat('General','Biggest Debut Edition','fa-rocket',debutRank()),
+    cat('Roles','Songwriters With Most Nominations','fa-pen',roleRank('Songwriter','nominations')),
+    cat('Roles','Songwriters With Most Wins','fa-pen',roleRank('Songwriter','wins')),
+    cat('Roles','Producers With Most Nominations','fa-sliders',roleRank('Producer','nominations')),
+    cat('Roles','Producers With Most Wins','fa-sliders',roleRank('Producer','wins')),
+    cat('Roles','Directors With Most Nominations','fa-clapperboard',roleRank('Director','nominations')),
+    cat('Roles','Directors With Most Wins','fa-clapperboard',roleRank('Director','wins')),
+    cat('Roles','Featured Artists With Most Nominations','fa-user-plus',roleRank('Featured Artist','nominations')),
+    cat('Roles','Featured Artists With Most Wins','fa-user-plus',roleRank('Featured Artist','wins')),
+    cat('General Field','Album of the Year: Most Nominations','fa-compact-disc',categoryRank('Album of the Year','nominations')),
+    cat('General Field','Album of the Year: Most Wins','fa-compact-disc',categoryRank('Album of the Year','wins')),
+    cat('General Field','Song of the Year: Most Nominations','fa-music',categoryRank('Song of the Year','nominations')),
+    cat('General Field','Song of the Year: Most Wins','fa-music',categoryRank('Song of the Year','wins')),
+    cat('General Field','Record of the Year: Most Nominations','fa-record-vinyl',categoryRank('Record of the Year','nominations')),
+    cat('General Field','Record of the Year: Most Wins','fa-record-vinyl',categoryRank('Record of the Year','wins')),
+    cat('General Field','Best Music Video: Most Nominations','fa-video',categoryRank('Best Music Video','nominations')),
+    cat('General Field','Best Music Video: Most Wins','fa-video',categoryRank('Best Music Video','wins')),
+    cat('General Field','Artist of the Year: Most Nominations','fa-star',categoryRank('Artist of the Year','nominations')),
+    cat('General Field','Artist of the Year: Most Wins','fa-star',categoryRank('Artist of the Year','wins')),
+    cat('General Field','General Field Wins in a Single Edition','fa-crown',generalFieldRank()),
+    cat('Works & Editions','Most Nominations for a Single Work','fa-layer-group',workRank('nominations')),
+    cat('Works & Editions','Most Wins for a Single Work','fa-trophy',workRank('wins')),
+    cat('Works & Editions','Nominations by Edition','fa-calendar-days',editionRows('nominations')),
+    cat('Works & Editions','First-Time Nominees by Edition','fa-seedling',editionRows('first')),
+    cat('Works & Editions','Winners by Edition','fa-trophy',editionRows('winners'))
+  ];
+  const nominations=editions.reduce((sum,ed)=>sum+Object.values(ed.categories).flat().length,0);
+  const summary={editions:editions.length,firstYear:years[0],lastYear:years[years.length-1],
+    nominations,people:artists.length};
+  return{categories,summary};
+}
 function awardStatsView(all){
   const artists=awardArtists(all);
   const mostWins=[...artists].sort((a,b)=>b.wins-a.wins||b.nominations-a.nominations).slice(0,10);
@@ -345,7 +578,7 @@ function awardStatsView(all){
   const ranked=(arr)=>'<div class="aw-rank-list">'+arr.map((a,i)=>
     awardLink('/artist/'+awardSlug(a.name),'<b class="aw-rank-number">'+(i+1)+'</b><span class="aw-rank-name">'+esc(a.name)+'</span><small>'+a.wins+' wins · '+a.nominations+' noms</small>','aw-rank-row')).join('')+'</div>';
   return awardHeading('Award Statistics')+'<div class="aw-stat-cards">'+[[artists.length,'Total Artists'],[totalWins,'Total Wins'],[totalNoms,'Total Nominations']].map(x=>
-    '<div><strong>'+x[0].toLocaleString('en-US')+'</strong><span>'+x[1]+'</span></div>').join('')+'</div><div class="aw-stat-lists"><section><h3><i class="fas fa-trophy"></i> Most Wins</h3>'+ranked(mostWins)+'</section><section><h3><i class="fas fa-list"></i> Most Nominations</h3>'+ranked(mostNoms)+'</section></div>';
+    '<div><strong>'+x[0].toLocaleString('en-US')+'</strong><span>'+x[1]+'</span></div>').join('')+'</div><div class="aw-stat-lists"><section><h3><i class="fas fa-trophy"></i> Most Wins</h3>'+ranked(mostWins)+'</section><section><h3><i class="fas fa-list"></i> Most Nominations</h3>'+ranked(mostNoms)+'</section></div><div class="dc-awards-all" style="display:flex;justify-content:center;margin-top:24px">'+awardLink('/stats?tab=awards','All Awards records <i class="fas fa-arrow-right"></i>','aw-back')+'</div>';
 }
 function awardAbout(){
   return awardHeading('About Daegon Awards')+'<div class="aw-about"><h3>Our Mission</h3><p>The Daegon Awards were established to recognize and celebrate exceptional talent in the music industry. Our goal is to honor artists, producers, and contributors who have made significant impacts through their creative work.</p><h3>Song, Record and Album of the Year</h3><p>In Song of the Year the nominees are the songwriters. In Record of the Year the nominees are the songwriters and producers. Album of the Year lists the album songwriters and producers alongside the artist, and Best Music Video credits the directors alongside the artist. This credit rule applies to every edition, and verified credits are listed with each nomination. A credited real name or spelling variant counts under the artist name. Credited songwriters, producers and directors have their own artist page, with an Awards tab even when they have no chart entries.</p><h3>Selection Process</h3><p>Nominees and winners are documented in the official Daegon Awards editions. Consult the source sheets for the recorded results.</p><h3>Data Source</h3><p>All award data is sourced from publicly available Google Sheets that document the nominations and winners for each edition of the Daegon Awards from 2017 to 2026.</p><a class="aw-back" href="https://docs.google.com/spreadsheets/d/'+AWARD_SHEET+'" target="_blank" rel="noopener noreferrer"><i class="fas fa-external-link-alt"></i> View Data Source</a></div>';

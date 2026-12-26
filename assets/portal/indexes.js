@@ -366,7 +366,137 @@ function statsDebutMetric(e,chartId){
 
 async function renderStats(){
   const routeStamp=routeEpoch;
-  loading('Stats');
+  /* Stats is split in two tabs: Charts keeps the chart records below and
+     Awards carries the Daegon Awards record categories, loaded lazily on
+     first activation. /stats?tab=awards opens straight on Awards. */
+  let statsTab=new URLSearchParams(location.search).get('tab')==='awards'?'awards':'charts';
+  const statsTabsHtml='<div class="orig-stats-tabs" role="tablist" aria-label="Stats sections" data-active="'+statsTab+'">'+
+    '<span class="orig-stats-tab-indicator" aria-hidden="true"></span>'+
+    '<button type="button" role="tab" id="stats-tab-charts" class="orig-stats-tab" aria-selected="'+(statsTab==='charts')+'" aria-controls="stats-panel-charts"'+(statsTab==='charts'?'':' tabindex="-1"')+'>Charts</button>'+
+    '<button type="button" role="tab" id="stats-tab-awards" class="orig-stats-tab" aria-selected="'+(statsTab==='awards')+'" aria-controls="stats-panel-awards"'+(statsTab==='awards'?'':' tabindex="-1"')+'>Awards</button></div>';
+  const statsLoading='<div class="orig-stats-loading" role="status"><span class="aw-spinner" aria-hidden="true"></span>Loading records...</div>';
+  setMode(true);
+  portalEl.innerHTML=shellHtml('<div class="orig-stats-page">'+
+    originalHero('STATS','Stats','Records, milestones & history across the charts and the Daegon Awards')+
+    statsTabsHtml+
+    '<section role="tabpanel" id="stats-panel-charts" aria-labelledby="stats-tab-charts"'+(statsTab==='charts'?'':' hidden')+'>'+statsLoading+'</section>'+
+    '<section role="tabpanel" id="stats-panel-awards" aria-labelledby="stats-tab-awards"'+(statsTab==='awards'?'':' hidden')+'>'+statsLoading+'</section>'+
+    '</div>');
+  setMeta('Stats','Records, milestones & history across the charts and the Daegon Awards.','/stats');
+  const statsPanel=id=>document.getElementById(id);
+  let awardsStatsState=null,awardsStatsLoading=false;
+  const drawAwardsStats=()=>{
+    const panel=statsPanel('stats-panel-awards');if(!panel||!awardsStatsState)return;
+    const {categories,summary}=awardsStatsState.data;
+    const cat=categories[awardsStatsState.type]||categories[0];
+    let records=cat.records.filter(x=>!awardsStatsState.search||
+      String(x.name||'').toLowerCase().includes(awardsStatsState.search.toLowerCase())||
+      String(x.artist||'').toLowerCase().includes(awardsStatsState.search.toLowerCase())||
+      String(x.details||'').toLowerCase().includes(awardsStatsState.search.toLowerCase()));
+    if(awardsStatsState.sort==='name-asc')records=[...records].sort((a,b)=>String(a.name).localeCompare(String(b.name)));
+    else if(awardsStatsState.sort==='name-desc')records=[...records].sort((a,b)=>String(b.name).localeCompare(String(a.name)));
+    else if(awardsStatsState.sort==='value-asc')records=[...records].sort((a,b)=>a.value-b.value||String(a.name).localeCompare(String(b.name)));
+    else if(awardsStatsState.sort==='value-desc')records=[...records].sort((a,b)=>b.value-a.value||String(a.name).localeCompare(String(b.name)));
+    const PAGE=50,pages=Math.max(1,Math.ceil(records.length/PAGE));
+    awardsStatsState.page=Math.max(1,Math.min(awardsStatsState.page,pages));
+    const page=awardsStatsState.page;
+    const groups=[...new Set(categories.map(c=>c.group))];
+    const options=groups.map(g=>'<optgroup label="'+escAttr(g)+'">'+
+      categories.map((c,i)=>c.group===g?'<option value="'+i+'" '+(i===awardsStatsState.type?'selected':'')+'>'+esc(c.title)+'</option>':'').join('')+'</optgroup>').join('');
+    const rows=records.slice((page-1)*PAGE,page*PAGE).map((x,i)=>{
+      const rank=i+1+(page-1)*PAGE;
+      const thumb=x.kind==='edition'
+        ?'<div class="ref-thumb orig-stats-edition-thumb" aria-hidden="true"><i class="fas fa-trophy"></i></div>'
+        :refThumb({name:x.name,artist:x.artist||x.name},x.kind);
+      const nameHtml=x.href
+        ?'<a class="portal-link" href="'+appHref(x.href)+'" data-portal-link="'+x.href+'">'+esc(portalText(x.name))+'</a>'
+        :entityLink({name:x.name,artist:x.artist},x.kind);
+      const sub=[x.kind==='song'||x.kind==='album'?artistLink(x.artist||''):'',x.details?esc(x.details):'']
+        .filter(Boolean).join(' · ');
+      return '<div class="orig-record-row"><div class="orig-record-rank '+(rank<=3?'top':'')+'">'+rank+'</div>'+thumb+
+        '<div class="orig-record-main"><div class="orig-record-name">'+nameHtml+'</div>'+
+        (sub?'<div class="orig-record-artist">'+sub+'</div>':'')+'</div>'+
+        '<div class="orig-record-value">'+x.value.toLocaleString('en-US')+
+        '<small>'+esc(x.unit)+(x.valueNote?' · '+esc(x.valueNote):'')+'</small></div></div>';
+    }).join('');
+    panel.innerHTML=
+      '<div class="orig-stats-awards-summary">'+
+      [[summary.editions,'Editions · '+summary.firstYear+'–'+summary.lastYear],
+       [summary.nominations,'Award nominations'],[summary.people,'People nominated']]
+        .map(x=>'<div><strong>'+x[0].toLocaleString('en-US')+'</strong><span>'+esc(x[1])+'</span></div>').join('')+'</div>'+
+      '<p class="orig-stats-note">Records count the credited people: Song of the Year songwriters, Record of the Year '+
+      'songwriters and producers, Album of the Year and Best Music Video the artist plus the credited people. '+
+      'One nomination can credit several people.</p>'+
+      '<section class="orig-stats-tools orig-stats-tools-awards">'+
+      '<select id="awStatsType" aria-label="Awards record category">'+options+'</select>'+
+      '<select id="awStatsSort" aria-label="Sort records">'+
+      [['auto','Best First'],['value-desc','Highest Value'],['value-asc','Lowest Value'],['name-asc','Name A–Z'],['name-desc','Name Z–A']]
+        .map(o=>'<option value="'+o[0]+'" '+(awardsStatsState.sort===o[0]?'selected':'')+'>'+o[1]+'</option>').join('')+'</select>'+
+      '<input id="awStatsSearch" type="search" placeholder="Search by name..." value="'+escAttr(awardsStatsState.search)+'" aria-label="Search awards records">'+
+      '</section>'+
+      '<div class="orig-stats-cat-head"><h2><i class="fas '+cat.icon+'" aria-hidden="true"></i> '+esc(cat.title)+'</h2>'+
+      '<span>'+records.length.toLocaleString('en-US')+' record'+(records.length===1?'':'s')+' found</span></div>'+
+      '<section class="orig-record-list">'+(rows||'<p>No records found. Try another search.</p>')+'</section>'+
+      (pages>1?'<div class="orig-stats-pagination"><button id="awStatsPrev" '+(page===1?'disabled':'')+'>Prev</button><span>Page '+page+' of '+pages+'</span><button id="awStatsNext" '+(page===pages?'disabled':'')+'>Next</button></div>':'');
+    bindLinks();hydratePortalImages();
+    const typeEl=document.getElementById('awStatsType');
+    if(typeEl)typeEl.addEventListener('change',e=>{awardsStatsState.type=Number(e.target.value);awardsStatsState.page=1;drawAwardsStats()});
+    const sortEl=document.getElementById('awStatsSort');
+    if(sortEl)sortEl.addEventListener('change',e=>{awardsStatsState.sort=e.target.value;awardsStatsState.page=1;drawAwardsStats()});
+    const searchEl=document.getElementById('awStatsSearch');
+    if(searchEl)searchEl.addEventListener('change',e=>{awardsStatsState.search=e.target.value;awardsStatsState.page=1;drawAwardsStats()});
+    const prev=document.getElementById('awStatsPrev'),next=document.getElementById('awStatsNext');
+    if(prev)prev.onclick=()=>{awardsStatsState.page--;drawAwardsStats()};
+    if(next)next.onclick=()=>{awardsStatsState.page++;drawAwardsStats()};
+  };
+  const loadAwardsStats=async()=>{
+    if(awardsStatsState||awardsStatsLoading)return;
+    awardsStatsLoading=true;
+    try{
+      const all=await awardAll();
+      if(routeStamp!==routeEpoch)return;
+      if(!all.length)throw Error('Awards editions unavailable');
+      awardsStatsState={data:awardStatsCategories(all),type:0,search:'',sort:'auto',page:1};
+      drawAwardsStats();
+    }catch(err){
+      if(routeStamp!==routeEpoch)return;
+      const panel=statsPanel('stats-panel-awards');
+      if(panel)panel.innerHTML='<div class="orig-stats-error">Awards records are temporarily unavailable. '+
+        '<button type="button" id="awStatsRetry">Try again</button></div>';
+      const retry=document.getElementById('awStatsRetry');
+      if(retry)retry.onclick=()=>{panel.innerHTML=statsLoading;loadAwardsStats()};
+    }finally{awardsStatsLoading=false}
+  };
+  const selectStatsTab=(tab,focus)=>{
+    statsTab=tab;
+    const tablist=portalEl.querySelector('.orig-stats-tabs');if(!tablist)return;
+    tablist.dataset.active=tab;
+    tablist.querySelectorAll('[role=tab]').forEach(t=>{
+      const on=t.id==='stats-tab-'+tab;
+      t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;
+      if(on&&focus)t.focus();
+    });
+    const chartsPanel=statsPanel('stats-panel-charts'),awardsPanel=statsPanel('stats-panel-awards');
+    if(chartsPanel)chartsPanel.hidden=tab!=='charts';
+    if(awardsPanel)awardsPanel.hidden=tab!=='awards';
+    try{history.replaceState(null,'',appHref('/stats')+(tab==='awards'?'?tab=awards':''))}catch(e){}
+    if(tab==='awards')loadAwardsStats();
+  };
+  const statsTablist=portalEl.querySelector('.orig-stats-tabs');
+  if(statsTablist){
+    const tabs=[...statsTablist.querySelectorAll('[role=tab]')];
+    tabs.forEach(t=>t.addEventListener('click',()=>selectStatsTab(t.id.replace('stats-tab-',''),false)));
+    statsTablist.addEventListener('keydown',e=>{
+      const i=tabs.indexOf(document.activeElement);if(i<0)return;
+      let next=null;
+      if(e.key==='ArrowRight')next=tabs[(i+1)%tabs.length];
+      else if(e.key==='ArrowLeft')next=tabs[(i-1+tabs.length)%tabs.length];
+      else if(e.key==='Home')next=tabs[0];
+      else if(e.key==='End')next=tabs[tabs.length-1];
+      if(next){e.preventDefault();selectStatsTab(next.id.replace('stats-tab-',''),true)}
+    });
+  }
+  if(statsTab==='awards')loadAwardsStats();
   const ids=['songs','streamingSongs','radioSongs','digitalSongsSales','albums','topStreamingAlbums','topAlbumSales','artists'];
   // Stats uses spreadsheet chart rows only, starting with the first active week (2017-06-24).
   // Apply this boundary before calculating any category or cumulative artist totals.
@@ -516,7 +646,8 @@ async function renderStats(){
   }
   const present=ids.filter(id=>chartStats[id]);
   if(routeStamp!==routeEpoch)return;
-  if(!present.length){portalEl.innerHTML=shellHtml('<div class="orig-stats-page"><h1>Stats</h1><p>Chart data is temporarily unavailable.</p></div>');return}
+  if(!present.length){const panel=statsPanel('stats-panel-charts');
+    if(panel)panel.innerHTML='<div class="orig-stats-error">Chart data is temporarily unavailable.</div>';return}
   let active=present[0],type=0,year='all',search='',artist='all',sort='auto',page=1;
   const PAGE_SIZE=50;
   const years=[...availableYears].sort().reverse();
@@ -534,8 +665,7 @@ async function renderStats(){
     const summary=cats.map(c=>{const x=c.records[0],catKind=c.artistRecord?'artist':charts[active]?.kind||'song';return '<div class="orig-summary-card"><div class="orig-summary-head"><span class="orig-summary-icon"><i class="fas '+c.icon+'"></i></span><span>'+esc(c.title)+'</span></div>'+(x?'<div class="orig-summary-name">'+esc(portalText(x.name))+'</div>'+(catKind!=='artist'?'<div class="orig-summary-artist">'+artistLink(x.artist||'')+'</div>':'')+'<div class="orig-summary-value">'+esc(c.value(x))+'</div>':'')+'</div>'}).join('');
     const rows=records.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).map((x,i)=>'<div class="orig-record-row"><div class="orig-record-rank '+(i+(page-1)*PAGE_SIZE<3?'top':'')+'">'+(i+1+(page-1)*PAGE_SIZE)+'</div>'+refThumb(x,kind)+'<div class="orig-record-main"><div class="orig-record-name">'+entityLink(x,kind)+'</div>'+(kind!=='artist'?'<div class="orig-record-artist">'+artistLink(x.artist||'')+'</div>':'')+'</div><div class="orig-record-value">'+esc(cat.value(x))+(x.peak?'<small>Peak #'+x.peak+'</small>':'')+(cat.artistRecord&&x.firstDate?'<small>'+esc(fmtDate(x.firstDate))+'</small>':'')+'</div></div>').join('');
     const select=(id,options,selected)=>'<select id="'+id+'">'+options.map(o=>'<option value="'+escAttr(String(o[0]))+'" '+(String(o[0])===String(selected)?'selected':'')+'>'+esc(String(o[1]))+'</option>').join('')+'</select>';
-    const style='<style id="stats-extended-style">.orig-stats-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.orig-stats-tools select,.orig-stats-tools input{min-width:0;flex:1 1 170px;padding:12px;border:1px solid var(--border,#444);border-radius:8px;background:var(--card,#181818);color:var(--foreground,#fff);font:inherit}.orig-stats-tools input{flex:2 1 220px}.orig-stats-count{margin:18px 0;color:var(--muted-foreground,#999);font-size:13px}.orig-stats-pagination{display:flex;justify-content:center;align-items:center;gap:12px;margin:24px 0}.orig-stats-pagination button{padding:10px 18px;border:1px solid var(--border,#444);background:var(--card,#222);color:inherit;border-radius:8px;cursor:pointer}.orig-stats-pagination button:disabled{opacity:.35;cursor:default}@media(max-width:620px){.orig-stats-tools select,.orig-stats-tools input{flex-basis:calc(50% - 6px)}.orig-record-row{min-width:0}}</style>';
-    const main='<div class="orig-stats-page">'+style+originalHero('STATS','Stats','Records, milestones & chart history across every chart')+
+    const main=
       '<section class="orig-stats-tools">'+
       select('origStatsChart',present.map(id=>[id,charts[id]?.title||id]),active)+
       select('origStatsType',cats.map((c,i)=>[i,c.title]),type)+
@@ -546,10 +676,10 @@ async function renderStats(){
 
       '<div class="orig-stats-count">'+records.length+' records found</div>'+
       '<section class="orig-record-list">'+(rows||'<p>No records found. Try another filter.</p>')+'</section>'+
-      (pages>1?'<div class="orig-stats-pagination"><button id="statsPrev" '+(page===1?'disabled':'')+'>Prev</button><span>Page '+page+' of '+pages+'</span><button id="statsNext" '+(page===pages?'disabled':'')+'>Next</button></div>':'')+
-      '</div>';
+      (pages>1?'<div class="orig-stats-pagination"><button id="statsPrev" '+(page===1?'disabled':'')+'>Prev</button><span>Page '+page+' of '+pages+'</span><button id="statsNext" '+(page===pages?'disabled':'')+'>Next</button></div>':'');
     if(routeStamp!==routeEpoch)return;
-    setMode(true);portalEl.innerHTML=shellHtml(main);setMeta('Stats','Records, milestones & chart history across every chart.','/stats');bindLinks();hydratePortalImages();
+    const panel=statsPanel('stats-panel-charts');if(!panel)return;
+    panel.innerHTML=main;bindLinks();hydratePortalImages();
     const bind=(id,fn,event='change')=>{const el=document.getElementById(id);if(el)el.addEventListener(event,e=>fn(e.target.value))};
     bind('origStatsChart',v=>{active=v;type=0;year='all';artist='all';page=1;draw()});
     bind('origStatsType',v=>{type=Number(v);artist='all';page=1;draw()});
