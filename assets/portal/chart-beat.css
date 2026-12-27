@@ -300,3 +300,38 @@ html.dark .week-picker-button:focus-visible{
   .beat-ref-page .beat-ref-tabs{display:flex;gap:0;margin-bottom:16px}
   .beat-ref-page .beat-ref-tabs a{width:auto;padding:10px 11px;font-size:12.5px}
 }
+
+/* Chart Beat tab contrast + archive on top (2026-12-26): the motion
+   sliding indicator paints the full orange pill behind the active tab,
+   so the active label must be black like the home tabs, not accent on
+   accent. The old 3px underline hides once the pill is in place.
+   Archive sits right below the tabs, before the articles, as a compact
+   wrapping bar; years stay collapsible, months open on their own row. */
+.beat-ref-page .beat-ref-tabs a.active{color:#000;font-weight:800}
+.beat-ref-page .beat-ref-tabs.dc-slide-host .beat-tabs-indicator{display:none}
+.beat-ref-page .beat-ref-layout{grid-template-columns:minmax(0,1fr)}
+.beat-ref-page .beat-ref-archive{
+  position:static;max-height:none;overflow:visible;
+  display:block;padding:8px 12px;margin:0 0 18px;
+}
+.beat-ref-page .beat-ref-archive h2{margin:0 6px 0 0}
+.beat-ref-page .beat-ref-archive button{width:auto;min-height:40px;padding:8px 10px}
+.beat-ref-page .beat-ref-archive-row{
+  display:flex;flex-wrap:nowrap;align-items:center;gap:6px;
+  overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;
+}
+.beat-ref-page .beat-ref-archive-row::-webkit-scrollbar{display:none}
+.beat-ref-page .beat-ref-archive-row>*{flex:0 0 auto}
+.beat-ref-page .beat-ref-archive-row>button[aria-expanded="true"]{color:var(--accent)}
+.beat-ref-page .beat-ref-months{
+  display:flex;flex-wrap:wrap;gap:4px;
+  padding:6px 0 2px;margin-top:6px;border-top:1px solid var(--border);
+}
+@media(max-width:900px){
+  .beat-ref-page .beat-ref-archive{order:initial;max-height:none}
+  .beat-ref-page .beat-ref-articles{order:initial}
+}
+@media(max-width:600px){
+  .beat-ref-page .beat-ref-archive{padding:8px 10px;margin-bottom:14px}
+  .beat-ref-page .beat-ref-archive button{min-height:44px;font-size:12.5px}
+}

@@ -154,11 +154,10 @@ async function renderChartBeat(){
       const d=beatDateParts(p.date);
       return (!selectedYear||d.year===selectedYear)&&(!selectedMonth||d.month===selectedMonth);
     });
-    const archive='<aside class="beat-ref-archive"><h2>Archive</h2><button type="button" data-beat-all class="'+(!selectedYear?'active':'')+'">All articles</button>'+
-      [...years].sort((a,b)=>Number(b[0])-Number(a[0])).map(([year,months])=>
-        '<div class="beat-ref-archive-year"><button type="button" data-beat-year="'+escAttr(year)+'" aria-expanded="'+openYears.has(year)+'"><span>'+esc(year)+'</span><i class="fas fa-chevron-'+(openYears.has(year)?'up':'down')+'"></i></button>'+
-        (openYears.has(year)?'<div class="beat-ref-months">'+[...months].map(([month,items])=>'<button type="button" data-beat-month="'+escAttr(year+'|'+month)+'" class="'+(selectedYear===year&&selectedMonth===month?'active':'')+'">'+esc(month)+' <span>('+items.length+')</span></button>').join('')+'</div>':'')+'</div>'
-      ).join('')+'</aside>';
+    const sortedYears=[...years].sort((a,b)=>Number(b[0])-Number(a[0]));
+    const archive='<aside class="beat-ref-archive"><div class="beat-ref-archive-row"><h2>Archive</h2><button type="button" data-beat-all class="'+(!selectedYear?'active':'')+'">All articles</button>'+
+      sortedYears.map(([year])=>'<button type="button" data-beat-year="'+escAttr(year)+'" aria-expanded="'+openYears.has(year)+'"><span>'+esc(year)+'</span><i class="fas fa-chevron-'+(openYears.has(year)?'up':'down')+'"></i></button>').join('')+'</div>'+
+      sortedYears.filter(([year])=>openYears.has(year)).map(([year,months])=>'<div class="beat-ref-months" aria-label="Archive '+escAttr(year)+'">'+[...months].map(([month,items])=>'<button type="button" data-beat-month="'+escAttr(year+'|'+month)+'" class="'+(selectedYear===year&&selectedMonth===month?'active':'')+'">'+esc(month)+' <span>('+items.length+')</span></button>').join('')+'</div>').join('')+'</aside>';
     const article=(p)=>{
       const photo=chartBeatDeezerImage(p.artist,'article');
       const formattedText=beatParagraphs(p.text);
@@ -174,7 +173,7 @@ async function renderChartBeat(){
     const backToArticles=requestedArticle?'<a class="beat-ref-related" href="'+appHref('/chart-beat/'+active)+'" data-portal-link="/chart-beat/'+active+'">← All '+esc(config.title)+' articles</a>':'';
     const tabs='<nav class="beat-ref-tabs" aria-label="Chart Beat categories">'+Object.entries(CHART_BEAT_BLOGS).map(([key,c])=>'<a href="'+appHref('/chart-beat/'+key)+'" data-beat-blog="'+key+'" class="'+(key===active?'active':'')+'" '+(key===active?'aria-current="page"':'')+'>'+esc(c.title)+'</a>').join('')+'<span class="beat-tabs-indicator" aria-hidden="true"></span></nav>';
     if(routeStamp!==routeEpoch)return;
-    portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+beatHero()+tabs+backToArticles+'<div class="beat-ref-layout">'+archive+'<main class="beat-ref-articles">'+(activePosts.length?activePosts.slice(0,visibleCount).map(article).join('')+(activePosts.length>visibleCount?'<button class="beat-ref-more" id="beatMore" type="button">Load more articles ('+(activePosts.length-visibleCount)+' remaining)</button>':''):'<div class="portal-empty">No posts yet.</div>')+'</main></div></div>');
+    portalEl.innerHTML=shellHtml('<div class="beat-ref-page">'+beatHero()+tabs+archive+backToArticles+'<div class="beat-ref-layout"><main class="beat-ref-articles">'+(activePosts.length?activePosts.slice(0,visibleCount).map(article).join('')+(activePosts.length>visibleCount?'<button class="beat-ref-more" id="beatMore" type="button">Load more articles ('+(activePosts.length-visibleCount)+' remaining)</button>':''):'<div class="portal-empty">No posts yet.</div>')+'</main></div></div>');
     setMeta(config.title+' - Chart Beat','Stories, analysis and insights from the charts.','/chart-beat/'+active);
     bindLinks();
     positionBeatTabsIndicator(true);

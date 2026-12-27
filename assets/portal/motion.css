@@ -287,7 +287,7 @@ html.dc-theme-anim main .card,html.dc-theme-anim .dc-detail-panel{
   transform:scaleX(0);transform-origin:center;
   transition:transform 320ms var(--dc-ease);
 }
-.filter.active{background:transparent}
+.filter.active{background:transparent;color:#000}
 .filter.active::before{transform:scaleX(1)}
 
 /* Botões principais: varredura laranja sutil + pressão macia */
