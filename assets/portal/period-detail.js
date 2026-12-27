@@ -22,7 +22,7 @@ async function renderPeriod(type,chartSeg){
   let mobileExpanded=false;
   const openDetails=new Set();
 
-  const metricLabel=['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists'].includes(chartSeg)?'TOTAL ARTIST POINTS':['yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
+  const metricLabel=['yearEndArtists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists'].includes(chartSeg)?'TOTAL ARTIST POINTS':['yearEndSongs','yecHot100Artists'].includes(chartSeg)?'TOTAL POINTS':['yearEndRadio','yecRadioSongsArtists'].includes(chartSeg)?'TOTAL AUDIENCE':['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists','yearEndTopMusicVideos'].includes(chartSeg)?'TOTAL STREAMS':['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'].includes(chartSeg)?'TOTAL SALES':'TOTAL UNITS';
 
   const draw=()=>{
     const official=data.entriesByYear[selected]||[];
@@ -81,7 +81,7 @@ async function renderPeriod(type,chartSeg){
     const main=
       '<div class="exact-goat-page yec-cat-page">'+allChartsPanel+
         '<main class="exact-goat-content yec-cat-content">'+
-          originalHero('Year-End Charts',cfg.title,arr.length+' items \u00b7 '+selected)+
+          originalHero('Year-End Charts',cfg.title,arr.length+' items \u00b7 '+selected+(chartSeg==='yearEndTopMusicVideos'?' \u00b7 Archive starts June 5, 2021':''))+
           '<div class="yec-cat-controls">'+
             '<label class="yec-cat-sort"><span>Sort by</span><select id="yecSort" aria-label="Sort by">'+[['official',metricLabel.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())],['weeks','Weeks on Chart'],['chartPerformance','Chart Performance']].map(([k,v])=>'<option value="'+k+'" '+(sort===k?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></label>'+
             '<div class="yec-cat-year" role="group" aria-label="Year">'+
@@ -208,7 +208,7 @@ async function aggregateDecadeArtists(sourceId,metricField,predicate,category){
 async function renderDecadeDetailExact(chartSeg){
   const routeStamp=routeEpoch;
   ensurePeriodDesktopStyle();
-  const baseMap={songs:'songs',albums:'albums',radio:'radioSongs','streaming-songs':'streamingSongs','digital-songs-sales':'digitalSongsSales','top-streaming-albums':'topStreamingAlbums','top-album-sales':'topAlbumSales'};
+  const baseMap={songs:'songs',albums:'albums',radio:'radioSongs','streaming-songs':'streamingSongs','digital-songs-sales':'digitalSongsSales','top-streaming-albums':'topStreamingAlbums','top-album-sales':'topAlbumSales','top-music-videos':'topMusicVideos'};
   const artistView=decadeArtistViews[chartSeg]||null;
   const weeklyId=artistView?.source||baseMap[chartSeg]||'songs';
   const data=await loadOfficialPeriodWeekly(weeklyId);
@@ -235,7 +235,8 @@ async function renderDecadeDetailExact(chartSeg){
     ['artistMale','Top Artists - Male'],
     ['artistDuoGroup','Top Artists - Duo/Group'],
     ['albumsArtists','Top 100 Albums - Artists'],
-    ['salesArtists','Top Sales Artists'],['streamingArtists','Top Streaming Artists'],['radioArtists','Radio Songs - Artists']
+    ['salesArtists','Top Sales Artists'],['streamingArtists','Top Streaming Artists'],['radioArtists','Radio Songs - Artists'],
+    ['top-music-videos','Top Music Videos']
   ];
 
   const draw=async()=>{
@@ -243,7 +244,7 @@ async function renderDecadeDetailExact(chartSeg){
     const arr=(combined?(combined[selected]||[]):artistView
       ? await aggregateDecadeArtists(artistView.source,artistView.metric,pred,artistView.category)
       : aggregateDecadePeriod(data,weeklyId,pred)
-    ).slice(0,['salesArtists','streamingArtists','radioArtists'].includes(chartSeg)?20:100);
+    ).slice(0,['salesArtists','streamingArtists','radioArtists'].includes(chartSeg)?20:chartSeg==='top-music-videos'?50:100);
     const values=decades.map(x=>x+'s');
     const selectedLabel=selected+'s';
 
@@ -252,7 +253,7 @@ async function renderDecadeDetailExact(chartSeg){
       const key='decade-'+chartSeg+'-'+selected+'-'+e.position+'-'+slugify(e.name);
       const isFirst=e.position===1;
       const expanded=false;
-      const mainMetric='TOTAL '+(artistView?.metric|| (weeklyId==='songs'?'points':'units')).toUpperCase();
+      const mainMetric='TOTAL '+(artistView?.metric|| (weeklyId==='songs'?'points':weeklyId==='topMusicVideos'?'streams':'units')).toUpperCase();
       const mainNumber=fmtMetricValue(mainMetric,e.totalMetric);
       const toggler='<button type="button" class="action details-btn" aria-label="Toggle decade-end details" aria-expanded="'+expanded+'" data-decade-detail="'+escAttr(key)+'">'+(expanded?'−':'+')+'</button>';
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
@@ -289,7 +290,7 @@ async function renderDecadeDetailExact(chartSeg){
         '<a class="exact-back-card" href="'+appHref('/decade-end')+'?decade='+encodeURIComponent(selected)+'"><i class="fas fa-arrow-left"></i> All Decade-End</a>'+
       '</aside>'+
       '<main class="exact-goat-content">'+
-        '<div class="exact-goat-heading"><div class="exact-goat-bg">Decade-End</div><h1>'+esc(title)+'</h1><p>'+arr.length+' items · '+esc(selectedLabel)+'</p></div>'+
+        '<div class="exact-goat-heading"><div class="exact-goat-bg">Decade-End</div><h1>'+esc(title)+'</h1><p>'+arr.length+' items · '+esc(selectedLabel)+(chartSeg==='top-music-videos'?' · Archive starts June 5, 2021':'')+'</p></div>'+
         originalYearControls('Decade',values,selectedLabel,'decadedetail')+
         '<div class="exact-chart-list">'+cards+'</div>'+
       '</main></div></div>';
@@ -447,7 +448,7 @@ async function renderGoat(chartSeg){
             '<a class="exact-back-card" href="'+appHref('/goat')+'"><i class="fas fa-arrow-left"></i> All Greatest of All Time</a>'+
           '</aside>'+
           '<main class="exact-goat-content">'+
-            '<div class="exact-goat-heading"><div class="exact-goat-bg">Greatest of All Time</div><h1>'+esc(cfg.title)+'</h1><p>'+sorted.length+' greatest of all time · June 24, 2017–present</p></div>'+
+            '<div class="exact-goat-heading"><div class="exact-goat-bg">Greatest of All Time</div><h1>'+esc(cfg.title)+'</h1><p>'+sorted.length+' greatest of all time '+(chartSeg==='goatTopMusicVideos'?'June 5, 2021-present':'June 24, 2017-present')+'</p></div>'+
             '<div class="exact-goat-search-wrap"><input id="exactGoatSearch" value="'+escAttr(search)+'" placeholder="Search...">'+(search?'<button id="exactGoatClear">×</button>':'')+'</div>'+
             '<div class="exact-results-count">'+filtered.length+' item'+(filtered.length===1?'':'s')+' found'+(search?' matching “'+esc(search)+'”':'')+'</div>'+
             '<div class="exact-chart-list">'+cards+'</div>'+

@@ -26,7 +26,7 @@ async function computeYearEndExact(weeklyId,full=false){
   const job=(async()=>{
     const chartData=await loadOfficialPeriodWeekly(weeklyId);
     const years={};
-    const metricKey=(weeklyId==='songs'||weeklyId==='artists')?'points':(weeklyId==='streamingSongs'||weeklyId==='topStreamingAlbums')?'streams':weeklyId==='radioSongs'?'audience':(weeklyId==='topAlbumSales'||weeklyId==='digitalSongsSales')?'sales':'units';
+    const metricKey=(weeklyId==='songs'||weeklyId==='artists')?'points':(weeklyId==='streamingSongs'||weeklyId==='topStreamingAlbums'||weeklyId==='topMusicVideos')?'streams':weeklyId==='radioSongs'?'audience':(weeklyId==='topAlbumSales'||weeklyId==='digitalSongsSales')?'sales':'units';
     
     for(const date of chartData.dates){
       const year=yecYear(date); if(!years[year])years[year]={};
@@ -45,7 +45,7 @@ async function computeYearEndExact(weeklyId,full=false){
     for(const [year,obj] of Object.entries(years)){
       entriesByYear[year]=Object.values(obj)
         .sort((a,b)=>b.totalUnits-a.totalUnits||a.peak-b.peak)
-        .slice(0,full?undefined:['topStreamingAlbums','streamingSongs','topAlbumSales','digitalSongsSales','radioSongs'].includes(weeklyId)?50:100)
+        .slice(0,full?undefined:['topStreamingAlbums','streamingSongs','topAlbumSales','digitalSongsSales','radioSongs','topMusicVideos'].includes(weeklyId)?50:100)
         .map((e,i)=>({...e,position:i+1}));
     }
     return {years:Object.keys(entriesByYear).sort().reverse(),entriesByYear,kind:chartData.kind,title:charts[weeklyId]?.title||weeklyId};

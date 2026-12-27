@@ -559,7 +559,7 @@ function aggregatePeriod(data,chartId,predicate){
 }
 function aggregateDecadePeriod(data,chartId,predicate){
   const kind=charts[chartId].kind;
-  const metricField=(chartId==='songs'||chartId==='artists')?'points':'units';
+  const metricField=(chartId==='songs'||chartId==='artists')?'points':chartId==='topMusicVideos'?'streams':'units';
   const m=new Map();
   for(const d of data.dates){
     if(!predicate(d))continue;

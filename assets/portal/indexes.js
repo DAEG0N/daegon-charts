@@ -16,7 +16,7 @@ async function renderYearEndIndex(){
   let selected=new URLSearchParams(location.search).get('year')||(years[0]||'');
   if(!years.includes(selected))selected=years[0]||selected;
   const SONG_CHARTS=[
-    {id:'yearEndSongs',title:'Daegon 100'},{id:'yearEndRadio',title:'Radio Songs'},{id:'yearEndDigitalSongsSales',title:'Digital Songs Sales'},{id:'yearEndStreamingSongs',title:'Streaming Songs'}
+    {id:'yearEndSongs',title:'Daegon 100'},{id:'yearEndRadio',title:'Radio Songs'},{id:'yearEndDigitalSongsSales',title:'Digital Songs Sales'},{id:'yearEndStreamingSongs',title:'Streaming Songs'},{id:'yearEndTopMusicVideos',title:'Top Music Videos'}
   ];
   const ALBUM_CHARTS=[
     {id:'yearEndAlbums',title:'Top 100 Albums'},{id:'yearEndTopAlbumSales',title:'Top Album Sales'},{id:'yearEndTopStreamingAlbums',title:'Top Streaming Albums'}
@@ -32,7 +32,8 @@ async function renderYearEndIndex(){
     'Artist 50':['yearEndArtists','yecArtist50DuoGroup','yecArtist50Female','yecArtist50Male','yearEndNewArtists'],
     Streaming:['yearEndStreamingSongs','yearEndTopStreamingAlbums','yecStreamingArtists'],
     Sales:['yearEndDigitalSongsSales','yearEndTopAlbumSales','yecSalesArtists'],
-    Radio:['yearEndRadio','yecRadioSongsArtists']
+    Radio:['yearEndRadio','yecRadioSongsArtists'],
+    'Music Videos':['yearEndTopMusicVideos']
   };
   let browserSelected='Overall';
   const browserOptions=[...Object.keys(groups),...YEC_GENRES];
@@ -187,7 +188,8 @@ async function renderDecadeIndex(){
     albumsArtists:{title:'Top 100 Albums - Artists',kind:'artist'},
     salesArtists:{title:'Top Sales Artists',kind:'artist'},
     streamingArtists:{title:'Top Streaming Artists',kind:'artist'},
-    radioArtists:{title:'Radio Songs - Artists',kind:'artist'}
+    radioArtists:{title:'Radio Songs - Artists',kind:'artist'},
+    'top-music-videos':{title:'Top Music Videos',kind:'song',weeklyId:'topMusicVideos'}
   };
   const groups={
     Overall:['artists','artistDuoGroup','artistFemale','artistMale','songs','albums'],
@@ -196,7 +198,8 @@ async function renderDecadeIndex(){
     'Artist 50':['artists','artistDuoGroup','artistFemale','artistMale'],
     Streaming:['streaming-songs','top-streaming-albums','streamingArtists'],
     Sales:['digital-songs-sales','top-album-sales','salesArtists'],
-    Radio:['radio','radioArtists']
+    Radio:['radio','radioArtists'],
+    'Music Videos':['top-music-videos']
   };
   let browserSelected='Overall';
   async function leader(id,decade){
@@ -269,7 +272,8 @@ async function renderGoatIndex(){
     'Artist 50':['goatArtists','goatArtistDuoGroup','goatArtistFemale','goatArtistMale'],
     Streaming:['goatStreamingSongs','goatTopStreamingAlbums','goatStreamingArtists'],
     Sales:['goatDigitalSongsSales','goatTopAlbumSales','goatSalesArtists'],
-    Radio:['goatRadio','goatRadioArtists']
+    Radio:['goatRadio','goatRadioArtists'],
+    'Music Videos':['goatTopMusicVideos']
   };
   let browserSelected='Overall';
   async function drawBrowser(root,category){
@@ -344,7 +348,7 @@ async function renderNumberOnes(){
 
 function statsDebutMetric(e,chartId){
   // Read the raw spreadsheet metric corresponding to the selected chart.
-  const field=chartId==='streamingSongs'||chartId==='topStreamingAlbums'?'streams':
+  const field=chartId==='streamingSongs'||chartId==='topStreamingAlbums'||chartId==='topMusicVideos'?'streams':
     chartId==='radioSongs'?'audience':
     chartId==='digitalSongsSales'||chartId==='topAlbumSales'?'sales':
     chartId==='songs'||chartId==='artists'?'points':'units';
@@ -497,7 +501,7 @@ async function renderStats(){
     });
   }
   if(statsTab==='awards')loadAwardsStats();
-  const ids=['songs','streamingSongs','radioSongs','digitalSongsSales','albums','topStreamingAlbums','topAlbumSales','artists'];
+  const ids=['songs','streamingSongs','radioSongs','digitalSongsSales','albums','topStreamingAlbums','topAlbumSales','artists','topMusicVideos'];
   // Stats uses spreadsheet chart rows only, starting with the first active week (2017-06-24).
   // Apply this boundary before calculating any category or cumulative artist totals.
   const STATS_FIRST_WEEK='2017-06-24';
@@ -505,6 +509,13 @@ async function renderStats(){
     try{
       // Stats must read only the primary spreadsheet, never secondary Supabase data.
       const cfg=charts[id];
+      if(cfg.staticOnly){
+        // Top Music Videos has no spreadsheet tab; its archive is the
+        // static weekly JSON (2021 onward), read through loadWeekly.
+        const weekly=await loadWeekly(id);
+        const dates=(weekly.dates||[]).filter(date=>date>=STATS_FIRST_WEEK).sort();
+        return {id,data:{kind:cfg.kind,dates,entriesByDate:Object.fromEntries(dates.map(d=>[d,weekly.entriesByDate[d]||[]]))}};
+      }
       const spreadsheetRows=await fetchRows(cfg.url);
       const entries=parseSheet(spreadsheetRows,cfg);
       const source={kind:cfg.kind,dates:Object.keys(entries).sort(),entriesByDate:entries};
@@ -610,7 +621,7 @@ async function renderStats(){
     artistWeeks.records.forEach(x=>{x.details=x.itemCount+' chart '+(x.itemCount===1?'entry':'entries')+' · '+x.leadItems+' lead · '+x.featuredItems+' featured · summed weeks';});
     // Biggest Debuts: actual debut-week metric, descending, exactly formatted with separators.
     // Do not substitute chart position or extrapolated values for missing spreadsheet data.
-    const debutLabel=v=>id==='streamingSongs'||id==='topStreamingAlbums'||id==='radioSongs'?fmtAbbreviated(v*1000):id==='digitalSongsSales'||id==='topAlbumSales'||id==='albums'?fmtAbbreviated(v):v.toLocaleString('en-US',{maximumFractionDigits:1});
+    const debutLabel=v=>id==='streamingSongs'||id==='topStreamingAlbums'||id==='topMusicVideos'||id==='radioSongs'?fmtAbbreviated(v*1000):id==='digitalSongsSales'||id==='topAlbumSales'||id==='albums'?fmtAbbreviated(v):v.toLocaleString('en-US',{maximumFractionDigits:1});
     const debuts=number(raw.filter(x=>x.debutMetric>0),x=>x.debutMetric,debutLabel,'fa-rocket','Biggest Debuts');
     debuts.records.forEach(x=>{x.valueLabel=debutLabel(x.debutMetric)});
     const change=(arr,title,icon,prefix)=>number(arr,x=>x.value,v=>prefix+v,icon,title);

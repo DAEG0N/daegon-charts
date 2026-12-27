@@ -128,7 +128,8 @@ const officialYearEnd={
   yecArtist50DuoGroup:{kind:'artist',title:'Top Artists - Duo/Group',weeklyId:'artists'},
   yecRadioSongsArtists:{kind:'artist',title:'Radio Songs - Artists',weeklyId:'radioSongs'},
   yecStreamingArtists:{kind:'artist',title:'Top Streaming Artists',weeklyId:'streamingSongs'},
-  yecSalesArtists:{kind:'artist',title:'Top Sales Artists',weeklyId:'digitalSongsSales'}
+  yecSalesArtists:{kind:'artist',title:'Top Sales Artists',weeklyId:'digitalSongsSales'},
+  yearEndTopMusicVideos:{kind:'song',title:'Top Music Videos',weeklyId:'topMusicVideos'}
 };
 const officialGoat={
   goatSongs:{kind:'song',title:'Greatest Daegon 100 Songs',weeklyId:'songs'},
@@ -146,10 +147,11 @@ const officialGoat={
   goatAlbumsArtists:{"kind":"artist","title":"Top 100 Albums - Artists","weeklyId":"albums","metric":"units","metricLabel":"Total Units"},
   goatRadioArtists:{"kind":"artist","title":"Radio Songs - Artists","weeklyId":"radioSongs","metric":"audience","metricLabel":"Total Audience"},
   goatStreamingArtists:{kind:'artist',title:'Top Streaming Artists',weeklyId:'streamingSongs',combined:'streams',metricLabel:'Total Streams'},
-  goatSalesArtists:{kind:'artist',title:'Top Sales Artists',weeklyId:'digitalSongsSales',combined:'sales',metricLabel:'Total Sales'}
+  goatSalesArtists:{kind:'artist',title:'Top Sales Artists',weeklyId:'digitalSongsSales',combined:'sales',metricLabel:'Total Sales'},
+  goatTopMusicVideos:{kind:'song',title:'Top Music Videos',weeklyId:'topMusicVideos',metric:'streams',metricLabel:'Total Streams'}
 };
-const exactYearEndIds=['yearEndSongs','yearEndArtists','yearEndAlbums','yearEndRadio','yearEndDigitalSongsSales','yearEndStreamingSongs','yearEndTopAlbumSales','yearEndTopStreamingAlbums','yecHot100Artists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists','yecTop100AlbumsArtists','yecSalesArtists','yecStreamingArtists','yecRadioSongsArtists'];
-const goatLastIds=['goatSalesArtists','goatStreamingArtists','goatRadioArtists'];
+const exactYearEndIds=['yearEndSongs','yearEndArtists','yearEndAlbums','yearEndRadio','yearEndDigitalSongsSales','yearEndStreamingSongs','yearEndTopAlbumSales','yearEndTopStreamingAlbums','yecHot100Artists','yecArtist50Female','yecArtist50Male','yecArtist50DuoGroup','yearEndNewArtists','yecTop100AlbumsArtists','yecSalesArtists','yecStreamingArtists','yecRadioSongsArtists','yearEndTopMusicVideos'];
+const goatLastIds=['goatSalesArtists','goatStreamingArtists','goatRadioArtists','goatTopMusicVideos'];
 const exactGoatIds=[...Object.keys(officialGoat).filter(id=>!goatLastIds.includes(id)),...goatLastIds];
 let portalEl=null,weeklyEl=null,navEl=null,routeEpoch=0;
 const portalState={catalog:null,catalogKind:null,battleKind:'song'};
