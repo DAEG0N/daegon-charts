@@ -1,0 +1,460 @@
+{
+  "format": "daegon-historical-manifest/v1",
+  "source": "Historical archive exported from the existing Daegon chart records (no rank or metric changes)",
+  "range": {
+    "first": "2000-01-01",
+    "last": "2017-06-17"
+  },
+  "charts": {
+    "songs": {
+      "weeks": 912,
+      "entries": 91200,
+      "files": [
+        {
+          "year": 2000,
+          "weeks": 53,
+          "entries": 5300,
+          "first": "2000-01-01",
+          "last": "2000-12-30",
+          "blobSha": "56474b9f2de512613029f4de3cbfe07a1f54f8cf"
+        },
+        {
+          "year": 2001,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2001-01-06",
+          "last": "2001-12-29",
+          "blobSha": "b3b3856c3d3b00cbd3ae31d6286c68913071603c"
+        },
+        {
+          "year": 2002,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2002-01-05",
+          "last": "2002-12-28",
+          "blobSha": "346e0bbb509d9a4a8b34461b1ea0600c85100759"
+        },
+        {
+          "year": 2003,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2003-01-04",
+          "last": "2003-12-27",
+          "blobSha": "d64d32db8212c37e3d7e3cae5d87708449004bf9"
+        },
+        {
+          "year": 2004,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2004-01-03",
+          "last": "2004-12-25",
+          "blobSha": "2c30cd287875de0634f1afbda31d5a951ddb1a37"
+        },
+        {
+          "year": 2005,
+          "weeks": 53,
+          "entries": 5300,
+          "first": "2005-01-01",
+          "last": "2005-12-31",
+          "blobSha": "330b59a4bf4dc000b57c8081c8ae7c4882873274"
+        },
+        {
+          "year": 2006,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2006-01-07",
+          "last": "2006-12-30",
+          "blobSha": "c18f29cc8df7d5be272e7f1f402630553ffabdae"
+        },
+        {
+          "year": 2007,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2007-01-06",
+          "last": "2007-12-29",
+          "blobSha": "42e9e0c653dcc2531e6aca7e8adc5b04ea49fe13"
+        },
+        {
+          "year": 2008,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2008-01-05",
+          "last": "2008-12-27",
+          "blobSha": "0fd46e60f8d06e6680845e4540405c703b598245"
+        },
+        {
+          "year": 2009,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2009-01-03",
+          "last": "2009-12-26",
+          "blobSha": "c71617061be497ed75df62d3ab28f8e0d8b4a54a"
+        },
+        {
+          "year": 2010,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2010-01-02",
+          "last": "2010-12-25",
+          "blobSha": "c86d77517d49a6d8a7dabb75cabb92f36bbb41e3"
+        },
+        {
+          "year": 2011,
+          "weeks": 53,
+          "entries": 5300,
+          "first": "2011-01-01",
+          "last": "2011-12-31",
+          "blobSha": "406b8aacd296f476de2a0fa602de496583a9f5a5"
+        },
+        {
+          "year": 2012,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2012-01-07",
+          "last": "2012-12-29",
+          "blobSha": "3de5beb62eb7760cea2da6824b34d197d25575e1"
+        },
+        {
+          "year": 2013,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2013-01-05",
+          "last": "2013-12-28",
+          "blobSha": "98ba677099a02ff0acbff8af0d46840ebab2a183"
+        },
+        {
+          "year": 2014,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2014-01-04",
+          "last": "2014-12-27",
+          "blobSha": "f618ef0f8fff5fe67438a8936c42a49ae398d173"
+        },
+        {
+          "year": 2015,
+          "weeks": 52,
+          "entries": 5200,
+          "first": "2015-01-03",
+          "last": "2015-12-26",
+          "blobSha": "b7ff38bea72d08b19fff0fbc93ff1a158cf3ae56"
+        },
+        {
+          "year": 2016,
+          "weeks": 53,
+          "entries": 5300,
+          "first": "2016-01-02",
+          "last": "2016-12-31",
+          "blobSha": "72d0ccf0c3a4b3360dcd0e39994b3d1b74da7020"
+        },
+        {
+          "year": 2017,
+          "weeks": 24,
+          "entries": 2400,
+          "first": "2017-01-07",
+          "last": "2017-06-17",
+          "blobSha": "3581b1439542400f6808971ec681b04f38b05469"
+        }
+      ]
+    },
+    "albums": {
+      "weeks": 912,
+      "entries": 45600,
+      "files": [
+        {
+          "year": 2000,
+          "weeks": 53,
+          "entries": 2650,
+          "first": "2000-01-01",
+          "last": "2000-12-30",
+          "blobSha": "e9528db9fdc309af9c2d7e964a63bad42187beb0"
+        },
+        {
+          "year": 2001,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2001-01-06",
+          "last": "2001-12-29",
+          "blobSha": "efcc02ec1503a8550f6fb1b4e05ef9d2cb22fd3c"
+        },
+        {
+          "year": 2002,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2002-01-05",
+          "last": "2002-12-28",
+          "blobSha": "7567bc899912d0badb26551668093b2639d2d4ce"
+        },
+        {
+          "year": 2003,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2003-01-04",
+          "last": "2003-12-27",
+          "blobSha": "9ce016f1db05b48330634a2d36f35c5d3a7d1f18"
+        },
+        {
+          "year": 2004,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2004-01-03",
+          "last": "2004-12-25",
+          "blobSha": "25c50fb60f13abc349348af91002698b75351612"
+        },
+        {
+          "year": 2005,
+          "weeks": 53,
+          "entries": 2650,
+          "first": "2005-01-01",
+          "last": "2005-12-31",
+          "blobSha": "baf083e0c6ed184c5afefc98d9b5936fa2ca5a07"
+        },
+        {
+          "year": 2006,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2006-01-07",
+          "last": "2006-12-30",
+          "blobSha": "2f3de4a3cd4861c3e46a8f49c485de8f16762935"
+        },
+        {
+          "year": 2007,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2007-01-06",
+          "last": "2007-12-29",
+          "blobSha": "1b72633e599418603ef5782527143189f33aee88"
+        },
+        {
+          "year": 2008,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2008-01-05",
+          "last": "2008-12-27",
+          "blobSha": "6582d3639dd12bdac600b884af3aaea286ac9cb9"
+        },
+        {
+          "year": 2009,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2009-01-03",
+          "last": "2009-12-26",
+          "blobSha": "a043d77d00419f2735b9f31bc32120bc52c0163e"
+        },
+        {
+          "year": 2010,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2010-01-02",
+          "last": "2010-12-25",
+          "blobSha": "1e51335aed831726765d697c161213004c9be686"
+        },
+        {
+          "year": 2011,
+          "weeks": 53,
+          "entries": 2650,
+          "first": "2011-01-01",
+          "last": "2011-12-31",
+          "blobSha": "92dc5f86a1f01b714d219c598936c1bf20829e3c"
+        },
+        {
+          "year": 2012,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2012-01-07",
+          "last": "2012-12-29",
+          "blobSha": "2f0d24a4349fa9de8df4598cd9f70fa0517db914"
+        },
+        {
+          "year": 2013,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2013-01-05",
+          "last": "2013-12-28",
+          "blobSha": "91f9f2911760be2f6fa0db46938c1231c04866bd"
+        },
+        {
+          "year": 2014,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2014-01-04",
+          "last": "2014-12-27",
+          "blobSha": "ebaf041d956c123cbb8230f53b0b2950c27d7dc3"
+        },
+        {
+          "year": 2015,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2015-01-03",
+          "last": "2015-12-26",
+          "blobSha": "493c53b7f69d9e5d548ccfbd210ca10c6bc62555"
+        },
+        {
+          "year": 2016,
+          "weeks": 53,
+          "entries": 2650,
+          "first": "2016-01-02",
+          "last": "2016-12-31",
+          "blobSha": "f783f19ca7b2677f1ea4dd105d8a5e68255db082"
+        },
+        {
+          "year": 2017,
+          "weeks": 24,
+          "entries": 1200,
+          "first": "2017-01-07",
+          "last": "2017-06-17",
+          "blobSha": "58d01803bee10ef9347db47c6494e45a84731e41"
+        }
+      ]
+    },
+    "artists": {
+      "weeks": 912,
+      "entries": 45586,
+      "files": [
+        {
+          "year": 2000,
+          "weeks": 53,
+          "entries": 2650,
+          "first": "2000-01-01",
+          "last": "2000-12-30",
+          "blobSha": "3f13b1d9fb64138cf37dfe8173f2c20fcf8b40e6"
+        },
+        {
+          "year": 2001,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2001-01-06",
+          "last": "2001-12-29",
+          "blobSha": "3bef68493320429c294c082a9083ea3623830d2d"
+        },
+        {
+          "year": 2002,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2002-01-05",
+          "last": "2002-12-28",
+          "blobSha": "36a97a6796cb22b72621545922a2fc64b1e790d5"
+        },
+        {
+          "year": 2003,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2003-01-04",
+          "last": "2003-12-27",
+          "blobSha": "66cd3caac38619db5c284df12597529a77ac5ae7"
+        },
+        {
+          "year": 2004,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2004-01-03",
+          "last": "2004-12-25",
+          "blobSha": "86c4cfc3564d18b3c190648652121f9f4b9c9633"
+        },
+        {
+          "year": 2005,
+          "weeks": 53,
+          "entries": 2650,
+          "first": "2005-01-01",
+          "last": "2005-12-31",
+          "blobSha": "d03830597928ec2924059ba0a35b3f79917449a4"
+        },
+        {
+          "year": 2006,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2006-01-07",
+          "last": "2006-12-30",
+          "blobSha": "ab76b1ad5c2d0c40d71309ade1a9d80a789dd408"
+        },
+        {
+          "year": 2007,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2007-01-06",
+          "last": "2007-12-29",
+          "blobSha": "db68d18b375c7285c02183274a5f65bf07a04374"
+        },
+        {
+          "year": 2008,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2008-01-05",
+          "last": "2008-12-27",
+          "blobSha": "027b9c4a931f9e9fa3fff5e93d3ca3dd83d9f920"
+        },
+        {
+          "year": 2009,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2009-01-03",
+          "last": "2009-12-26",
+          "blobSha": "b3f13bb5f0733a023ffba5aaa11134882903fafb"
+        },
+        {
+          "year": 2010,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2010-01-02",
+          "last": "2010-12-25",
+          "blobSha": "e4417a53fe2910f247f5060770a865c699acdc06"
+        },
+        {
+          "year": 2011,
+          "weeks": 53,
+          "entries": 2650,
+          "first": "2011-01-01",
+          "last": "2011-12-31",
+          "blobSha": "0c5bbfcc63dd9853be853e71af1a2bf5e3dd5f54"
+        },
+        {
+          "year": 2012,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2012-01-07",
+          "last": "2012-12-29",
+          "blobSha": "10c98bfbe0b149b33c15be027959fb51e83d413b"
+        },
+        {
+          "year": 2013,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2013-01-05",
+          "last": "2013-12-28",
+          "blobSha": "fd82416a701c4840df5473e714dfe6aae23364b2"
+        },
+        {
+          "year": 2014,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2014-01-04",
+          "last": "2014-12-27",
+          "blobSha": "73346b02717533e88bfe62ef0540adb275dd9237"
+        },
+        {
+          "year": 2015,
+          "weeks": 52,
+          "entries": 2600,
+          "first": "2015-01-03",
+          "last": "2015-12-26",
+          "blobSha": "13953b5769e55beb2d166dafdf4c98bdec551caa"
+        },
+        {
+          "year": 2016,
+          "weeks": 53,
+          "entries": 2637,
+          "first": "2016-01-02",
+          "last": "2016-12-31",
+          "blobSha": "dc861cf30147f5fda63b721519b71462c35afaf2"
+        },
+        {
+          "year": 2017,
+          "weeks": 24,
+          "entries": 1199,
+          "first": "2017-01-07",
+          "last": "2017-06-17",
+          "blobSha": "1f650969d6bec10247d524ab2c18fb88defbbaaa"
+        }
+      ]
+    }
+  }
+}

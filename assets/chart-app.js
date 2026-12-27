@@ -27,10 +27,11 @@ const charts={
   digitalSongsSales:{id:'digitalSongsSales',title:'Digital Songs Sales',kind:'song',url:SHEET+'302176914'}
 };
 const SITE_ORIGIN='https://daegoncharts.com.br';
-// The public historical archive is read-only in Supabase. Static files cover the modern era.
+// Both modern and historical weekly archives are published as static JSON on GitHub Pages.
 const PUBLIC_CHART_START='2000-01-01';
 const MODERN_CHART_START='2017-06-24';
-const PUBLIC_HISTORICAL_SUPABASE_ENABLED=true;
+// Retained for the portal's legacy optional credit-enrichment guard, not used by the chart archive.
+const PUBLIC_HISTORICAL_SUPABASE_ENABLED=false;
 const chartSlugs={
   songs:'daegon-100',
   albums:'daegon-albums-100',
@@ -520,54 +521,43 @@ function computeDiffs(dates,entriesByDate){
     }
   }
 }
+// Historical snapshots contain the original archived rows, without recalculating the chart data.
 const historicalArchiveJobs=new Map();
+let historicalManifestJob=null;
+function loadHistoricalManifest(){
+  if(!historicalManifestJob){
+    historicalManifestJob=staticJson('/data/charts/historical/manifest.json');
+    historicalManifestJob.catch(()=>{historicalManifestJob=null});
+  }
+  return historicalManifestJob;
+}
 function loadHistoricalArchive(chartId){
-  if(!PUBLIC_HISTORICAL_SUPABASE_ENABLED||!charts[chartId]?.secondaryUrl)return Promise.resolve({});
+  if(!charts[chartId]?.secondaryUrl)return Promise.resolve({});
   if(historicalArchiveJobs.has(chartId))return historicalArchiveJobs.get(chartId);
-  const job=loadSecondaryFromSupabase(chartId);
+  const job=(async()=>{
+    const manifest=await loadHistoricalManifest();
+    const files=manifest?.charts?.[chartId]?.files;
+    if(!Array.isArray(files)||files.length!==18)throw new Error('Historical archive manifest incomplete');
+    const parts=await Promise.all(files.map(async file=>{
+      const payload=await staticJson('/data/charts/historical/'+chartId+'/'+file.year+'.json');
+      if(payload?.format!=='daegon-historical/v1'||payload.chartId!==chartId||payload.year!==file.year||!Array.isArray(payload.weeks)||payload.weeks.length!==file.weeks)throw new Error('Invalid historical year '+file.year);
+      const result={};let entries=0;
+      for(const week of payload.weeks){
+        if(!week.date||week.date<PUBLIC_CHART_START||week.date>=MODERN_CHART_START||!Array.isArray(week.entries)||result[week.date])throw new Error('Invalid historical week '+week.date);
+        result[week.date]=week.entries.map(e=>({...e})).sort((a,b)=>a.position-b.position);
+        entries+=week.entries.length;
+      }
+      if(entries!==file.entries)throw new Error('Historical entries incomplete: '+file.year);
+      return result;
+    }));
+    const merged=Object.assign({},...parts);
+    if(Object.keys(merged).length!==manifest.charts[chartId].weeks)throw new Error('Historical archive incomplete');
+    return merged;
+  })();
   historicalArchiveJobs.set(chartId,job);
   job.catch(()=>{if(historicalArchiveJobs.get(chartId)===job)historicalArchiveJobs.delete(chartId)});
   return job;
 }
-async function loadSecondaryFromSupabase(chartId){
-  const cacheKey='supabase-public-history-v16:'+chartId;
-  try{
-    const cached=sessionStorage.getItem(cacheKey);
-    const ts=Number(sessionStorage.getItem(cacheKey+':ts')||0);
-    if(cached&&Date.now()-ts<10*60*1000)return JSON.parse(cached);
-  }catch{}
-
-  const base=SUPABASE_URL+'/rest/v1/chart_data?chart_type=eq.secondary&chart_id=like.'+encodeURIComponent(chartId+'_*');
-  const ctrl=new AbortController();
-  const timer=setTimeout(()=>ctrl.abort(),30000);
-  try{
-    const headers={apikey:SUPABASE_KEY,Accept:'application/json'};
-    const read=async url=>{const res=await fetch(url,{headers,signal:ctrl.signal});if(!res.ok)throw new Error('Supabase '+res.status);return res.json()};
-    // Discover chunks cheaply, then fetch each independently so the full archive never depends on one huge response.
-    const chunks=await read(base+'&select=chart_id&order=chart_id.asc');
-    if(!chunks.length)throw new Error('Historical archive has no chunks');
-    const responses=await Promise.all(chunks.map(({chart_id})=>read(SUPABASE_URL+'/rest/v1/chart_data?select=chart_id,data&chart_type=eq.secondary&chart_id=eq.'+encodeURIComponent(chart_id))));
-    const rows=responses.flat();
-    if(rows.length!==chunks.length)throw new Error('Historical archive is incomplete');
-    const merged={};
-    for(const row of rows||[]){
-      const byDate=row?.data?.entriesByDate||{};
-      for(const [d,list] of Object.entries(byDate)){
-        if(d<PUBLIC_CHART_START||d>=MODERN_CHART_START||!Array.isArray(list))continue;
-        (merged[d]??=[]).push(...list.map(e=>({...e})).sort((a,b)=>a.position-b.position));
-      }
-    }
-    if(!Object.keys(merged).length)throw new Error('Historical archive has no weeks');
-    try{
-      sessionStorage.setItem(cacheKey,JSON.stringify(merged));
-      sessionStorage.setItem(cacheKey+':ts',String(Date.now()));
-    }catch{}
-    return merged;
-  }finally{
-    clearTimeout(timer);
-  }
-}
-
 
 // Static chart data (data/charts) is the primary weekly source. The sheet
 // remains a safe fallback when static data is missing or stale. Partial
@@ -730,12 +720,7 @@ function loadWeekly(chartId,opts={}){
 async function loadWeeklyUncached(chartId){
   const cfg=charts[chartId];
   const primaryPromise=fetchRows(cfg.url);
-  const secondaryPromise=!DC_MODERN && cfg.secondaryUrl
-    ? loadHistoricalArchive(chartId).catch(async()=>{
-        const rows=await fetchRows(cfg.secondaryUrl).catch(()=>null);
-        return rows?parseSheet(rows,cfg):null;
-      })
-    : loadHistoricalArchive(chartId);
+  const secondaryPromise=loadHistoricalArchive(chartId);
   const [primaryRows,secondaryEntries]=await Promise.all([primaryPromise,secondaryPromise]);
   const entriesByDate=parseSheet(primaryRows,cfg);
   if(secondaryEntries){
