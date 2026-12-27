@@ -311,7 +311,7 @@ async function renderGoatIndex(){
 async function renderNumberOnes(){
   const routeStamp=routeEpoch;
   loading("#1's");
-  const ids=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','digitalSongsSales'];
+  const ids=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','topMusicVideos','digitalSongsSales'];
   const datasets=await Promise.all(ids.map(async id=>{try{return await loadWeekly(id)}catch{return {chartId:id,dates:[],entriesByDate:{}}}}));
   const allDates=[...new Set(datasets.flatMap(d=>d.dates||[]))].sort().reverse();
   let selected=allDates[0]||'';

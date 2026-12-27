@@ -7,7 +7,7 @@ async function renderHome(){
   ensureYec2026Style();
   loading('Home');
   // Render flagship charts first. Secondary charts and editorial are independent sections.
-  const ids=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','digitalSongsSales'];
+  const ids=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','topMusicVideos','digitalSongsSales'];
   const mainIds=ids.slice(0,3),secondaryIds=ids.slice(3);
   const read=async(id,opts)=>{try{return await loadWeekly(id,opts)}catch{return {chartId:id,dates:[],entriesByDate:{}}}};
   const noOnesPromise=fetch(appHref('/data/charts/no-ones.json'),{cache:'default'}).then(r=>r.ok?r.json():null).catch(()=>null);

@@ -675,7 +675,12 @@ async function loadStaticWeekly(chartId,{partial=false,latestOnly=false}={}){
   if(latestOnly){
     const generated=await loadStaticGenerated(asOf);
     const list=generated?.charts?.[STATIC_GENERATED_KEYS[chartId]];
-    if(!Array.isArray(list)||!list.length)throw new Error('Generated week missing chart');
+    if(!Array.isArray(list)||!list.length){
+      // Static-only charts (Top Music Videos) publish history JSON, not a
+      // generated week; their latest week comes from the current year file.
+      if(cfg.staticOnly)return loadStaticWeekly(chartId,{partial:true});
+      throw new Error('Generated week missing chart');
+    }
     const entries=list.map(e=>staticEntry(e,cfg,true)).sort((a,b)=>a.position-b.position);
     return {chartId,title:cfg.title,kind:cfg.kind,dates:[asOf],entriesByDate:{[asOf]:entries},partial:true,latestOnly:true,static:true};
   }
@@ -1917,7 +1922,7 @@ const CHART_INFO={
   topStreamingAlbums:'Streaming-only album ranking over the last 28 days.',
   topAlbumSales:'Sales-only album ranking based on the current weekly window (7d).',
   streamingSongs:'Streaming chart based on a rolling four-week window.',
-  topMusicVideos:'Music video chart based on a rolling four-week window, the same rule as Streaming Songs: views counted Friday to Thursday over 28 days, chart dated Saturday, Top 50. Ties break by views in the latest seven days, then title. Archive starts June 5, 2021, the first complete window of the video history.',
+  topMusicVideos:'Music video chart based on a rolling four-week window, the same rule as Streaming Songs: views counted Friday to Thursday over 28 days, chart dated Saturday, Top 50. Ties break by views in the latest seven days, then title. Continuity rule: when fewer than 50 videos have views in the window, this week\'s videos take the first positions and last week\'s chart fills the rest in its previous order, so every week is a full Top 50. Archive starts June 5, 2021, the first complete window of the video history.',
   digitalSongsSales:'Sales-focused ranking based on the current weekly window (7d).'
 };
 function updateChartInfo(){
