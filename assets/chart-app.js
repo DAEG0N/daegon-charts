@@ -600,7 +600,7 @@ function staticEntry(e,cfg,generated=false){
   const entry={
     position,
     diff:lastWeek===''||lastWeek==null?(weeks<=1?'NEW':'RE'):(Number(lastWeek)-position>0?'▲'+(Number(lastWeek)-position):Number(lastWeek)-position<0?'▼'+(position-Number(lastWeek)):'='),
-    name,artist:e.artist||'',countedCredits:e.counted_credits||e.countedCredits||null,album:cfg.kind==='album'?name:(e.album||''),
+    name,artist:e.artist||'',album:cfg.kind==='album'?name:(e.album||''),
     peak:toInt(e.peak),weeks,weeksAt1:toInt(e.weeks_at_1),
     lastWeek:lastWeek==null?'':String(lastWeek),
     points:e.points??'',

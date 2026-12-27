@@ -160,10 +160,11 @@ todos os leads somam num álbum só. O crédito de exibição é o das
 plataformas (Various Artists, elenco ou crédito oficial do lançamento,
 ex.: Barbie The Album, Wicked e Encanto). `leads: null` funde qualquer
 lead; uma lista de leads restringe a fusão para álbum homônimo de outro
-artista nunca entrar. Quando a troca para o crédito da plataforma
-mudaria quem conta, `counted_credits` preserva a contagem anterior no
-Artist 50 e nos agregados até decisão nova, e `key_artist` mantém a
-chave de identidade estável para pico, semanas e acumulado continuarem.
+artista nunca entrar. O crédito da plataforma também manda na contagem
+(decisão de 26/12/2026): Various Artists, elenco ou crédito oficial é
+quem conta no Artist 50 e nos agregados, sem preservar o lead antigo, e
+`key_artist` mantém a chave de identidade estável para pico, semanas e
+acumulado continuarem.
 A mesma lista de 45 casos vale para o histórico recalculado em
 26/12/2026 (backup do anterior em
 `data/charts/legacy/album-multi-lead-2026-12-26/`) e para as semanas

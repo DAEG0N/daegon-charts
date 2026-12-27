@@ -477,11 +477,9 @@ function creditedArtists(artist){
   return names.length?names:[raw];
 }
 function countedCreditNames(entry){
-  // Platform display credit (Various Artists, cast) can differ from the
-  // artists who keep counting for Artist 50 and aggregates; counted
-  // credits preserve prior counting until a new editorial decision.
-  const counted=entry?.countedCredits||entry?.counted_credits;
-  if(Array.isArray(counted)&&counted.length)return counted.flatMap(name=>creditedArtists(name));
+  // The platform album credit (Various Artists, cast, official release
+  // credit) is also the counting credit for Artist 50 and aggregates,
+  // decision of 2026-12-26. No separate preserved lead.
   return creditedArtists(entry?.artist);
 }
 function isMainCredit(entry,artistName){

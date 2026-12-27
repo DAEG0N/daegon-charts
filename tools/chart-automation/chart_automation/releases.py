@@ -155,7 +155,6 @@ class ReleaseRegistry:
                             | {norm(clean_album_name(item["album"]))},
                 "leads": ({norm(x) for x in item["leads"]}
                           if item.get("leads") else None),
-                "counted_credits": item.get("counted_credits"),
                 "release_date": parse_date(item.get("release_date")),
             }
             self.canonical_albums.append(entry)
@@ -199,17 +198,6 @@ class ReleaseRegistry:
                 return entry["key"]
         return None
 
-    def canonical_album_counted_credits(self, album, artist):
-        """Artists who keep counting for a platform-credit album.
-
-        Display can be Various Artists or cast while counted credits
-        preserve prior Artist 50 and aggregate counting until a new
-        editorial decision. Returns a list or None."""
-        title_norm = norm(clean_album_name(album))
-        for entry in self.canonical_albums:
-            if title_norm in entry["variants"] and entry.get("counted_credits"):
-                return list(entry["counted_credits"])
-        return None
 
     def canonical_album_artist(self, album, artist):
         """Full album credit (duet, cast, soundtrack) for an album whose

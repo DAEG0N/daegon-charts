@@ -171,12 +171,30 @@ function entitySlug(e,kind){
   return slugify(e.name)+'--'+slugify(e.artist);
 }
 function entityPath(e,kind){return '/'+kind+'/'+entitySlug(e,kind)}
+const LEGACY_ALBUM_SLUG_LEADS={
+  'barbie-the-album':'Dua Lipa',
+  'encanto-trilha-sonora-original-em-portugues':'Veridiana Benassi',
+  'tropicalia-ou-panis-et-circensis':'Os Mutantes',
+  'grease-the-original-motion-picture-soundtrack':'Olivia Newton-John',
+  'campeoes-do-forro-vol-04':'Forrozão Tropykalia',
+  'charlie-s-angels-original-motion-picture-soundtrack':'Ariana Grande',
+  'fifty-shades-freed-original-motion-picture-soundtrack':'Kiana Ledé',
+  'saturday-night-fever-soundtrack':'Bee Gees',
+  'flashdance-soundtrack':'Michael Sembello',
+  'moulin-rouge':'Christina Aguilera',
+  'fifty-shades-darker-original-motion-picture-soundtrack':'ZAYN',
+  'west-side-story-new-broadway-cast-recording-2009':'West Side Story Ensemble (2009)',
+  'the-rocky-horror-picture-show-original-soundtrack':'Soundtrack',
+  'high-school-musical':'High School Musical',
+  'west-side-story-original-motion-picture-soundtrack':'Ariana DeBose'
+};
 function entitySlugMatches(e,kind,slug){
   if(entitySlug(e,kind)===slug)return true;
   if(kind==='artist')return false;
-  const counted=e?.countedCredits||e?.counted_credits;
-  if(!Array.isArray(counted))return false;
-  return counted.some(name=>slugify(e.name)+'--'+slugify(name)===slug);
+  // Legacy album slugs from before the platform credit (e.g.
+  // barbie-the-album--dua-lipa) still resolve to the same album.
+  const legacy=LEGACY_ALBUM_SLUG_LEADS[slugify(e.name)];
+  return !!legacy&&slugify(e.name)+'--'+slugify(legacy)===slug;
 }
 function routeParts(){return cleanPath().split('/').filter(Boolean)}
 function isHandled(pathname=cleanPath()){
