@@ -13,6 +13,10 @@ Este documento descreve a automação que passa a gerar os charts a partir de 20
 
 A contagem de cada semana vai de sexta-feira 00:00 até quinta-feira 23:59, no fuso America/Maceio. A semana é datada do sábado seguinte ao fechamento e publicada nesse sábado. Durante a contagem, a página `/building/` mostra as posições provisórias se formando.
 
+## Guarda pré-Last.fm
+
+As semanas anteriores à era Last.fm são o arquivo histórico reconstruído de 01/01/2000 a 17/06/2017, em `data/charts/historical/`, e nunca são coletadas, geradas ou contadas por esta automação. A era Last.fm começa no chart datado de sábado, 24/06/2017, cuja contagem abre na sexta, 16/06/2017, às 00:00 (America/Maceio). O coletor corta qualquer janela nessa fronteira e recusa janela inteiramente anterior a ela, scrobble anterior à abertura nunca entra nos agregados, e o gerador e o building recusam chart datado antes de 24/06/2017, mesmo com `--force`.
+
 ## Como funciona
 
 1. **Coletor/gerador** em `tools/chart-automation/` (CLI em Python). Lê os scrobbles do Last.fm do usuário `dantaswt` usando a chave guardada no secret `LASTFM_API_KEY`, aplica as regras de streaming, sales e radio da página About do site, resolve singles, álbuns e EPs pelo cadastro de releases e calcula pontos, unidades, certificações e posições.

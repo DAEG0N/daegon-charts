@@ -25,7 +25,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from .aggregate import FORMAT as AGGREGATES_FORMAT
-from .rules import TZ
+from .rules import (LASTFM_ERA_TRACKING_START, TZ,
+                    clamp_collection_window, lastfm_era_start_timestamp)
 
 API_URL = "https://ws.audioscrobbler.com/2.0/"
 DEFAULT_USER = "dantaswt"
@@ -131,9 +132,16 @@ class LastFmCollector:
 
     def fetch_tracks(self, from_ts, to_ts):
         """All scrobbles with from_ts <= uts < to_ts, oldest first.
-        The currently-playing track (no date) is ignored."""
+        The currently-playing track (no date) is ignored. The window is
+        cut at the Last.fm era opening (16/06/2017): a pre-Last.fm
+        scrobble is never fetched, and a window entirely before the era
+        is refused."""
         if to_ts <= from_ts:
             raise CollectorError("empty collection window")
+        try:
+            from_ts, to_ts = clamp_collection_window(from_ts, to_ts)
+        except ValueError as exc:
+            raise CollectorError(str(exc))
         tracks = []
         page = 1
         total_pages = None
@@ -176,9 +184,14 @@ class LastFmCollector:
 
 
 def aggregate_tracks(tracks):
-    """Reduce raw scrobbles to the daily-aggregates day list."""
+    """Reduce raw scrobbles to the daily-aggregates day list.
+    Pre-Last.fm scrobbles (before 16/06/2017 00:00 local) never enter
+    the aggregates, even if handed in directly."""
+    era_start = lastfm_era_start_timestamp()
     per_day = collections.defaultdict(dict)
     for item in tracks:
+        if item["uts"] < era_start:
+            continue
         moment = datetime.fromtimestamp(item["uts"], tz=timezone.utc) \
             .astimezone(TZ)
         day = moment.date().isoformat()
@@ -220,12 +233,17 @@ def merge_aggregates(existing, new_days, from_ts, to_ts):
             fully_covered.add(day.isoformat())
         day += timedelta(days=1)
     merged = {}
+    era_first_day = LASTFM_ERA_TRACKING_START.isoformat()
     for day_entry in (existing or {}).get("days", []):
+        if day_entry["date"] < era_first_day:
+            continue  # pre-Last.fm day never stays in the store
         merged[day_entry["date"]] = {
             (t["track"], t["artist"], t.get("album", "")): dict(t)
             for t in day_entry.get("tracks", [])}
     for day_entry in new_days:
         date_str = day_entry["date"]
+        if date_str < era_first_day:
+            continue  # pre-Last.fm day never enters the store
         if date_str in fully_covered:
             merged[date_str] = {}
         bucket = merged.setdefault(date_str, {})
@@ -250,6 +268,10 @@ def collect_to_store(collector, from_ts, to_ts, store_path,
     """Fetch, aggregate and write. Dry-run writes only the preview file
     and leaves the store untouched. Nothing is committed either way.
     Returns a summary dict (no key, no raw scrobbles)."""
+    try:
+        from_ts, to_ts = clamp_collection_window(from_ts, to_ts)
+    except ValueError as exc:
+        raise CollectorError(str(exc))
     tracks = collector.fetch_tracks(from_ts, to_ts)
     if not tracks:
         raise CollectorError(

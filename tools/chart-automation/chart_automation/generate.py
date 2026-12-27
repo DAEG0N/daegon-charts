@@ -27,9 +27,9 @@ from . import radio as radio_module
 from .aggregate import earliest_album_play
 from .credits import artist_points, credit_norm
 from .rules import (SALES_DAYS, STREAMING_DAYS, TZ, album_artist_units,
-                    cert_album, cert_song, close_datetime, norm, song_points,
-                    song_units, streaming_window, tracking_window,
-                    week_containing)
+                    cert_album, cert_song, close_datetime, norm,
+                    require_lastfm_era_chart_date, song_points, song_units,
+                    streaming_window, tracking_window, week_containing)
 
 WEEK_FORMAT = "daegon-chart-week/v1"
 BUILDING_FORMAT = "daegon-building-chart/v1"
@@ -423,6 +423,8 @@ def generate_official_week(chart_date, aggregates, registry, history,
     history state may be partially mutated in memory, so callers must not
     reuse it after an error (the CLI exits)."""
     try:
+        # Pre-Last.fm guard first: no --force reproduces an archive week.
+        require_lastfm_era_chart_date(chart_date)
         sales_start, sales_end = tracking_window(chart_date)  # Saturday check
     except ValueError as exc:
         raise GenerationError(str(exc))
@@ -548,6 +550,10 @@ def generate_building(aggregates, registry, history, now=None):
         now = now.replace(tzinfo=TZ)
     today = now.astimezone(TZ).date()
     sales_start, close, chart_date = week_containing(today)
+    try:
+        require_lastfm_era_chart_date(chart_date)
+    except ValueError as exc:
+        raise GenerationError(str(exc))
     if today > close:  # cannot happen, week_containing rolls forward
         raise GenerationError("tracking week already closed")
     stream_end = today
