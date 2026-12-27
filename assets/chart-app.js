@@ -1103,7 +1103,29 @@ async function pinnedTrackArtwork(e){
   if(!result)pinnedTrackArtworkJobs.delete(key);
   return result;
 }
+// Top Music Videos rows show the official YouTube thumbnail of the work
+// (most watched video of the work in the source history), falling back to
+// the regular track artwork when no video was matched.
+let videoThumbMapPromise=null;
+function videoThumbKey(title,artist){
+  const norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  return norm(title)+'|'+norm(artist);
+}
+async function videoThumb(e){
+  if(!videoThumbMapPromise){
+    videoThumbMapPromise=fetch('/data/charts/top-music-videos-thumbs.json')
+      .then(r=>r.ok?r.json():null).then(d=>d?.thumbs||{}).catch(()=>({}));
+  }
+  const map=await videoThumbMapPromise;
+  const id=map[videoThumbKey(e.name,e.artist)];
+  return id?'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg':'';
+}
 async function resolveImage(e,cfg){
+  if(cfg.id==='topMusicVideos'){
+    const thumb=await videoThumb(e);
+    if(thumb)return thumb;
+  }
   if(DC_MODERN&&cfg.kind==='song'&&['adela','slayyyter'].includes(pinnedArtistKey(e.artist))){
     const pinned=await pinnedTrackArtwork(e);
     if(pinned)return pinned;
