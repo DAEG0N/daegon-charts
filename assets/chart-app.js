@@ -24,6 +24,7 @@ const charts={
   topStreamingAlbums:{id:'topStreamingAlbums',title:'Top Streaming Albums',kind:'album',url:SHEET+'1028545573'},
   topAlbumSales:{id:'topAlbumSales',title:'Top Album Sales',kind:'album',url:SHEET+'1111633725'},
   streamingSongs:{id:'streamingSongs',title:'Streaming Songs',kind:'song',url:SHEET+'626144821'},
+  topMusicVideos:{id:'topMusicVideos',title:'Top Music Videos',kind:'song',staticOnly:true},
   digitalSongsSales:{id:'digitalSongsSales',title:'Digital Songs Sales',kind:'song',url:SHEET+'302176914'}
 };
 const SITE_ORIGIN='https://daegoncharts.com.br';
@@ -38,6 +39,7 @@ const chartSlugs={
   artists:'daegon-artists-50',
   radioSongs:'radio-songs',
   streamingSongs:'streaming-songs',
+  topMusicVideos:'top-music-videos',
   digitalSongsSales:'digital-songs-sales',
   topStreamingAlbums:'top-streaming-albums',
   topAlbumSales:'top-album-sales'
@@ -383,7 +385,7 @@ function formatValue(v,chartId,isStream=false){
     if(Math.abs(num)>=1000)return (num/1000).toLocaleString('en-US',{maximumFractionDigits:1})+'B';
     return num.toLocaleString('en-US',{maximumFractionDigits:1})+'M';
   }
-  if(isStream===true||['topStreamingAlbums','streamingSongs'].includes(chartId))return fmtAbbreviated(num*1000000);
+  if(isStream===true||['topStreamingAlbums','streamingSongs','topMusicVideos'].includes(chartId))return fmtAbbreviated(num*1000000);
   return fmtAbbreviated(num*1000);
 }
 // Full total with comma thousands, for text that already carries the complete
@@ -565,11 +567,12 @@ function loadHistoricalArchive(chartId){
 // week for home leaders); full loads fetch every static year in parallel
 // and are triggered by calendar, detail expansion, older weeks and the
 // aggregate routes that need complete history.
-const STATIC_GENERATED_KEYS={songs:'daegon_100',albums:'top_100_albums',artists:'artist_50',radioSongs:'radio_songs',streamingSongs:'streaming_songs',digitalSongsSales:'digital_songs_sales',topStreamingAlbums:'top_streaming_albums',topAlbumSales:'top_album_sales'};
+const STATIC_GENERATED_KEYS={songs:'daegon_100',albums:'top_100_albums',artists:'artist_50',radioSongs:'radio_songs',streamingSongs:'streaming_songs',topMusicVideos:'top_music_videos',digitalSongsSales:'digital_songs_sales',topStreamingAlbums:'top_streaming_albums',topAlbumSales:'top_album_sales'};
 // History folders do not all match the route slugs: albums and artists
 // live under top-100-albums and artist-50, so the route slug 404s and
 // those charts silently fell back to the spreadsheet.
-const STATIC_HISTORY_DIRS={songs:'daegon-100',albums:'top-100-albums',artists:'artist-50',radioSongs:'radio-songs',streamingSongs:'streaming-songs',digitalSongsSales:'digital-songs-sales',topStreamingAlbums:'top-streaming-albums',topAlbumSales:'top-album-sales'};
+const STATIC_FIRST_YEAR={topMusicVideos:2021};
+const STATIC_HISTORY_DIRS={songs:'daegon-100',albums:'top-100-albums',artists:'artist-50',radioSongs:'radio-songs',streamingSongs:'streaming-songs',topMusicVideos:'top-music-videos',digitalSongsSales:'digital-songs-sales',topStreamingAlbums:'top-streaming-albums',topAlbumSales:'top-album-sales'};
 let staticStatePromise=null;
 let staticGeneratedPromise=null;
 const staticYearJobs=new Map();
@@ -642,7 +645,7 @@ async function mergeGeneratedWeek(chartId,entriesByDate,asOf){
   if(!asOf||entriesByDate[asOf]||(dates.length&&dates[dates.length-1]>asOf))return entriesByDate;
   const generated=await loadStaticGenerated(asOf);
   const list=generated?.charts?.[STATIC_GENERATED_KEYS[chartId]];
-  if(!Array.isArray(list)||!list.length)throw new Error('Generated week missing chart');
+  if(!Array.isArray(list)||!list.length){if(charts[chartId]?.staticOnly)return entriesByDate;throw new Error('Generated week missing chart')}
   const cfg=charts[chartId];
   const prevDate=dates[dates.length-1]||'';
   const entries=list.map(raw=>{
@@ -677,7 +680,8 @@ async function loadStaticWeekly(chartId,{partial=false,latestOnly=false}={}){
     return {chartId,title:cfg.title,kind:cfg.kind,dates:[asOf],entriesByDate:{[asOf]:entries},partial:true,latestOnly:true,static:true};
   }
   const latestYear=Number(asOf.slice(0,4));
-  const years=partial?[latestYear]:Array.from({length:latestYear-2016},(_,i)=>2017+i);
+  const firstYear=STATIC_FIRST_YEAR[chartId]||2017;
+  const years=partial?[latestYear]:Array.from({length:latestYear-firstYear+1},(_,i)=>firstYear+i);
   const [parts,historical]=await Promise.all([
     Promise.all(years.map(year=>loadStaticYear(chartId,year))),
     partial?Promise.resolve({}):loadHistoricalArchive(chartId)
@@ -686,7 +690,7 @@ async function loadStaticWeekly(chartId,{partial=false,latestOnly=false}={}){
   await mergeGeneratedWeek(chartId,entriesByDate,asOf);
   for(const d of Object.keys(entriesByDate))if(d<PUBLIC_CHART_START)delete entriesByDate[d];
   const dates=Object.keys(entriesByDate).sort();
-  if(!dates.length||dates[dates.length-1]<asOf)throw new Error('Static chart data is stale');
+  if(!dates.length||(!cfg.staticOnly&&dates[dates.length-1]<asOf))throw new Error('Static chart data is stale');
   if(!partial){
     // Keep the original modern-era opening week and historical-era calculations independent.
     computeDiffs(dates.filter(d=>d<MODERN_CHART_START),entriesByDate);
@@ -697,7 +701,7 @@ async function loadStaticWeekly(chartId,{partial=false,latestOnly=false}={}){
 
 const weeklyJobs=new Map();
 function loadWeekly(chartId,opts={}){
-  if(!DC_MODERN){if(state.cache.has(chartId))return Promise.resolve(state.cache.get(chartId));return loadWeeklyUncached(chartId)}
+  if(!DC_MODERN&&!charts[chartId]?.staticOnly){if(state.cache.has(chartId))return Promise.resolve(state.cache.get(chartId));return loadWeeklyUncached(chartId)}
   const cached=state.cache.get(chartId);
   if(cached&&(!cached.partial||opts.partial||opts.latestOnly)&&!(opts.partial&&cached.latestOnly))return Promise.resolve(cached);
   const jobKey=chartId+'|'+(opts.latestOnly?'latest':opts.partial?'partial':'full');
@@ -709,6 +713,7 @@ function loadWeekly(chartId,opts={}){
       if(!current||data.partial===false||(current.partial&&(!data.latestOnly||current.latestOnly)))state.cache.set(chartId,data);
       return data;
     }catch(e){
+      if(charts[chartId]?.staticOnly)throw e;
       // Safe fallback: the published sheet still covers every week.
       return loadWeeklyUncached(chartId);
     }
@@ -847,7 +852,7 @@ function detailFields(e,cfg){
     out.push(['Pure Sales',formatValue(e.sales,cfg.id)],['SEA',formatValue(e.streams,cfg.id,true)]);
   }else if(cfg.id==='radioSongs'){
     out.push(['Audience',formatValue(e.audience||e.units,cfg.id,'audience')]);
-  }else if(cfg.id==='topStreamingAlbums'||cfg.id==='streamingSongs'){
+  }else if(cfg.id==='topStreamingAlbums'||cfg.id==='streamingSongs'||cfg.id==='topMusicVideos'){
     out.push(['Streams',formatValue(e.streams||e.units,cfg.id,true)]);
     if(e.totalStreams)out.push(['Total Streams',formatValue(e.totalStreams,cfg.id,true)]);
   }else if(cfg.id==='topAlbumSales'||cfg.id==='digitalSongsSales'){
@@ -1358,10 +1363,11 @@ async function playEntry(e,btn){
 function coverHtml(e,one,mobile=false){
   const kind=charts[state.active].kind;
   const isArtist=kind==='artist';
-  const cls=mobile
+  const videoThumb=state.active==='topMusicVideos'?' video-thumb':'';
+  const cls=(mobile
     ? 'm-cover'+((!isArtist&&one)?' one':'')+(isArtist?(DC_SQUARE_ART?' weekly-square-art':' weekly-artist-art'):'')+((isArtist&&one)?' artist-one':'')
-    : 'cover'+((!isArtist&&one)?' one':'')+(isArtist?(DC_SQUARE_ART?' weekly-square-art':' weekly-artist-art'):'')+((isArtist&&one)?' artist-one':'');
-  const icon=kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music';
+    : 'cover'+((!isArtist&&one)?' one':'')+(isArtist?(DC_SQUARE_ART?' weekly-square-art':' weekly-artist-art'):'')+((isArtist&&one)?' artist-one':''))+videoThumb;
+  const icon=state.active==='topMusicVideos'?'fa-play':kind==='artist'?'fa-user':kind==='album'?'fa-compact-disc':'fa-music';
   const play=(!mobile&&kind==='song')
     ? '<button class="cover-play play" data-entry="'+esc(itemKey(e))+'" aria-label="Play preview" aria-pressed="false"><i class="fas fa-play" aria-hidden="true"></i></button>'
     : '';
@@ -1646,7 +1652,9 @@ function weeklySkeleton(kind='song'){
 }
 
 function renderRows(data,date){
+  document.body.dataset.chart=state.active;
   const cfg=charts[state.active],all=data.entriesByDate[date]||[],rows=all.filter(e=>state.filters.has('all')||state.filters.has(diffType(e.diff)));
+  if(!all.length){content.innerHTML='<div class="error" role="status">No music videos were watched in this tracking window, so no chart was published this week.</div>';return}
   if(!rows.length){content.innerHTML='<div class="error" role="status">No entries match these filters.</div>';return}
   content.innerHTML=rows.map(e=>{
     const one=e.position===1,w1=e.weeksAt1||0,key=date+'|'+e.position+'|'+e.name+'|'+e.artist,open=state.details.has(key),award=awardsFor(e,all,state.active);
@@ -1666,7 +1674,7 @@ function renderRows(data,date){
       '<div class="mobile-row">'+
         '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div><div class="m-diff">'+diffHtml(e.diff)+'</div></div>'+
         coverHtml(e,one,true)+
-        '<div class="m-entry"><div class="m-title">'+weeklyEntityLink(e,cfg.kind,cfg.kind==='song'?displayTitle(e.name):displayArtist(e.name))+'</div>'+(cfg.kind!=='artist'?'<div class="m-artist" '+(cfg.kind==='song'?'data-song-credit data-credit-key="'+esc(itemKey(e))+'"':'')+'>'+chartRowArtistHtml(e,cfg.kind)+'</div>':'')+(cfg.kind==='song'&&state.active!=='streamingSongs'&&(!DC_MODERN||state.active!=='songs')&&e.album?'<div class="m-album-ref">'+weeklyAlbumLink(e.album,e.artist)+'</div>':'')+mobileMetricsHtml(e)+'</div>'+
+        '<div class="m-entry"><div class="m-title">'+weeklyEntityLink(e,cfg.kind,cfg.kind==='song'?displayTitle(e.name):displayArtist(e.name))+'</div>'+(cfg.kind!=='artist'?'<div class="m-artist" '+(cfg.kind==='song'?'data-song-credit data-credit-key="'+esc(itemKey(e))+'"':'')+'>'+chartRowArtistHtml(e,cfg.kind)+'</div>':'')+(cfg.kind==='song'&&state.active!=='streamingSongs'&&state.active!=='topMusicVideos'&&(!DC_MODERN||state.active!=='songs')&&e.album?'<div class="m-album-ref">'+weeklyAlbumLink(e.album,e.artist)+'</div>':'')+mobileMetricsHtml(e)+'</div>'+
         '<div class="m-actions">'+(award.hasStar?'<span class="award '+(award.gainer?'award-gainer':'award-performance')+'"><svg class="award-star-svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1.8l3.02 6.12 6.76.98-4.89 4.77 1.15 6.73L12 17.22 5.96 20.4l1.15-6.73L2.22 8.9l6.76-.98L12 1.8z"/></svg></span>':'')+'<button class="action details-btn" type="button" aria-expanded="'+(open?'true':'false')+'" aria-label="'+(open?'Hide':'Show')+' details for '+esc(e.name)+'" data-key="'+esc(key)+'">'+(open?'−':'+')+'</button></div>'+
       '</div>'+
       (open?detailHtml(e,cfg,data,date):'')+
@@ -1909,6 +1917,7 @@ const CHART_INFO={
   topStreamingAlbums:'Streaming-only album ranking over the last 28 days.',
   topAlbumSales:'Sales-only album ranking based on the current weekly window (7d).',
   streamingSongs:'Streaming chart based on a rolling four-week window.',
+  topMusicVideos:'Music video chart based on a rolling four-week window, the same rule as Streaming Songs: views counted Friday to Thursday over 28 days, chart dated Saturday, Top 50. Ties break by views in the latest seven days, then title. Archive starts June 5, 2021, the first complete window of the video history.',
   digitalSongsSales:'Sales-focused ranking based on the current weekly window (7d).'
 };
 function updateChartInfo(){
@@ -2038,6 +2047,7 @@ async function chartImageDownload(canvas,filename){
 const CHART_IMAGE_THEMES={
   songs:{accent:'#00E676',accentDark:'#00C853'},
   streamingSongs:{accent:'#00E676',accentDark:'#00C853'},
+  topMusicVideos:{accent:'#FF6D00',accentDark:'#E65100'},
   radioSongs:{accent:'#00E676',accentDark:'#00C853'},
   digitalSongsSales:{accent:'#00E676',accentDark:'#00C853'},
   albums:{accent:'#2979FF',accentDark:'#1565C0'},

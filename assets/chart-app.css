@@ -2214,3 +2214,36 @@ html.dark .chart-image-status.is-error{color:#ffb27a}
      instead of adding; compensate so YEC matches weekly. */
   .yec-cat-page .chart-card .m-title{margin-bottom:-.36em!important}
 }
+
+/* Top Music Videos: wide 16:9 video thumb in the weekly row,
+   scoped to this chart only so square covers elsewhere stay put. */
+.cover.video-thumb{
+  width:168px!important;
+  height:95px!important;
+  flex:0 0 168px!important;
+  align-self:center!important;
+  overflow:hidden!important;
+}
+.cover.video-thumb img,.cover.video-thumb .artwork-slot{
+  width:100%!important;height:100%!important;object-fit:cover!important;
+}
+@media(min-width:768px){
+  body[data-chart="topMusicVideos"] .desktop-row{
+    grid-template-columns:74px 168px 44px minmax(0,1fr) auto!important;
+  }
+}
+@media(max-width:767px){
+  body[data-chart="topMusicVideos"] .mobile-row{
+    grid-template-columns:36px 112px minmax(0,1fr) 38px!important;
+  }
+  .m-cover.video-thumb,.m-cover.video-thumb.one{
+    width:112px!important;
+    height:63px!important;
+    flex:0 0 112px!important;
+    align-self:start!important;
+    overflow:hidden!important;
+  }
+  .m-cover.video-thumb img,.m-cover.video-thumb .artwork-slot{
+    width:100%!important;height:100%!important;object-fit:cover!important;
+  }
+}
