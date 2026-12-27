@@ -42815,9 +42815,9 @@ function beatStaticSummary(chart,post){
   if(!post?.title)return '';
   return '<article class="beat-ref-article beat-static-summary">'
     +beatStaticDateLine(post)
-    +'<h3><a href="/chart-beat/'+chart.id+'">'+escBeatHtml(post.title)+'</a></h3>'
+    +'<h3><a href="'+beatArticlePath(chart.id,post)+'">'+escBeatHtml(post.title)+'</a></h3>'
     +(post.subtitle?'<p class="beat-ref-deck">'+escBeatHtml(post.subtitle)+'</p>':'')
-    +'<a class="beat-ref-related" href="/chart-beat/'+chart.id+'">Read the '+escBeatHtml(chart.title)+' story</a>'
+    +'<a class="beat-ref-related" href="'+beatArticlePath(chart.id,post)+'">Read the '+escBeatHtml(chart.title)+' story</a>'
     +beatStaticChartLink(post)
     +'</article>';
 }
@@ -42937,11 +42937,250 @@ async function writeStaticBeat({posts,dir}){
       if(next!==html){await fs.writeFile(file,next);result.updated.push(rel);}
     }catch(e){result.skipped.push(rel+' ('+e.message+')');}
   }
+  try{result.articles=await writeArticlePages(posts,dir);}
+  catch(e){console.error('Chart Beat article pages failed:',e.message);}
   console.log('Chart Beat static: latest.html '+(result.latest?'written':'FAILED')
     +', fragments updated: '+(result.updated.join(', ')||'none')
     +(result.skipped.length?', skipped: '+result.skipped.join(', '):''));
   return result;
 }
+// --- Chart Beat individual article pages -----------------------------------
+// One static page per story at /chart-beat/<chart>/<date>-<slug>/, generated
+// for the whole archive and for every future edition, so each story can be
+// posted with a large share card (og:image 1200x630, twitter summary_large_image).
+// The slug is deterministic from date + headline; the client computes the
+// same path in assets/portal/chart-beat.js (beatArticlePath) for home and
+// index links. Artist photos come from Deezer, cached in
+// data/chart-beat/artist-images.json; the CDN serves a 1200x630 crop of the
+// square portrait, which is what the share card and the hero use.
+const BEAT_SITE='https://daegoncharts.com.br';
+function beatSlugify(value){
+  return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+    .replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+}
+function beatArticleSlug(post){
+  const iso=beatStaticIsoDate(post?.date)||'undated';
+  let slug=beatSlugify(post?.title);
+  if(slug.length>72)slug=slug.slice(0,72).replace(/-[^-]*$/,'');
+  return iso+'-'+(slug||'chart-beat-story');
+}
+export function beatArticlePath(blog,post){return '/chart-beat/'+blog+'/'+beatArticleSlug(post)+'/';}
+function beatOgImage(image){
+  const src=String(image||'').trim();
+  if(!src)return BEAT_SITE+'/data/chart-beat/og-image.png';
+  return src.replace(/\/\d+x\d+-/,'/1200x630-');
+}
+function beatArtistParts(artist){
+  return String(artist||'').split(/\s*,\s*|\s+&\s+/).map(s=>s.trim()).filter(Boolean);
+}
+async function beatArtistImages(postsByChart,dir){
+  const cachePath=path.join(dir,'chart-beat','artist-images.json');
+  let cache={};
+  try{cache=JSON.parse(await fs.readFile(cachePath,'utf8'));}catch{}
+  const wanted=new Set();
+  for(const posts of Object.values(postsByChart))for(const p of posts||[]){
+    if(p?.artist)wanted.add(p.artist);
+    for(const part of beatArtistParts(p?.artist))wanted.add(part);
+  }
+  const norm=s=>beatSlugify(s).replace(/-/g,' ');
+  let changed=false;
+  for(const name of wanted){
+    if(cache[name]!==undefined)continue;
+    let picture='';
+    try{
+      const res=await fetch('https://api.deezer.com/search/artist?q='+encodeURIComponent(name)+'&limit=10');
+      if(res.ok){
+        const data=await res.json();
+        const hit=(data?.data||[]).find(a=>norm(a.name)===norm(name));
+        const pic=hit?.picture_xl||hit?.picture_big||'';
+        if(/^https:\/\//i.test(pic)&&!pic.includes('no_picture'))picture=pic;
+      }
+    }catch{}
+    cache[name]=picture;changed=true;
+  }
+  if(changed){
+    const sorted=Object.fromEntries(Object.entries(cache).sort(([a],[b])=>a.localeCompare(b)));
+    await fs.mkdir(path.dirname(cachePath),{recursive:true});
+    await fs.writeFile(cachePath,JSON.stringify(sorted,null,1)+'\n');
+  }
+  return cache;
+}
+function beatPostImage(post,cache){
+  if(post?.image)return post.image;
+  if(cache[post?.artist])return cache[post.artist];
+  for(const part of beatArtistParts(post?.artist))if(cache[part])return cache[part];
+  return '';
+}
+function beatLongDate(post){
+  const iso=beatStaticIsoDate(post?.date);
+  if(!iso)return post?.date||'';
+  return new Date(iso+'T00:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
+}
+function beatArticlePage(chart,post,image,versions,related){
+  const url=BEAT_SITE+beatArticlePath(chart.id,post);
+  const title=escBeatHtml(post.title);
+  const deck=String(post.subtitle||'').trim();
+  const description=escBeatHtml((deck||post.title).slice(0,300));
+  const og=escBeatHtml(beatOgImage(image));
+  const iso=beatStaticIsoDate(post.date);
+  const artistLinks=beatArtistParts(post.artist)
+    .map(name=>'<a href="/artist/'+beatSlugify(name)+'">'+escBeatHtml(name)+'</a>').join(', ');
+  const shareText=encodeURIComponent(post.title);
+  const shareUrl=encodeURIComponent(url);
+  const relatedHtml=(related||[]).filter(p=>p&&p.title&&p.key!==post.key).slice(0,3)
+    .map(p=>'<li><a href="'+beatArticlePath(chart.id,p)+'">'+escBeatHtml(p.title)+'</a> <span>'+escBeatHtml(p.date||'')+'</span></li>').join('');
+  const jsonLd=JSON.stringify({'@context':'https://schema.org','@type':'NewsArticle',
+    headline:post.title,description:deck||post.title,datePublished:iso||undefined,
+    author:{'@type':'Organization',name:'Daegon Charts'},
+    publisher:{'@type':'Organization',name:'Daegon Charts'},
+    mainEntityOfPage:url,image:beatOgImage(image)});
+  return '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8">\n'
+    +'<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+    +'<script async src="/assets/analytics.js?v=20261225-ga4-v1"></script>\n'
+    +'<title>'+title+' | Chart Beat | Daegon Charts</title>\n'
+    +'<meta name="description" content="'+description+'">\n'
+    +'<meta name="robots" content="index,follow,max-image-preview:large">\n'
+    +'<meta name="author" content="Daegon Charts">\n'
+    +'<link rel="canonical" href="'+url+'">\n'
+    +'<meta property="og:title" content="'+title+'">\n'
+    +'<meta property="og:description" content="'+description+'">\n'
+    +'<meta property="og:type" content="article">\n'
+    +'<meta property="og:site_name" content="Daegon Charts">\n'
+    +'<meta property="og:url" content="'+url+'">\n'
+    +'<meta property="og:image" content="'+og+'">\n'
+    +'<meta property="og:image:width" content="1200">\n'
+    +'<meta property="og:image:height" content="630">\n'
+    +'<meta property="og:image:alt" content="'+escBeatHtml(post.artist||'Daegon Charts')+'">\n'
+    +(iso?'<meta property="article:published_time" content="'+iso+'">\n':'')
+    +'<meta name="twitter:card" content="summary_large_image">\n'
+    +'<meta name="twitter:title" content="'+title+'">\n'
+    +'<meta name="twitter:description" content="'+description+'">\n'
+    +'<meta name="twitter:image" content="'+og+'">\n'
+    +'<meta name="theme-color" content="#0f0f0f">\n'
+    +'<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">\n'
+    +'<link rel="preconnect" href="https://fonts.googleapis.com">\n'
+    +'<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
+    +'<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media=\'all\'">\n'
+    +'<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>\n'
+    +'<script>(function(){try{if(localStorage.getItem(\'theme\')!==\'light\')document.documentElement.classList.add(\'dark\');}catch(e){}})();</script>\n'
+    +'<link rel="stylesheet" href="/assets/static-pages.css?v=20261224-shared-v3">\n'
+    +'<link rel="stylesheet" href="/assets/portal/core.css?v='+versions.portal+'">\n'
+    +'<link rel="stylesheet" href="/assets/portal/responsive.css?v='+versions.portal+'">\n'
+    +'<link rel="stylesheet" href="/assets/portal/period.css?v='+versions.portal+'">\n'
+    +'<link rel="stylesheet" href="/assets/portal/detail.css?v='+versions.portal+'">\n'
+    +'<link rel="stylesheet" href="/assets/portal/parity.css?v='+versions.portal+'">\n'
+    +'<link rel="stylesheet" href="/assets/portal/awards.css?v='+versions.portal+'">\n'
+    +'<link rel="stylesheet" href="/assets/portal/chart-beat.css?v='+versions.beat+'">\n'
+    +'<link rel="stylesheet" href="/assets/portal/awards-edition.css?v='+versions.portal+'">\n'
+    +'<link rel="stylesheet" href="/assets/portal/motion.css?v='+versions.portal+'">\n'
+    +'<link rel="stylesheet" href="/assets/features.css?v=20261225-features-v2">\n'
+    +'<style>.beat-article-hero{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:10px;border:1px solid var(--border);margin:0 0 22px;background:var(--muted)}'
+    +'.beat-article-share{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0}'
+    +'.beat-article-share a{display:inline-flex;align-items:center;min-height:40px;padding:9px 15px;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--foreground);font-size:13px;font-weight:800;text-decoration:none}'
+    +'.beat-article-share a:hover{border-color:var(--accent)}'
+    +'.beat-article-more{margin:34px 0 0}.beat-article-more h2{font-size:18px;margin:0 0 12px}'
+    +'.beat-article-more ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}'
+    +'.beat-article-more a{color:var(--accent);font-weight:750;text-decoration:none}.beat-article-more a:hover{text-decoration:underline}'
+    +'.beat-article-more span{color:var(--muted-foreground);font-size:12px}</style>\n'
+    +'<script type="application/ld+json">'+jsonLd.replace(/</g,'\\u003c')+'</script>\n'
+    +'</head>\n<body>\n'
+    +'<a class="skip-link" href="#main-content">Skip to main content</a>\n'
+    +'<header class="global-static-header">\n<div class="head">\n'
+    +'<button class="menu-toggle" id="globalMenuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="globalMobileDrawer"><span class="hamb"><span></span><span></span><span></span></span></button>\n'
+    +'<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">D</span><span class="brand-word">aegon charts</span></a>\n'
+    +'<nav class="global-topnav" aria-label="Primary">\n'
+    +'<a href="/chart/daegon-100">DAEGON 100</a><a href="/chart-beat">CHART BEAT</a><a href="/features">FEATURES</a>'
+    +'<a href="/year-end">YEAR-END CHARTS</a><a href="/decade-end">DECADE-END</a><a href="/goat">GREATEST OF ALL TIME</a>'
+    +'<a href="/stats">STATS</a><a href="/awards">AWARDS</a><a href="/number-ones">#1\'S</a><a href="/about">ABOUT</a>\n</nav>\n'
+    +'<button class="theme-btn" id="globalThemeToggle" type="button" aria-label="Toggle theme" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i></button>\n'
+    +'</div>\n<nav class="mobile-drawer" id="globalMobileDrawer" aria-label="Mobile">\n'
+    +'<a href="/chart/daegon-100">DAEGON 100</a><a href="/chart-beat">CHART BEAT</a><a href="/features">FEATURES</a>'
+    +'<a href="/year-end">YEAR-END CHARTS</a><a href="/decade-end">DECADE-END</a><a href="/goat">GREATEST OF ALL TIME</a>'
+    +'<a href="/stats">STATS</a><a href="/awards">AWARDS</a><a href="/number-ones">#1\'S</a><a href="/about">ABOUT</a>\n</nav>\n</header>\n'
+    +'<main id="main-content" tabindex="-1" class="beat-ref-page features-page">\n'
+    +'<article class="beat-ref-article features-article">\n'
+    +'<p class="beat-ref-date"><a href="/chart-beat/'+chart.id+'">Chart Beat · '+escBeatHtml(chart.title)+'</a></p>\n'
+    +'<h1>'+title+'</h1>\n'
+    +(deck?'<p class="beat-ref-deck">'+escBeatHtml(deck)+'</p>\n':'')
+    +'<p class="beat-ref-date features-byline">Daegon Charts · '+(iso?'<time datetime="'+iso+'">'+escBeatHtml(beatLongDate(post))+'</time>':escBeatHtml(post.date||''))
+    +' · Week of '+escBeatHtml(post.date||'')+'</p>\n'
+    +(image?'<img class="beat-article-hero" src="'+escBeatHtml(beatOgImage(image))+'" alt="'+escBeatHtml(post.artist||'')+'" width="1200" height="630">\n':'')
+    +(artistLinks?'<div class="beat-ref-artist-credit"><i class="fas fa-user"></i> '+artistLinks+'</div>\n':'')
+    +'<div class="beat-ref-text features-body">\n'+beatStaticParagraphs(post.text)+'\n</div>\n'
+    +beatStaticChartLink(post)+'\n'
+    +'<div class="beat-article-share" aria-label="Share this story">'
+    +'<a href="https://twitter.com/intent/tweet?text='+shareText+'&url='+shareUrl+'" target="_blank" rel="noopener">Post on X</a>'
+    +'<a href="https://wa.me/?text='+shareText+'%20'+shareUrl+'" target="_blank" rel="noopener">WhatsApp</a>'
+    +'<a href="/chart-beat/'+chart.id+'">More '+escBeatHtml(chart.title)+' stories</a></div>\n'
+    +(relatedHtml?'<nav class="beat-article-more" aria-label="More Chart Beat stories"><h2>More from Chart Beat</h2><ul>'+relatedHtml+'</ul></nav>\n':'')
+    +'</article>\n</main>\n'
+    +'<footer><div class="links"><a href="/about">About</a><a href="/features">Features</a><a href="/methodology">Methodology</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a><a href="/terms">Terms</a></div>'
+    +'<div>Daegon Charts — independent weekly music charts and historical archive.</div>'
+    +'<div>Album covers and artist photos belong to their respective owners (including Spotify, Apple Music and Last.fm) and are shown for editorial identification only.</div></footer>\n'
+    +'<script>(function(){var m=document.getElementById(\'globalMenuToggle\'),d=document.getElementById(\'globalMobileDrawer\'),t=document.getElementById(\'globalThemeToggle\');'
+    +'if(m&&d){d.setAttribute(\'aria-hidden\',\'true\');m.addEventListener(\'click\',function(){var o=!d.classList.contains(\'open\');d.classList.toggle(\'open\',o);d.setAttribute(\'aria-hidden\',String(!o));m.setAttribute(\'aria-expanded\',String(o));});}'
+    +'if(t){var s=function(){var dark=document.documentElement.classList.contains(\'dark\');var i=t.querySelector(\'i\');if(i)i.className=\'fas \'+(dark?\'fa-sun\':\'fa-moon\');t.setAttribute(\'aria-pressed\',String(dark));};s();t.addEventListener(\'click\',function(){var dark=document.documentElement.classList.toggle(\'dark\');try{localStorage.setItem(\'theme\',dark?\'dark\':\'light\')}catch(e){}s();});}})();</script>\n'
+    +'</body>\n</html>\n';
+}
+async function beatAssetVersions(root){
+  let portal='20261226-portal-modules-v41',beat='20261226-beat-ui-v32';
+  try{
+    const html=await fs.readFile(path.join(root,'chart-beat','index.html'),'utf8');
+    portal=html.match(/portal-modules-v\d+/)?.[0]?'20261226-'+html.match(/portal-modules-v\d+/)[0]:portal;
+    beat=html.match(/beat-ui-v\d+/)?.[0]?'20261226-'+html.match(/beat-ui-v\d+/)[0]:beat;
+  }catch{}
+  return {portal,beat};
+}
+// Generates every article page plus the sitemap block. Reads the full
+// archives from disk when `posts` only carries the latest stories.
+export async function writeArticlePages(posts,dir){
+  const root=path.resolve(dir,'..');
+  const byChart={};
+  for(const chart of BEAT_STATIC_CHARTS){
+    let list=posts?.[chart.id];
+    try{
+      const archive=JSON.parse(await fs.readFile(path.join(dir,'chart-beat',chart.id+'.json'),'utf8'));
+      if(Array.isArray(archive)&&archive.length>(list?.length||0))list=archive;
+    }catch{}
+    byChart[chart.id]=(list||[]).filter(p=>p?.title&&p?.text);
+  }
+  const cache=await beatArtistImages(byChart,dir);
+  const versions=await beatAssetVersions(root);
+  const seen=new Set();let written=0,skipped=0;
+  const urls=[];
+  for(const chart of BEAT_STATIC_CHARTS){
+    const list=byChart[chart.id];
+    for(let i=0;i<list.length;i++){
+      const post=list[i];
+      const rel=beatArticlePath(chart.id,post);
+      if(seen.has(rel)){skipped++;continue;}
+      seen.add(rel);urls.push({loc:BEAT_SITE+rel,lastmod:beatStaticIsoDate(post.date)});
+      const file=path.join(root,rel,'index.html');
+      const html=beatArticlePage(chart,post,beatPostImage(post,cache),versions,
+        [list[i-1],list[i+1],list[0]]);
+      let current='';try{current=await fs.readFile(file,'utf8');}catch{}
+      if(current!==html){await fs.mkdir(path.dirname(file),{recursive:true});await fs.writeFile(file,html);written++;}
+    }
+  }
+  // Sitemap block between markers, regenerated with the pages.
+  try{
+    const sitemapPath=path.join(root,'sitemap.xml');
+    let xml=await fs.readFile(sitemapPath,'utf8');
+    const block='  <!-- CHART-BEAT-ARTICLES:START (generated by build-chart-beat.mjs) -->\n'
+      +urls.map(u=>'  <url><loc>'+u.loc+'</loc>'+(u.lastmod?'<lastmod>'+u.lastmod+'</lastmod>':'')
+        +'<changefreq>never</changefreq><priority>0.6</priority></url>').join('\n')
+      +'\n  <!-- CHART-BEAT-ARTICLES:END -->\n';
+    const start=xml.indexOf('  <!-- CHART-BEAT-ARTICLES:START');
+    const end=xml.indexOf('  <!-- CHART-BEAT-ARTICLES:END -->');
+    xml=(start>=0&&end>start)
+      ?xml.slice(0,start)+block+xml.slice(end+'  <!-- CHART-BEAT-ARTICLES:END -->\n'.length)
+      :xml.replace('</urlset>',block+'</urlset>');
+    await fs.writeFile(sitemapPath,xml);
+  }catch(e){console.error('Chart Beat sitemap update failed:',e.message);}
+  console.log('Chart Beat article pages: '+urls.length+' total, '+written+' written, '+skipped+' duplicate slugs skipped.');
+  return {total:urls.length,written,skipped};
+}
+// --- end Chart Beat individual article pages -------------------------------
 // The only entry point main() calls: static pre-render must never fail the
 // editorial publication, so nothing throws past this wrapper.
 async function writeStaticBeatSafe(posts,dir){
