@@ -61,6 +61,15 @@ function loadChartBeatBundle(){
   chartBeatBundlePromise.catch(()=>{chartBeatBundlePromise=null});
   return chartBeatBundlePromise;
 }
+// Same deterministic article path the generator writes statically
+// (scripts/build-chart-beat.mjs beatArticlePath): date + headline slug.
+function beatArticlePath(blog,post){
+  const iso=(()=>{const m=String(post?.date||'').match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+    return m?m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0'):'undated';})();
+  let slug=slugify(post?.title||'');
+  if(slug.length>72)slug=slug.slice(0,72).replace(/-[^-]*$/,'');
+  return '/chart-beat/'+blog+'/'+iso+'-'+(slug||'chart-beat-story')+'/';
+}
 function beatParagraphs(text){
   // Preserve the authored narrative rather than reconstructing a stream of chart statistics.
   const safe=String(text||'').replace(/\r/g,'').trim();
@@ -167,8 +176,9 @@ async function renderChartBeat(){
       const chartHref=validRelated?(related.startsWith('/')?appHref(related):related):'';
       const internalRelated=chartHref.startsWith('/');
       const relatedLink=chartHref?'<a class="beat-ref-related" href="'+escAttr(chartHref)+'" '+(internalRelated?'data-portal-link="'+escAttr(related)+'"':'target="_blank" rel="noopener noreferrer"')+'><i class="fas fa-chart-bar"></i> View the related weekly chart</a>':'';
-      return '<article class="beat-ref-article">'+photo+'<div class="beat-ref-date">'+esc(p.date)+'</div><h2>'+esc(p.title)+'</h2>'+(p.subtitle?'<p class="beat-ref-deck">'+esc(p.subtitle)+'</p>':'')+artist+'<div class="beat-ref-text">'+formattedText+'</div>'+
-        relatedLink+'</article>';
+      const articleHref=appHref(beatArticlePath(active,p));
+      return '<article class="beat-ref-article">'+photo+'<div class="beat-ref-date">'+esc(p.date)+'</div><h2><a href="'+escAttr(articleHref)+'">'+esc(p.title)+'</a></h2>'+(p.subtitle?'<p class="beat-ref-deck">'+esc(p.subtitle)+'</p>':'')+artist+'<div class="beat-ref-text">'+formattedText+'</div>'+
+        '<a class="beat-ref-related" href="'+escAttr(articleHref)+'"><i class="fas fa-share-nodes"></i> Open article page</a>'+relatedLink+'</article>';
     };
     const backToArticles=requestedArticle?'<a class="beat-ref-related" href="'+appHref('/chart-beat/'+active)+'" data-portal-link="/chart-beat/'+active+'">← All '+esc(config.title)+' articles</a>':'';
     const tabs='<nav class="beat-ref-tabs" aria-label="Chart Beat categories">'+Object.entries(CHART_BEAT_BLOGS).map(([key,c])=>'<a href="'+appHref('/chart-beat/'+key)+'" data-beat-blog="'+key+'" class="'+(key===active?'active':'')+'" '+(key===active?'aria-current="page"':'')+'>'+esc(c.title)+'</a>').join('')+'<span class="beat-tabs-indicator" aria-hidden="true"></span></nav>';

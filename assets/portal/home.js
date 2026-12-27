@@ -98,8 +98,8 @@ async function renderHome(){
   // All three flagship stories share the same editorial format.
   return '<section class="ref-home-section dc-beat-section">'+beatHead+
     withPost.map(({blog,label,post})=>{
-      const target='/chart-beat/'+blog+'?article='+encodeURIComponent(String(post.key));
-      return '<a href="'+appHref(target)+'" data-portal-link="'+escAttr(target)+'" class="dc-beat-lead">'+
+      const target=beatArticlePath(blog,post);
+      return '<a href="'+appHref(target)+'" class="dc-beat-lead">'+
         '<div class="dc-beat-lead-art">'+chartBeatDeezerImage(post.artist,'home')+'</div>'+
         '<div class="ref-no1-chart">'+esc(label)+'</div>'+
         '<h3>'+esc(post.title)+'</h3>'+

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {CONFIG,isoDate,parseCSV,parseChart,generateAll} from './build-chart-beat.mjs';
+import {CONFIG,isoDate,parseCSV,parseChart,generateAll,beatArticlePath} from './build-chart-beat.mjs';
 const dates=['2017-06-24','2017-07-01','2017-07-08','2017-07-15','2017-07-29','2017-08-05'];
 function fixture(){
   const all={};
@@ -50,4 +50,9 @@ test('reports first top ten, original chart positions and cross-chart match',()=
   const posts=generateAll(fixture());
   assert.match(posts.hot100[0].text,/No\. 1 on Artist 50/);
   assert.match(posts.hot100[0].text,/No\. 1 on Radio Songs/);
+});
+test('article page path is stable date plus headline slug',()=>{
+  assert.equal(beatArticlePath('hot100',{date:'26/12/2026',title:'Sia’s “Snowman” Reaches No. 1 on Daegon 100'}),
+    '/chart-beat/hot100/2026-12-26-sia-s-snowman-reaches-no-1-on-daegon-100/');
+  assert.ok(beatArticlePath('artists',{date:'01/01/2027',title:'A '.repeat(80)}).length<110);
 });
