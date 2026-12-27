@@ -441,14 +441,18 @@ function awardStatsCategories(all){
     for(const a of artists){
       const perCat=new Map();
       for(const e of a.entries){
-        if(!perCat.has(e.category))perCat.set(e.category,{noms:0,wins:0});
-        const c=perCat.get(e.category);c.noms++;if(e.status==='Winner')c.wins++;
+        if(!perCat.has(e.category))perCat.set(e.category,{noms:0,wins:0,years:new Set(),winYears:new Set()});
+        const c=perCat.get(e.category);c.noms++;c.years.add(e.year);
+        if(e.status==='Winner'){c.wins++;c.winYears.add(e.year)}
       }
       for(const [category,c] of perCat){
         const value=metric==='wins'?c.wins:c.noms;
+        const years=[...(metric==='wins'?c.winYears:c.years)].sort((x,y)=>x-y);
+        const editions=years.length===1?String(years[0])
+          :years.length+' editions';
         if(value>=(metric==='wins'?1:2))
           rows.push(person(a,value,plural(value,metric==='wins'?'win':'nomination',metric==='wins'?'wins':'nominations'),
-            category,metric==='wins'?c.noms+' '+plural(c.noms,'nomination','nominations')+' in the category':c.wins+' '+plural(c.wins,'win','wins')+' in the category',
+            category,(metric==='wins'?c.noms+' '+plural(c.noms,'nomination','nominations'):c.wins+' '+plural(c.wins,'win','wins'))+' · '+editions,
             metric==='wins'?c.noms:c.wins));
       }
     }
@@ -537,8 +541,8 @@ function awardStatsCategories(all){
     cat('General','Most Consecutive Editions Nominated','fa-link',streakRank('nominations')),
     cat('General','Most Consecutive Editions Winning','fa-fire',streakRank('wins')),
     cat('General','Most Categories Nominated In','fa-shapes',categoriesRank()),
-    cat('General','Most Wins in a Single Category','fa-medal',singleCategoryRank('wins')),
     cat('General','Most Nominations in a Single Category','fa-medal',singleCategoryRank('nominations')),
+    cat('General','Most Wins in a Single Category','fa-medal',singleCategoryRank('wins')),
     cat('General','Biggest Debut Edition','fa-rocket',debutRank()),
     cat('Roles','Songwriters With Most Nominations','fa-pen',roleRank('Songwriter','nominations')),
     cat('Roles','Songwriters With Most Wins','fa-pen',roleRank('Songwriter','wins')),
