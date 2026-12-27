@@ -7,7 +7,7 @@ async function renderBattle(){
   loading('Chart Battle');
   const artistData=await loadWeekly('artists');
   const artists=aggregateCatalog(artistData,'artist').map(x=>x.name).sort((a,b)=>a.localeCompare(b));
-  const allIds=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','topMusicVideos','digitalSongsSales'];
+  const allIds=['songs','albums','artists','radioSongs','topStreamingAlbums','topAlbumSales','streamingSongs','digitalSongsSales','topMusicVideos'];
   let allData=null;
 
   let a1=null,a2=null,started=false,selectedChart='All';

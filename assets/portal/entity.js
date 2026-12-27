@@ -284,7 +284,7 @@ function detailDrawAlbumTracks(page,tracks){
   };draw();
 }
 async function renderItemDetailExact(kind,slug,found,primaryData){
-  const routeStamp=routeEpoch,ids=kind==='song'?['songs','streamingSongs','topMusicVideos','digitalSongsSales','radioSongs']:['albums','topStreamingAlbums','topAlbumSales'];
+  const routeStamp=routeEpoch,ids=kind==='song'?['songs','streamingSongs','digitalSongsSales','radioSongs','topMusicVideos']:['albums','topStreamingAlbums','topAlbumSales'];
   const primary=detailRunInfo(primaryData,slug,kind,ids[0]);primary.officialPending=true;
   const entry={...found,...primary.last,album:primary.last?.album||found.album||''};
   const results=new Map([[ids[0],{status:'ready',info:primary}]]),jobs=new Map();let official=null,officialDone=false;
@@ -419,7 +419,7 @@ function detailArtistTabs(page){
 }
 async function renderArtistDetailExact(slug,found,primaryData){
   const stamp=routeEpoch,id='artists',artistName=found.name,primary=detailRunInfo(primaryData,slug,'artist',id);primary.officialPending=true;
-  const defs=[['songs','song'],['albums','album'],['streamingSongs','song'],['topMusicVideos','song'],['digitalSongsSales','song'],['radioSongs','song'],['topStreamingAlbums','album'],['topAlbumSales','album']];
+  const defs=[['songs','song'],['albums','album'],['streamingSongs','song'],['digitalSongsSales','song'],['radioSongs','song'],['topStreamingAlbums','album'],['topAlbumSales','album'],['topMusicVideos','song']];
   const extra='<section class="dc-detail-panel dc-awards-panel" data-detail-awards hidden aria-label="Daegon Awards"></section>'+'<section class="dc-detail-panel" data-detail-artist-catalog><div class="dc-detail-panel-head"><div><h2>Chart history</h2><p class="dc-detail-panel-note">Songs, including featured credits, and albums ranked by their highest position</p></div><label class="dc-detail-chart-select-label">Chart<select class="dc-detail-chart-select" data-artist-select aria-label="Artist catalog chart">'+defs.map(([x])=>'<option value="'+x+'">'+esc(DC_DETAIL_CHARTS[x].title)+'</option>').join('')+'</select></label></div><div data-artist-catalog-body aria-live="polite">'+detailEmpty('Loading chart entries…','fa-circle-notch fa-spin')+'</div></section>'+
     detailLink('/year-end/2026?artist='+encodeURIComponent(artistName),'<div><small>Year in Motion 2026</small><strong>Artist Report 2026</strong></div><span>View report <i class="fas fa-arrow-right" aria-hidden="true"></i></span>','dc-detail-report');
   const page=detailMount('artist',found,primary,[id],extra),live=()=>stamp===routeEpoch&&page.isConnected;
@@ -552,7 +552,7 @@ async function renderDetail(kind,slug){
     // chart. The most frequent written form of the name becomes the
     // page name.
     try{
-      const ids=['songs','albums','streamingSongs','topMusicVideos','radioSongs','digitalSongsSales','topStreamingAlbums','topAlbumSales'];
+      const ids=['songs','albums','streamingSongs','radioSongs','digitalSongsSales','topStreamingAlbums','topAlbumSales','topMusicVideos'];
       const datasets=await Promise.all(ids.map(id=>loadWeekly(id).catch(()=>null)));
       if(stamp!==routeEpoch)return;
       const variants=new Map();

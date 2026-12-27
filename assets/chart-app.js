@@ -24,8 +24,8 @@ const charts={
   topStreamingAlbums:{id:'topStreamingAlbums',title:'Top Streaming Albums',kind:'album',url:SHEET+'1028545573'},
   topAlbumSales:{id:'topAlbumSales',title:'Top Album Sales',kind:'album',url:SHEET+'1111633725'},
   streamingSongs:{id:'streamingSongs',title:'Streaming Songs',kind:'song',url:SHEET+'626144821'},
-  topMusicVideos:{id:'topMusicVideos',title:'Top Music Videos',kind:'song',staticOnly:true},
-  digitalSongsSales:{id:'digitalSongsSales',title:'Digital Songs Sales',kind:'song',url:SHEET+'302176914'}
+  digitalSongsSales:{id:'digitalSongsSales',title:'Digital Songs Sales',kind:'song',url:SHEET+'302176914'},
+  topMusicVideos:{id:'topMusicVideos',title:'Top Music Videos',kind:'song',staticOnly:true}
 };
 const SITE_ORIGIN='https://daegoncharts.com.br';
 // Both modern and historical weekly archives are published as static JSON on GitHub Pages.
