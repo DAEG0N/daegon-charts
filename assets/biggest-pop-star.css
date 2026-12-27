@@ -19,3 +19,11 @@
 .bps-share{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
 .bps-share a{border:1px solid rgba(128,128,128,.5);border-radius:999px;padding:7px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:14px}
 @media(max-width:560px){.bps-year{grid-template-columns:84px 1fr;gap:14px}.bps-art{font-size:38px}}
+.bps-year{display:block;border-top:2px solid currentColor;padding-top:18px}
+.bps-year .bps-kicker{display:none}
+.bps-year h2{font-size:clamp(28px,7vw,44px);letter-spacing:-.01em}
+.bps-figure{margin:16px 0 18px}
+.bps-figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.bps-entry .bps-figure{max-width:none}
+.bps-hero .bps-figure{margin-top:18px}
+@media(max-width:560px){.bps-year{display:block}}
