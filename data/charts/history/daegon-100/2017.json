@@ -31,7 +31,8 @@
     {
      "rank": 2,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 5400,
       "streams": 40960,
@@ -228,8 +229,9 @@
     },
     {
      "rank": 12,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 4600,
       "streams": 8960,
@@ -267,8 +269,9 @@
     },
     {
      "rank": 14,
-     "title": "We Don't Talk Anymore",
-     "artist": "Charlie Puth & Selena Gomez",
+     "title": "We Don't Talk Anymore (feat. Selena Gomez)",
+     "artist": "Charlie Puth",
+     "album": "Nine Track Mind",
      "metrics": {
       "sales": 3000,
       "streams": 5840,
@@ -286,8 +289,9 @@
     },
     {
      "rank": 15,
-     "title": "Marvin Gaye",
-     "artist": "Charlie Puth & Meghan Trainor",
+     "title": "Marvin Gaye (feat. Meghan Trainor)",
+     "artist": "Charlie Puth",
+     "album": "Nine Track Mind",
      "metrics": {
       "sales": 2600,
       "streams": 5080,
@@ -325,8 +329,9 @@
     },
     {
      "rank": 17,
-     "title": "As You Are",
-     "artist": "Charlie Puth & Shy Carter",
+     "title": "As You Are (feat. Shy Carter)",
+     "artist": "Charlie Puth",
+     "album": "Nine Track Mind",
      "metrics": {
       "sales": 600,
       "streams": 1160,
@@ -491,7 +496,8 @@
     {
      "rank": 2,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 8400,
       "streams": 48760,
@@ -708,8 +714,9 @@
     },
     {
      "rank": 13,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 3000,
       "streams": 14800,
@@ -786,8 +793,9 @@
     },
     {
      "rank": 17,
-     "title": "We Don't Talk Anymore",
-     "artist": "Charlie Puth & Selena Gomez",
+     "title": "We Don't Talk Anymore (feat. Selena Gomez)",
+     "artist": "Charlie Puth",
+     "album": "Nine Track Mind",
      "metrics": {
       "sales": 1200,
       "streams": 8200,
@@ -805,8 +813,9 @@
     },
     {
      "rank": 18,
-     "title": "Marvin Gaye",
-     "artist": "Charlie Puth & Meghan Trainor",
+     "title": "Marvin Gaye (feat. Meghan Trainor)",
+     "artist": "Charlie Puth",
+     "album": "Nine Track Mind",
      "metrics": {
       "sales": 1400,
       "streams": 7800,
@@ -891,7 +900,8 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 5800,
       "streams": 49920,
@@ -1069,8 +1079,9 @@
     },
     {
      "rank": 12,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 2000,
       "streams": 18720,
@@ -1206,8 +1217,9 @@
     },
     {
      "rank": 19,
-     "title": "Marvin Gaye",
-     "artist": "Charlie Puth & Meghan Trainor",
+     "title": "Marvin Gaye (feat. Meghan Trainor)",
+     "artist": "Charlie Puth",
+     "album": "Nine Track Mind",
      "metrics": {
       "sales": 800,
       "streams": 9360,
@@ -1292,7 +1304,8 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 7200,
       "streams": 52280,
@@ -1470,8 +1483,9 @@
     },
     {
      "rank": 12,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 1000,
       "streams": 20680,
@@ -1728,8 +1742,9 @@
     },
     {
      "rank": 25,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 4000,
       "streams": 7800,
@@ -1867,8 +1882,9 @@
     },
     {
      "rank": 32,
-     "title": "Everyday",
-     "artist": "Ariana Grande & Future",
+     "title": "Everyday (feat. Future)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 600,
       "streams": 1160,
@@ -1946,8 +1962,9 @@
     },
     {
      "rank": 36,
-     "title": "Leave Me Lonely",
-     "artist": "Ariana Grande & Macy Gray",
+     "title": "Leave Me Lonely (feat. Macy Gray)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 600,
       "streams": 1160,
@@ -1965,8 +1982,9 @@
     },
     {
      "rank": 37,
-     "title": "Let Me Love You",
-     "artist": "Ariana Grande & Lil Wayne",
+     "title": "Let Me Love You (feat. Lil Wayne)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 600,
       "streams": 1160,
@@ -2091,7 +2109,8 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 4600,
       "streams": 50720,
@@ -2149,8 +2168,9 @@
     },
     {
      "rank": 6,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 8400,
       "streams": 16360,
@@ -2567,8 +2587,9 @@
     },
     {
      "rank": 27,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 600,
       "streams": 12880,
@@ -2606,8 +2627,9 @@
     },
     {
      "rank": 29,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 1600,
       "streams": 10920,
@@ -2812,7 +2834,8 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 3400,
       "streams": 40960,
@@ -2850,8 +2873,9 @@
     },
     {
      "rank": 5,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 6000,
       "streams": 28080,
@@ -2889,8 +2913,9 @@
     },
     {
      "rank": 7,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 8000,
       "streams": 15600,
@@ -3268,8 +3293,9 @@
     },
     {
      "rank": 26,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 600,
       "streams": 12080,
@@ -3453,8 +3479,9 @@
     },
     {
      "rank": 2,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 5000,
       "streams": 37840,
@@ -3473,7 +3500,8 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 2200,
       "streams": 33920,
@@ -3491,8 +3519,9 @@
     },
     {
      "rank": 4,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 6400,
       "streams": 28080,
@@ -3670,8 +3699,9 @@
     },
     {
      "rank": 13,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 6800,
       "streams": 13240,
@@ -4052,8 +4082,9 @@
    "entries": [
     {
      "rank": 1,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 10000,
       "streams": 57320,
@@ -4093,8 +4124,9 @@
     },
     {
      "rank": 3,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 5200,
       "streams": 38200,
@@ -4192,8 +4224,9 @@
     },
     {
      "rank": 8,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 4000,
       "streams": 21040,
@@ -4232,7 +4265,8 @@
     {
      "rank": 10,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 1400,
       "streams": 22600,
@@ -4588,8 +4622,9 @@
     },
     {
      "rank": 28,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 3400,
       "streams": 10920,
@@ -4607,8 +4642,8 @@
     },
     {
      "rank": 29,
-     "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes & Adam Levine",
+     "title": "Stereo Hearts (feat. Adam Levine)",
+     "artist": "Gym Class Heroes",
      "metrics": {
       "sales": 4600,
       "streams": 8960,
@@ -4706,8 +4741,8 @@
     },
     {
      "rank": 34,
-     "title": "Corpo Sensual",
-     "artist": "Pabllo Vittar & Mateus Carrilho",
+     "title": "Corpo Sensual (feat. Mateus Carrilho)",
+     "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
       "sales": 600,
@@ -4726,8 +4761,8 @@
     },
     {
      "rank": 35,
-     "title": "Ele é o Tal",
-     "artist": "Pabllo Vittar, Laura Taylor, Lia Clark & DJ Gorky",
+     "title": "Ele é o Tal (feat. Laura Taylor, Lia Clark & DJ Gorky)",
+     "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
       "sales": 600,
@@ -4746,8 +4781,8 @@
     },
     {
      "rank": 36,
-     "title": "Então Vai",
-     "artist": "Pabllo Vittar & Diplo",
+     "title": "Então Vai (feat. Diplo)",
+     "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
       "sales": 600,
@@ -4846,8 +4881,8 @@
     },
     {
      "rank": 41,
-     "title": "Todo Dia",
-     "artist": "Pabllo Vittar & Rico Dalasam",
+     "title": "Todo Dia (feat. Rico Dalasam)",
+     "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
       "sales": 600,
@@ -4892,8 +4927,9 @@
     },
     {
      "rank": 2,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 7600,
       "streams": 55760,
@@ -4912,8 +4948,9 @@
     },
     {
      "rank": 3,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 4600,
       "streams": 47200,
@@ -4952,7 +4989,8 @@
     {
      "rank": 5,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 7200,
       "streams": 27680,
@@ -5010,8 +5048,9 @@
     },
     {
      "rank": 8,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 2000,
       "streams": 24960,
@@ -5407,8 +5446,8 @@
     },
     {
      "rank": 28,
-     "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes & Adam Levine",
+     "title": "Stereo Hearts (feat. Adam Levine)",
+     "artist": "Gym Class Heroes",
      "metrics": {
       "sales": 2400,
       "streams": 13640,
@@ -5466,8 +5505,9 @@
     },
     {
      "rank": 31,
-     "title": "Really Don't Care",
-     "artist": "Demi Lovato & Cher Lloyd",
+     "title": "Really Don't Care (feat. Cher Lloyd)",
+     "artist": "Demi Lovato",
+     "album": "Demi",
      "metrics": {
       "sales": 4400,
       "streams": 8560,
@@ -5645,8 +5685,9 @@
     },
     {
      "rank": 40,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 1200,
       "streams": 10120,
@@ -5666,7 +5707,7 @@
      "rank": 41,
      "title": "Animal",
      "artist": "Glee Cast",
-     "album": "Glee: The Music Presents the Warblers",
+     "album": "Glee: The Music, The Complete Season Two",
      "metrics": {
       "sales": 2800,
       "streams": 5480,
@@ -5804,8 +5845,9 @@
     },
     {
      "rank": 48,
-     "title": "Ride to Melrose",
-     "artist": "Charlie Puth & Mike Ballz",
+     "title": "Ride to Melrose (feat. Mike Ballz)",
+     "artist": "Charlie Puth",
+     "album": "Ego",
      "metrics": {
       "sales": 1600,
       "streams": 3120,
@@ -5909,8 +5951,9 @@
     },
     {
      "rank": 2,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 7600,
       "streams": 58880,
@@ -5929,8 +5972,9 @@
     },
     {
      "rank": 3,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 6000,
       "streams": 43280,
@@ -5989,7 +6033,8 @@
     {
      "rank": 6,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 4600,
       "streams": 30040,
@@ -6067,8 +6112,9 @@
     },
     {
      "rank": 10,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 1000,
       "streams": 26920,
@@ -6206,8 +6252,9 @@
     },
     {
      "rank": 17,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 6400,
       "streams": 12480,
@@ -6402,8 +6449,8 @@
     },
     {
      "rank": 27,
-     "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes & Adam Levine",
+     "title": "Stereo Hearts (feat. Adam Levine)",
+     "artist": "Gym Class Heroes",
      "metrics": {
       "sales": 1200,
       "streams": 16000,
@@ -6441,8 +6488,9 @@
     },
     {
      "rank": 29,
-     "title": "Really Don't Care",
-     "artist": "Demi Lovato & Cher Lloyd",
+     "title": "Really Don't Care (feat. Cher Lloyd)",
+     "artist": "Demi Lovato",
+     "album": "Demi",
      "metrics": {
       "sales": 2000,
       "streams": 12480,
@@ -6460,8 +6508,9 @@
     },
     {
      "rank": 30,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 4400,
       "streams": 8560,
@@ -6479,8 +6528,9 @@
     },
     {
      "rank": 31,
-     "title": "The Way",
-     "artist": "Ariana Grande & Mac Miller",
+     "title": "The Way (feat. Mac Miller)",
+     "artist": "Ariana Grande",
+     "album": "Yours Truly",
      "metrics": {
       "sales": 4400,
       "streams": 8560,
@@ -6678,8 +6728,9 @@
     },
     {
      "rank": 41,
-     "title": "Right There",
-     "artist": "Ariana Grande & Big Sean",
+     "title": "Right There (feat. Big Sean)",
+     "artist": "Ariana Grande",
+     "album": "Yours Truly",
      "metrics": {
       "sales": 3000,
       "streams": 5840,
@@ -6719,7 +6770,7 @@
      "rank": 43,
      "title": "Animal",
      "artist": "Glee Cast",
-     "album": "Glee: The Music Presents the Warblers",
+     "album": "Glee: The Music, The Complete Season Two",
      "metrics": {
       "sales": 1000,
       "streams": 7400,
@@ -6837,8 +6888,9 @@
     },
     {
      "rank": 49,
-     "title": "Ride to Melrose",
-     "artist": "Charlie Puth & Mike Ballz",
+     "title": "Ride to Melrose (feat. Mike Ballz)",
+     "artist": "Charlie Puth",
+     "album": "Ego",
      "metrics": {
       "sales": 600,
       "streams": 4280,
@@ -6942,8 +6994,9 @@
     },
     {
      "rank": 2,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 5400,
       "streams": 59680,
@@ -6982,8 +7035,9 @@
     },
     {
      "rank": 4,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 4400,
       "streams": 39400,
@@ -7022,7 +7076,8 @@
     {
      "rank": 6,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 3400,
       "streams": 32360,
@@ -7160,8 +7215,9 @@
     },
     {
      "rank": 13,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 4000,
       "streams": 20280,
@@ -7398,8 +7454,9 @@
     },
     {
      "rank": 25,
-     "title": "Problem",
-     "artist": "Ariana Grande & Iggy Azalea",
+     "title": "Problem (feat. Iggy Azalea)",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
      "metrics": {
       "sales": 5600,
       "streams": 10920,
@@ -7417,8 +7474,9 @@
     },
     {
      "rank": 26,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 2800,
       "streams": 14040,
@@ -7436,8 +7494,8 @@
     },
     {
      "rank": 27,
-     "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes & Adam Levine",
+     "title": "Stereo Hearts (feat. Adam Levine)",
+     "artist": "Gym Class Heroes",
      "metrics": {
       "sales": 600,
       "streams": 17160,
@@ -7475,8 +7533,9 @@
     },
     {
      "rank": 29,
-     "title": "Break Free",
-     "artist": "Ariana Grande & Zedd",
+     "title": "Break Free (feat. Zedd)",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
      "metrics": {
       "sales": 4800,
       "streams": 9360,
@@ -7494,8 +7553,9 @@
     },
     {
      "rank": 30,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 600,
       "streams": 14800,
@@ -7533,8 +7593,9 @@
     },
     {
      "rank": 32,
-     "title": "Really Don't Care",
-     "artist": "Demi Lovato & Cher Lloyd",
+     "title": "Really Don't Care (feat. Cher Lloyd)",
+     "artist": "Demi Lovato",
+     "album": "Demi",
      "metrics": {
       "sales": 800,
       "streams": 14040,
@@ -7632,8 +7693,9 @@
     },
     {
      "rank": 37,
-     "title": "The Way",
-     "artist": "Ariana Grande & Mac Miller",
+     "title": "The Way (feat. Mac Miller)",
+     "artist": "Ariana Grande",
+     "album": "Yours Truly",
      "metrics": {
       "sales": 1600,
       "streams": 11680,
@@ -7831,8 +7893,9 @@
     },
     {
      "rank": 47,
-     "title": "Wrong",
-     "artist": "ZAYN & Kehlani",
+     "title": "Wrong (feat. Kehlani)",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "sales": 3200,
       "streams": 6240,
@@ -7870,8 +7933,9 @@
     },
     {
      "rank": 49,
-     "title": "Right There",
-     "artist": "Ariana Grande & Big Sean",
+     "title": "Right There (feat. Big Sean)",
+     "artist": "Ariana Grande",
+     "album": "Yours Truly",
      "metrics": {
       "sales": 1200,
       "streams": 8200,
@@ -7889,8 +7953,8 @@
     },
     {
      "rank": 50,
-     "title": "Bad Bitch",
-     "artist": "Bebe Rexha & Ty Dolla $ign",
+     "title": "Bad Bitch (feat. Ty Dolla $ign)",
+     "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
       "sales": 1600,
@@ -7909,8 +7973,8 @@
     },
     {
      "rank": 51,
-     "title": "F.F.F.",
-     "artist": "Bebe Rexha & G-Eazy",
+     "title": "F.F.F. (feat. G-Eazy)",
+     "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
       "sales": 1600,
@@ -8035,8 +8099,9 @@
     },
     {
      "rank": 4,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 3400,
       "streams": 46800,
@@ -8075,8 +8140,9 @@
     },
     {
      "rank": 6,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 2800,
       "streams": 34720,
@@ -8115,7 +8181,8 @@
     {
      "rank": 8,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 2200,
       "streams": 33920,
@@ -8213,8 +8280,9 @@
     },
     {
      "rank": 13,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 2000,
       "streams": 24160,
@@ -8272,8 +8340,9 @@
     },
     {
      "rank": 16,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 7600,
       "streams": 14800,
@@ -8391,8 +8460,8 @@
     },
     {
      "rank": 22,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 6800,
       "streams": 13240,
@@ -8567,8 +8636,9 @@
     },
     {
      "rank": 31,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 1400,
       "streams": 16760,
@@ -8586,8 +8656,9 @@
     },
     {
      "rank": 32,
-     "title": "Problem",
-     "artist": "Ariana Grande & Iggy Azalea",
+     "title": "Problem (feat. Iggy Azalea)",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
      "metrics": {
       "sales": 2200,
       "streams": 15200,
@@ -8625,8 +8696,9 @@
     },
     {
      "rank": 34,
-     "title": "Break Free",
-     "artist": "Ariana Grande & Zedd",
+     "title": "Break Free (feat. Zedd)",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
      "metrics": {
       "sales": 1800,
       "streams": 12880,
@@ -8784,8 +8856,9 @@
     },
     {
      "rank": 42,
-     "title": "The Way",
-     "artist": "Ariana Grande & Mac Miller",
+     "title": "The Way (feat. Mac Miller)",
+     "artist": "Ariana Grande",
+     "album": "Yours Truly",
      "metrics": {
       "sales": 600,
       "streams": 12880,
@@ -8843,8 +8916,9 @@
     },
     {
      "rank": 45,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 2800,
       "streams": 8560,
@@ -8902,8 +8976,9 @@
     },
     {
      "rank": 48,
-     "title": "Wrong",
-     "artist": "ZAYN & Kehlani",
+     "title": "Wrong (feat. Kehlani)",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "sales": 1600,
       "streams": 9360,
@@ -8941,8 +9016,8 @@
     },
     {
      "rank": 50,
-     "title": "F.F.F.",
-     "artist": "Bebe Rexha & G-Eazy",
+     "title": "F.F.F. (feat. G-Eazy)",
+     "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
       "sales": 800,
@@ -8981,8 +9056,8 @@
     },
     {
      "rank": 52,
-     "title": "Bad Bitch",
-     "artist": "Bebe Rexha & Ty Dolla $ign",
+     "title": "Bad Bitch (feat. Ty Dolla $ign)",
+     "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
       "sales": 600,
@@ -9108,8 +9183,9 @@
     },
     {
      "rank": 5,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 2600,
       "streams": 37040,
@@ -9148,8 +9224,9 @@
     },
     {
      "rank": 7,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 7800,
       "streams": 30040,
@@ -9247,8 +9324,9 @@
     },
     {
      "rank": 12,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 2200,
       "streams": 30040,
@@ -9346,8 +9424,9 @@
     },
     {
      "rank": 17,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 1000,
       "streams": 26120,
@@ -9366,7 +9445,8 @@
     {
      "rank": 18,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 1400,
       "streams": 22600,
@@ -9384,8 +9464,8 @@
     },
     {
      "rank": 19,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 3600,
       "streams": 20280,
@@ -9403,8 +9483,9 @@
     },
     {
      "rank": 20,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 6000,
       "streams": 15600,
@@ -9739,8 +9820,9 @@
     },
     {
      "rank": 37,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 800,
       "streams": 18320,
@@ -9798,8 +9880,9 @@
     },
     {
      "rank": 40,
-     "title": "Problem",
-     "artist": "Ariana Grande & Iggy Azalea",
+     "title": "Problem (feat. Iggy Azalea)",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
      "metrics": {
       "sales": 800,
       "streams": 16760,
@@ -10017,8 +10100,9 @@
     },
     {
      "rank": 51,
-     "title": "Break Free",
-     "artist": "Ariana Grande & Zedd",
+     "title": "Break Free (feat. Zedd)",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
      "metrics": {
       "sales": 600,
       "streams": 14040,
@@ -10156,8 +10240,9 @@
     },
     {
      "rank": 58,
-     "title": "Wrong",
-     "artist": "ZAYN & Kehlani",
+     "title": "Wrong (feat. Kehlani)",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "sales": 1200,
       "streams": 11680,
@@ -10415,8 +10500,9 @@
     },
     {
      "rank": 71,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 1000,
       "streams": 8200,
@@ -10494,8 +10580,8 @@
     },
     {
      "rank": 75,
-     "title": "F.F.F.",
-     "artist": "Bebe Rexha & G-Eazy",
+     "title": "F.F.F. (feat. G-Eazy)",
+     "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
       "sales": 1200,
@@ -10534,8 +10620,8 @@
     },
     {
      "rank": 77,
-     "title": "Bad Bitch",
-     "artist": "Bebe Rexha & Ty Dolla $ign",
+     "title": "Bad Bitch (feat. Ty Dolla $ign)",
+     "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
       "sales": 1200,
@@ -10881,8 +10967,9 @@
     },
     {
      "rank": 4,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 8000,
       "streams": 45640,
@@ -11080,8 +11167,9 @@
     },
     {
      "rank": 14,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 1600,
       "streams": 25360,
@@ -11140,8 +11228,8 @@
     },
     {
      "rank": 17,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 2200,
       "streams": 24560,
@@ -11179,8 +11267,9 @@
     },
     {
      "rank": 19,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 3200,
       "streams": 19880,
@@ -11217,8 +11306,9 @@
     },
     {
      "rank": 21,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 1400,
       "streams": 21040,
@@ -11776,7 +11866,8 @@
     {
      "rank": 49,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 800,
       "streams": 15200,
@@ -11794,8 +11885,9 @@
     },
     {
      "rank": 50,
-     "title": "Wrong",
-     "artist": "ZAYN & Kehlani",
+     "title": "Wrong (feat. Kehlani)",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "sales": 1400,
       "streams": 14440,
@@ -11853,8 +11945,9 @@
     },
     {
      "rank": 53,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 600,
       "streams": 14800,
@@ -12452,8 +12545,8 @@
     },
     {
      "rank": 83,
-     "title": "F.F.F.",
-     "artist": "Bebe Rexha & G-Eazy",
+     "title": "F.F.F. (feat. G-Eazy)",
+     "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
       "sales": 1000,
@@ -12572,8 +12665,8 @@
     },
     {
      "rank": 89,
-     "title": "Bad Bitch",
-     "artist": "Bebe Rexha & Ty Dolla $ign",
+     "title": "Bad Bitch (feat. Ty Dolla $ign)",
+     "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
       "sales": 1000,
@@ -12899,8 +12992,9 @@
     },
     {
      "rank": 5,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 5600,
       "streams": 56560,
@@ -12958,8 +13052,9 @@
     },
     {
      "rank": 8,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 9200,
       "streams": 30400,
@@ -13097,8 +13192,9 @@
     },
     {
      "rank": 15,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 4000,
       "streams": 22600,
@@ -13137,8 +13233,8 @@
     },
     {
      "rank": 17,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 1200,
       "streams": 26920,
@@ -13275,8 +13371,9 @@
     },
     {
      "rank": 24,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 1600,
       "streams": 21840,
@@ -14092,8 +14189,9 @@
     },
     {
      "rank": 65,
-     "title": "Wrong",
-     "artist": "ZAYN & Kehlani",
+     "title": "Wrong (feat. Kehlani)",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "sales": 1600,
       "streams": 11320,
@@ -14131,8 +14229,9 @@
     },
     {
      "rank": 67,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 1800,
       "streams": 10520,
@@ -14310,8 +14409,9 @@
     },
     {
      "rank": 76,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 2200,
       "streams": 9360,
@@ -14350,7 +14450,8 @@
     {
      "rank": 78,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 600,
       "streams": 9760,
@@ -14915,8 +15016,9 @@
     },
     {
      "rank": 6,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 4200,
       "streams": 49920,
@@ -14934,8 +15036,9 @@
     },
     {
      "rank": 7,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 5800,
       "streams": 36280,
@@ -14993,8 +15096,9 @@
     },
     {
      "rank": 10,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 5600,
       "streams": 32000,
@@ -15093,7 +15197,8 @@
     {
      "rank": 15,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 7600,
       "streams": 20280,
@@ -15211,8 +15316,9 @@
     },
     {
      "rank": 21,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 2600,
       "streams": 21040,
@@ -15331,8 +15437,9 @@
     },
     {
      "rank": 27,
-     "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony & Missy Elliott",
+     "title": "Not That Kinda Girl (feat. Missy Elliott)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 6000,
       "streams": 15600,
@@ -15612,7 +15719,7 @@
      "rank": 41,
      "title": "Come & Get It",
      "artist": "Selena Gomez",
-     "album": "Stars Dance",
+     "album": "Stars Dance (Bonus Track Version)",
      "metrics": {
       "sales": 6000,
       "streams": 11680,
@@ -16129,8 +16236,8 @@
     },
     {
      "rank": 67,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 600,
       "streams": 14800,
@@ -16567,8 +16674,9 @@
     },
     {
      "rank": 89,
-     "title": "How Ya Doin'?",
-     "artist": "Little Mix & Missy Elliott",
+     "title": "How Ya Doin'? (feat. Missy Elliott)",
+     "artist": "Little Mix",
+     "album": "DNA",
      "metrics": {
       "sales": 3600,
       "streams": 7040,
@@ -16746,8 +16854,9 @@
     },
     {
      "rank": 98,
-     "title": "Wrong",
-     "artist": "ZAYN & Kehlani",
+     "title": "Wrong (feat. Kehlani)",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "sales": 800,
       "streams": 9760,
@@ -16932,8 +17041,9 @@
     },
     {
      "rank": 7,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 5000,
       "streams": 41720,
@@ -16951,8 +17061,9 @@
     },
     {
      "rank": 8,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 4000,
       "streams": 42520,
@@ -16991,7 +17102,8 @@
     {
      "rank": 10,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 4800,
       "streams": 26920,
@@ -17049,8 +17161,9 @@
     },
     {
      "rank": 13,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 3000,
       "streams": 26120,
@@ -17068,8 +17181,9 @@
     },
     {
      "rank": 14,
-     "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony & Missy Elliott",
+     "title": "Not That Kinda Girl (feat. Missy Elliott)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 4400,
       "streams": 24160,
@@ -17347,8 +17461,9 @@
     },
     {
      "rank": 28,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 1600,
       "streams": 19120,
@@ -17568,7 +17683,7 @@
      "rank": 39,
      "title": "Come & Get It",
      "artist": "Selena Gomez",
-     "album": "Stars Dance",
+     "album": "Stars Dance (Bonus Track Version)",
      "metrics": {
       "sales": 2200,
       "streams": 16000,
@@ -18406,8 +18521,9 @@
     },
     {
      "rank": 81,
-     "title": "How Ya Doin'?",
-     "artist": "Little Mix & Missy Elliott",
+     "title": "How Ya Doin'? (feat. Missy Elliott)",
+     "artist": "Little Mix",
+     "album": "DNA",
      "metrics": {
       "sales": 1400,
       "streams": 9760,
@@ -18585,8 +18701,9 @@
     },
     {
      "rank": 90,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 600,
       "streams": 8560,
@@ -18624,8 +18741,9 @@
     },
     {
      "rank": 92,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 600,
       "streams": 7800,
@@ -18910,8 +19028,9 @@
     },
     {
      "rank": 7,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 4400,
       "streams": 47600,
@@ -18929,8 +19048,9 @@
     },
     {
      "rank": 8,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 8800,
       "streams": 33160,
@@ -18949,8 +19069,9 @@
     },
     {
      "rank": 9,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 3200,
       "streams": 33160,
@@ -18969,7 +19090,8 @@
     {
      "rank": 10,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 3400,
       "streams": 32000,
@@ -18987,8 +19109,9 @@
     },
     {
      "rank": 11,
-     "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony & Missy Elliott",
+     "title": "Not That Kinda Girl (feat. Missy Elliott)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 3400,
       "streams": 30800,
@@ -19126,8 +19249,9 @@
     },
     {
      "rank": 18,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 6800,
       "streams": 19880,
@@ -19265,8 +19389,9 @@
     },
     {
      "rank": 25,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 1600,
       "streams": 23000,
@@ -19284,8 +19409,9 @@
     },
     {
      "rank": 26,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 4800,
       "streams": 17160,
@@ -19564,7 +19690,7 @@
      "rank": 40,
      "title": "Come & Get It",
      "artist": "Selena Gomez",
-     "album": "Stars Dance",
+     "album": "Stars Dance (Bonus Track Version)",
      "metrics": {
       "sales": 800,
       "streams": 17560,
@@ -20342,8 +20468,9 @@
     },
     {
      "rank": 79,
-     "title": "How Ya Doin'?",
-     "artist": "Little Mix & Missy Elliott",
+     "title": "How Ya Doin'? (feat. Missy Elliott)",
+     "artist": "Little Mix",
+     "album": "DNA",
      "metrics": {
       "sales": 600,
       "streams": 10920,
@@ -20581,8 +20708,9 @@
     },
     {
      "rank": 91,
-     "title": "Like Mariah",
-     "artist": "Fifth Harmony & Tyga",
+     "title": "Like Mariah (feat. Tyga)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 1200,
       "streams": 2320,
@@ -20768,8 +20896,9 @@
     },
     {
      "rank": 5,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 6200,
       "streams": 37440,
@@ -20828,8 +20957,9 @@
     },
     {
      "rank": 8,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 3400,
       "streams": 36280,
@@ -20848,7 +20978,8 @@
     {
      "rank": 9,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 2200,
       "streams": 35120,
@@ -20868,7 +20999,7 @@
      "rank": 10,
      "title": "Come & Get It",
      "artist": "Selena Gomez",
-     "album": "Stars Dance",
+     "album": "Stars Dance (Bonus Track Version)",
      "metrics": {
       "sales": 6000,
       "streams": 29240,
@@ -20926,8 +21057,9 @@
     },
     {
      "rank": 13,
-     "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony & Missy Elliott",
+     "title": "Not That Kinda Girl (feat. Missy Elliott)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 2200,
       "streams": 31200,
@@ -21005,8 +21137,9 @@
     },
     {
      "rank": 17,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 4200,
       "streams": 24560,
@@ -21084,8 +21217,9 @@
     },
     {
      "rank": 21,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 2000,
       "streams": 26120,
@@ -21203,8 +21337,9 @@
     },
     {
      "rank": 27,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 3000,
       "streams": 18720,
@@ -21222,8 +21357,9 @@
     },
     {
      "rank": 28,
-     "title": "Good for You",
-     "artist": "Selena Gomez & A$AP Rocky",
+     "title": "Good for You (feat. A$AP Rocky)",
+     "artist": "Selena Gomez",
+     "album": "Revival",
      "metrics": {
       "sales": 800,
       "streams": 21440,
@@ -22026,8 +22162,9 @@
     },
     {
      "rank": 5,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 4600,
       "streams": 41320,
@@ -22146,8 +22283,9 @@
     },
     {
      "rank": 11,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 2600,
       "streams": 30040,
@@ -22205,8 +22343,9 @@
     },
     {
      "rank": 14,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 2800,
       "streams": 28080,
@@ -22345,7 +22484,8 @@
     {
      "rank": 21,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 1400,
       "streams": 23000,
@@ -22383,8 +22523,8 @@
     },
     {
      "rank": 23,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 7200,
       "streams": 14800,
@@ -22424,7 +22564,7 @@
      "rank": 25,
      "title": "Come & Get It",
      "artist": "Selena Gomez",
-     "album": "Stars Dance",
+     "album": "Stars Dance (Bonus Track Version)",
      "metrics": {
       "sales": 2200,
       "streams": 21840,
@@ -22462,8 +22602,9 @@
     },
     {
      "rank": 27,
-     "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony & Missy Elliott",
+     "title": "Not That Kinda Girl (feat. Missy Elliott)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 1200,
       "streams": 21840,
@@ -22481,8 +22622,9 @@
     },
     {
      "rank": 28,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 2000,
       "streams": 20280,
@@ -22559,8 +22701,9 @@
     },
     {
      "rank": 32,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 1000,
       "streams": 19880,
@@ -22955,8 +23098,9 @@
     },
     {
      "rank": 52,
-     "title": "Wrong",
-     "artist": "ZAYN & Kehlani",
+     "title": "Wrong (feat. Kehlani)",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "sales": 800,
       "streams": 2320,
@@ -23201,8 +23345,9 @@
     },
     {
      "rank": 3,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 8800,
       "streams": 55360,
@@ -23281,8 +23426,9 @@
     },
     {
      "rank": 7,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 6800,
       "streams": 33520,
@@ -23440,8 +23586,9 @@
     },
     {
      "rank": 15,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 2200,
       "streams": 31200,
@@ -23560,8 +23707,8 @@
     },
     {
      "rank": 21,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 3800,
       "streams": 21440,
@@ -23659,8 +23806,9 @@
     },
     {
      "rank": 26,
-     "title": "Strangers",
-     "artist": "Halsey & Lauren Jauregui",
+     "title": "Strangers (feat. Lauren Jauregui)",
+     "artist": "Halsey",
+     "album": "hopeless fountain kingdom",
      "metrics": {
       "sales": 7200,
       "streams": 14040,
@@ -23717,8 +23865,9 @@
     },
     {
      "rank": 29,
-     "title": "Strip That Down",
-     "artist": "Liam Payne & Quavo",
+     "title": "Strip That Down (feat. Quavo)",
+     "artist": "Liam Payne",
+     "album": "LP1",
      "metrics": {
       "sales": 6800,
       "streams": 13240,
@@ -23736,8 +23885,9 @@
     },
     {
      "rank": 30,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 1000,
       "streams": 21040,
@@ -23856,7 +24006,7 @@
      "rank": 36,
      "title": "Come & Get It",
      "artist": "Selena Gomez",
-     "album": "Stars Dance",
+     "album": "Stars Dance (Bonus Track Version)",
      "metrics": {
       "sales": 800,
       "streams": 19120,
@@ -23874,8 +24024,9 @@
     },
     {
      "rank": 37,
-     "title": "Back to Me",
-     "artist": "Marian Hill & Lauren Jauregui",
+     "title": "Back To Me (feat. Lauren Jauregui)",
+     "artist": "Marian Hill",
+     "album": "Act One (The Complete Collection)",
      "metrics": {
       "sales": 6000,
       "streams": 11680,
@@ -24031,8 +24182,9 @@
     },
     {
      "rank": 45,
-     "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony & Missy Elliott",
+     "title": "Not That Kinda Girl (feat. Missy Elliott)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 1400,
       "streams": 16000,
@@ -24070,7 +24222,8 @@
     {
      "rank": 47,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 800,
       "streams": 15200,
@@ -24207,8 +24360,9 @@
     },
     {
      "rank": 54,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
+     "title": "Still Got Time (feat. PARTYNEXTDOOR)",
+     "artist": "ZAYN",
+     "album": "Icarus Falls",
      "metrics": {
       "sales": 600,
       "streams": 13240,
@@ -24326,8 +24480,9 @@
     },
     {
      "rank": 60,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 3200,
       "streams": 6240,
@@ -24573,8 +24728,9 @@
     },
     {
      "rank": 5,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 6800,
       "streams": 51480,
@@ -24633,8 +24789,9 @@
     },
     {
      "rank": 8,
-     "title": "Down",
-     "artist": "Fifth Harmony & Gucci Mane",
+     "title": "Down (feat. Gucci Mane)",
+     "artist": "Fifth Harmony",
+     "album": "Fifth Harmony",
      "metrics": {
       "sales": 13600,
       "streams": 26520,
@@ -24652,8 +24809,9 @@
     },
     {
      "rank": 9,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 5600,
       "streams": 35880,
@@ -24751,8 +24909,9 @@
     },
     {
      "rank": 14,
-     "title": "Sua Cara",
-     "artist": "Major Lazer, Anitta & Pabllo Vittar",
+     "title": "Sua Cara (feat. Anitta & Pabllo Vittar)",
+     "artist": "Major Lazer",
+     "album": "Know No Better",
      "metrics": {
       "sales": 11200,
       "streams": 21840,
@@ -24770,8 +24929,9 @@
     },
     {
      "rank": 15,
-     "title": "Strangers",
-     "artist": "Halsey & Lauren Jauregui",
+     "title": "Strangers (feat. Lauren Jauregui)",
+     "artist": "Halsey",
+     "album": "hopeless fountain kingdom",
      "metrics": {
       "sales": 6800,
       "streams": 27280,
@@ -24909,8 +25069,8 @@
     },
     {
      "rank": 22,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 2400,
       "streams": 26120,
@@ -25008,8 +25168,9 @@
     },
     {
      "rank": 27,
-     "title": "Strip That Down",
-     "artist": "Liam Payne & Quavo",
+     "title": "Strip That Down (feat. Quavo)",
+     "artist": "Liam Payne",
+     "album": "LP1",
      "metrics": {
       "sales": 3600,
       "streams": 20280,
@@ -25085,8 +25246,9 @@
     },
     {
      "rank": 31,
-     "title": "Back to Me",
-     "artist": "Marian Hill & Lauren Jauregui",
+     "title": "Back To Me (feat. Lauren Jauregui)",
+     "artist": "Marian Hill",
+     "album": "Act One (The Complete Collection)",
      "metrics": {
       "sales": 3200,
       "streams": 17960,
@@ -25104,8 +25266,9 @@
     },
     {
      "rank": 32,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 1200,
       "streams": 20280,
@@ -25600,8 +25763,9 @@
     },
     {
      "rank": 57,
-     "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony & Meghan Trainor",
+     "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 600,
       "streams": 12880,
@@ -25639,8 +25803,9 @@
     },
     {
      "rank": 59,
-     "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony & Missy Elliott",
+     "title": "Not That Kinda Girl (feat. Missy Elliott)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 800,
       "streams": 10920,
@@ -25719,7 +25884,8 @@
     {
      "rank": 63,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk & Camila Cabello",
+     "artist": "mgk",
+     "album": "Bloom",
      "metrics": {
       "sales": 600,
       "streams": 9760,
@@ -25757,8 +25923,9 @@
     },
     {
      "rank": 65,
-     "title": "Side to Side",
-     "artist": "Ariana Grande & Nicki Minaj",
+     "title": "Side to Side (feat. Nicki Minaj)",
+     "artist": "Ariana Grande",
+     "album": "Dangerous Woman",
      "metrics": {
       "sales": 1200,
       "streams": 8560,
@@ -26024,8 +26191,9 @@
     },
     {
      "rank": 7,
-     "title": "Down",
-     "artist": "Fifth Harmony & Gucci Mane",
+     "title": "Down (feat. Gucci Mane)",
+     "artist": "Fifth Harmony",
+     "album": "Fifth Harmony",
      "metrics": {
       "sales": 9400,
       "streams": 44840,
@@ -26043,8 +26211,9 @@
     },
     {
      "rank": 8,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 5000,
       "streams": 49120,
@@ -26083,8 +26252,9 @@
     },
     {
      "rank": 10,
-     "title": "Strangers",
-     "artist": "Halsey & Lauren Jauregui",
+     "title": "Strangers (feat. Lauren Jauregui)",
+     "artist": "Halsey",
+     "album": "hopeless fountain kingdom",
      "metrics": {
       "sales": 6400,
       "streams": 39800,
@@ -26102,8 +26272,9 @@
     },
     {
      "rank": 11,
-     "title": "Sua Cara",
-     "artist": "Major Lazer, Anitta & Pabllo Vittar",
+     "title": "Sua Cara (feat. Anitta & Pabllo Vittar)",
+     "artist": "Major Lazer",
+     "album": "Know No Better",
      "metrics": {
       "sales": 7200,
       "streams": 35880,
@@ -26141,8 +26312,9 @@
     },
     {
      "rank": 13,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 4200,
       "streams": 37440,
@@ -26320,8 +26492,8 @@
     },
     {
      "rank": 22,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 1200,
       "streams": 28480,
@@ -26399,8 +26571,9 @@
     },
     {
      "rank": 26,
-     "title": "Strip That Down",
-     "artist": "Liam Payne & Quavo",
+     "title": "Strip That Down (feat. Quavo)",
+     "artist": "Liam Payne",
+     "album": "LP1",
      "metrics": {
       "sales": 2200,
       "streams": 24560,
@@ -26496,8 +26669,9 @@
     },
     {
      "rank": 31,
-     "title": "Back to Me",
-     "artist": "Marian Hill & Lauren Jauregui",
+     "title": "Back To Me (feat. Lauren Jauregui)",
+     "artist": "Marian Hill",
+     "album": "Act One (The Complete Collection)",
      "metrics": {
       "sales": 1600,
       "streams": 21040,
@@ -26535,8 +26709,9 @@
     },
     {
      "rank": 33,
-     "title": "Swish Swish",
-     "artist": "Katy Perry & Nicki Minaj",
+     "title": "Swish Swish (feat. Nicki Minaj)",
+     "artist": "Katy Perry",
+     "album": "Witness",
      "metrics": {
       "sales": 6800,
       "streams": 13240,
@@ -26693,8 +26868,9 @@
     },
     {
      "rank": 41,
-     "title": "Chained to the Rhythm",
-     "artist": "Katy Perry & Skip Marley",
+     "title": "Chained to the Rhythm (feat. Skip Marley)",
+     "artist": "Katy Perry",
+     "album": "Witness",
      "metrics": {
       "sales": 5600,
       "streams": 10920,
@@ -26771,8 +26947,9 @@
     },
     {
      "rank": 45,
-     "title": "Bon Appétit",
-     "artist": "Katy Perry & Migos",
+     "title": "Bon Appétit (feat. Migos)",
+     "artist": "Katy Perry",
+     "album": "Witness",
      "metrics": {
       "sales": 4800,
       "streams": 9360,
@@ -26871,8 +27048,9 @@
     },
     {
      "rank": 50,
-     "title": "Worth It",
-     "artist": "Fifth Harmony & Kid Ink",
+     "title": "Worth It (feat. Kid Ink)",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
      "metrics": {
       "sales": 600,
       "streams": 13240,
@@ -27136,8 +27314,9 @@
     },
     {
      "rank": 2,
-     "title": "Down",
-     "artist": "Fifth Harmony & Gucci Mane",
+     "title": "Down (feat. Gucci Mane)",
+     "artist": "Fifth Harmony",
+     "album": "Fifth Harmony",
      "metrics": {
       "sales": 11200,
       "streams": 66680,
@@ -27236,8 +27415,9 @@
     },
     {
      "rank": 7,
-     "title": "Strangers",
-     "artist": "Halsey & Lauren Jauregui",
+     "title": "Strangers (feat. Lauren Jauregui)",
+     "artist": "Halsey",
+     "album": "hopeless fountain kingdom",
      "metrics": {
       "sales": 7600,
       "streams": 54600,
@@ -27276,8 +27456,9 @@
     },
     {
      "rank": 9,
-     "title": "Work from Home",
-     "artist": "Fifth Harmony & Ty Dolla $ign",
+     "title": "Work from Home (feat. Ty Dolla $ign)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 3200,
       "streams": 46400,
@@ -27296,8 +27477,9 @@
     },
     {
      "rank": 10,
-     "title": "Sua Cara",
-     "artist": "Major Lazer, Anitta & Pabllo Vittar",
+     "title": "Sua Cara (feat. Anitta & Pabllo Vittar)",
+     "artist": "Major Lazer",
+     "album": "Know No Better",
      "metrics": {
       "sales": 4600,
       "streams": 44840,
@@ -27395,8 +27577,9 @@
     },
     {
      "rank": 15,
-     "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony & Fetty Wap",
+     "title": "All in My Head (Flex) (feat. Fetty Wap)",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
      "metrics": {
       "sales": 2600,
       "streams": 37440,
@@ -27533,8 +27716,9 @@
     },
     {
      "rank": 22,
-     "title": "Strip That Down",
-     "artist": "Liam Payne & Quavo",
+     "title": "Strip That Down (feat. Quavo)",
+     "artist": "Liam Payne",
+     "album": "LP1",
      "metrics": {
       "sales": 1200,
       "streams": 26920,
@@ -27731,8 +27915,9 @@
     },
     {
      "rank": 32,
-     "title": "Power",
-     "artist": "Little Mix & Stormzy",
+     "title": "Power (feat. Stormzy)",
+     "artist": "Little Mix",
+     "album": "Glory Days",
      "metrics": {
       "sales": 7200,
       "streams": 14040,
@@ -27770,8 +27955,9 @@
     },
     {
      "rank": 34,
-     "title": "Back to Me",
-     "artist": "Marian Hill & Lauren Jauregui",
+     "title": "Back To Me (feat. Lauren Jauregui)",
+     "artist": "Marian Hill",
+     "album": "Act One (The Complete Collection)",
      "metrics": {
       "sales": 800,
       "streams": 22600,
@@ -27869,8 +28055,9 @@
     },
     {
      "rank": 39,
-     "title": "Swish Swish",
-     "artist": "Katy Perry & Nicki Minaj",
+     "title": "Swish Swish (feat. Nicki Minaj)",
+     "artist": "Katy Perry",
+     "album": "Witness",
      "metrics": {
       "sales": 2600,
       "streams": 18320,
@@ -28008,8 +28195,9 @@
     },
     {
      "rank": 46,
-     "title": "Chained to the Rhythm",
-     "artist": "Katy Perry & Skip Marley",
+     "title": "Chained to the Rhythm (feat. Skip Marley)",
+     "artist": "Katy Perry",
+     "album": "Witness",
      "metrics": {
       "sales": 2200,
       "streams": 15200,
@@ -28086,8 +28274,8 @@
     },
     {
      "rank": 50,
-     "title": "Hey Ma",
-     "artist": "Pitbull, J Balvin & Camila Cabello",
+     "title": "Hey Ma (feat. Camila Cabello)",
+     "artist": "Pitbull & J Balvin",
      "metrics": {
       "sales": 600,
       "streams": 15600,
@@ -28125,8 +28313,9 @@
     },
     {
      "rank": 52,
-     "title": "Bon Appétit",
-     "artist": "Katy Perry & Migos",
+     "title": "Bon Appétit (feat. Migos)",
+     "artist": "Katy Perry",
+     "album": "Witness",
      "metrics": {
       "sales": 1800,
       "streams": 12880,
@@ -28576,10 +28765,10 @@
      "title": "Corpo Sensual (feat. Mateus Carrilho)",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
      "peak": 13,
-     "weeks": 1,
+     "weeks": 2,
      "metrics": {
       "sales": 8000,
       "streams": 8000,
@@ -28588,7 +28777,7 @@
      "points": 42,
      "units": 16000,
      "totals": {
-      "units": 16000
+      "units": 17760
      }
     },
     {
@@ -28656,10 +28845,10 @@
      "title": "Down (feat. Gucci Mane)",
      "artist": "Fifth Harmony",
      "album": "Fifth Harmony",
-     "movement": "NEW",
-     "last_week": null,
-     "peak": 17,
-     "weeks": 1,
+     "movement": "↓",
+     "last_week": 2,
+     "peak": 2,
+     "weeks": 4,
      "metrics": {
       "sales": 8000,
       "streams": 8000,
@@ -28668,7 +28857,7 @@
      "points": 40,
      "units": 16000,
      "totals": {
-      "units": 16000
+      "units": 188240
      }
     },
     {
@@ -28796,10 +28985,10 @@
      "title": "Strangers (feat. Lauren Jauregui)",
      "artist": "Halsey",
      "album": "hopeless fountain kingdom",
-     "movement": "NEW",
-     "last_week": null,
-     "peak": 24,
-     "weeks": 1,
+     "movement": "↓",
+     "last_week": 7,
+     "peak": 7,
+     "weeks": 5,
      "metrics": {
       "sales": 4000,
       "streams": 4000,
@@ -28808,7 +28997,7 @@
      "points": 21,
      "units": 8000,
      "totals": {
-      "units": 8000
+      "units": 171720
      }
     },
     {
@@ -29236,10 +29425,10 @@
      "title": "Wrong (feat. Kehlani)",
      "artist": "ZAYN",
      "album": "Mind of Mine",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
      "peak": 46,
-     "weeks": 1,
+     "weeks": 8,
      "metrics": {
       "sales": 3000,
       "streams": 3000,
@@ -29248,7 +29437,7 @@
      "points": 15,
      "units": 6000,
      "totals": {
-      "units": 6000
+      "units": 81720
      }
     },
     {
@@ -29276,10 +29465,10 @@
      "title": "Sua Cara (feat. Anitta & Pabllo Vittar)",
      "artist": "Major Lazer",
      "album": "Know No Better",
-     "movement": "NEW",
-     "last_week": null,
-     "peak": 48,
-     "weeks": 1,
+     "movement": "↓",
+     "last_week": 10,
+     "peak": 10,
+     "weeks": 4,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -29288,7 +29477,7 @@
      "points": 11,
      "units": 4000,
      "totals": {
-      "units": 4000
+      "units": 129560
      }
     },
     {
@@ -29336,10 +29525,10 @@
      "title": "Bad Things (with Camila Cabello)",
      "artist": "mgk",
      "album": "Bloom",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 51,
-     "weeks": 1,
+     "peak": 2,
+     "weeks": 23,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -29348,7 +29537,7 @@
      "points": 11,
      "units": 4000,
      "totals": {
-      "units": 4000
+      "units": 757360
      }
     },
     {
@@ -29996,10 +30185,10 @@
      "title": "All in My Head (Flex) (feat. Fetty Wap)",
      "artist": "Fifth Harmony",
      "album": "7/27",
-     "movement": "NEW",
-     "last_week": null,
-     "peak": 84,
-     "weeks": 1,
+     "movement": "↓",
+     "last_week": 15,
+     "peak": 3,
+     "weeks": 20,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -30008,7 +30197,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 2000
+      "units": 756760
      }
     },
     {
@@ -30606,7 +30795,7 @@
      "movement": "↓",
      "last_week": 13,
      "peak": 13,
-     "weeks": 2,
+     "weeks": 3,
      "metrics": {
       "sales": 1000,
       "streams": 9000,
@@ -30615,7 +30804,7 @@
      "points": 25,
      "units": 10000,
      "totals": {
-      "units": 26000
+      "units": 27760
      }
     },
     {
@@ -30866,8 +31055,8 @@
      "album": "Fifth Harmony",
      "movement": "↓",
      "last_week": 17,
-     "peak": 17,
-     "weeks": 2,
+     "peak": 2,
+     "weeks": 5,
      "metrics": {
       "sales": 0,
       "streams": 8000,
@@ -30876,7 +31065,7 @@
      "points": 16,
      "units": 8000,
      "totals": {
-      "units": 24000
+      "units": 196240
      }
     },
     {
@@ -30924,10 +31113,10 @@
      "title": "Still Got Time (feat. PARTYNEXTDOOR)",
      "artist": "ZAYN",
      "album": "Icarus Falls",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 30,
-     "weeks": 1,
+     "peak": 4,
+     "weeks": 11,
      "metrics": {
       "sales": 3000,
       "streams": 3000,
@@ -30936,7 +31125,7 @@
      "points": 15,
      "units": 6000,
      "totals": {
-      "units": 6000
+      "units": 381880
      }
     },
     {
@@ -31106,8 +31295,8 @@
      "album": "Know No Better",
      "movement": "↑",
      "last_week": 48,
-     "peak": 39,
-     "weeks": 2,
+     "peak": 10,
+     "weeks": 5,
      "metrics": {
       "sales": 1000,
       "streams": 3000,
@@ -31116,7 +31305,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 8000
+      "units": 133560
      }
     },
     {
@@ -31506,8 +31695,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↓",
      "last_week": 24,
-     "peak": 24,
-     "weeks": 2,
+     "peak": 7,
+     "weeks": 6,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -31516,7 +31705,7 @@
      "points": 8,
      "units": 4000,
      "totals": {
-      "units": 12000
+      "units": 175720
      }
     },
     {
@@ -31604,10 +31793,10 @@
      "title": "Swish Swish (feat. Nicki Minaj)",
      "artist": "Katy Perry",
      "album": "Witness",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 64,
-     "weeks": 1,
+     "peak": 33,
+     "weeks": 3,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -31616,7 +31805,7 @@
      "points": 8,
      "units": 3000,
      "totals": {
-      "units": 3000
+      "units": 43960
      }
     },
     {
@@ -31887,7 +32076,7 @@
      "movement": "↓",
      "last_week": 46,
      "peak": 46,
-     "weeks": 2,
+     "weeks": 9,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -31896,7 +32085,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 9000
+      "units": 84720
      }
     },
     {
@@ -32144,10 +32333,10 @@
      "title": "Back To Me (feat. Lauren Jauregui)",
      "artist": "Marian Hill",
      "album": "Act One (The Complete Collection)",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 91,
-     "weeks": 1,
+     "peak": 31,
+     "weeks": 5,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -32156,7 +32345,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 2000
+      "units": 86880
      }
     },
     {
@@ -32244,10 +32433,10 @@
      "title": "Todo Dia (feat. Rico Dalasam)",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 96,
-     "weeks": 1,
+     "peak": 41,
+     "weeks": 2,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -32256,7 +32445,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 2000
+      "units": 3760
      }
     },
     {
@@ -32284,10 +32473,10 @@
      "title": "Ele é o Tal (feat. Laura Taylor, Lia Clark & DJ Gorky)",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 98,
-     "weeks": 1,
+     "peak": 35,
+     "weeks": 2,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -32296,7 +32485,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 2000
+      "units": 3760
      }
     },
     {
@@ -32373,7 +32562,7 @@
      "movement": "↑",
      "last_week": 27,
      "peak": 2,
-     "weeks": 3,
+     "weeks": 6,
      "metrics": {
       "sales": 8000,
       "streams": 16000,
@@ -32382,7 +32571,7 @@
      "points": 56,
      "units": 24000,
      "totals": {
-      "units": 48000
+      "units": 220240
      }
     },
     {
@@ -32453,7 +32642,7 @@
      "movement": "↑",
      "last_week": 64,
      "peak": 6,
-     "weeks": 2,
+     "weeks": 4,
      "metrics": {
       "sales": 7000,
       "streams": 9000,
@@ -32462,7 +32651,7 @@
      "points": 42,
      "units": 16000,
      "totals": {
-      "units": 19000
+      "units": 59960
      }
     },
     {
@@ -32714,8 +32903,8 @@
      "album": "Bloom",
      "movement": "RE",
      "last_week": null,
-     "peak": 19,
-     "weeks": 2,
+     "peak": 2,
+     "weeks": 24,
      "metrics": {
       "sales": 4000,
       "streams": 6000,
@@ -32724,7 +32913,7 @@
      "points": 26,
      "units": 10000,
      "totals": {
-      "units": 14000
+      "units": 767360
      }
     },
     {
@@ -32855,7 +33044,7 @@
      "movement": "↓",
      "last_week": 14,
      "peak": 13,
-     "weeks": 3,
+     "weeks": 4,
      "metrics": {
       "sales": 0,
       "streams": 9000,
@@ -32864,7 +33053,7 @@
      "points": 23,
      "units": 9000,
      "totals": {
-      "units": 35000
+      "units": 36760
      }
     },
     {
@@ -32934,8 +33123,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↑",
      "last_week": 59,
-     "peak": 24,
-     "weeks": 3,
+     "peak": 7,
+     "weeks": 7,
      "metrics": {
       "sales": 2000,
       "streams": 6000,
@@ -32944,7 +33133,7 @@
      "points": 18,
      "units": 8000,
      "totals": {
-      "units": 20000
+      "units": 183720
      }
     },
     {
@@ -32954,8 +33143,8 @@
      "album": "Icarus Falls",
      "movement": "↓",
      "last_week": 30,
-     "peak": 30,
-     "weeks": 2,
+     "peak": 4,
+     "weeks": 12,
      "metrics": {
       "sales": 2000,
       "streams": 5000,
@@ -32964,7 +33153,7 @@
      "points": 16,
      "units": 7000,
      "totals": {
-      "units": 13000
+      "units": 388880
      }
     },
     {
@@ -32975,7 +33164,7 @@
      "movement": "↑",
      "last_week": 78,
      "peak": 32,
-     "weeks": 3,
+     "weeks": 10,
      "metrics": {
       "sales": 2000,
       "streams": 5000,
@@ -32984,7 +33173,7 @@
      "points": 16,
      "units": 7000,
      "totals": {
-      "units": 16000
+      "units": 91720
      }
     },
     {
@@ -33092,10 +33281,10 @@
      "title": "Not That Kinda Girl (feat. Missy Elliott)",
      "artist": "Fifth Harmony",
      "album": "7/27",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 38,
-     "weeks": 1,
+     "peak": 11,
+     "weeks": 8,
      "metrics": {
       "sales": 3000,
       "streams": 3000,
@@ -33104,7 +33293,7 @@
      "points": 15,
      "units": 6000,
      "totals": {
-      "units": 6000
+      "units": 175920
      }
     },
     {
@@ -33472,10 +33661,10 @@
      "title": "Chained to the Rhythm (feat. Skip Marley)",
      "artist": "Katy Perry",
      "album": "Witness",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 57,
-     "weeks": 1,
+     "peak": 41,
+     "weeks": 3,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -33484,7 +33673,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 4000
+      "units": 37920
      }
     },
     {
@@ -33834,8 +34023,8 @@
      "album": "Know No Better",
      "movement": "↓",
      "last_week": 39,
-     "peak": 39,
-     "weeks": 3,
+     "peak": 10,
+     "weeks": 6,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -33844,7 +34033,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 11000
+      "units": 136560
      }
     },
     {
@@ -34543,7 +34732,7 @@
      "movement": "↓",
      "last_week": 2,
      "peak": 2,
-     "weeks": 4,
+     "weeks": 7,
      "metrics": {
       "sales": 2000,
       "streams": 18000,
@@ -34552,7 +34741,7 @@
      "points": 42,
      "units": 20000,
      "totals": {
-      "units": 68000
+      "units": 240240
      }
     },
     {
@@ -34724,7 +34913,7 @@
      "movement": "↓",
      "last_week": 6,
      "peak": 6,
-     "weeks": 3,
+     "weeks": 5,
      "metrics": {
       "sales": 2000,
       "streams": 11000,
@@ -34733,7 +34922,7 @@
      "points": 32,
      "units": 13000,
      "totals": {
-      "units": 32000
+      "units": 72960
      }
     },
     {
@@ -34823,8 +35012,8 @@
      "album": "7/27",
      "movement": "RE",
      "last_week": null,
-     "peak": 24,
-     "weeks": 2,
+     "peak": 3,
+     "weeks": 21,
      "metrics": {
       "sales": 5000,
       "streams": 6000,
@@ -34833,7 +35022,7 @@
      "points": 27,
      "units": 11000,
      "totals": {
-      "units": 13000
+      "units": 767760
      }
     },
     {
@@ -34883,8 +35072,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 19,
-     "peak": 19,
-     "weeks": 3,
+     "peak": 2,
+     "weeks": 25,
      "metrics": {
       "sales": 2000,
       "streams": 8000,
@@ -34893,7 +35082,7 @@
      "points": 25,
      "units": 10000,
      "totals": {
-      "units": 24000
+      "units": 777360
      }
     },
     {
@@ -34944,7 +35133,7 @@
      "movement": "↓",
      "last_week": 26,
      "peak": 13,
-     "weeks": 4,
+     "weeks": 5,
      "metrics": {
       "sales": 0,
       "streams": 9000,
@@ -34953,7 +35142,7 @@
      "points": 23,
      "units": 9000,
      "totals": {
-      "units": 44000
+      "units": 45760
      }
     },
     {
@@ -35223,8 +35412,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↓",
      "last_week": 30,
-     "peak": 24,
-     "weeks": 4,
+     "peak": 7,
+     "weeks": 8,
      "metrics": {
       "sales": 1000,
       "streams": 7000,
@@ -35233,7 +35422,7 @@
      "points": 17,
      "units": 8000,
      "totals": {
-      "units": 28000
+      "units": 191720
      }
     },
     {
@@ -35424,7 +35613,7 @@
      "movement": "↓",
      "last_week": 32,
      "peak": 32,
-     "weeks": 4,
+     "weeks": 11,
      "metrics": {
       "sales": 1000,
       "streams": 6000,
@@ -35433,7 +35622,7 @@
      "points": 15,
      "units": 7000,
      "totals": {
-      "units": 23000
+      "units": 98720
      }
     },
     {
@@ -35823,8 +36012,8 @@
      "album": "Icarus Falls",
      "movement": "↓",
      "last_week": 31,
-     "peak": 30,
-     "weeks": 3,
+     "peak": 4,
+     "weeks": 13,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -35833,7 +36022,7 @@
      "points": 10,
      "units": 5000,
      "totals": {
-      "units": 18000
+      "units": 393880
      }
     },
     {
@@ -36043,8 +36232,8 @@
      "album": "Know No Better",
      "movement": "↓",
      "last_week": 75,
-     "peak": 39,
-     "weeks": 4,
+     "peak": 10,
+     "weeks": 7,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -36053,7 +36242,7 @@
      "points": 8,
      "units": 3000,
      "totals": {
-      "units": 14000
+      "units": 139560
      }
     },
     {
@@ -36263,8 +36452,8 @@
      "album": "Act One (The Complete Collection)",
      "movement": "RE",
      "last_week": null,
-     "peak": 91,
-     "weeks": 2,
+     "peak": 31,
+     "weeks": 6,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -36273,7 +36462,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 5000
+      "units": 89880
      }
     },
     {
@@ -36301,10 +36490,10 @@
      "title": "Everyday (feat. Future)",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 98,
-     "weeks": 1,
+     "peak": 32,
+     "weeks": 2,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -36313,7 +36502,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 3000
+      "units": 4760
      }
     },
     {
@@ -36321,10 +36510,10 @@
      "title": "Side to Side (feat. Nicki Minaj)",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 99,
-     "weeks": 1,
+     "peak": 25,
+     "weeks": 10,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -36333,7 +36522,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 3000
+      "units": 105400
      }
     },
     {
@@ -36532,7 +36721,7 @@
      "movement": "↑",
      "last_week": 19,
      "peak": 6,
-     "weeks": 4,
+     "weeks": 6,
      "metrics": {
       "sales": 2000,
       "streams": 12000,
@@ -36541,7 +36730,7 @@
      "points": 36,
      "units": 14000,
      "totals": {
-      "units": 46000
+      "units": 86960
      }
     },
     {
@@ -36552,7 +36741,7 @@
      "movement": "0",
      "last_week": 10,
      "peak": 2,
-     "weeks": 5,
+     "weeks": 8,
      "metrics": {
       "sales": 1000,
       "streams": 11000,
@@ -36561,7 +36750,7 @@
      "points": 35,
      "units": 12000,
      "totals": {
-      "units": 80000
+      "units": 252240
      }
     },
     {
@@ -36771,8 +36960,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 24,
-     "peak": 21,
-     "weeks": 3,
+     "peak": 3,
+     "weeks": 22,
      "metrics": {
       "sales": 2000,
       "streams": 7000,
@@ -36781,7 +36970,7 @@
      "points": 20,
      "units": 9000,
      "totals": {
-      "units": 22000
+      "units": 776760
      }
     },
     {
@@ -36851,8 +37040,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 27,
-     "peak": 19,
-     "weeks": 4,
+     "peak": 2,
+     "weeks": 26,
      "metrics": {
       "sales": 0,
       "streams": 6000,
@@ -36861,7 +37050,7 @@
      "points": 16,
      "units": 6000,
      "totals": {
-      "units": 30000
+      "units": 783360
      }
     },
     {
@@ -37154,7 +37343,7 @@
      "movement": "↓",
      "last_week": 30,
      "peak": 13,
-     "weeks": 5,
+     "weeks": 6,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -37163,7 +37352,7 @@
      "points": 13,
      "units": 3000,
      "totals": {
-      "units": 47000
+      "units": 48760
      }
     },
     {
@@ -37293,8 +37482,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↓",
      "last_week": 44,
-     "peak": 24,
-     "weeks": 5,
+     "peak": 7,
+     "weeks": 9,
      "metrics": {
       "sales": 1000,
       "streams": 4000,
@@ -37303,7 +37492,7 @@
      "points": 11,
      "units": 5000,
      "totals": {
-      "units": 33000
+      "units": 196720
      }
     },
     {
@@ -37453,8 +37642,8 @@
      "album": "Icarus Falls",
      "movement": "↑",
      "last_week": 74,
-     "peak": 30,
-     "weeks": 4,
+     "peak": 4,
+     "weeks": 14,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -37463,7 +37652,7 @@
      "points": 10,
      "units": 5000,
      "totals": {
-      "units": 23000
+      "units": 398880
      }
     },
     {
@@ -37533,8 +37722,8 @@
      "album": "Know No Better",
      "movement": "↑",
      "last_week": 85,
-     "peak": 39,
-     "weeks": 5,
+     "peak": 10,
+     "weeks": 8,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -37543,7 +37732,7 @@
      "points": 9,
      "units": 3000,
      "totals": {
-      "units": 17000
+      "units": 142560
      }
     },
     {
@@ -38014,7 +38203,7 @@
      "movement": "↓",
      "last_week": 54,
      "peak": 32,
-     "weeks": 5,
+     "weeks": 12,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -38023,7 +38212,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 26000
+      "units": 101720
      }
     },
     {
@@ -38113,8 +38302,8 @@
      "album": "7/27",
      "movement": "RE",
      "last_week": null,
-     "peak": 38,
-     "weeks": 2,
+     "peak": 11,
+     "weeks": 9,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -38123,7 +38312,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 9000
+      "units": 178920
      }
     },
     {
@@ -38543,7 +38732,7 @@
      "movement": "0",
      "last_week": 9,
      "peak": 6,
-     "weeks": 5,
+     "weeks": 7,
      "metrics": {
       "sales": 2000,
       "streams": 13000,
@@ -38552,7 +38741,7 @@
      "points": 39,
      "units": 15000,
      "totals": {
-      "units": 61000
+      "units": 101960
      }
     },
     {
@@ -38623,7 +38812,7 @@
      "movement": "↓",
      "last_week": 10,
      "peak": 2,
-     "weeks": 6,
+     "weeks": 9,
      "metrics": {
       "sales": 0,
       "streams": 11000,
@@ -38632,7 +38821,7 @@
      "points": 33,
      "units": 11000,
      "totals": {
-      "units": 91000
+      "units": 263240
      }
     },
     {
@@ -38662,8 +38851,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 25,
-     "peak": 15,
-     "weeks": 5,
+     "peak": 2,
+     "weeks": 27,
      "metrics": {
       "sales": 2000,
       "streams": 8000,
@@ -38672,7 +38861,7 @@
      "points": 27,
      "units": 10000,
      "totals": {
-      "units": 40000
+      "units": 793360
      }
     },
     {
@@ -38702,8 +38891,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↑",
      "last_week": 47,
-     "peak": 17,
-     "weeks": 6,
+     "peak": 7,
+     "weeks": 10,
      "metrics": {
       "sales": 3000,
       "streams": 7000,
@@ -38712,7 +38901,7 @@
      "points": 23,
      "units": 10000,
      "totals": {
-      "units": 43000
+      "units": 206720
      }
     },
     {
@@ -39023,8 +39212,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 21,
-     "peak": 21,
-     "weeks": 4,
+     "peak": 3,
+     "weeks": 23,
      "metrics": {
       "sales": 0,
       "streams": 7000,
@@ -39033,7 +39222,7 @@
      "points": 14,
      "units": 7000,
      "totals": {
-      "units": 29000
+      "units": 783760
      }
     },
     {
@@ -39464,8 +39653,8 @@
      "album": "Witness",
      "movement": "RE",
      "last_week": null,
-     "peak": 55,
-     "weeks": 2,
+     "peak": 41,
+     "weeks": 4,
      "metrics": {
       "sales": 1000,
       "streams": 3000,
@@ -39474,7 +39663,7 @@
      "points": 9,
      "units": 4000,
      "totals": {
-      "units": 8000
+      "units": 41920
      }
     },
     {
@@ -39605,7 +39794,7 @@
      "movement": "↓",
      "last_week": 40,
      "peak": 13,
-     "weeks": 6,
+     "weeks": 7,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -39614,7 +39803,7 @@
      "points": 8,
      "units": 1000,
      "totals": {
-      "units": 48000
+      "units": 49760
      }
     },
     {
@@ -39642,10 +39831,10 @@
      "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 64,
-     "weeks": 1,
+     "peak": 26,
+     "weeks": 12,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -39654,7 +39843,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 3000
+      "units": 192280
      }
     },
     {
@@ -39682,10 +39871,10 @@
      "title": "Work from Home (feat. Ty Dolla $ign)",
      "artist": "Fifth Harmony",
      "album": "7/27",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 66,
-     "weeks": 1,
+     "peak": 1,
+     "weeks": 21,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -39694,8 +39883,9 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 3000
-     }
+      "units": 912360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 67,
@@ -39805,7 +39995,7 @@
      "movement": "↑",
      "last_week": 83,
      "peak": 32,
-     "weeks": 6,
+     "weeks": 13,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -39814,7 +40004,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 29000
+      "units": 104720
      }
     },
     {
@@ -39884,8 +40074,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 88,
-     "peak": 38,
-     "weeks": 3,
+     "peak": 11,
+     "weeks": 10,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -39894,7 +40084,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 12000
+      "units": 181920
      }
     },
     {
@@ -40553,8 +40743,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 66,
-     "peak": 9,
-     "weeks": 2,
+     "peak": 1,
+     "weeks": 22,
      "metrics": {
       "sales": 7000,
       "streams": 9000,
@@ -40563,8 +40753,9 @@
      "points": 39,
      "units": 16000,
      "totals": {
-      "units": 19000
-     }
+      "units": 928360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 10,
@@ -40655,7 +40846,7 @@
      "movement": "↓",
      "last_week": 9,
      "peak": 6,
-     "weeks": 6,
+     "weeks": 8,
      "metrics": {
       "sales": 1000,
       "streams": 7000,
@@ -40664,7 +40855,7 @@
      "points": 26,
      "units": 8000,
      "totals": {
-      "units": 69000
+      "units": 109960
      }
     },
     {
@@ -40735,7 +40926,7 @@
      "movement": "↓",
      "last_week": 13,
      "peak": 2,
-     "weeks": 7,
+     "weeks": 10,
      "metrics": {
       "sales": 1000,
       "streams": 4000,
@@ -40744,7 +40935,7 @@
      "points": 22,
      "units": 5000,
      "totals": {
-      "units": 96000
+      "units": 268240
      }
     },
     {
@@ -40934,8 +41125,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 33,
-     "peak": 21,
-     "weeks": 5,
+     "peak": 3,
+     "weeks": 24,
      "metrics": {
       "sales": 0,
       "streams": 7000,
@@ -40944,7 +41135,7 @@
      "points": 14,
      "units": 7000,
      "totals": {
-      "units": 36000
+      "units": 790760
      }
     },
     {
@@ -40995,8 +41186,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 15,
-     "peak": 15,
-     "weeks": 6,
+     "peak": 2,
+     "weeks": 28,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -41005,7 +41196,7 @@
      "points": 13,
      "units": 4000,
      "totals": {
-      "units": 44000
+      "units": 797360
      }
     },
     {
@@ -41096,7 +41287,7 @@
      "movement": "↑",
      "last_week": 55,
      "peak": 36,
-     "weeks": 3,
+     "weeks": 5,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -41105,7 +41296,7 @@
      "points": 12,
      "units": 5000,
      "totals": {
-      "units": 13000
+      "units": 46920
      }
     },
     {
@@ -41275,8 +41466,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↓",
      "last_week": 17,
-     "peak": 17,
-     "weeks": 7,
+     "peak": 7,
+     "weeks": 11,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -41285,7 +41476,7 @@
      "points": 10,
      "units": 5000,
      "totals": {
-      "units": 48000
+      "units": 211720
      }
     },
     {
@@ -41416,7 +41607,7 @@
      "movement": "↑",
      "last_week": 62,
      "peak": 13,
-     "weeks": 7,
+     "weeks": 8,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -41425,7 +41616,7 @@
      "points": 8,
      "units": 1000,
      "totals": {
-      "units": 49000
+      "units": 50760
      }
     },
     {
@@ -41875,8 +42066,8 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 75,
-     "weeks": 2,
+     "peak": 41,
+     "weeks": 3,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -41885,7 +42076,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 4000
+      "units": 5760
      }
     },
     {
@@ -42666,8 +42857,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 9,
-     "peak": 9,
-     "weeks": 3,
+     "peak": 1,
+     "weeks": 23,
      "metrics": {
       "sales": 4000,
       "streams": 13000,
@@ -42676,8 +42867,9 @@
      "points": 38,
      "units": 17000,
      "totals": {
-      "units": 36000
-     }
+      "units": 945360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 15,
@@ -42767,7 +42959,7 @@
      "movement": "↓",
      "last_week": 18,
      "peak": 2,
-     "weeks": 8,
+     "weeks": 11,
      "metrics": {
       "sales": 3000,
       "streams": 5000,
@@ -42776,7 +42968,7 @@
      "points": 31,
      "units": 8000,
      "totals": {
-      "units": 104000
+      "units": 276240
      }
     },
     {
@@ -43007,8 +43199,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 28,
-     "peak": 21,
-     "weeks": 6,
+     "peak": 3,
+     "weeks": 25,
      "metrics": {
       "sales": 3000,
       "streams": 5000,
@@ -43017,7 +43209,7 @@
      "points": 19,
      "units": 8000,
      "totals": {
-      "units": 44000
+      "units": 798760
      }
     },
     {
@@ -43028,7 +43220,7 @@
      "movement": "↓",
      "last_week": 14,
      "peak": 6,
-     "weeks": 7,
+     "weeks": 9,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -43037,7 +43229,7 @@
      "points": 19,
      "units": 5000,
      "totals": {
-      "units": 74000
+      "units": 114960
      }
     },
     {
@@ -43166,10 +43358,10 @@
      "title": "Worth It (feat. Kid Ink)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 39,
-     "weeks": 1,
+     "peak": 12,
+     "weeks": 19,
      "metrics": {
       "sales": 3000,
       "streams": 3000,
@@ -43178,7 +43370,7 @@
      "points": 15,
      "units": 6000,
      "totals": {
-      "units": 6000
+      "units": 380840
      }
     },
     {
@@ -43668,8 +43860,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 31,
-     "peak": 15,
-     "weeks": 7,
+     "peak": 2,
+     "weeks": 29,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -43678,7 +43870,7 @@
      "points": 10,
      "units": 2000,
      "totals": {
-      "units": 46000
+      "units": 799360
      }
     },
     {
@@ -43728,8 +43920,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↓",
      "last_week": 45,
-     "peak": 17,
-     "weeks": 8,
+     "peak": 7,
+     "weeks": 12,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -43738,7 +43930,7 @@
      "points": 8,
      "units": 4000,
      "totals": {
-      "units": 52000
+      "units": 215720
      }
     },
     {
@@ -43769,7 +43961,7 @@
      "movement": "↓",
      "last_week": 52,
      "peak": 13,
-     "weeks": 8,
+     "weeks": 9,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -43778,7 +43970,7 @@
      "points": 8,
      "units": 1000,
      "totals": {
-      "units": 50000
+      "units": 51760
      }
     },
     {
@@ -44109,7 +44301,7 @@
      "movement": "↓",
      "last_week": 36,
      "peak": 36,
-     "weeks": 4,
+     "weeks": 6,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -44118,7 +44310,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 16000
+      "units": 49920
      }
     },
     {
@@ -44288,8 +44480,8 @@
      "album": "Icarus Falls",
      "movement": "RE",
      "last_week": null,
-     "peak": 30,
-     "weeks": 5,
+     "peak": 4,
+     "weeks": 15,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -44298,7 +44490,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 25000
+      "units": 400880
      }
     },
     {
@@ -44680,8 +44872,8 @@
      "album": "7/27",
      "movement": "0",
      "last_week": 14,
-     "peak": 9,
-     "weeks": 4,
+     "peak": 1,
+     "weeks": 24,
      "metrics": {
       "sales": 1000,
       "streams": 13000,
@@ -44690,8 +44882,9 @@
      "points": 29,
      "units": 14000,
      "totals": {
-      "units": 50000
-     }
+      "units": 959360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 15,
@@ -44822,7 +45015,7 @@
      "movement": "↓",
      "last_week": 19,
      "peak": 2,
-     "weeks": 9,
+     "weeks": 12,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -44831,7 +45024,7 @@
      "points": 20,
      "units": 4000,
      "totals": {
-      "units": 108000
+      "units": 280240
      }
     },
     {
@@ -44962,8 +45155,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↑",
      "last_week": 67,
-     "peak": 17,
-     "weeks": 9,
+     "peak": 7,
+     "weeks": 13,
      "metrics": {
       "sales": 2000,
       "streams": 5000,
@@ -44972,7 +45165,7 @@
      "points": 16,
      "units": 7000,
      "totals": {
-      "units": 59000
+      "units": 222720
      }
     },
     {
@@ -44982,8 +45175,8 @@
      "album": "Reflection",
      "movement": "↑",
      "last_week": 39,
-     "peak": 29,
-     "weeks": 2,
+     "peak": 12,
+     "weeks": 20,
      "metrics": {
       "sales": 2000,
       "streams": 5000,
@@ -44992,7 +45185,7 @@
      "points": 16,
      "units": 7000,
      "totals": {
-      "units": 13000
+      "units": 387840
      }
     },
     {
@@ -45023,7 +45216,7 @@
      "movement": "↑",
      "last_week": 32,
      "peak": 6,
-     "weeks": 8,
+     "weeks": 10,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -45032,7 +45225,7 @@
      "points": 15,
      "units": 3000,
      "totals": {
-      "units": 77000
+      "units": 117960
      }
     },
     {
@@ -45062,8 +45255,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 64,
-     "peak": 15,
-     "weeks": 8,
+     "peak": 2,
+     "weeks": 30,
      "metrics": {
       "sales": 1000,
       "streams": 3000,
@@ -45072,7 +45265,7 @@
      "points": 15,
      "units": 4000,
      "totals": {
-      "units": 50000
+      "units": 803360
      }
     },
     {
@@ -45183,7 +45376,7 @@
      "movement": "↑",
      "last_week": 86,
      "peak": 36,
-     "weeks": 5,
+     "weeks": 7,
      "metrics": {
       "sales": 1000,
       "streams": 4000,
@@ -45192,7 +45385,7 @@
      "points": 11,
      "units": 5000,
      "totals": {
-      "units": 21000
+      "units": 54920
      }
     },
     {
@@ -45502,8 +45695,8 @@
      "album": "7/27",
      "movement": "RE",
      "last_week": null,
-     "peak": 38,
-     "weeks": 4,
+     "peak": 11,
+     "weeks": 11,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -45512,7 +45705,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 15000
+      "units": 184920
      }
     },
     {
@@ -45622,8 +45815,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 31,
-     "peak": 21,
-     "weeks": 7,
+     "peak": 3,
+     "weeks": 26,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -45632,7 +45825,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 47000
+      "units": 801760
      }
     },
     {
@@ -45763,7 +45956,7 @@
      "movement": "↑",
      "last_week": 69,
      "peak": 13,
-     "weeks": 9,
+     "weeks": 10,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -45772,7 +45965,7 @@
      "points": 5,
      "units": 0,
      "totals": {
-      "units": 50000
+      "units": 51760
      }
     },
     {
@@ -46774,8 +46967,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 14,
-     "peak": 9,
-     "weeks": 5,
+     "peak": 1,
+     "weeks": 25,
      "metrics": {
       "sales": 0,
       "streams": 12000,
@@ -46784,8 +46977,9 @@
      "points": 24,
      "units": 12000,
      "totals": {
-      "units": 62000
-     }
+      "units": 971360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 19,
@@ -46896,7 +47090,7 @@
      "movement": "↓",
      "last_week": 21,
      "peak": 2,
-     "weeks": 10,
+     "weeks": 13,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -46905,7 +47099,7 @@
      "points": 20,
      "units": 4000,
      "totals": {
-      "units": 112000
+      "units": 284240
      }
     },
     {
@@ -47197,7 +47391,7 @@
      "movement": "↓",
      "last_week": 31,
      "peak": 6,
-     "weeks": 9,
+     "weeks": 11,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -47206,7 +47400,7 @@
      "points": 11,
      "units": 1000,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -47237,7 +47431,7 @@
      "movement": "↑",
      "last_week": 68,
      "peak": 13,
-     "weeks": 10,
+     "weeks": 11,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -47246,7 +47440,7 @@
      "points": 10,
      "units": 2000,
      "totals": {
-      "units": 52000
+      "units": 53760
      }
     },
     {
@@ -47336,8 +47530,8 @@
      "album": "Reflection",
      "movement": "↓",
      "last_week": 29,
-     "peak": 29,
-     "weeks": 3,
+     "peak": 12,
+     "weeks": 21,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -47346,7 +47540,7 @@
      "points": 10,
      "units": 5000,
      "totals": {
-      "units": 18000
+      "units": 392840
      }
     },
     {
@@ -47456,8 +47650,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 33,
-     "peak": 15,
-     "weeks": 9,
+     "peak": 2,
+     "weeks": 31,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -47466,7 +47660,7 @@
      "points": 8,
      "units": 1000,
      "totals": {
-      "units": 51000
+      "units": 804360
      }
     },
     {
@@ -47556,8 +47750,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 61,
-     "peak": 21,
-     "weeks": 8,
+     "peak": 3,
+     "weeks": 27,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -47566,7 +47760,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 50000
+      "units": 804760
      }
     },
     {
@@ -47597,7 +47791,7 @@
      "movement": "↓",
      "last_week": 39,
      "peak": 36,
-     "weeks": 6,
+     "weeks": 8,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -47606,7 +47800,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 24000
+      "units": 57920
      }
     },
     {
@@ -48254,10 +48448,10 @@
      "title": "Bon Appétit (feat. Migos)",
      "artist": "Katy Perry",
      "album": "Witness",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 92,
-     "weeks": 1,
+     "peak": 45,
+     "weeks": 3,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -48266,7 +48460,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 2000
+      "units": 30840
      }
     },
     {
@@ -48296,8 +48490,8 @@
      "album": "Dangerous Woman",
      "movement": "RE",
      "last_week": null,
-     "peak": 94,
-     "weeks": 2,
+     "peak": 25,
+     "weeks": 11,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -48306,7 +48500,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 5000
+      "units": 107400
      }
     },
     {
@@ -48587,7 +48781,7 @@
      "movement": "↑",
      "last_week": 24,
      "peak": 2,
-     "weeks": 11,
+     "weeks": 14,
      "metrics": {
       "sales": 6000,
       "streams": 9000,
@@ -48596,7 +48790,7 @@
      "points": 49,
      "units": 15000,
      "totals": {
-      "units": 127000
+      "units": 299240
      }
     },
     {
@@ -49090,8 +49284,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 52,
-     "peak": 15,
-     "weeks": 10,
+     "peak": 2,
+     "weeks": 32,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -49100,7 +49294,7 @@
      "points": 18,
      "units": 5000,
      "totals": {
-      "units": 56000
+      "units": 809360
      }
     },
     {
@@ -49372,8 +49566,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 18,
-     "peak": 9,
-     "weeks": 6,
+     "peak": 1,
+     "weeks": 26,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -49382,8 +49576,9 @@
      "points": 10,
      "units": 5000,
      "totals": {
-      "units": 67000
-     }
+      "units": 976360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 48,
@@ -49412,8 +49607,8 @@
      "album": "Reflection",
      "movement": "↓",
      "last_week": 46,
-     "peak": 29,
-     "weeks": 4,
+     "peak": 12,
+     "weeks": 22,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -49422,7 +49617,7 @@
      "points": 10,
      "units": 5000,
      "totals": {
-      "units": 23000
+      "units": 397840
      }
     },
     {
@@ -49613,7 +49808,7 @@
      "movement": "↓",
      "last_week": 39,
      "peak": 6,
-     "weeks": 10,
+     "weeks": 12,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -49622,7 +49817,7 @@
      "points": 9,
      "units": 0,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -49753,7 +49948,7 @@
      "movement": "↓",
      "last_week": 41,
      "peak": 13,
-     "weeks": 11,
+     "weeks": 12,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -49762,7 +49957,7 @@
      "points": 7,
      "units": 1000,
      "totals": {
-      "units": 53000
+      "units": 54760
      }
     },
     {
@@ -49892,8 +50087,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 57,
-     "peak": 21,
-     "weeks": 9,
+     "peak": 3,
+     "weeks": 28,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -49902,7 +50097,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 53000
+      "units": 807760
      }
     },
     {
@@ -50292,8 +50487,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "RE",
      "last_week": null,
-     "peak": 17,
-     "weeks": 10,
+     "peak": 7,
+     "weeks": 14,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -50302,7 +50497,7 @@
      "points": 4,
      "units": 2000,
      "totals": {
-      "units": 61000
+      "units": 224720
      }
     },
     {
@@ -50392,8 +50587,8 @@
      "album": "7/27",
      "movement": "RE",
      "last_week": null,
-     "peak": 38,
-     "weeks": 5,
+     "peak": 11,
+     "weeks": 12,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -50402,7 +50597,7 @@
      "points": 4,
      "units": 2000,
      "totals": {
-      "units": 17000
+      "units": 186920
      }
     },
     {
@@ -50708,7 +50903,7 @@
      "movement": "↓",
      "last_week": 8,
      "peak": 2,
-     "weeks": 12,
+     "weeks": 15,
      "metrics": {
       "sales": 3000,
       "streams": 9000,
@@ -50717,7 +50912,7 @@
      "points": 41,
      "units": 12000,
      "totals": {
-      "units": 139000
+      "units": 311240
      }
     },
     {
@@ -50787,8 +50982,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 47,
-     "peak": 9,
-     "weeks": 7,
+     "peak": 1,
+     "weeks": 27,
      "metrics": {
       "sales": 4000,
       "streams": 5000,
@@ -50797,8 +50992,9 @@
      "points": 31,
      "units": 9000,
      "totals": {
-      "units": 76000
-     }
+      "units": 985360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 18,
@@ -51107,8 +51303,8 @@
      "album": "Bloom",
      "movement": "0",
      "last_week": 33,
-     "peak": 15,
-     "weeks": 11,
+     "peak": 2,
+     "weeks": 33,
      "metrics": {
       "sales": 1000,
       "streams": 4000,
@@ -51117,7 +51313,7 @@
      "points": 18,
      "units": 5000,
      "totals": {
-      "units": 61000
+      "units": 814360
      }
     },
     {
@@ -51148,7 +51344,7 @@
      "movement": "↑",
      "last_week": 66,
      "peak": 13,
-     "weeks": 12,
+     "weeks": 13,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -51157,7 +51353,7 @@
      "points": 17,
      "units": 5000,
      "totals": {
-      "units": 58000
+      "units": 59760
      }
     },
     {
@@ -51308,8 +51504,8 @@
      "album": "Reflection",
      "movement": "↑",
      "last_week": 49,
-     "peak": 29,
-     "weeks": 5,
+     "peak": 12,
+     "weeks": 23,
      "metrics": {
       "sales": 2000,
       "streams": 4000,
@@ -51318,7 +51514,7 @@
      "points": 14,
      "units": 6000,
      "totals": {
-      "units": 29000
+      "units": 403840
      }
     },
     {
@@ -51588,8 +51784,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↑",
      "last_week": 93,
-     "peak": 17,
-     "weeks": 11,
+     "peak": 7,
+     "weeks": 15,
      "metrics": {
       "sales": 1000,
       "streams": 3000,
@@ -51598,7 +51794,7 @@
      "points": 9,
      "units": 4000,
      "totals": {
-      "units": 65000
+      "units": 228720
      }
     },
     {
@@ -51669,7 +51865,7 @@
      "movement": "↓",
      "last_week": 59,
      "peak": 6,
-     "weeks": 11,
+     "weeks": 13,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -51678,7 +51874,7 @@
      "points": 8,
      "units": 0,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -51788,8 +51984,8 @@
      "album": "Dangerous Woman",
      "movement": "RE",
      "last_week": null,
-     "peak": 67,
-     "weeks": 3,
+     "peak": 25,
+     "weeks": 12,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -51798,7 +51994,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 8000
+      "units": 110400
      }
     },
     {
@@ -52188,8 +52384,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 73,
-     "peak": 21,
-     "weeks": 10,
+     "peak": 3,
+     "weeks": 29,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -52198,7 +52394,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 55000
+      "units": 809760
      }
     },
     {
@@ -52704,8 +52900,8 @@
      "album": "Icarus Falls",
      "movement": "RE",
      "last_week": null,
-     "peak": 12,
-     "weeks": 6,
+     "peak": 4,
+     "weeks": 16,
      "metrics": {
       "sales": 6000,
       "streams": 6000,
@@ -52714,7 +52910,7 @@
      "points": 34,
      "units": 12000,
      "totals": {
-      "units": 37000
+      "units": 412880
      }
     },
     {
@@ -52725,7 +52921,7 @@
      "movement": "0",
      "last_week": 13,
      "peak": 2,
-     "weeks": 13,
+     "weeks": 16,
      "metrics": {
       "sales": 0,
       "streams": 9000,
@@ -52734,7 +52930,7 @@
      "points": 33,
      "units": 9000,
      "totals": {
-      "units": 148000
+      "units": 320240
      }
     },
     {
@@ -52806,8 +53002,8 @@
      "album": "7/27",
      "movement": "0",
      "last_week": 17,
-     "peak": 9,
-     "weeks": 8,
+     "peak": 1,
+     "weeks": 28,
      "metrics": {
       "sales": 2000,
       "streams": 6000,
@@ -52816,8 +53012,9 @@
      "points": 28,
      "units": 8000,
      "totals": {
-      "units": 84000
-     }
+      "units": 993360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 18,
@@ -53146,8 +53343,8 @@
      "album": "Act One (The Complete Collection)",
      "movement": "RE",
      "last_week": null,
-     "peak": 34,
-     "weeks": 3,
+     "peak": 31,
+     "weeks": 7,
      "metrics": {
       "sales": 3000,
       "streams": 3000,
@@ -53156,7 +53353,7 @@
      "points": 15,
      "units": 6000,
      "totals": {
-      "units": 11000
+      "units": 95880
      }
     },
     {
@@ -53226,8 +53423,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 33,
-     "peak": 15,
-     "weeks": 12,
+     "peak": 2,
+     "weeks": 34,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -53236,7 +53433,7 @@
      "points": 13,
      "units": 3000,
      "totals": {
-      "units": 64000
+      "units": 817360
      }
     },
     {
@@ -53368,7 +53565,7 @@
      "movement": "↓",
      "last_week": 35,
      "peak": 13,
-     "weeks": 13,
+     "weeks": 14,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -53377,7 +53574,7 @@
      "points": 11,
      "units": 3000,
      "totals": {
-      "units": 61000
+      "units": 62760
      }
     },
     {
@@ -53788,7 +53985,7 @@
      "movement": "↓",
      "last_week": 61,
      "peak": 6,
-     "weeks": 12,
+     "weeks": 14,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -53797,7 +53994,7 @@
      "points": 8,
      "units": 0,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -53827,8 +54024,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 87,
-     "peak": 21,
-     "weeks": 11,
+     "peak": 3,
+     "weeks": 30,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -53837,7 +54034,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 58000
+      "units": 812760
      }
     },
     {
@@ -54724,7 +54921,7 @@
      "movement": "↑",
      "last_week": 13,
      "peak": 2,
-     "weeks": 14,
+     "weeks": 17,
      "metrics": {
       "sales": 1000,
       "streams": 10000,
@@ -54733,7 +54930,7 @@
      "points": 38,
      "units": 11000,
      "totals": {
-      "units": 159000
+      "units": 331240
      }
     },
     {
@@ -54783,8 +54980,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 17,
-     "peak": 9,
-     "weeks": 9,
+     "peak": 1,
+     "weeks": 29,
      "metrics": {
       "sales": 1000,
       "streams": 7000,
@@ -54793,8 +54990,9 @@
      "points": 28,
      "units": 8000,
      "totals": {
-      "units": 92000
-     }
+      "units": 1001360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 16,
@@ -55225,8 +55423,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 38,
-     "peak": 15,
-     "weeks": 13,
+     "peak": 2,
+     "weeks": 35,
      "metrics": {
       "sales": 1000,
       "streams": 4000,
@@ -55235,7 +55433,7 @@
      "points": 18,
      "units": 5000,
      "totals": {
-      "units": 69000
+      "units": 822360
      }
     },
     {
@@ -55265,8 +55463,8 @@
      "album": "Icarus Falls",
      "movement": "↓",
      "last_week": 12,
-     "peak": 12,
-     "weeks": 7,
+     "peak": 4,
+     "weeks": 17,
      "metrics": {
       "sales": 0,
       "streams": 6000,
@@ -55275,7 +55473,7 @@
      "points": 17,
      "units": 6000,
      "totals": {
-      "units": 43000
+      "units": 418880
      }
     },
     {
@@ -55767,7 +55965,7 @@
      "movement": "↓",
      "last_week": 45,
      "peak": 13,
-     "weeks": 14,
+     "weeks": 15,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -55776,7 +55974,7 @@
      "points": 9,
      "units": 2000,
      "totals": {
-      "units": 63000
+      "units": 64760
      }
     },
     {
@@ -55887,7 +56085,7 @@
      "movement": "↓",
      "last_week": 66,
      "peak": 6,
-     "weeks": 13,
+     "weeks": 15,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -55896,7 +56094,7 @@
      "points": 7,
      "units": 0,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -56126,8 +56324,8 @@
      "album": "Act One (The Complete Collection)",
      "movement": "↓",
      "last_week": 34,
-     "peak": 34,
-     "weeks": 4,
+     "peak": 31,
+     "weeks": 8,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -56136,7 +56334,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 14000
+      "units": 98880
      }
     },
     {
@@ -56702,8 +56900,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 15,
-     "peak": 9,
-     "weeks": 10,
+     "peak": 1,
+     "weeks": 30,
      "metrics": {
       "sales": 2000,
       "streams": 9000,
@@ -56712,8 +56910,9 @@
      "points": 36,
      "units": 11000,
      "totals": {
-      "units": 103000
-     }
+      "units": 1012360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 11,
@@ -56905,7 +57104,7 @@
      "movement": "↓",
      "last_week": 12,
      "peak": 2,
-     "weeks": 15,
+     "weeks": 18,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -56914,7 +57113,7 @@
      "points": 23,
      "units": 4000,
      "totals": {
-      "units": 163000
+      "units": 335240
      }
     },
     {
@@ -56964,8 +57163,8 @@
      "album": "Icarus Falls",
      "movement": "↑",
      "last_week": 39,
-     "peak": 12,
-     "weeks": 8,
+     "peak": 4,
+     "weeks": 18,
      "metrics": {
       "sales": 0,
       "streams": 6000,
@@ -56974,7 +57173,7 @@
      "points": 17,
      "units": 6000,
      "totals": {
-      "units": 49000
+      "units": 424880
      }
     },
     {
@@ -57064,8 +57263,8 @@
      "album": "7/27",
      "movement": "RE",
      "last_week": null,
-     "peak": 21,
-     "weeks": 12,
+     "peak": 3,
+     "weeks": 31,
      "metrics": {
       "sales": 2000,
       "streams": 4000,
@@ -57074,7 +57273,7 @@
      "points": 14,
      "units": 6000,
      "totals": {
-      "units": 64000
+      "units": 818760
      }
     },
     {
@@ -57224,8 +57423,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 37,
-     "peak": 15,
-     "weeks": 14,
+     "peak": 2,
+     "weeks": 36,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -57234,7 +57433,7 @@
      "points": 11,
      "units": 2000,
      "totals": {
-      "units": 71000
+      "units": 824360
      }
     },
     {
@@ -57486,7 +57685,7 @@
      "movement": "↑",
      "last_week": 64,
      "peak": 13,
-     "weeks": 15,
+     "weeks": 16,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -57495,7 +57694,7 @@
      "points": 9,
      "units": 2000,
      "totals": {
-      "units": 65000
+      "units": 66760
      }
     },
     {
@@ -57786,7 +57985,7 @@
      "movement": "↑",
      "last_week": 70,
      "peak": 6,
-     "weeks": 14,
+     "weeks": 16,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -57795,7 +57994,7 @@
      "points": 7,
      "units": 0,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -58105,8 +58304,8 @@
      "album": "Act One (The Complete Collection)",
      "movement": "↑",
      "last_week": 82,
-     "peak": 34,
-     "weeks": 5,
+     "peak": 31,
+     "weeks": 9,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -58115,7 +58314,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 17000
+      "units": 101880
      }
     },
     {
@@ -58163,10 +58362,10 @@
      "title": "Good for You (feat. A$AP Rocky)",
      "artist": "Selena Gomez",
      "album": "Revival",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 83,
-     "weeks": 1,
+     "peak": 8,
+     "weeks": 13,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -58175,7 +58374,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 2000
+      "units": 299040
      }
     },
     {
@@ -58925,7 +59124,7 @@
      "movement": "0",
      "last_week": 20,
      "peak": 2,
-     "weeks": 16,
+     "weeks": 19,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -58934,7 +59133,7 @@
      "points": 27,
      "units": 5000,
      "totals": {
-      "units": 168000
+      "units": 340240
      }
     },
     {
@@ -59004,8 +59203,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 10,
-     "peak": 9,
-     "weeks": 11,
+     "peak": 1,
+     "weeks": 31,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -59014,8 +59213,9 @@
      "points": 22,
      "units": 5000,
      "totals": {
-      "units": 108000
-     }
+      "units": 1017360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 25,
@@ -59124,8 +59324,8 @@
      "album": "Icarus Falls",
      "movement": "↓",
      "last_week": 23,
-     "peak": 12,
-     "weeks": 9,
+     "peak": 4,
+     "weeks": 19,
      "metrics": {
       "sales": 0,
       "streams": 6000,
@@ -59134,7 +59334,7 @@
      "points": 18,
      "units": 6000,
      "totals": {
-      "units": 55000
+      "units": 430880
      }
     },
     {
@@ -59144,8 +59344,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 28,
-     "peak": 21,
-     "weeks": 13,
+     "peak": 3,
+     "weeks": 32,
      "metrics": {
       "sales": 2000,
       "streams": 5000,
@@ -59154,7 +59354,7 @@
      "points": 16,
      "units": 7000,
      "totals": {
-      "units": 71000
+      "units": 825760
      }
     },
     {
@@ -59544,8 +59744,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 36,
-     "peak": 15,
-     "weeks": 15,
+     "peak": 2,
+     "weeks": 37,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -59554,7 +59754,7 @@
      "points": 8,
      "units": 1000,
      "totals": {
-      "units": 72000
+      "units": 825360
      }
     },
     {
@@ -59826,7 +60026,7 @@
      "movement": "↓",
      "last_week": 64,
      "peak": 6,
-     "weeks": 15,
+     "weeks": 17,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -59835,7 +60035,7 @@
      "points": 6,
      "units": 0,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -59865,8 +60065,8 @@
      "album": "Act One (The Complete Collection)",
      "movement": "↑",
      "last_week": 80,
-     "peak": 34,
-     "weeks": 6,
+     "peak": 31,
+     "weeks": 10,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -59875,7 +60075,7 @@
      "points": 6,
      "units": 3000,
      "totals": {
-      "units": 20000
+      "units": 104880
      }
     },
     {
@@ -59965,8 +60165,8 @@
      "album": "7/27",
      "movement": "RE",
      "last_week": null,
-     "peak": 38,
-     "weeks": 6,
+     "peak": 11,
+     "weeks": 13,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -59975,7 +60175,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 19000
+      "units": 188920
      }
     },
     {
@@ -60045,8 +60245,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "RE",
      "last_week": null,
-     "peak": 17,
-     "weeks": 12,
+     "peak": 7,
+     "weeks": 16,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -60055,7 +60255,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 67000
+      "units": 230720
      }
     },
     {
@@ -60107,7 +60307,7 @@
      "movement": "↓",
      "last_week": 49,
      "peak": 13,
-     "weeks": 16,
+     "weeks": 17,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -60116,7 +60316,7 @@
      "points": 5,
      "units": 0,
      "totals": {
-      "units": 65000
+      "units": 66760
      }
     },
     {
@@ -60656,8 +60856,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 51,
-     "peak": 6,
-     "weeks": 16,
+     "peak": 2,
+     "weeks": 38,
      "metrics": {
       "sales": 11000,
       "streams": 12000,
@@ -60666,7 +60866,7 @@
      "points": 66,
      "units": 23000,
      "totals": {
-      "units": 95000
+      "units": 848360
      }
     },
     {
@@ -60866,7 +61066,7 @@
      "movement": "↑",
      "last_week": 20,
      "peak": 2,
-     "weeks": 17,
+     "weeks": 20,
      "metrics": {
       "sales": 2000,
       "streams": 5000,
@@ -60875,7 +61075,7 @@
      "points": 31,
      "units": 7000,
      "totals": {
-      "units": 175000
+      "units": 347240
      }
     },
     {
@@ -61168,8 +61368,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 24,
-     "peak": 9,
-     "weeks": 12,
+     "peak": 1,
+     "weeks": 32,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -61178,8 +61378,9 @@
      "points": 18,
      "units": 3000,
      "totals": {
-      "units": 111000
-     }
+      "units": 1020360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 32,
@@ -61649,8 +61850,8 @@
      "album": "Act One (The Complete Collection)",
      "movement": "↑",
      "last_week": 67,
-     "peak": 34,
-     "weeks": 7,
+     "peak": 31,
+     "weeks": 11,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -61659,7 +61860,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 24000
+      "units": 108880
      }
     },
     {
@@ -61789,8 +61990,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 31,
-     "peak": 21,
-     "weeks": 14,
+     "peak": 3,
+     "weeks": 33,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -61799,7 +62000,7 @@
      "points": 8,
      "units": 4000,
      "totals": {
-      "units": 75000
+      "units": 829760
      }
     },
     {
@@ -62050,7 +62251,7 @@
      "movement": "↓",
      "last_week": 65,
      "peak": 6,
-     "weeks": 16,
+     "weeks": 18,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -62059,7 +62260,7 @@
      "points": 6,
      "units": 0,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -62069,8 +62270,8 @@
      "album": "Icarus Falls",
      "movement": "↓",
      "last_week": 30,
-     "peak": 12,
-     "weeks": 10,
+     "peak": 4,
+     "weeks": 20,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -62079,7 +62280,7 @@
      "points": 6,
      "units": 0,
      "totals": {
-      "units": 55000
+      "units": 430880
      }
     },
     {
@@ -62227,10 +62428,10 @@
      "title": "We Don't Talk Anymore (feat. Selena Gomez)",
      "artist": "Charlie Puth",
      "album": "Nine Track Mind",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 84,
-     "weeks": 1,
+     "peak": 14,
+     "weeks": 3,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -62239,7 +62440,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 2000
+      "units": 20240
      }
     },
     {
@@ -62903,8 +63104,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 6,
-     "peak": 6,
-     "weeks": 17,
+     "peak": 2,
+     "weeks": 39,
      "metrics": {
       "sales": 0,
       "streams": 11000,
@@ -62913,7 +63114,7 @@
      "points": 32,
      "units": 11000,
      "totals": {
-      "units": 106000
+      "units": 859360
      }
     },
     {
@@ -63032,7 +63233,7 @@
      "movement": "↓",
      "last_week": 16,
      "peak": 2,
-     "weeks": 18,
+     "weeks": 21,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -63041,7 +63242,7 @@
      "points": 22,
      "units": 4000,
      "totals": {
-      "units": 179000
+      "units": 351240
      }
     },
     {
@@ -63111,8 +63312,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 31,
-     "peak": 9,
-     "weeks": 13,
+     "peak": 1,
+     "weeks": 33,
      "metrics": {
       "sales": 1000,
       "streams": 3000,
@@ -63121,8 +63322,9 @@
      "points": 20,
      "units": 4000,
      "totals": {
-      "units": 115000
-     }
+      "units": 1024360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 28,
@@ -63331,8 +63533,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 62,
-     "peak": 21,
-     "weeks": 15,
+     "peak": 3,
+     "weeks": 34,
      "metrics": {
       "sales": 1000,
       "streams": 5000,
@@ -63341,7 +63543,7 @@
      "points": 13,
      "units": 6000,
      "totals": {
-      "units": 81000
+      "units": 835760
      }
     },
     {
@@ -63812,8 +64014,8 @@
      "album": "7/27",
      "movement": "RE",
      "last_week": null,
-     "peak": 38,
-     "weeks": 7,
+     "peak": 11,
+     "weeks": 14,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -63822,7 +64024,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 22000
+      "units": 191920
      }
     },
     {
@@ -64133,8 +64335,8 @@
      "album": "Icarus Falls",
      "movement": "↓",
      "last_week": 76,
-     "peak": 12,
-     "weeks": 11,
+     "peak": 4,
+     "weeks": 21,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -64143,7 +64345,7 @@
      "points": 5,
      "units": 0,
      "totals": {
-      "units": 55000
+      "units": 430880
      }
     },
     {
@@ -64154,7 +64356,7 @@
      "movement": "↓",
      "last_week": 75,
      "peak": 6,
-     "weeks": 17,
+     "weeks": 19,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -64163,7 +64365,7 @@
      "points": 5,
      "units": 0,
      "totals": {
-      "units": 78000
+      "units": 118960
      }
     },
     {
@@ -64765,8 +64967,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 17,
-     "peak": 6,
-     "weeks": 18,
+     "peak": 2,
+     "weeks": 40,
      "metrics": {
       "sales": 2000,
       "streams": 13000,
@@ -64775,7 +64977,7 @@
      "points": 44,
      "units": 15000,
      "totals": {
-      "units": 121000
+      "units": 874360
      }
     },
     {
@@ -65176,7 +65378,7 @@
      "movement": "↓",
      "last_week": 23,
      "peak": 2,
-     "weeks": 19,
+     "weeks": 22,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -65185,7 +65387,7 @@
      "points": 22,
      "units": 4000,
      "totals": {
-      "units": 183000
+      "units": 355240
      }
     },
     {
@@ -65355,8 +65557,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "RE",
      "last_week": null,
-     "peak": 17,
-     "weeks": 13,
+     "peak": 7,
+     "weeks": 17,
      "metrics": {
       "sales": 3000,
       "streams": 4000,
@@ -65365,7 +65567,7 @@
      "points": 17,
      "units": 7000,
      "totals": {
-      "units": 74000
+      "units": 237720
      }
     },
     {
@@ -65555,8 +65757,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 27,
-     "peak": 9,
-     "weeks": 14,
+     "peak": 1,
+     "weeks": 34,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -65565,8 +65767,9 @@
      "points": 13,
      "units": 1000,
      "totals": {
-      "units": 116000
-     }
+      "units": 1025360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 49,
@@ -65636,8 +65839,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 38,
-     "peak": 21,
-     "weeks": 16,
+     "peak": 3,
+     "weeks": 35,
      "metrics": {
       "sales": 1000,
       "streams": 4000,
@@ -65646,7 +65849,7 @@
      "points": 11,
      "units": 5000,
      "totals": {
-      "units": 86000
+      "units": 840760
      }
     },
     {
@@ -65656,8 +65859,8 @@
      "album": "Icarus Falls",
      "movement": "↑",
      "last_week": 78,
-     "peak": 12,
-     "weeks": 12,
+     "peak": 4,
+     "weeks": 22,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -65666,7 +65869,7 @@
      "points": 10,
      "units": 2000,
      "totals": {
-      "units": 57000
+      "units": 432880
      }
     },
     {
@@ -66767,8 +66970,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 9,
-     "peak": 6,
-     "weeks": 19,
+     "peak": 2,
+     "weeks": 41,
      "metrics": {
       "sales": 4000,
       "streams": 17000,
@@ -66777,7 +66980,7 @@
      "points": 59,
      "units": 21000,
      "totals": {
-      "units": 142000
+      "units": 895360
      }
     },
     {
@@ -67320,7 +67523,7 @@
      "movement": "↓",
      "last_week": 29,
      "peak": 2,
-     "weeks": 20,
+     "weeks": 23,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -67329,7 +67532,7 @@
      "points": 17,
      "units": 2000,
      "totals": {
-      "units": 185000
+      "units": 357240
      }
     },
     {
@@ -67561,8 +67764,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 48,
-     "peak": 9,
-     "weeks": 15,
+     "peak": 1,
+     "weeks": 35,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -67571,8 +67774,9 @@
      "points": 12,
      "units": 1000,
      "totals": {
-      "units": 117000
-     }
+      "units": 1026360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 48,
@@ -67681,8 +67885,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↓",
      "last_week": 38,
-     "peak": 17,
-     "weeks": 14,
+     "peak": 7,
+     "weeks": 18,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -67691,7 +67895,7 @@
      "points": 12,
      "units": 3000,
      "totals": {
-      "units": 77000
+      "units": 240720
      }
     },
     {
@@ -68262,8 +68466,8 @@
      "album": "Icarus Falls",
      "movement": "↓",
      "last_week": 53,
-     "peak": 12,
-     "weeks": 13,
+     "peak": 4,
+     "weeks": 23,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -68272,7 +68476,7 @@
      "points": 7,
      "units": 1000,
      "totals": {
-      "units": 58000
+      "units": 433880
      }
     },
     {
@@ -68795,8 +68999,8 @@
      "album": "Bloom",
      "movement": "0",
      "last_week": 8,
-     "peak": 6,
-     "weeks": 20,
+     "peak": 2,
+     "weeks": 42,
      "metrics": {
       "sales": 4000,
       "streams": 10000,
@@ -68805,7 +69009,7 @@
      "points": 47,
      "units": 14000,
      "totals": {
-      "units": 156000
+      "units": 909360
      }
     },
     {
@@ -69403,8 +69607,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 47,
-     "peak": 9,
-     "weeks": 16,
+     "peak": 1,
+     "weeks": 36,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -69413,8 +69617,9 @@
      "points": 17,
      "units": 3000,
      "totals": {
-      "units": 120000
-     }
+      "units": 1029360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 39,
@@ -69607,7 +69812,7 @@
      "movement": "↓",
      "last_week": 35,
      "peak": 2,
-     "weeks": 21,
+     "weeks": 24,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -69616,7 +69821,7 @@
      "points": 12,
      "units": 0,
      "totals": {
-      "units": 185000
+      "units": 357240
      }
     },
     {
@@ -69746,8 +69951,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↓",
      "last_week": 53,
-     "peak": 17,
-     "weeks": 15,
+     "peak": 7,
+     "weeks": 19,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -69756,7 +69961,7 @@
      "points": 12,
      "units": 3000,
      "totals": {
-      "units": 80000
+      "units": 243720
      }
     },
     {
@@ -69825,10 +70030,10 @@
      "title": "Like Mariah (feat. Tyga)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
      "peak": 59,
-     "weeks": 1,
+     "weeks": 2,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -69837,7 +70042,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 4000
+      "units": 7520
      }
     },
     {
@@ -70187,8 +70392,8 @@
      "album": "Icarus Falls",
      "movement": "↑",
      "last_week": 82,
-     "peak": 12,
-     "weeks": 14,
+     "peak": 4,
+     "weeks": 24,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -70197,7 +70402,7 @@
      "points": 7,
      "units": 1000,
      "totals": {
-      "units": 59000
+      "units": 434880
      }
     },
     {
@@ -70779,8 +70984,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 8,
-     "peak": 6,
-     "weeks": 21,
+     "peak": 2,
+     "weeks": 43,
      "metrics": {
       "sales": 8000,
       "streams": 18000,
@@ -70789,7 +70994,7 @@
      "points": 78,
      "units": 26000,
      "totals": {
-      "units": 182000
+      "units": 935360
      }
     },
     {
@@ -71045,7 +71250,7 @@
      "movement": "↑",
      "last_week": 48,
      "peak": 2,
-     "weeks": 22,
+     "weeks": 25,
      "metrics": {
       "sales": 3000,
       "streams": 3000,
@@ -71054,7 +71259,7 @@
      "points": 27,
      "units": 6000,
      "totals": {
-      "units": 191000
+      "units": 363240
      }
     },
     {
@@ -72075,8 +72280,8 @@
      "album": "hopeless fountain kingdom",
      "movement": "↓",
      "last_week": 55,
-     "peak": 17,
-     "weeks": 16,
+     "peak": 7,
+     "weeks": 20,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -72085,7 +72290,7 @@
      "points": 12,
      "units": 3000,
      "totals": {
-      "units": 83000
+      "units": 246720
      }
     },
     {
@@ -72095,8 +72300,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 38,
-     "peak": 9,
-     "weeks": 17,
+     "peak": 1,
+     "weeks": 37,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -72105,8 +72310,9 @@
      "points": 12,
      "units": 1000,
      "totals": {
-      "units": 121000
-     }
+      "units": 1030360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 72,
@@ -72176,7 +72382,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 36,
-     "weeks": 7,
+     "weeks": 9,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -72185,7 +72391,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 28000
+      "units": 61920
      }
     },
     {
@@ -72785,8 +72991,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 6,
-     "peak": 5,
-     "weeks": 22,
+     "peak": 2,
+     "weeks": 44,
      "metrics": {
       "sales": 9000,
       "streams": 25000,
@@ -72795,7 +73001,7 @@
      "points": 98,
      "units": 34000,
      "totals": {
-      "units": 216000
+      "units": 969360
      },
      "certification": "🥈"
     },
@@ -73053,7 +73259,7 @@
      "movement": "↑",
      "last_week": 75,
      "peak": 18,
-     "weeks": 8,
+     "weeks": 10,
      "metrics": {
       "sales": 7000,
       "streams": 9000,
@@ -73062,7 +73268,7 @@
      "points": 39,
      "units": 16000,
      "totals": {
-      "units": 44000
+      "units": 77920
      }
     },
     {
@@ -73294,8 +73500,8 @@
      "album": "Revival",
      "movement": "RE",
      "last_week": null,
-     "peak": 30,
-     "weeks": 2,
+     "peak": 8,
+     "weeks": 14,
      "metrics": {
       "sales": 4000,
       "streams": 5000,
@@ -73304,7 +73510,7 @@
      "points": 22,
      "units": 9000,
      "totals": {
-      "units": 11000
+      "units": 308040
      }
     },
     {
@@ -73502,7 +73708,7 @@
      "movement": "↓",
      "last_week": 19,
      "peak": 2,
-     "weeks": 23,
+     "weeks": 26,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -73511,7 +73717,7 @@
      "points": 18,
      "units": 3000,
      "totals": {
-      "units": 194000
+      "units": 366240
      }
     },
     {
@@ -73864,8 +74070,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 71,
-     "peak": 9,
-     "weeks": 18,
+     "peak": 1,
+     "weeks": 38,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -73874,8 +74080,9 @@
      "points": 11,
      "units": 1000,
      "totals": {
-      "units": 122000
-     }
+      "units": 1031360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 59,
@@ -74877,8 +75084,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 5,
-     "peak": 5,
-     "weeks": 23,
+     "peak": 2,
+     "weeks": 45,
      "metrics": {
       "sales": 2000,
       "streams": 23000,
@@ -74887,7 +75094,7 @@
      "points": 76,
      "units": 25000,
      "totals": {
-      "units": 241000
+      "units": 994360
      },
      "certification": "🥈"
     },
@@ -75708,7 +75915,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 49,
-     "weeks": 2,
+     "weeks": 3,
      "metrics": {
       "sales": 3000,
       "streams": 5000,
@@ -75717,7 +75924,7 @@
      "points": 19,
      "units": 8000,
      "totals": {
-      "units": 12000
+      "units": 15520
      }
     },
     {
@@ -75788,7 +75995,7 @@
      "movement": "↓",
      "last_week": 18,
      "peak": 18,
-     "weeks": 9,
+     "weeks": 11,
      "metrics": {
       "sales": 0,
       "streams": 9000,
@@ -75797,7 +76004,7 @@
      "points": 18,
      "units": 9000,
      "totals": {
-      "units": 53000
+      "units": 86920
      }
     },
     {
@@ -75892,7 +76099,7 @@
      "movement": "↓",
      "last_week": 40,
      "peak": 2,
-     "weeks": 24,
+     "weeks": 27,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -75901,7 +76108,7 @@
      "points": 17,
      "units": 3000,
      "totals": {
-      "units": 197000
+      "units": 369240
      }
     },
     {
@@ -75953,8 +76160,8 @@
      "album": "7/27",
      "movement": "↓",
      "last_week": 58,
-     "peak": 9,
-     "weeks": 19,
+     "peak": 1,
+     "weeks": 39,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -75963,8 +76170,9 @@
      "points": 16,
      "units": 3000,
      "totals": {
-      "units": 125000
-     }
+      "units": 1034360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 62,
@@ -76946,8 +77154,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 8,
-     "peak": 5,
-     "weeks": 24,
+     "peak": 2,
+     "weeks": 46,
      "metrics": {
       "sales": 1000,
       "streams": 20000,
@@ -76956,7 +77164,7 @@
      "points": 68,
      "units": 21000,
      "totals": {
-      "units": 262000
+      "units": 1015360
      },
      "certification": "🥈"
     },
@@ -77455,8 +77663,8 @@
      "album": "Revival",
      "movement": "RE",
      "last_week": null,
-     "peak": 30,
-     "weeks": 3,
+     "peak": 8,
+     "weeks": 15,
      "metrics": {
       "sales": 3000,
       "streams": 8000,
@@ -77465,7 +77673,7 @@
      "points": 25,
      "units": 11000,
      "totals": {
-      "units": 22000
+      "units": 319040
      }
     },
     {
@@ -77718,7 +77926,7 @@
      "movement": "↑",
      "last_week": 53,
      "peak": 18,
-     "weeks": 10,
+     "weeks": 12,
      "metrics": {
       "sales": 0,
       "streams": 9000,
@@ -77727,7 +77935,7 @@
      "points": 18,
      "units": 9000,
      "totals": {
-      "units": 62000
+      "units": 95920
      }
     },
     {
@@ -77798,7 +78006,7 @@
      "movement": "↑",
      "last_week": 58,
      "peak": 2,
-     "weeks": 25,
+     "weeks": 28,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -77807,7 +78015,7 @@
      "points": 17,
      "units": 3000,
      "totals": {
-      "units": 200000
+      "units": 372240
      },
      "certification": "🥈"
     },
@@ -77902,8 +78110,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 61,
-     "peak": 9,
-     "weeks": 20,
+     "peak": 1,
+     "weeks": 40,
      "metrics": {
       "sales": 1000,
       "streams": 2000,
@@ -77912,8 +78120,9 @@
      "points": 15,
      "units": 3000,
      "totals": {
-      "units": 128000
-     }
+      "units": 1037360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 58,
@@ -78184,8 +78393,8 @@
      "album": "Reflection",
      "movement": "RE",
      "last_week": null,
-     "peak": 29,
-     "weeks": 6,
+     "peak": 12,
+     "weeks": 24,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -78194,7 +78403,7 @@
      "points": 12,
      "units": 5000,
      "totals": {
-      "units": 34000
+      "units": 408840
      }
     },
     {
@@ -79082,8 +79291,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 10,
-     "peak": 5,
-     "weeks": 25,
+     "peak": 2,
+     "weeks": 47,
      "metrics": {
       "sales": 1000,
       "streams": 13000,
@@ -79092,7 +79301,7 @@
      "points": 55,
      "units": 14000,
      "totals": {
-      "units": 276000
+      "units": 1029360
      },
      "certification": "🥈"
     },
@@ -79750,8 +79959,8 @@
      "album": "Reflection",
      "movement": "↑",
      "last_week": 71,
-     "peak": 29,
-     "weeks": 7,
+     "peak": 12,
+     "weeks": 25,
      "metrics": {
       "sales": 3000,
       "streams": 6000,
@@ -79760,7 +79969,7 @@
      "points": 21,
      "units": 9000,
      "totals": {
-      "units": 43000
+      "units": 417840
      }
     },
     {
@@ -79811,7 +80020,7 @@
      "movement": "↓",
      "last_week": 48,
      "peak": 18,
-     "weeks": 11,
+     "weeks": 13,
      "metrics": {
       "sales": 1000,
       "streams": 8000,
@@ -79820,7 +80029,7 @@
      "points": 19,
      "units": 9000,
      "totals": {
-      "units": 71000
+      "units": 104920
      }
     },
     {
@@ -79988,10 +80197,10 @@
      "title": "Right There (feat. Big Sean)",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 60,
-     "weeks": 1,
+     "peak": 41,
+     "weeks": 3,
      "metrics": {
       "sales": 3000,
       "streams": 3000,
@@ -80000,7 +80209,7 @@
      "points": 15,
      "units": 6000,
      "totals": {
-      "units": 6000
+      "units": 24240
      }
     },
     {
@@ -80174,8 +80383,8 @@
      "album": "Revival",
      "movement": "↓",
      "last_week": 35,
-     "peak": 30,
-     "weeks": 4,
+     "peak": 8,
+     "weeks": 16,
      "metrics": {
       "sales": 0,
       "streams": 7000,
@@ -80184,7 +80393,7 @@
      "points": 14,
      "units": 7000,
      "totals": {
-      "units": 29000
+      "units": 326040
      }
     },
     {
@@ -80674,10 +80883,10 @@
      "title": "The Way (feat. Mac Miller)",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 94,
-     "weeks": 1,
+     "peak": 31,
+     "weeks": 4,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -80686,7 +80895,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 4000
+      "units": 43720
      }
     },
     {
@@ -80777,7 +80986,7 @@
      "movement": "↓",
      "last_week": 52,
      "peak": 2,
-     "weeks": 26,
+     "weeks": 29,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -80786,7 +80995,7 @@
      "points": 10,
      "units": 0,
      "totals": {
-      "units": 200000
+      "units": 372240
      },
      "certification": "🥈"
     },
@@ -81337,8 +81546,8 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 15,
-     "peak": 5,
-     "weeks": 26,
+     "peak": 2,
+     "weeks": 48,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -81347,7 +81556,7 @@
      "points": 33,
      "units": 4000,
      "totals": {
-      "units": 280000
+      "units": 1033360
      },
      "certification": "🥈"
     },
@@ -82003,8 +82212,8 @@
      "album": "7/27",
      "movement": "RE",
      "last_week": null,
-     "peak": 9,
-     "weeks": 21,
+     "peak": 1,
+     "weeks": 41,
      "metrics": {
       "sales": 3000,
       "streams": 5000,
@@ -82013,8 +82222,9 @@
      "points": 19,
      "units": 8000,
      "totals": {
-      "units": 136000
-     }
+      "units": 1045360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 60,
@@ -82627,8 +82837,8 @@
      "album": "Reflection",
      "movement": "↓",
      "last_week": 48,
-     "peak": 29,
-     "weeks": 8,
+     "peak": 12,
+     "weeks": 26,
      "metrics": {
       "sales": 0,
       "streams": 6000,
@@ -82637,7 +82847,7 @@
      "points": 12,
      "units": 6000,
      "totals": {
-      "units": 49000
+      "units": 423840
      }
     },
     {
@@ -83062,8 +83272,8 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 26,
-     "peak": 5,
-     "weeks": 27,
+     "peak": 2,
+     "weeks": 49,
      "metrics": {
       "sales": 6000,
       "streams": 8000,
@@ -83072,7 +83282,7 @@
      "points": 60,
      "units": 14000,
      "totals": {
-      "units": 294000
+      "units": 1047360
      },
      "certification": "🥈"
     },
@@ -83369,8 +83579,8 @@
      "album": "Dangerous Woman",
      "movement": "RE",
      "last_week": null,
-     "peak": 26,
-     "weeks": 4,
+     "peak": 25,
+     "weeks": 13,
      "metrics": {
       "sales": 7000,
       "streams": 7000,
@@ -83379,7 +83589,7 @@
      "points": 35,
      "units": 14000,
      "totals": {
-      "units": 22000
+      "units": 124400
      }
     },
     {
@@ -83490,8 +83700,8 @@
      "album": "7/27",
      "movement": "↑",
      "last_week": 59,
-     "peak": 9,
-     "weeks": 22,
+     "peak": 1,
+     "weeks": 42,
      "metrics": {
       "sales": 2000,
       "streams": 6000,
@@ -83500,8 +83710,9 @@
      "points": 27,
      "units": 8000,
      "totals": {
-      "units": 144000
-     }
+      "units": 1053360
+     },
+     "weeks_at_1": 1
     },
     {
      "rank": 33,
@@ -84595,8 +84806,8 @@
      "album": "Dangerous Woman",
      "movement": "RE",
      "last_week": null,
-     "peak": 87,
-     "weeks": 2,
+     "peak": 32,
+     "weeks": 3,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -84605,7 +84816,7 @@
      "points": 12,
      "units": 5000,
      "totals": {
-      "units": 8000
+      "units": 9760
      }
     },
     {
@@ -84636,7 +84847,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 13,
-     "weeks": 17,
+     "weeks": 18,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -84645,7 +84856,7 @@
      "points": 12,
      "units": 5000,
      "totals": {
-      "units": 70000
+      "units": 71760
      }
     },
     {
