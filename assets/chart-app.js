@@ -26,9 +26,11 @@ const charts={
   topMusicVideos:{id:'topMusicVideos',title:'Top Music Videos',kind:'song',staticOnly:true}
 };
 const SITE_ORIGIN='https://daegoncharts.com.br';
-// The public weekly archive starts with the first Last.fm-era chart.
-const PUBLIC_CHART_START='2017-06-24';
-const MODERN_CHART_START='2017-06-24';
+// The public weekly archive starts 2017-01-07; Jan-Jun 2017 was reconstructed
+// from the owner's dated posts and bridges into the Last.fm era on 2017-06-24.
+// Pre-2017 history stays blocked and preserved, not loaded.
+const PUBLIC_CHART_START='2017-01-07';
+const MODERN_CHART_START='2017-01-07';
 // Retained for the portal's legacy optional credit-enrichment guard, not used by the chart archive.
 const PUBLIC_HISTORICAL_SUPABASE_ENABLED=false;
 const chartSlugs={

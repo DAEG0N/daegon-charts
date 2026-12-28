@@ -15,7 +15,7 @@ function completedYecYear(year){
 }
 function yecPeriodLabel(year){
   const first=String(year)+'-01-01';
-  return 'Tracking period: '+(first<'2017-06-24'?'2017-06-24':first)+' - '+yecEnd(Number(year));
+  return 'Tracking period: '+(first<'2017-01-07'?'2017-01-07':first)+' - '+yecEnd(Number(year));
 }
 const generatedYecCache=new Map();
 const generatedGoatCache=new Map();
@@ -264,8 +264,8 @@ function daegonSongWeeklyPoints(entry){
   const value=String(entry.points??'').trim();
   return value===''?0:metricNumber(value);
 }
-// All GOAT charts are based solely on published weekly spreadsheet rows from 24 June 2017 onward.
-const PERIOD_FIRST_WEEK='2017-06-24';
+// All GOAT charts are based solely on published weekly spreadsheet rows from 7 January 2017 onward.
+const PERIOD_FIRST_WEEK='2017-01-07';
 const GOAT_SHEET_START=PERIOD_FIRST_WEEK;
 const officialPeriodCache=new Map();
 async function loadOfficialPeriodWeekly(id){
