@@ -1090,6 +1090,21 @@
     },
     {
      "rank": 4,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "streams": 40560
+     },
+     "last_week": 9,
+     "movement": "↑",
+     "totals": {
+      "streams": 140160
+     },
+     "peak": 4,
+     "weeks": 7
+    },
+    {
+     "rank": 5,
      "title": "TINI (Martina Stoessel)",
      "artist": "Tini",
      "metrics": {
@@ -1100,11 +1115,11 @@
      "totals": {
       "streams": 97800
      },
-     "peak": 4,
+     "peak": 5,
      "weeks": 3
     },
     {
-     "rank": 5,
+     "rank": 6,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -1118,21 +1133,6 @@
      "peak": 1,
      "weeks": 7,
      "weeks_at_1": 3
-    },
-    {
-     "rank": 6,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 33280
-     },
-     "last_week": 9,
-     "movement": "↑",
-     "totals": {
-      "streams": 132880
-     },
-     "peak": 6,
-     "weeks": 7
     },
     {
      "rank": 7,
@@ -1248,21 +1248,36 @@
     },
     {
      "rank": 2,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "streams": 47320
+     },
+     "last_week": 4,
+     "movement": "↑",
+     "totals": {
+      "streams": 187480
+     },
+     "peak": 2,
+     "weeks": 8
+    },
+    {
+     "rank": 3,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "streams": 43160
      },
      "last_week": 3,
-     "movement": "↑",
+     "movement": "0",
      "totals": {
       "streams": 228040
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 5
     },
     {
-     "rank": 3,
+     "rank": 4,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
@@ -1273,23 +1288,8 @@
      "totals": {
       "streams": 123560
      },
-     "peak": 3,
-     "weeks": 7
-    },
-    {
-     "rank": 4,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 35600
-     },
-     "last_week": 6,
-     "movement": "↑",
-     "totals": {
-      "streams": 168480
-     },
      "peak": 4,
-     "weeks": 8
+     "weeks": 7
     },
     {
      "rank": 5,
@@ -1313,8 +1313,8 @@
      "metrics": {
       "streams": 31720
      },
-     "last_week": 5,
-     "movement": "↓",
+     "last_week": 6,
+     "movement": "0",
      "totals": {
       "streams": 358080
      },
@@ -1436,21 +1436,36 @@
     },
     {
      "rank": 2,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "streams": 50440
+     },
+     "last_week": 2,
+     "movement": "0",
+     "totals": {
+      "streams": 237920
+     },
+     "peak": 2,
+     "weeks": 9
+    },
+    {
+     "rank": 3,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
       "streams": 46800
      },
-     "last_week": 3,
+     "last_week": 4,
      "movement": "↑",
      "totals": {
       "streams": 170360
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 8
     },
     {
-     "rank": 3,
+     "rank": 4,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -1466,34 +1481,19 @@
      "weeks_at_1": 3
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "streams": 40320
      },
-     "last_week": 2,
+     "last_week": 3,
      "movement": "↓",
      "totals": {
       "streams": 268360
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 6
-    },
-    {
-     "rank": 5,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 36400
-     },
-     "last_week": 4,
-     "movement": "↓",
-     "totals": {
-      "streams": 204880
-     },
-     "peak": 4,
-     "weeks": 9
     },
     {
      "rank": 6,
@@ -1669,21 +1669,36 @@
     },
     {
      "rank": 2,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "streams": 52000
+     },
+     "last_week": 2,
+     "movement": "0",
+     "totals": {
+      "streams": 289920
+     },
+     "peak": 2,
+     "weeks": 10
+    },
+    {
+     "rank": 3,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
       "streams": 48880
      },
-     "last_week": 2,
+     "last_week": 3,
      "movement": "0",
      "totals": {
       "streams": 219240
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 9
     },
     {
-     "rank": 3,
+     "rank": 4,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -1694,17 +1709,17 @@
      "totals": {
       "streams": 82160
      },
-     "peak": 3,
+     "peak": 4,
      "weeks": 2
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
       "streams": 47080
      },
-     "last_week": 3,
+     "last_week": 4,
      "movement": "↓",
      "totals": {
       "streams": 447040
@@ -1714,22 +1729,22 @@
      "weeks_at_1": 3
     },
     {
-     "rank": 5,
+     "rank": 6,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "streams": 39280
      },
-     "last_week": 4,
+     "last_week": 5,
      "movement": "↓",
      "totals": {
       "streams": 307640
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 7
     },
     {
-     "rank": 6,
+     "rank": 7,
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
@@ -1740,23 +1755,8 @@
      "totals": {
       "streams": 63440
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 2
-    },
-    {
-     "rank": 7,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 36680
-     },
-     "last_week": 5,
-     "movement": "↓",
-     "totals": {
-      "streams": 241560
-     },
-     "peak": 4,
-     "weeks": 10
     },
     {
      "rank": 8,
@@ -1922,8 +1922,8 @@
      "metrics": {
       "streams": 54080
      },
-     "last_week": 3,
-     "movement": "0",
+     "last_week": 4,
+     "movement": "↑",
      "totals": {
       "streams": 136240
      },
@@ -1952,8 +1952,8 @@
      "metrics": {
       "streams": 41600
      },
-     "last_week": 4,
-     "movement": "↓",
+     "last_week": 5,
+     "movement": "0",
      "totals": {
       "streams": 488640
      },
@@ -1968,8 +1968,8 @@
      "metrics": {
       "streams": 41080
      },
-     "last_week": 6,
-     "movement": "0",
+     "last_week": 7,
+     "movement": "↑",
      "totals": {
       "streams": 104520
      },
@@ -1983,12 +1983,12 @@
      "metrics": {
       "streams": 39280
      },
-     "last_week": 5,
+     "last_week": 6,
      "movement": "↓",
      "totals": {
       "streams": 346920
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 8
     },
     {
@@ -2053,13 +2053,28 @@
     },
     {
      "rank": 12,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "streams": 28880
+     },
+     "last_week": 2,
+     "movement": "↓",
+     "totals": {
+      "streams": 318800
+     },
+     "peak": 2,
+     "weeks": 11
+    },
+    {
+     "rank": 13,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "streams": 25240
      },
      "last_week": 12,
-     "movement": "0",
+     "movement": "↓",
      "totals": {
       "streams": 419480
      },
@@ -2067,7 +2082,7 @@
      "weeks": 11
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
@@ -2078,38 +2093,23 @@
      "totals": {
       "streams": 21840
      },
-     "peak": 13,
+     "peak": 14,
      "weeks": 1
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
       "streams": 20280
      },
-     "last_week": 2,
+     "last_week": 3,
      "movement": "↓",
      "totals": {
       "streams": 239520
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 10
-    },
-    {
-     "rank": 15,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 20040
-     },
-     "last_week": 7,
-     "movement": "↓",
-     "totals": {
-      "streams": 261600
-     },
-     "peak": 4,
-     "weeks": 11
     },
     {
      "rank": 16,
@@ -2280,7 +2280,7 @@
      "totals": {
       "streams": 384600
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 9
     },
     {
@@ -2306,7 +2306,7 @@
      "metrics": {
       "streams": 32000
      },
-     "last_week": 13,
+     "last_week": 14,
      "movement": "↑",
      "totals": {
       "streams": 53840
@@ -2337,8 +2337,8 @@
      "metrics": {
       "streams": 15600
      },
-     "last_week": 12,
-     "movement": "0",
+     "last_week": 13,
+     "movement": "↑",
      "totals": {
       "streams": 435080
      },
@@ -2347,6 +2347,21 @@
     },
     {
      "rank": 13,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "streams": 15360
+     },
+     "last_week": 12,
+     "movement": "↓",
+     "totals": {
+      "streams": 334160
+     },
+     "peak": 2,
+     "weeks": 12
+    },
+    {
+     "rank": 14,
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
@@ -2361,7 +2376,7 @@
      "weeks": 5
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -2376,7 +2391,7 @@
      "weeks": 7
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -2387,38 +2402,8 @@
      "totals": {
       "streams": 18440
      },
-     "peak": 15,
+     "peak": 16,
      "weeks": 2
-    },
-    {
-     "rank": 16,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 10400
-     },
-     "last_week": 15,
-     "movement": "↓",
-     "totals": {
-      "streams": 272000
-     },
-     "peak": 4,
-     "weeks": 12
-    },
-    {
-     "rank": 17,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 9880
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 9880
-     },
-     "peak": 17,
-     "weeks": 1
     }
    ]
   },
@@ -2539,7 +2524,7 @@
      "metrics": {
       "streams": 38760
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "↑",
      "totals": {
       "streams": 57200
@@ -2559,7 +2544,7 @@
      "totals": {
       "streams": 421800
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 10
     },
     {
@@ -2671,18 +2656,18 @@
     },
     {
      "rank": 17,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
+     "title": "Revival",
+     "artist": "Selena Gomez",
      "metrics": {
-      "streams": 16120
+      "streams": 15600
      },
-     "last_week": 17,
-     "movement": "0",
+     "last_week": 13,
+     "movement": "↓",
      "totals": {
-      "streams": 26000
+      "streams": 349760
      },
-     "peak": 17,
-     "weeks": 2
+     "peak": 2,
+     "weeks": 13
     },
     {
      "rank": 18,
@@ -2691,7 +2676,7 @@
      "metrics": {
       "streams": 14040
      },
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "streams": 241280
@@ -2701,21 +2686,6 @@
     },
     {
      "rank": 19,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 13000
-     },
-     "last_week": 16,
-     "movement": "↓",
-     "totals": {
-      "streams": 285000
-     },
-     "peak": 4,
-     "weeks": 13
-    },
-    {
-     "rank": 20,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -2958,26 +2928,11 @@
      "totals": {
       "streams": 459000
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 11
     },
     {
      "rank": 16,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 36400
-     },
-     "last_week": 17,
-     "movement": "↑",
-     "totals": {
-      "streams": 62400
-     },
-     "peak": 16,
-     "weeks": 3
-    },
-    {
-     "rank": 17,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -2992,7 +2947,7 @@
      "weeks": 2
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -3007,7 +2962,7 @@
      "weeks": 6
     },
     {
-     "rank": 19,
+     "rank": 18,
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
@@ -3018,11 +2973,11 @@
      "totals": {
       "streams": 32480
      },
-     "peak": 19,
+     "peak": 18,
      "weeks": 1
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -3038,7 +2993,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3051,6 +3006,21 @@
      },
      "peak": 7,
      "weeks": 10
+    },
+    {
+     "rank": 21,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "streams": 15840
+     },
+     "last_week": 17,
+     "movement": "↓",
+     "totals": {
+      "streams": 365600
+     },
+     "peak": 2,
+     "weeks": 14
     },
     {
      "rank": 22,
@@ -3069,21 +3039,6 @@
     },
     {
      "rank": 23,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 14560
-     },
-     "last_week": 19,
-     "movement": "↓",
-     "totals": {
-      "streams": 299560
-     },
-     "peak": 4,
-     "weeks": 14
-    },
-    {
-     "rank": 24,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -3099,13 +3054,13 @@
      "weeks_at_1": 3
     },
     {
-     "rank": 25,
+     "rank": 24,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "streams": 6000
      },
-     "last_week": 20,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "streams": 450720
@@ -3272,21 +3227,6 @@
     },
     {
      "rank": 11,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 47840
-     },
-     "last_week": 16,
-     "movement": "↑",
-     "totals": {
-      "streams": 110240
-     },
-     "peak": 11,
-     "weeks": 4
-    },
-    {
-     "rank": 12,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -3297,11 +3237,11 @@
      "totals": {
       "streams": 113400
      },
-     "peak": 12,
+     "peak": 11,
      "weeks": 3
     },
     {
-     "rank": 13,
+     "rank": 12,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -3316,14 +3256,14 @@
      "weeks": 5
     },
     {
-     "rank": 14,
+     "rank": 13,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
       "streams": 42880
      },
      "last_week": 13,
-     "movement": "↓",
+     "movement": "0",
      "totals": {
       "streams": 111560
      },
@@ -3331,7 +3271,7 @@
      "weeks": 3
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -3346,28 +3286,28 @@
      "weeks": 10
     },
     {
-     "rank": 16,
+     "rank": 15,
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "streams": 42120
      },
-     "last_week": 19,
+     "last_week": 18,
      "movement": "↑",
      "totals": {
       "streams": 74600
      },
-     "peak": 16,
+     "peak": 15,
      "weeks": 2
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "streams": 38480
      },
-     "last_week": 17,
+     "last_week": 16,
      "movement": "0",
      "totals": {
       "streams": 100880
@@ -3376,7 +3316,7 @@
      "weeks": 3
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3387,17 +3327,17 @@
      "totals": {
       "streams": 496200
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 12
     },
     {
-     "rank": 19,
+     "rank": 18,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "streams": 31200
      },
-     "last_week": 18,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "streams": 310440
@@ -3406,13 +3346,13 @@
      "weeks": 7
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "streams": 25480
      },
-     "last_week": 20,
+     "last_week": 19,
      "movement": "0",
      "totals": {
       "streams": 475120
@@ -3422,28 +3362,28 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 15080
+      "streams": 15600
      },
-     "last_week": 23,
+     "last_week": 21,
      "movement": "↑",
      "totals": {
-      "streams": 314640
+      "streams": 381200
      },
-     "peak": 4,
+     "peak": 2,
      "weeks": 15
     },
     {
-     "rank": 22,
+     "rank": 21,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "streams": 13000
      },
-     "last_week": 25,
+     "last_week": 24,
      "movement": "↑",
      "totals": {
       "streams": 463720
@@ -3452,13 +3392,13 @@
      "weeks": 15
     },
     {
-     "rank": 23,
+     "rank": 22,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "streams": 9120
      },
-     "last_week": 21,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "streams": 232720
@@ -3467,13 +3407,13 @@
      "weeks": 11
     },
     {
-     "rank": 24,
+     "rank": 23,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
       "streams": 7560
      },
-     "last_week": 24,
+     "last_week": 23,
      "movement": "0",
      "totals": {
       "streams": 568720
@@ -3483,7 +3423,7 @@
      "weeks_at_1": 3
     },
     {
-     "rank": 25,
+     "rank": 24,
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
@@ -3616,7 +3556,7 @@
      "metrics": {
       "streams": 61360
      },
-     "last_week": 17,
+     "last_week": 16,
      "movement": "↑",
      "totals": {
       "streams": 162240
@@ -3631,7 +3571,7 @@
      "metrics": {
       "streams": 53840
      },
-     "last_week": 15,
+     "last_week": 14,
      "movement": "↑",
      "totals": {
       "streams": 352600
@@ -3676,12 +3616,12 @@
      "metrics": {
       "streams": 51240
      },
-     "last_week": 12,
-     "movement": "0",
+     "last_week": 11,
+     "movement": "↓",
      "totals": {
       "streams": 164640
      },
-     "peak": 12,
+     "peak": 11,
      "weeks": 4
     },
     {
@@ -3706,12 +3646,12 @@
      "metrics": {
       "streams": 47320
      },
-     "last_week": 21,
+     "last_week": 20,
      "movement": "↑",
      "totals": {
-      "streams": 361960
+      "streams": 428520
      },
-     "peak": 4,
+     "peak": 2,
      "weeks": 16
     },
     {
@@ -3736,37 +3676,22 @@
      "metrics": {
       "streams": 45760
      },
-     "last_week": 16,
-     "movement": "0",
+     "last_week": 15,
+     "movement": "↓",
      "totals": {
       "streams": 120360
      },
-     "peak": 16,
+     "peak": 15,
      "weeks": 3
     },
     {
      "rank": 17,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 44480
-     },
-     "last_week": 11,
-     "movement": "↓",
-     "totals": {
-      "streams": 154720
-     },
-     "peak": 11,
-     "weeks": 5
-    },
-    {
-     "rank": 18,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
       "streams": 43400
      },
-     "last_week": 14,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "streams": 154960
@@ -3775,13 +3700,13 @@
      "weeks": 4
     },
     {
-     "rank": 19,
+     "rank": 18,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 42400
      },
-     "last_week": 13,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "streams": 193200
@@ -3790,7 +3715,7 @@
      "weeks": 6
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
@@ -3801,11 +3726,11 @@
      "totals": {
       "streams": 33800
      },
-     "peak": 20,
+     "peak": 19,
      "weeks": 1
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
@@ -3816,17 +3741,17 @@
      "totals": {
       "streams": 33280
      },
-     "peak": 21,
+     "peak": 20,
      "weeks": 1
     },
     {
-     "rank": 22,
+     "rank": 21,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "streams": 23400
      },
-     "last_week": 20,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "streams": 498520
@@ -3836,7 +3761,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 23,
+     "rank": 22,
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -3847,11 +3772,11 @@
      "totals": {
       "streams": 22880
      },
-     "peak": 23,
+     "peak": 22,
      "weeks": 1
     },
     {
-     "rank": 24,
+     "rank": 23,
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
@@ -3862,11 +3787,11 @@
      "totals": {
       "streams": 22360
      },
-     "peak": 24,
+     "peak": 23,
      "weeks": 1
     },
     {
-     "rank": 25,
+     "rank": 24,
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -3877,17 +3802,17 @@
      "totals": {
       "streams": 21320
      },
-     "peak": 25,
+     "peak": 24,
      "weeks": 1
     },
     {
-     "rank": 26,
+     "rank": 25,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "streams": 19520
      },
-     "last_week": 19,
+     "last_week": 18,
      "movement": "↓",
      "totals": {
       "streams": 329960
@@ -3896,13 +3821,13 @@
      "weeks": 8
     },
     {
-     "rank": 27,
+     "rank": 26,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "streams": 16880
      },
-     "last_week": 22,
+     "last_week": 21,
      "movement": "↓",
      "totals": {
       "streams": 480600
@@ -3911,13 +3836,13 @@
      "weeks": 16
     },
     {
-     "rank": 28,
+     "rank": 27,
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
       "streams": 7800
      },
-     "last_week": 25,
+     "last_week": 24,
      "movement": "↓",
      "totals": {
       "streams": 86120
@@ -3926,13 +3851,13 @@
      "weeks": 7
     },
     {
-     "rank": 29,
+     "rank": 28,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "streams": 5480
      },
-     "last_week": 23,
+     "last_week": 22,
      "movement": "↓",
      "totals": {
       "streams": 238200
@@ -3941,13 +3866,13 @@
      "weeks": 12
     },
     {
-     "rank": 30,
+     "rank": 29,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
       "streams": 4440
      },
-     "last_week": 24,
+     "last_week": 23,
      "movement": "↓",
      "totals": {
       "streams": 573160
@@ -4108,9 +4033,9 @@
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 420440
+      "streams": 487000
      },
-     "peak": 4,
+     "peak": 2,
      "weeks": 17
     },
     {
@@ -4150,7 +4075,7 @@
      "metrics": {
       "streams": 45520
      },
-     "last_week": 20,
+     "last_week": 19,
      "movement": "↑",
      "totals": {
       "streams": 79320
@@ -4165,7 +4090,7 @@
      "metrics": {
       "streams": 44200
      },
-     "last_week": 21,
+     "last_week": 20,
      "movement": "↑",
      "totals": {
       "streams": 77480
@@ -4175,21 +4100,6 @@
     },
     {
      "rank": 15,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 42120
-     },
-     "last_week": 17,
-     "movement": "↑",
-     "totals": {
-      "streams": 196840
-     },
-     "peak": 11,
-     "weeks": 6
-    },
-    {
-     "rank": 16,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -4204,7 +4114,7 @@
      "weeks": 5
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
@@ -4215,11 +4125,11 @@
      "totals": {
       "streams": 35880
      },
-     "peak": 17,
+     "peak": 16,
      "weeks": 1
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
@@ -4230,47 +4140,47 @@
      "totals": {
       "streams": 32240
      },
-     "peak": 18,
+     "peak": 17,
      "weeks": 1
     },
     {
-     "rank": 19,
+     "rank": 18,
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "streams": 29640
      },
-     "last_week": 23,
+     "last_week": 22,
      "movement": "↑",
      "totals": {
       "streams": 52520
+     },
+     "peak": 18,
+     "weeks": 2
+    },
+    {
+     "rank": 19,
+     "title": "Stars Dance",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "streams": 29120
+     },
+     "last_week": 23,
+     "movement": "↑",
+     "totals": {
+      "streams": 51480
      },
      "peak": 19,
      "weeks": 2
     },
     {
      "rank": 20,
-     "title": "Stars Dance",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "streams": 29120
-     },
-     "last_week": 24,
-     "movement": "↑",
-     "totals": {
-      "streams": 51480
-     },
-     "peak": 20,
-     "weeks": 2
-    },
-    {
-     "rank": 21,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "streams": 28880
      },
-     "last_week": 22,
+     "last_week": 21,
      "movement": "↑",
      "totals": {
       "streams": 527400
@@ -4280,7 +4190,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 22,
+     "rank": 21,
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
@@ -4295,22 +4205,22 @@
      "weeks": 7
     },
     {
-     "rank": 23,
+     "rank": 22,
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "streams": 28080
      },
-     "last_week": 25,
+     "last_week": 24,
      "movement": "↑",
      "totals": {
       "streams": 49400
      },
-     "peak": 23,
+     "peak": 22,
      "weeks": 2
     },
     {
-     "rank": 24,
+     "rank": 23,
      "title": "Nuestro Amor",
      "artist": "RBD",
      "metrics": {
@@ -4321,17 +4231,17 @@
      "totals": {
       "streams": 27280
      },
-     "peak": 24,
+     "peak": 23,
      "weeks": 1
     },
     {
-     "rank": 25,
+     "rank": 24,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "streams": 27040
      },
-     "last_week": 27,
+     "last_week": 26,
      "movement": "↑",
      "totals": {
       "streams": 507640
@@ -4340,7 +4250,7 @@
      "weeks": 17
     },
     {
-     "rank": 26,
+     "rank": 25,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -4351,17 +4261,17 @@
      "totals": {
       "streams": 190640
      },
-     "peak": 12,
+     "peak": 11,
      "weeks": 5
     },
     {
-     "rank": 27,
+     "rank": 26,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 15360
      },
-     "last_week": 19,
+     "last_week": 18,
      "movement": "↓",
      "totals": {
       "streams": 208560
@@ -4370,13 +4280,13 @@
      "weeks": 7
     },
     {
-     "rank": 28,
+     "rank": 27,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "streams": 12480
      },
-     "last_week": 26,
+     "last_week": 25,
      "movement": "↓",
      "totals": {
       "streams": 342440
@@ -4385,7 +4295,7 @@
      "weeks": 9
     },
     {
-     "rank": 29,
+     "rank": 28,
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
@@ -4396,7 +4306,7 @@
      "totals": {
       "streams": 8320
      },
-     "peak": 29,
+     "peak": 28,
      "weeks": 1
     }
    ]
@@ -4476,9 +4386,9 @@
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 484400
+      "streams": 550960
      },
-     "peak": 4,
+     "peak": 2,
      "weeks": 18
     },
     {
@@ -4548,7 +4458,7 @@
      "metrics": {
       "streams": 46560
      },
-     "last_week": 17,
+     "last_week": 16,
      "movement": "↑",
      "totals": {
       "streams": 82440
@@ -4593,7 +4503,7 @@
      "metrics": {
       "streams": 42880
      },
-     "last_week": 18,
+     "last_week": 17,
      "movement": "↑",
      "totals": {
       "streams": 75120
@@ -4608,7 +4518,7 @@
      "metrics": {
       "streams": 42640
      },
-     "last_week": 29,
+     "last_week": 28,
      "movement": "↑",
      "totals": {
       "streams": 50960
@@ -4623,7 +4533,7 @@
      "metrics": {
       "streams": 35600
      },
-     "last_week": 24,
+     "last_week": 23,
      "movement": "↑",
      "totals": {
       "streams": 62880
@@ -4653,7 +4563,7 @@
      "metrics": {
       "streams": 34080
      },
-     "last_week": 16,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "streams": 236360
@@ -4668,7 +4578,7 @@
      "metrics": {
       "streams": 33280
      },
-     "last_week": 25,
+     "last_week": 24,
      "movement": "↑",
      "totals": {
       "streams": 540920
@@ -4683,12 +4593,12 @@
      "metrics": {
       "streams": 32000
      },
-     "last_week": 19,
-     "movement": "0",
+     "last_week": 18,
+     "movement": "↓",
      "totals": {
       "streams": 84520
      },
-     "peak": 19,
+     "peak": 18,
      "weeks": 3
     },
     {
@@ -4698,12 +4608,12 @@
      "metrics": {
       "streams": 31480
      },
-     "last_week": 20,
-     "movement": "0",
+     "last_week": 19,
+     "movement": "↓",
      "totals": {
       "streams": 82960
      },
-     "peak": 20,
+     "peak": 19,
      "weeks": 3
     },
     {
@@ -4713,7 +4623,7 @@
      "metrics": {
       "streams": 30400
      },
-     "last_week": 23,
+     "last_week": 22,
      "movement": "↑",
      "totals": {
       "streams": 79800
@@ -4728,7 +4638,7 @@
      "metrics": {
       "streams": 29400
      },
-     "last_week": 21,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "streams": 556800
@@ -4739,42 +4649,27 @@
     },
     {
      "rank": 23,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 24440
-     },
-     "last_week": 15,
-     "movement": "↓",
-     "totals": {
-      "streams": 221280
-     },
-     "peak": 11,
-     "weeks": 7
-    },
-    {
-     "rank": 24,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
       "streams": 23640
      },
-     "last_week": 26,
+     "last_week": 25,
      "movement": "↑",
      "totals": {
       "streams": 214280
      },
-     "peak": 12,
+     "peak": 11,
      "weeks": 6
     },
     {
-     "rank": 25,
+     "rank": 24,
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
       "streams": 13240
      },
-     "last_week": 22,
+     "last_week": 21,
      "movement": "↓",
      "totals": {
       "streams": 311000
@@ -4859,9 +4754,9 @@
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "streams": 550960
+      "streams": 617520
      },
-     "peak": 4,
+     "peak": 2,
      "weeks": 19
     },
     {
@@ -5097,12 +4992,12 @@
      "metrics": {
       "streams": 20280
      },
-     "last_week": 24,
+     "last_week": 23,
      "movement": "↑",
      "totals": {
       "streams": 234560
      },
-     "peak": 12,
+     "peak": 11,
      "weeks": 7
     },
     {
@@ -5137,21 +5032,6 @@
     },
     {
      "rank": 24,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 14040
-     },
-     "last_week": 23,
-     "movement": "↓",
-     "totals": {
-      "streams": 235320
-     },
-     "peak": 11,
-     "weeks": 8
-    },
-    {
-     "rank": 25,
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
@@ -5166,7 +5046,7 @@
      "weeks": 12
     },
     {
-     "rank": 26,
+     "rank": 25,
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
@@ -5332,9 +5212,9 @@
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 586840
+      "streams": 653400
      },
-     "peak": 4,
+     "peak": 2,
      "weeks": 20
     },
     {
@@ -5364,7 +5244,7 @@
      "totals": {
       "streams": 254840
      },
-     "peak": 12,
+     "peak": 11,
      "weeks": 8
     },
     {
@@ -5405,28 +5285,13 @@
      "metrics": {
       "streams": 11160
      },
-     "last_week": 26,
+     "last_week": 25,
      "movement": "↑",
      "totals": {
       "streams": 76240
      },
      "peak": 9,
      "weeks": 7
-    },
-    {
-     "rank": 16,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 8320
-     },
-     "last_week": 24,
-     "movement": "↑",
-     "totals": {
-      "streams": 243640
-     },
-     "peak": 11,
-     "weeks": 9
     }
    ]
   },
@@ -5567,7 +5432,7 @@
      "totals": {
       "streams": 528960
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 13
     },
     {
@@ -5595,9 +5460,9 @@
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 604280
+      "streams": 670840
      },
-     "peak": 4,
+     "peak": 2,
      "weeks": 21
     },
     {
@@ -5633,48 +5498,18 @@
     },
     {
      "rank": 14,
-     "title": "hopeless fountain kingdom",
-     "artist": "Halsey",
-     "metrics": {
-      "streams": 9360
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 9360
-     },
-     "peak": 14,
-     "weeks": 1
-    },
-    {
-     "rank": 15,
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
       "streams": 7040
      },
      "last_week": 14,
-     "movement": "↓",
+     "movement": "0",
      "totals": {
       "streams": 379640
      },
      "peak": 3,
      "weeks": 8
-    },
-    {
-     "rank": 16,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "streams": 4920
-     },
-     "last_week": 16,
-     "movement": "0",
-     "totals": {
-      "streams": 248560
-     },
-     "peak": 11,
-     "weeks": 10
     }
    ]
   },
@@ -5735,13 +5570,13 @@
      "metrics": {
       "streams": 55920
      },
-     "last_week": 16,
-     "movement": "↑",
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "streams": 304480
+      "streams": 55920
      },
      "peak": 4,
-     "weeks": 11
+     "weeks": 1
     },
     {
      "rank": 5,
@@ -5765,13 +5600,13 @@
      "metrics": {
       "streams": 51480
      },
-     "last_week": 14,
-     "movement": "↑",
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "streams": 60840
+      "streams": 51480
      },
      "peak": 6,
-     "weeks": 2
+     "weeks": 1
     },
     {
      "rank": 7,
@@ -5785,7 +5620,7 @@
      "totals": {
       "streams": 573160
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 14
     },
     {
@@ -5901,8 +5736,8 @@
      "metrics": {
       "streams": 4160
      },
-     "last_week": 15,
-     "movement": "0",
+     "last_week": 14,
+     "movement": "↓",
      "totals": {
       "streams": 383800
      },
@@ -5956,10 +5791,10 @@
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "streams": 146920
+      "streams": 137560
      },
      "peak": 3,
-     "weeks": 3
+     "weeks": 2
     },
     {
      "rank": 4,
@@ -5971,10 +5806,10 @@
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "streams": 389240
+      "streams": 140680
      },
      "peak": 4,
-     "weeks": 12
+     "weeks": 2
     },
     {
      "rank": 5,
@@ -6003,7 +5838,7 @@
      "totals": {
       "streams": 622320
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 15
     },
     {
@@ -6158,10 +5993,10 @@
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 499720
+      "streams": 251160
      },
      "peak": 3,
-     "weeks": 13
+     "weeks": 3
     },
     {
      "rank": 4,
@@ -6173,10 +6008,10 @@
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 253520
+      "streams": 244160
      },
      "peak": 3,
-     "weeks": 4
+     "weeks": 3
     },
     {
      "rank": 5,
@@ -6205,7 +6040,7 @@
      "totals": {
       "streams": 673280
      },
-     "peak": 2,
+     "peak": 3,
      "weeks": 16
     },
     {
@@ -6325,13 +6160,13 @@
      "movement": "↑",
      "last_week": 3,
      "peak": 1,
-     "weeks": 14,
+     "weeks": 4,
      "weeks_at_1": 1,
      "metrics": {
       "streams": 119000
      },
      "totals": {
-      "streams": 618720
+      "streams": 370160
      }
     },
     {
@@ -6388,12 +6223,12 @@
      "movement": "↓",
      "last_week": 4,
      "peak": 3,
-     "weeks": 5,
+     "weeks": 4,
      "metrics": {
       "streams": 12000
      },
      "totals": {
-      "streams": 265520
+      "streams": 256160
      }
     },
     {
@@ -6843,13 +6678,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 15,
+     "weeks": 5,
      "weeks_at_1": 2,
      "metrics": {
       "streams": 120000
      },
      "totals": {
-      "streams": 738720
+      "streams": 490160
      }
     },
     {
@@ -6891,12 +6726,12 @@
      "movement": "↑",
      "last_week": 5,
      "peak": 3,
-     "weeks": 6,
+     "weeks": 5,
      "metrics": {
       "streams": 32000
      },
      "totals": {
-      "streams": 297520
+      "streams": 288160
      }
     },
     {
@@ -7205,7 +7040,7 @@
      "artist": "Ariana Grande",
      "movement": "RE",
      "last_week": null,
-     "peak": 2,
+     "peak": 3,
      "weeks": 17,
      "metrics": {
       "streams": 2000
@@ -7601,13 +7436,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 16,
+     "weeks": 6,
      "weeks_at_1": 3,
      "metrics": {
       "streams": 128000
      },
      "totals": {
-      "streams": 866720
+      "streams": 618160
      }
     },
     {
@@ -7649,12 +7484,12 @@
      "movement": "0",
      "last_week": 4,
      "peak": 3,
-     "weeks": 7,
+     "weeks": 6,
      "metrics": {
       "streams": 41000
      },
      "totals": {
-      "streams": 338520
+      "streams": 329160
      }
     },
     {
@@ -8038,7 +7873,7 @@
      "artist": "Ariana Grande",
      "movement": "↓",
      "last_week": 25,
-     "peak": 2,
+     "peak": 3,
      "weeks": 18,
      "metrics": {
       "streams": 2000
@@ -8075,8 +7910,7 @@
      },
      "totals": {
       "streams": 449720
-     },
-     "weeks_at_1": 3
+     }
     },
     {
      "rank": 33,
@@ -8339,7 +8173,7 @@
      "artist": "Demi Lovato",
      "movement": "RE",
      "last_week": null,
-     "peak": 2,
+     "peak": 3,
      "weeks": 11,
      "metrics": {
       "streams": 1000
@@ -8360,13 +8194,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 17,
+     "weeks": 7,
      "weeks_at_1": 4,
      "metrics": {
       "streams": 150000
      },
      "totals": {
-      "streams": 1016720
+      "streams": 768160
      }
     },
     {
@@ -8408,12 +8242,12 @@
      "movement": "0",
      "last_week": 4,
      "peak": 3,
-     "weeks": 8,
+     "weeks": 7,
      "metrics": {
       "streams": 58000
      },
      "totals": {
-      "streams": 396520
+      "streams": 387160
      }
     },
     {
@@ -8557,7 +8391,7 @@
      "artist": "Ariana Grande",
      "movement": "↑",
      "last_week": 30,
-     "peak": 2,
+     "peak": 3,
      "weeks": 19,
      "metrics": {
       "streams": 10000
@@ -8692,7 +8526,7 @@
      "artist": "Tini",
      "movement": "RE",
      "last_week": null,
-     "peak": 4,
+     "peak": 5,
      "weeks": 4,
      "metrics": {
       "streams": 6000
@@ -8737,13 +8571,13 @@
      "artist": "Selena Gomez",
      "movement": "RE",
      "last_week": null,
-     "peak": 4,
+     "peak": 2,
      "weeks": 22,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 609280
+      "streams": 675840
      }
     },
     {
@@ -8834,8 +8668,7 @@
      },
      "totals": {
       "streams": 452720
-     },
-     "weeks_at_1": 3
+     }
     },
     {
      "rank": 33,
@@ -9119,13 +8952,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 18,
+     "weeks": 8,
      "weeks_at_1": 5,
      "metrics": {
       "streams": 72000
      },
      "totals": {
-      "streams": 1088720
+      "streams": 840160
      }
     },
     {
@@ -9150,12 +8983,12 @@
      "movement": "↑",
      "last_week": 4,
      "peak": 3,
-     "weeks": 9,
+     "weeks": 8,
      "metrics": {
       "streams": 54000
      },
      "totals": {
-      "streams": 450520
+      "streams": 441160
      }
     },
     {
@@ -9263,8 +9096,7 @@
      },
      "totals": {
       "streams": 466720
-     },
-     "weeks_at_1": 3
+     }
     },
     {
      "rank": 11,
@@ -9332,7 +9164,7 @@
      "artist": "Ariana Grande",
      "movement": "↓",
      "last_week": 14,
-     "peak": 2,
+     "peak": 3,
      "weeks": 20,
      "metrics": {
       "streams": 10000
@@ -9362,7 +9194,7 @@
      "artist": "Tini",
      "movement": "↑",
      "last_week": 23,
-     "peak": 4,
+     "peak": 5,
      "weeks": 5,
      "metrics": {
       "streams": 10000
@@ -9422,13 +9254,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 26,
-     "peak": 4,
+     "peak": 2,
      "weeks": 23,
      "metrics": {
       "streams": 7000
      },
      "totals": {
-      "streams": 616280
+      "streams": 682840
      }
     },
     {
@@ -9678,7 +9510,7 @@
      "artist": "Demi Lovato",
      "movement": "RE",
      "last_week": null,
-     "peak": 2,
+     "peak": 3,
      "weeks": 12,
      "metrics": {
       "streams": 2000
@@ -9879,13 +9711,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 19,
+     "weeks": 9,
      "weeks_at_1": 6,
      "metrics": {
       "streams": 91000
      },
      "totals": {
-      "streams": 1179720
+      "streams": 931160
      }
     },
     {
@@ -9910,12 +9742,12 @@
      "movement": "0",
      "last_week": 3,
      "peak": 3,
-     "weeks": 10,
+     "weeks": 9,
      "metrics": {
       "streams": 54000
      },
      "totals": {
-      "streams": 504520
+      "streams": 495160
      }
     },
     {
@@ -10008,8 +9840,7 @@
      },
      "totals": {
       "streams": 481720
-     },
-     "weeks_at_1": 3
+     }
     },
     {
      "rank": 10,
@@ -10107,7 +9938,7 @@
      "artist": "Tini",
      "movement": "↑",
      "last_week": 17,
-     "peak": 4,
+     "peak": 5,
      "weeks": 6,
      "metrics": {
       "streams": 10000
@@ -10122,7 +9953,7 @@
      "artist": "Ariana Grande",
      "movement": "↓",
      "last_week": 15,
-     "peak": 2,
+     "peak": 3,
      "weeks": 21,
      "metrics": {
       "streams": 9000
@@ -10182,13 +10013,13 @@
      "artist": "Selena Gomez",
      "movement": "0",
      "last_week": 21,
-     "peak": 4,
+     "peak": 2,
      "weeks": 24,
      "metrics": {
       "streams": 7000
      },
      "totals": {
-      "streams": 623280
+      "streams": 689840
      }
     },
     {
@@ -10408,7 +10239,7 @@
      "artist": "Demi Lovato",
      "movement": "↑",
      "last_week": 38,
-     "peak": 2,
+     "peak": 3,
      "weeks": 13,
      "metrics": {
       "streams": 3000
@@ -10639,13 +10470,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 20,
+     "weeks": 10,
      "weeks_at_1": 7,
      "metrics": {
       "streams": 104000
      },
      "totals": {
-      "streams": 1283720
+      "streams": 1035160
      }
     },
     {
@@ -10655,12 +10486,12 @@
      "movement": "↑",
      "last_week": 3,
      "peak": 2,
-     "weeks": 11,
+     "weeks": 10,
      "metrics": {
       "streams": 43000
      },
      "totals": {
-      "streams": 547520
+      "streams": 538160
      }
     },
     {
@@ -10783,8 +10614,7 @@
      },
      "totals": {
       "streams": 494720
-     },
-     "weeks_at_1": 3
+     }
     },
     {
      "rank": 11,
@@ -10867,7 +10697,7 @@
      "artist": "Tini",
      "movement": "0",
      "last_week": 16,
-     "peak": 4,
+     "peak": 5,
      "weeks": 7,
      "metrics": {
       "streams": 10000
@@ -10882,7 +10712,7 @@
      "artist": "Ariana Grande",
      "movement": "0",
      "last_week": 17,
-     "peak": 2,
+     "peak": 3,
      "weeks": 22,
      "metrics": {
       "streams": 9000
@@ -11048,13 +10878,13 @@
      "artist": "Selena Gomez",
      "movement": "↓",
      "last_week": 21,
-     "peak": 4,
+     "peak": 2,
      "weeks": 25,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 629280
+      "streams": 695840
      }
     },
     {
@@ -11183,7 +11013,7 @@
      "artist": "Demi Lovato",
      "movement": "↓",
      "last_week": 36,
-     "peak": 2,
+     "peak": 3,
      "weeks": 14,
      "metrics": {
       "streams": 4000
@@ -11399,13 +11229,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 21,
+     "weeks": 11,
      "weeks_at_1": 8,
      "metrics": {
       "streams": 97000
      },
      "totals": {
-      "streams": 1380720
+      "streams": 1132160
      }
     },
     {
@@ -11446,12 +11276,12 @@
      "movement": "↓",
      "last_week": 2,
      "peak": 2,
-     "weeks": 12,
+     "weeks": 11,
      "metrics": {
       "streams": 36000
      },
      "totals": {
-      "streams": 583520
+      "streams": 574160
      }
     },
     {
@@ -11558,8 +11388,7 @@
      },
      "totals": {
       "streams": 508720
-     },
-     "weeks_at_1": 3
+     }
     },
     {
      "rank": 12,
@@ -11988,7 +11817,7 @@
      "artist": "Demi Lovato",
      "movement": "↓",
      "last_week": 37,
-     "peak": 2,
+     "peak": 3,
      "weeks": 15,
      "metrics": {
       "streams": 4000
@@ -12159,13 +11988,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 22,
+     "weeks": 12,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 60000
      },
      "totals": {
-      "streams": 1440720
+      "streams": 1192160
      }
     },
     {
@@ -12206,12 +12035,12 @@
      "movement": "0",
      "last_week": 4,
      "peak": 2,
-     "weeks": 13,
+     "weeks": 12,
      "metrics": {
       "streams": 23000
      },
      "totals": {
-      "streams": 606520
+      "streams": 597160
      }
     },
     {
@@ -12807,7 +12636,7 @@
      "artist": "Demi Lovato",
      "movement": "↓",
      "last_week": 40,
-     "peak": 2,
+     "peak": 3,
      "weeks": 16,
      "metrics": {
       "streams": 3000
@@ -12844,8 +12673,7 @@
      },
      "totals": {
       "streams": 511720
-     },
-     "weeks_at_1": 3
+     }
     },
     {
      "rank": 47,
@@ -12935,13 +12763,13 @@
      "movement": "↓",
      "last_week": 1,
      "peak": 1,
-     "weeks": 23,
+     "weeks": 13,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 40000
      },
      "totals": {
-      "streams": 1480720
+      "streams": 1232160
      }
     },
     {
@@ -13043,12 +12871,12 @@
      "movement": "↓",
      "last_week": 4,
      "peak": 2,
-     "weeks": 14,
+     "weeks": 13,
      "metrics": {
       "streams": 14000
      },
      "totals": {
-      "streams": 620520
+      "streams": 611160
      }
     },
     {
@@ -13665,8 +13493,7 @@
      },
      "totals": {
       "streams": 514720
-     },
-     "weeks_at_1": 3
+     }
     }
    ]
   },
@@ -13743,13 +13570,13 @@
      "movement": "↓",
      "last_week": 2,
      "peak": 1,
-     "weeks": 24,
+     "weeks": 14,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 19000
      },
      "totals": {
-      "streams": 1499720
+      "streams": 1251160
      }
     },
     {
@@ -13850,12 +13677,12 @@
      "movement": "↓",
      "last_week": 9,
      "peak": 2,
-     "weeks": 15,
+     "weeks": 14,
      "metrics": {
       "streams": 12000
      },
      "totals": {
-      "streams": 632520
+      "streams": 623160
      }
     },
     {
@@ -14520,13 +14347,13 @@
      "movement": "↓",
      "last_week": 5,
      "peak": 1,
-     "weeks": 25,
+     "weeks": 15,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 16000
      },
      "totals": {
-      "streams": 1515720
+      "streams": 1267160
      }
     },
     {
@@ -14536,12 +14363,12 @@
      "movement": "↑",
      "last_week": 12,
      "peak": 2,
-     "weeks": 16,
+     "weeks": 15,
      "metrics": {
       "streams": 14000
      },
      "totals": {
-      "streams": 646520
+      "streams": 637160
      }
     },
     {
@@ -14700,7 +14527,7 @@
      "artist": "Ariana Grande",
      "movement": "RE",
      "last_week": null,
-     "peak": 2,
+     "peak": 3,
      "weeks": 23,
      "metrics": {
       "streams": 7000
@@ -14843,8 +14670,7 @@
      },
      "totals": {
       "streams": 261080
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 28,
@@ -15312,13 +15138,13 @@
      "movement": "↓",
      "last_week": 6,
      "peak": 1,
-     "weeks": 26,
+     "weeks": 16,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 15000
      },
      "totals": {
-      "streams": 1530720
+      "streams": 1282160
      }
     },
     {
@@ -15373,12 +15199,12 @@
      "movement": "↓",
      "last_week": 7,
      "peak": 2,
-     "weeks": 17,
+     "weeks": 16,
      "metrics": {
       "streams": 11000
      },
      "totals": {
-      "streams": 657520
+      "streams": 648160
      }
     },
     {
@@ -15447,7 +15273,7 @@
      "artist": "Ariana Grande",
      "movement": "↑",
      "last_week": 18,
-     "peak": 2,
+     "peak": 3,
      "weeks": 24,
      "metrics": {
       "streams": 6000
@@ -15574,8 +15400,7 @@
      },
      "totals": {
       "streams": 266080
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 26,
@@ -15674,13 +15499,13 @@
      "artist": "Selena Gomez",
      "movement": "RE",
      "last_week": null,
-     "peak": 4,
+     "peak": 2,
      "weeks": 26,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 633280
+      "streams": 699840
      }
     },
     {
@@ -16089,13 +15914,13 @@
      "movement": "↓",
      "last_week": 8,
      "peak": 1,
-     "weeks": 27,
+     "weeks": 17,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 14000
      },
      "totals": {
-      "streams": 1544720
+      "streams": 1296160
      }
     },
     {
@@ -16179,7 +16004,7 @@
      "artist": "Ariana Grande",
      "movement": "↑",
      "last_week": 17,
-     "peak": 2,
+     "peak": 3,
      "weeks": 25,
      "metrics": {
       "streams": 9000
@@ -16270,12 +16095,12 @@
      "movement": "↓",
      "last_week": 12,
      "peak": 2,
-     "weeks": 18,
+     "weeks": 17,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 663520
+      "streams": 654160
      }
     },
     {
@@ -16366,8 +16191,7 @@
      },
      "totals": {
       "streams": 271080
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 28,
@@ -16450,13 +16274,13 @@
      "artist": "Selena Gomez",
      "movement": "↓",
      "last_week": 32,
-     "peak": 4,
+     "peak": 2,
      "weeks": 27,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 637280
+      "streams": 703840
      }
     },
     {
@@ -16851,13 +16675,13 @@
      "movement": "0",
      "last_week": 9,
      "peak": 1,
-     "weeks": 28,
+     "weeks": 18,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 16000
      },
      "totals": {
-      "streams": 1560720
+      "streams": 1312160
      }
     },
     {
@@ -16941,7 +16765,7 @@
      "artist": "Ariana Grande",
      "movement": "0",
      "last_week": 15,
-     "peak": 2,
+     "peak": 3,
      "weeks": 26,
      "metrics": {
       "streams": 9000
@@ -17136,13 +16960,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 33,
-     "peak": 4,
+     "peak": 2,
      "weeks": 28,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 642280
+      "streams": 708840
      }
     },
     {
@@ -17423,12 +17247,12 @@
      "movement": "↓",
      "last_week": 21,
      "peak": 2,
-     "weeks": 19,
+     "weeks": 18,
      "metrics": {
       "streams": 2000
      },
      "totals": {
-      "streams": 665520
+      "streams": 656160
      }
     },
     {
@@ -17581,13 +17405,13 @@
      "movement": "↑",
      "last_week": 9,
      "peak": 1,
-     "weeks": 29,
+     "weeks": 19,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 17000
      },
      "totals": {
-      "streams": 1577720
+      "streams": 1329160
      }
     },
     {
@@ -17822,13 +17646,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 28,
-     "peak": 4,
+     "peak": 2,
      "weeks": 29,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 647280
+      "streams": 713840
      }
     },
     {
@@ -17867,7 +17691,7 @@
      "artist": "Ariana Grande",
      "movement": "↓",
      "last_week": 15,
-     "peak": 2,
+     "peak": 3,
      "weeks": 27,
      "metrics": {
       "streams": 4000
@@ -17898,12 +17722,12 @@
      "movement": "↑",
      "last_week": 47,
      "peak": 2,
-     "weeks": 20,
+     "weeks": 19,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 669520
+      "streams": 660160
      }
     },
     {
@@ -18311,13 +18135,13 @@
      "movement": "↑",
      "last_week": 7,
      "peak": 1,
-     "weeks": 30,
+     "weeks": 20,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 20000
      },
      "totals": {
-      "streams": 1597720
+      "streams": 1349160
      }
     },
     {
@@ -18583,13 +18407,13 @@
      "artist": "Selena Gomez",
      "movement": "0",
      "last_week": 23,
-     "peak": 4,
+     "peak": 2,
      "weeks": 30,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 653280
+      "streams": 719840
      }
     },
     {
@@ -18614,12 +18438,12 @@
      "movement": "↑",
      "last_week": 28,
      "peak": 2,
-     "weeks": 21,
+     "weeks": 20,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 674520
+      "streams": 665160
      }
     },
     {
@@ -18673,7 +18497,7 @@
      "artist": "Ariana Grande",
      "movement": "↓",
      "last_week": 26,
-     "peak": 2,
+     "peak": 3,
      "weeks": 28,
      "metrics": {
       "streams": 4000
@@ -19104,13 +18928,13 @@
      "movement": "↓",
      "last_week": 5,
      "peak": 1,
-     "weeks": 31,
+     "weeks": 21,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 18000
      },
      "totals": {
-      "streams": 1615720
+      "streams": 1367160
      }
     },
     {
@@ -19344,13 +19168,13 @@
      "artist": "Selena Gomez",
      "movement": "0",
      "last_week": 23,
-     "peak": 4,
+     "peak": 2,
      "weeks": 31,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 659280
+      "streams": 725840
      }
     },
     {
@@ -19405,12 +19229,12 @@
      "movement": "↓",
      "last_week": 25,
      "peak": 2,
-     "weeks": 22,
+     "weeks": 21,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 679520
+      "streams": 670160
      }
     },
     {
@@ -19865,13 +19689,13 @@
      "movement": "0",
      "last_week": 7,
      "peak": 1,
-     "weeks": 32,
+     "weeks": 22,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 22000
      },
      "totals": {
-      "streams": 1637720
+      "streams": 1389160
      }
     },
     {
@@ -20182,12 +20006,12 @@
      "movement": "↓",
      "last_week": 27,
      "peak": 2,
-     "weeks": 23,
+     "weeks": 22,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 685520
+      "streams": 676160
      }
     },
     {
@@ -20302,13 +20126,13 @@
      "artist": "Selena Gomez",
      "movement": "↓",
      "last_week": 23,
-     "peak": 4,
+     "peak": 2,
      "weeks": 32,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 664280
+      "streams": 730840
      }
     },
     {
@@ -20611,13 +20435,13 @@
      "movement": "↑",
      "last_week": 7,
      "peak": 1,
-     "weeks": 33,
+     "weeks": 23,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 22000
      },
      "totals": {
-      "streams": 1659720
+      "streams": 1411160
      }
     },
     {
@@ -20748,7 +20572,7 @@
      "artist": "Demi Lovato",
      "movement": "RE",
      "last_week": null,
-     "peak": 2,
+     "peak": 3,
      "weeks": 17,
      "metrics": {
       "streams": 13000
@@ -21185,12 +21009,12 @@
      "movement": "↓",
      "last_week": 28,
      "peak": 2,
-     "weeks": 24,
+     "weeks": 23,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 689520
+      "streams": 680160
      }
     },
     {
@@ -21388,13 +21212,13 @@
      "movement": "↓",
      "last_week": 6,
      "peak": 1,
-     "weeks": 34,
+     "weeks": 24,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 19000
      },
      "totals": {
-      "streams": 1678720
+      "streams": 1430160
      }
     },
     {
@@ -21509,7 +21333,7 @@
      "artist": "Demi Lovato",
      "movement": "0",
      "last_week": 15,
-     "peak": 2,
+     "peak": 3,
      "weeks": 18,
      "metrics": {
       "streams": 13000
@@ -21781,12 +21605,12 @@
      "movement": "↑",
      "last_week": 44,
      "peak": 2,
-     "weeks": 25,
+     "weeks": 24,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 695520
+      "streams": 686160
      }
     },
     {
@@ -22148,7 +21972,7 @@
      "artist": "Demi Lovato",
      "movement": "↑",
      "last_week": 15,
-     "peak": 2,
+     "peak": 3,
      "weeks": 19,
      "metrics": {
       "streams": 22000
@@ -22164,13 +21988,13 @@
      "movement": "↓",
      "last_week": 7,
      "peak": 1,
-     "weeks": 35,
+     "weeks": 25,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 21000
      },
      "totals": {
-      "streams": 1699720
+      "streams": 1451160
      }
     },
     {
@@ -22497,12 +22321,12 @@
      "movement": "↑",
      "last_week": 33,
      "peak": 2,
-     "weeks": 26,
+     "weeks": 25,
      "metrics": {
       "streams": 8000
      },
      "totals": {
-      "streams": 703520
+      "streams": 694160
      }
     },
     {
@@ -22736,13 +22560,13 @@
      "artist": "Selena Gomez",
      "movement": "RE",
      "last_week": null,
-     "peak": 4,
+     "peak": 2,
      "weeks": 33,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 669280
+      "streams": 735840
      }
     },
     {
@@ -22940,13 +22764,13 @@
      "movement": "↓",
      "last_week": 8,
      "peak": 1,
-     "weeks": 36,
+     "weeks": 26,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 17000
      },
      "totals": {
-      "streams": 1716720
+      "streams": 1468160
      }
     },
     {
@@ -23016,13 +22840,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 46,
-     "peak": 4,
+     "peak": 2,
      "weeks": 34,
      "metrics": {
       "streams": 14000
      },
      "totals": {
-      "streams": 683280
+      "streams": 749840
      }
     },
     {
@@ -23197,7 +23021,7 @@
      "artist": "Demi Lovato",
      "movement": "↓",
      "last_week": 7,
-     "peak": 2,
+     "peak": 3,
      "weeks": 20,
      "metrics": {
       "streams": 9000
@@ -23393,12 +23217,12 @@
      "movement": "↓",
      "last_week": 30,
      "peak": 2,
-     "weeks": 27,
+     "weeks": 26,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 709520
+      "streams": 700160
      }
     },
     {
@@ -23714,13 +23538,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 14,
-     "peak": 4,
+     "peak": 2,
      "weeks": 35,
      "metrics": {
       "streams": 21000
      },
      "totals": {
-      "streams": 704280
+      "streams": 770840
      }
     },
     {
@@ -23776,13 +23600,13 @@
      "movement": "↓",
      "last_week": 9,
      "peak": 1,
-     "weeks": 37,
+     "weeks": 27,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 18000
      },
      "totals": {
-      "streams": 1734720
+      "streams": 1486160
      }
     },
     {
@@ -23959,7 +23783,7 @@
      "artist": "Demi Lovato",
      "movement": "0",
      "last_week": 26,
-     "peak": 2,
+     "peak": 3,
      "weeks": 21,
      "metrics": {
       "streams": 11000
@@ -24026,8 +23850,7 @@
      },
      "totals": {
       "streams": 281080
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 31,
@@ -24140,7 +23963,7 @@
      "artist": "Ariana Grande",
      "movement": "RE",
      "last_week": null,
-     "peak": 2,
+     "peak": 3,
      "weeks": 29,
      "metrics": {
       "streams": 8000
@@ -24447,13 +24270,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 10,
-     "peak": 4,
+     "peak": 2,
      "weeks": 36,
      "metrics": {
       "streams": 31000
      },
      "totals": {
-      "streams": 735280
+      "streams": 801840
      }
     },
     {
@@ -24515,8 +24338,7 @@
      },
      "totals": {
       "streams": 302080
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 13,
@@ -24600,13 +24422,13 @@
      "movement": "↓",
      "last_week": 14,
      "peak": 1,
-     "weeks": 38,
+     "weeks": 28,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 17000
      },
      "totals": {
-      "streams": 1751720
+      "streams": 1503160
      }
     },
     {
@@ -24677,12 +24499,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 2,
-     "weeks": 28,
+     "weeks": 27,
      "metrics": {
       "streams": 15000
      },
      "totals": {
-      "streams": 724520
+      "streams": 715160
      }
     },
     {
@@ -24814,7 +24636,7 @@
      "artist": "Demi Lovato",
      "movement": "↓",
      "last_week": 26,
-     "peak": 2,
+     "peak": 3,
      "weeks": 22,
      "metrics": {
       "streams": 11000
@@ -24904,7 +24726,7 @@
      "artist": "Ariana Grande",
      "movement": "0",
      "last_week": 38,
-     "peak": 2,
+     "peak": 3,
      "weeks": 30,
      "metrics": {
       "streams": 9000
@@ -25210,13 +25032,13 @@
      "artist": "Selena Gomez",
      "movement": "0",
      "last_week": 8,
-     "peak": 4,
+     "peak": 2,
      "weeks": 37,
      "metrics": {
       "streams": 26000
      },
      "totals": {
-      "streams": 761280
+      "streams": 827840
      }
     },
     {
@@ -25232,8 +25054,7 @@
      },
      "totals": {
       "streams": 327080
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 10,
@@ -25242,13 +25063,13 @@
      "movement": "↑",
      "last_week": 18,
      "peak": 1,
-     "weeks": 39,
+     "weeks": 29,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 22000
      },
      "totals": {
-      "streams": 1773720
+      "streams": 1525160
      }
     },
     {
@@ -25427,12 +25248,12 @@
      "movement": "↑",
      "last_week": 23,
      "peak": 2,
-     "weeks": 29,
+     "weeks": 28,
      "metrics": {
       "streams": 14000
      },
      "totals": {
-      "streams": 738520
+      "streams": 729160
      }
     },
     {
@@ -25668,7 +25489,7 @@
      "artist": "Ariana Grande",
      "movement": "0",
      "last_week": 38,
-     "peak": 2,
+     "peak": 3,
      "weeks": 31,
      "metrics": {
       "streams": 9000
@@ -25906,8 +25727,7 @@
      },
      "totals": {
       "streams": 383080
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 4,
@@ -26006,13 +25826,13 @@
      "movement": "0",
      "last_week": 10,
      "peak": 1,
-     "weeks": 40,
+     "weeks": 30,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 33000
      },
      "totals": {
-      "streams": 1806720
+      "streams": 1558160
      }
     },
     {
@@ -26343,12 +26163,12 @@
      "movement": "↓",
      "last_week": 22,
      "peak": 2,
-     "weeks": 30,
+     "weeks": 29,
      "metrics": {
       "streams": 13000
      },
      "totals": {
-      "streams": 751520
+      "streams": 742160
      }
     },
     {
@@ -26357,13 +26177,13 @@
      "artist": "Selena Gomez",
      "movement": "↓",
      "last_week": 8,
-     "peak": 4,
+     "peak": 2,
      "weeks": 38,
      "metrics": {
       "streams": 12000
      },
      "totals": {
-      "streams": 773280
+      "streams": 839840
      }
     },
     {
@@ -26402,7 +26222,7 @@
      "artist": "Ariana Grande",
      "movement": "↑",
      "last_week": 38,
-     "peak": 2,
+     "peak": 3,
      "weeks": 32,
      "metrics": {
       "streams": 11000
@@ -26700,8 +26520,7 @@
      },
      "totals": {
       "streams": 428080
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 6,
@@ -26785,13 +26604,13 @@
      "movement": "↓",
      "last_week": 10,
      "peak": 1,
-     "weeks": 41,
+     "weeks": 31,
      "weeks_at_1": 9,
      "metrics": {
       "streams": 30000
      },
      "totals": {
-      "streams": 1836720
+      "streams": 1588160
      }
     },
     {
@@ -26845,7 +26664,7 @@
      "artist": "Ariana Grande",
      "movement": "↑",
      "last_week": 36,
-     "peak": 2,
+     "peak": 3,
      "weeks": 33,
      "metrics": {
       "streams": 20000
@@ -26985,12 +26804,12 @@
      "movement": "↑",
      "last_week": 32,
      "peak": 2,
-     "weeks": 31,
+     "weeks": 30,
      "metrics": {
       "streams": 14000
      },
      "totals": {
-      "streams": 765520
+      "streams": 756160
      }
     },
     {
@@ -27060,13 +26879,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 33,
-     "peak": 4,
+     "peak": 2,
      "weeks": 39,
      "metrics": {
       "streams": 12000
      },
      "totals": {
-      "streams": 785280
+      "streams": 851840
      }
     },
     {
