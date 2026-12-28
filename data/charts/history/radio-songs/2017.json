@@ -75,8 +75,8 @@
     },
     {
      "rank": 6,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 1.75,
       "audience": 700
@@ -128,7 +128,7 @@
     {
      "rank": 10,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 1.47,
       "audience": 588
@@ -180,7 +180,7 @@
     {
      "rank": 14,
      "title": "We Don't Talk Anymore",
-     "artist": "Charlie Puth feat. Selena Gomez",
+     "artist": "Charlie Puth & Selena Gomez",
      "metrics": {
       "spins": 0.91,
       "audience": 364
@@ -193,7 +193,7 @@
     {
      "rank": 15,
      "title": "Marvin Gaye",
-     "artist": "Charlie Puth feat. Meghan Trainor",
+     "artist": "Charlie Puth & Meghan Trainor",
      "metrics": {
       "spins": 0.77,
       "audience": 308
@@ -263,8 +263,8 @@
     },
     {
      "rank": 4,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 2.8,
       "audience": 1752
@@ -329,7 +329,7 @@
     {
      "rank": 9,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.91,
       "audience": 892
@@ -368,7 +368,7 @@
     {
      "rank": 12,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
+     "artist": "Chiquititas",
      "metrics": {
       "spins": 2.03,
       "audience": 812
@@ -433,7 +433,7 @@
     {
      "rank": 17,
      "title": "We Don't Talk Anymore",
-     "artist": "Charlie Puth feat. Selena Gomez",
+     "artist": "Charlie Puth & Selena Gomez",
      "metrics": {
       "spins": 0.28,
       "audience": 440
@@ -446,7 +446,7 @@
     {
      "rank": 18,
      "title": "Marvin Gaye",
-     "artist": "Charlie Puth feat. Meghan Trainor",
+     "artist": "Charlie Puth & Meghan Trainor",
      "metrics": {
       "spins": 0.35,
       "audience": 416
@@ -517,8 +517,8 @@
     },
     {
      "rank": 4,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 1.89,
       "audience": 2332
@@ -583,7 +583,7 @@
     {
      "rank": 9,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
+     "artist": "Chiquititas",
      "metrics": {
       "spins": 0.98,
       "audience": 1124
@@ -596,7 +596,7 @@
     {
      "rank": 10,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.56,
       "audience": 1028
@@ -713,7 +713,7 @@
     {
      "rank": 19,
      "title": "Marvin Gaye",
-     "artist": "Charlie Puth feat. Meghan Trainor",
+     "artist": "Charlie Puth & Meghan Trainor",
      "metrics": {
       "spins": 0.14,
       "audience": 432
@@ -771,8 +771,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 2.38,
       "audience": 3052
@@ -850,7 +850,7 @@
     {
      "rank": 9,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
+     "artist": "Chiquititas",
      "metrics": {
       "spins": 0.42,
       "audience": 1180
@@ -876,7 +876,7 @@
     {
      "rank": 11,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.21,
       "audience": 1008
@@ -1058,7 +1058,7 @@
     {
      "rank": 25,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 1.26,
       "audience": 504
@@ -1168,8 +1168,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 1.47,
       "audience": 3336
@@ -1273,7 +1273,7 @@
     {
      "rank": 11,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 2.8,
       "audience": 1120
@@ -1286,7 +1286,7 @@
     {
      "rank": 12,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
+     "artist": "Chiquititas",
      "metrics": {
       "spins": 0.14,
       "audience": 1120
@@ -1377,7 +1377,7 @@
     {
      "rank": 19,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.07,
       "audience": 936
@@ -1403,7 +1403,7 @@
     {
      "rank": 21,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 1.96,
       "audience": 784
@@ -1429,7 +1429,7 @@
     {
      "rank": 23,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 1.82,
       "audience": 728
@@ -1468,7 +1468,7 @@
     {
      "rank": 26,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 0.42,
       "audience": 620
@@ -1507,7 +1507,7 @@
     {
      "rank": 29,
      "title": "Great Escape",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 1.4,
       "audience": 560
@@ -1546,7 +1546,7 @@
     {
      "rank": 32,
      "title": "Siempre Brillarás",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 1.26,
       "audience": 504
@@ -1559,7 +1559,7 @@
     {
      "rank": 33,
      "title": "Got Me Started",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 0.98,
       "audience": 392
@@ -1585,7 +1585,7 @@
     {
      "rank": 35,
      "title": "Born to Shine",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 0.84,
       "audience": 336
@@ -1643,8 +1643,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 1.05,
       "audience": 3424
@@ -1683,7 +1683,7 @@
     {
      "rank": 6,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 1.96,
       "audience": 1792
@@ -1748,7 +1748,7 @@
     {
      "rank": 11,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 1.19,
       "audience": 1180
@@ -1774,7 +1774,7 @@
     {
      "rank": 13,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 1.12,
       "audience": 1104
@@ -1813,7 +1813,7 @@
     {
      "rank": 16,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 2.66,
       "audience": 1064
@@ -1904,7 +1904,7 @@
     {
      "rank": 23,
      "title": "Great Escape",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 0.42,
       "audience": 672
@@ -1930,7 +1930,7 @@
     {
      "rank": 25,
      "title": "Siempre Brillarás",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 0.42,
       "audience": 620
@@ -1956,7 +1956,7 @@
     {
      "rank": 27,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 1.47,
       "audience": 588
@@ -1969,7 +1969,7 @@
     {
      "rank": 28,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 0.07,
       "audience": 588
@@ -2008,7 +2008,7 @@
     {
      "rank": 31,
      "title": "Got Me Started",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 0.28,
       "audience": 464
@@ -2021,7 +2021,7 @@
     {
      "rank": 32,
      "title": "Born to Shine",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 0.21,
       "audience": 388
@@ -2079,8 +2079,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.63,
       "audience": 3332
@@ -2119,7 +2119,7 @@
     {
      "rank": 6,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 1.61,
       "audience": 2256
@@ -2145,7 +2145,7 @@
     {
      "rank": 8,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 2.1,
       "audience": 1796
@@ -2171,7 +2171,7 @@
     {
      "rank": 10,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.56,
       "audience": 1288
@@ -2197,7 +2197,7 @@
     {
      "rank": 12,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.49,
       "audience": 1188
@@ -2262,7 +2262,7 @@
     {
      "rank": 17,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 2.24,
       "audience": 896
@@ -2314,7 +2314,7 @@
     {
      "rank": 21,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 0.7,
       "audience": 808
@@ -2379,7 +2379,7 @@
     {
      "rank": 26,
      "title": "Great Escape",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 0.07,
       "audience": 632
@@ -2431,7 +2431,7 @@
     {
      "rank": 30,
      "title": "Siempre Brillarás",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "spins": 0.07,
       "audience": 588
@@ -2476,7 +2476,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 3.36,
       "audience": 3376
@@ -2515,8 +2515,8 @@
     },
     {
      "rank": 5,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.35,
       "audience": 3140
@@ -2529,7 +2529,7 @@
     {
      "rank": 6,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.68,
       "audience": 2288
@@ -2607,7 +2607,7 @@
     {
      "rank": 12,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 1.26,
       "audience": 1312
@@ -2620,7 +2620,7 @@
     {
      "rank": 13,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.21,
       "audience": 1244
@@ -2646,7 +2646,7 @@
     {
      "rank": 15,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.21,
       "audience": 1152
@@ -2737,7 +2737,7 @@
     {
      "rank": 22,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 1.05,
       "audience": 896
@@ -2776,7 +2776,7 @@
     {
      "rank": 25,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 0.28,
       "audience": 840
@@ -2867,7 +2867,7 @@
     {
      "rank": 32,
      "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes feat. Adam Levine",
+     "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "spins": 1.47,
       "audience": 588
@@ -2899,7 +2899,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 2.52,
       "audience": 4048
@@ -2925,8 +2925,8 @@
     },
     {
      "rank": 4,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 2.38,
       "audience": 3780
@@ -2952,7 +2952,7 @@
     {
      "rank": 6,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.47,
       "audience": 2648
@@ -3030,7 +3030,7 @@
     {
      "rank": 12,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.56,
       "audience": 1404
@@ -3056,7 +3056,7 @@
     {
      "rank": 14,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.07,
       "audience": 1148
@@ -3108,7 +3108,7 @@
     {
      "rank": 18,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.07,
       "audience": 1064
@@ -3186,7 +3186,7 @@
     {
      "rank": 24,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 0.28,
       "audience": 920
@@ -3238,7 +3238,7 @@
     {
      "rank": 28,
      "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes feat. Adam Levine",
+     "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "spins": 0.7,
       "audience": 808
@@ -3277,7 +3277,7 @@
     {
      "rank": 31,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 0.07,
       "audience": 784
@@ -3303,7 +3303,7 @@
     {
      "rank": 33,
      "title": "When I Grow Up",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 1.68,
       "audience": 672
@@ -3342,7 +3342,7 @@
     {
      "rank": 36,
      "title": "Really Don't Care",
-     "artist": "Demi Lovato feat. Cher Lloyd",
+     "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
       "spins": 1.4,
       "audience": 560
@@ -3439,7 +3439,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 2.52,
       "audience": 4652
@@ -3465,8 +3465,8 @@
     },
     {
      "rank": 4,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 1.47,
       "audience": 3988
@@ -3492,7 +3492,7 @@
     {
      "rank": 6,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.96,
       "audience": 3168
@@ -3609,7 +3609,7 @@
     {
      "rank": 15,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 2.1,
       "audience": 1396
@@ -3622,7 +3622,7 @@
     {
      "rank": 16,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.21,
       "audience": 1348
@@ -3713,7 +3713,7 @@
     {
      "rank": 23,
      "title": "When I Grow Up",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 0.84,
       "audience": 940
@@ -3726,7 +3726,7 @@
     {
      "rank": 24,
      "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes feat. Adam Levine",
+     "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "spins": 0.28,
       "audience": 840
@@ -3791,7 +3791,7 @@
     {
      "rank": 29,
      "title": "Really Don't Care",
-     "artist": "Demi Lovato feat. Cher Lloyd",
+     "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
       "spins": 0.56,
       "audience": 728
@@ -3830,7 +3830,7 @@
     {
      "rank": 32,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 1.4,
       "audience": 560
@@ -3843,7 +3843,7 @@
     {
      "rank": 33,
      "title": "The Way",
-     "artist": "Ariana Grande feat. Mac Miller",
+     "artist": "Ariana Grande & Mac Miller",
      "metrics": {
       "spins": 1.4,
       "audience": 560
@@ -3947,7 +3947,7 @@
     {
      "rank": 41,
      "title": "Right There",
-     "artist": "Ariana Grande feat. Big Sean",
+     "artist": "Ariana Grande & Big Sean",
      "metrics": {
       "spins": 0.91,
       "audience": 364
@@ -3992,7 +3992,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 1.75,
       "audience": 4888
@@ -4018,8 +4018,8 @@
     },
     {
      "rank": 4,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 1.05,
       "audience": 4008
@@ -4045,7 +4045,7 @@
     {
      "rank": 6,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.4,
       "audience": 3412
@@ -4110,7 +4110,7 @@
     {
      "rank": 11,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 1.26,
       "audience": 1760
@@ -4175,7 +4175,7 @@
     {
      "rank": 16,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.07,
       "audience": 1240
@@ -4227,7 +4227,7 @@
     {
      "rank": 20,
      "title": "When I Grow Up",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 0.35,
       "audience": 988
@@ -4279,7 +4279,7 @@
     {
      "rank": 24,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.84,
       "audience": 840
@@ -4292,7 +4292,7 @@
     {
      "rank": 25,
      "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes feat. Adam Levine",
+     "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "spins": 0.07,
       "audience": 784
@@ -4304,7 +4304,7 @@
     },
     {
      "rank": 26,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 1.82,
@@ -4318,7 +4318,7 @@
     {
      "rank": 27,
      "title": "Problem",
-     "artist": "Ariana Grande feat. Iggy Azalea",
+     "artist": "Ariana Grande & Iggy Azalea",
      "metrics": {
       "spins": 1.82,
       "audience": 728
@@ -4331,7 +4331,7 @@
     {
      "rank": 28,
      "title": "Really Don't Care",
-     "artist": "Demi Lovato feat. Cher Lloyd",
+     "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
       "spins": 0.14,
       "audience": 712
@@ -4357,7 +4357,7 @@
     {
      "rank": 30,
      "title": "The Way",
-     "artist": "Ariana Grande feat. Mac Miller",
+     "artist": "Ariana Grande & Mac Miller",
      "metrics": {
       "spins": 0.42,
       "audience": 672
@@ -4422,7 +4422,7 @@
     {
      "rank": 35,
      "title": "Break Free",
-     "artist": "Ariana Grande feat. Zedd",
+     "artist": "Ariana Grande & Zedd",
      "metrics": {
       "spins": 1.54,
       "audience": 616
@@ -4539,7 +4539,7 @@
     {
      "rank": 44,
      "title": "Right There",
-     "artist": "Ariana Grande feat. Big Sean",
+     "artist": "Ariana Grande & Big Sean",
      "metrics": {
       "spins": 0.28,
       "audience": 440
@@ -4578,7 +4578,7 @@
     {
      "rank": 47,
      "title": "Wrong",
-     "artist": "ZAYN feat. Kehlani",
+     "artist": "ZAYN & Kehlani",
      "metrics": {
       "spins": 0.98,
       "audience": 392
@@ -4610,7 +4610,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 1.05,
       "audience": 4820
@@ -4636,8 +4636,8 @@
     },
     {
      "rank": 4,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.63,
       "audience": 3860
@@ -4650,7 +4650,7 @@
     {
      "rank": 5,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 0.84,
       "audience": 3408
@@ -4754,7 +4754,7 @@
     {
      "rank": 13,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.56,
       "audience": 1808
@@ -4870,7 +4870,7 @@
     },
     {
      "rank": 22,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 0.91,
@@ -4910,7 +4910,7 @@
     {
      "rank": 25,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 2.52,
       "audience": 1008
@@ -4923,7 +4923,7 @@
     {
      "rank": 26,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 0.84,
       "audience": 1004
@@ -4949,7 +4949,7 @@
     {
      "rank": 28,
      "title": "When I Grow Up",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 0.14,
       "audience": 944
@@ -4962,7 +4962,7 @@
     {
      "rank": 29,
      "title": "Problem",
-     "artist": "Ariana Grande feat. Iggy Azalea",
+     "artist": "Ariana Grande & Iggy Azalea",
      "metrics": {
       "spins": 0.63,
       "audience": 908
@@ -4975,7 +4975,7 @@
     {
      "rank": 30,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 2.24,
       "audience": 896
@@ -4988,7 +4988,7 @@
     {
      "rank": 31,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.35,
       "audience": 896
@@ -5027,7 +5027,7 @@
     {
      "rank": 34,
      "title": "Break Free",
-     "artist": "Ariana Grande feat. Zedd",
+     "artist": "Ariana Grande & Zedd",
      "metrics": {
       "spins": 0.49,
       "audience": 752
@@ -5105,7 +5105,7 @@
     {
      "rank": 40,
      "title": "The Way",
-     "artist": "Ariana Grande feat. Mac Miller",
+     "artist": "Ariana Grande & Mac Miller",
      "metrics": {
       "spins": 0.07,
       "audience": 632
@@ -5183,7 +5183,7 @@
     {
      "rank": 46,
      "title": "Wrong",
-     "artist": "ZAYN feat. Kehlani",
+     "artist": "ZAYN & Kehlani",
      "metrics": {
       "spins": 0.42,
       "audience": 520
@@ -5254,7 +5254,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 0.77,
       "audience": 4648
@@ -5306,8 +5306,8 @@
     },
     {
      "rank": 6,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.35,
       "audience": 3616
@@ -5320,7 +5320,7 @@
     {
      "rank": 7,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 0.63,
       "audience": 3320
@@ -5385,7 +5385,7 @@
     {
      "rank": 12,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 2.59,
       "audience": 1944
@@ -5398,7 +5398,7 @@
     {
      "rank": 13,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 1.96,
       "audience": 1788
@@ -5411,7 +5411,7 @@
     {
      "rank": 14,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.21,
       "audience": 1712
@@ -5423,7 +5423,7 @@
     },
     {
      "rank": 15,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 1.96,
@@ -5554,7 +5554,7 @@
     {
      "rank": 25,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 1.12,
       "audience": 1256
@@ -5645,7 +5645,7 @@
     {
      "rank": 32,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 0.21,
       "audience": 988
@@ -5723,7 +5723,7 @@
     {
      "rank": 38,
      "title": "Problem",
-     "artist": "Ariana Grande feat. Iggy Azalea",
+     "artist": "Ariana Grande & Iggy Azalea",
      "metrics": {
       "spins": 0.14,
       "audience": 872
@@ -5736,7 +5736,7 @@
     {
      "rank": 39,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.14,
       "audience": 864
@@ -5827,7 +5827,7 @@
     {
      "rank": 46,
      "title": "Break Free",
-     "artist": "Ariana Grande feat. Zedd",
+     "artist": "Ariana Grande & Zedd",
      "metrics": {
       "spins": 0.07,
       "audience": 704
@@ -5924,7 +5924,7 @@
     {
      "rank": 3,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 0.42,
       "audience": 4352
@@ -5963,8 +5963,8 @@
     },
     {
      "rank": 6,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.14,
       "audience": 3312
@@ -5977,7 +5977,7 @@
     {
      "rank": 7,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 0.35,
       "audience": 3128
@@ -6003,7 +6003,7 @@
     {
      "rank": 9,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 2.66,
       "audience": 2812
@@ -6094,7 +6094,7 @@
     {
      "rank": 16,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.98,
       "audience": 2000
@@ -6119,7 +6119,7 @@
     },
     {
      "rank": 18,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 0.98,
@@ -6146,7 +6146,7 @@
     {
      "rank": 20,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.07,
       "audience": 1568
@@ -6172,7 +6172,7 @@
     {
      "rank": 22,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.63,
       "audience": 1384
@@ -6594,7 +6594,7 @@
     {
      "rank": 4,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 1.26,
       "audience": 4420
@@ -6607,7 +6607,7 @@
     {
      "rank": 5,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 3.08,
       "audience": 4048
@@ -6646,7 +6646,7 @@
     {
      "rank": 8,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 1.82,
       "audience": 3260
@@ -6672,8 +6672,8 @@
     },
     {
      "rank": 10,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.07,
       "audience": 3008
@@ -6764,7 +6764,7 @@
     {
      "rank": 17,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.42,
       "audience": 1968
@@ -6776,7 +6776,7 @@
     },
     {
      "rank": 18,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 0.42,
@@ -6816,7 +6816,7 @@
     {
      "rank": 21,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.49,
       "audience": 1608
@@ -6868,7 +6868,7 @@
     {
      "rank": 25,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.28,
       "audience": 1356
@@ -7167,7 +7167,7 @@
     {
      "rank": 48,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.63,
       "audience": 952
@@ -7251,7 +7251,7 @@
     {
      "rank": 4,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.89,
       "audience": 4400
@@ -7290,7 +7290,7 @@
     {
      "rank": 7,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 0.77,
       "audience": 4284
@@ -7302,8 +7302,8 @@
     },
     {
      "rank": 8,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 2.52,
       "audience": 3716
@@ -7316,7 +7316,7 @@
     {
      "rank": 9,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 1.33,
       "audience": 3468
@@ -7381,7 +7381,7 @@
     {
      "rank": 14,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 1.82,
       "audience": 2500
@@ -7432,7 +7432,7 @@
     },
     {
      "rank": 18,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 0.14,
@@ -7485,7 +7485,7 @@
     {
      "rank": 22,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.21,
       "audience": 1532
@@ -7575,7 +7575,7 @@
     },
     {
      "rank": 29,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "metrics": {
       "spins": 1.12,
@@ -7602,7 +7602,7 @@
     {
      "rank": 31,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.07,
       "audience": 1248
@@ -7797,7 +7797,7 @@
     {
      "rank": 46,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "metrics": {
       "spins": 1.96,
       "audience": 984
@@ -7836,7 +7836,7 @@
     {
      "rank": 49,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.28,
       "audience": 968
@@ -7933,7 +7933,7 @@
     {
      "rank": 6,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.61,
       "audience": 4604
@@ -7946,7 +7946,7 @@
     {
      "rank": 7,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 0.42,
       "audience": 4024
@@ -7958,8 +7958,8 @@
     },
     {
      "rank": 8,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 1.54,
       "audience": 3960
@@ -7972,7 +7972,7 @@
     {
      "rank": 9,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 1.26,
       "audience": 3624
@@ -7998,7 +7998,7 @@
     {
      "rank": 11,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.91,
       "audience": 2616
@@ -8167,7 +8167,7 @@
     {
      "rank": 24,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "metrics": {
       "spins": 1.4,
       "audience": 1444
@@ -8180,7 +8180,7 @@
     {
      "rank": 25,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.07,
       "audience": 1408
@@ -8231,7 +8231,7 @@
     },
     {
      "rank": 29,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "metrics": {
       "spins": 0.49,
@@ -8589,7 +8589,7 @@
     {
      "rank": 6,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 2.94,
       "audience": 4796
@@ -8602,7 +8602,7 @@
     {
      "rank": 7,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.4,
       "audience": 4704
@@ -8614,8 +8614,8 @@
     },
     {
      "rank": 8,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 1.05,
       "audience": 3984
@@ -8628,7 +8628,7 @@
     {
      "rank": 9,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 0.98,
       "audience": 3652
@@ -8654,7 +8654,7 @@
     {
      "rank": 11,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.42,
       "audience": 2524
@@ -8719,7 +8719,7 @@
     {
      "rank": 16,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 2.24,
       "audience": 2164
@@ -8810,7 +8810,7 @@
     {
      "rank": 23,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "metrics": {
       "spins": 1.05,
       "audience": 1720
@@ -8862,7 +8862,7 @@
     {
      "rank": 27,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 2.1,
       "audience": 1596
@@ -8888,7 +8888,7 @@
     {
      "rank": 29,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 1.54,
       "audience": 1424
@@ -8939,7 +8939,7 @@
     },
     {
      "rank": 33,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "metrics": {
       "spins": 0.21,
@@ -9219,7 +9219,7 @@
     {
      "rank": 4,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 2.03,
       "audience": 5128
@@ -9258,7 +9258,7 @@
     {
      "rank": 7,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.05,
       "audience": 4652
@@ -9270,8 +9270,8 @@
     },
     {
      "rank": 8,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.63,
       "audience": 3836
@@ -9297,7 +9297,7 @@
     {
      "rank": 10,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 0.56,
       "audience": 3512
@@ -9310,7 +9310,7 @@
     {
      "rank": 11,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 1.33,
       "audience": 2480
@@ -9336,7 +9336,7 @@
     {
      "rank": 13,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.14,
       "audience": 2328
@@ -9453,7 +9453,7 @@
     {
      "rank": 22,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 1.05,
       "audience": 1856
@@ -9466,7 +9466,7 @@
     {
      "rank": 23,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "metrics": {
       "spins": 0.63,
       "audience": 1800
@@ -9505,7 +9505,7 @@
     {
      "rank": 26,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.91,
       "audience": 1644
@@ -9595,7 +9595,7 @@
     },
     {
      "rank": 33,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "metrics": {
       "spins": 0.07,
@@ -9726,7 +9726,7 @@
     {
      "rank": 43,
      "title": "Jet Black Heart",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.49,
       "audience": 752
@@ -9752,7 +9752,7 @@
     {
      "rank": 45,
      "title": "Coração com Buraquinhos",
-     "artist": "Chiquititas 2013",
+     "artist": "Chiquititas",
      "metrics": {
       "spins": 1.82,
       "audience": 728
@@ -9875,7 +9875,7 @@
     {
      "rank": 4,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 1.47,
       "audience": 5204
@@ -9914,7 +9914,7 @@
     {
      "rank": 7,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 0.77,
       "audience": 4496
@@ -9926,8 +9926,8 @@
     },
     {
      "rank": 8,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.35,
       "audience": 3592
@@ -9953,7 +9953,7 @@
     {
      "rank": 10,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 0.21,
       "audience": 3244
@@ -9966,7 +9966,7 @@
     {
      "rank": 11,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.84,
       "audience": 2568
@@ -10083,7 +10083,7 @@
     {
      "rank": 20,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.49,
       "audience": 1868
@@ -10122,7 +10122,7 @@
     {
      "rank": 23,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 2.38,
       "audience": 1772
@@ -10148,7 +10148,7 @@
     {
      "rank": 25,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "metrics": {
       "spins": 0.28,
       "audience": 1732
@@ -10161,7 +10161,7 @@
     {
      "rank": 26,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.56,
       "audience": 1704
@@ -10330,7 +10330,7 @@
     {
      "rank": 39,
      "title": "Coração com Buraquinhos",
-     "artist": "Chiquititas 2013",
+     "artist": "Chiquititas",
      "metrics": {
       "spins": 0.91,
       "audience": 1020
@@ -10408,7 +10408,7 @@
     {
      "rank": 45,
      "title": "Jet Black Heart",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.07,
       "audience": 704
@@ -10460,7 +10460,7 @@
     {
      "rank": 49,
      "title": "Hey Everybody!",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.07,
       "audience": 588
@@ -10531,7 +10531,7 @@
     {
      "rank": 4,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 2.94,
       "audience": 5860
@@ -10570,7 +10570,7 @@
     {
      "rank": 7,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 2.24,
       "audience": 4944
@@ -10595,8 +10595,8 @@
     },
     {
      "rank": 9,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.14,
       "audience": 3288
@@ -10609,7 +10609,7 @@
     {
      "rank": 10,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 0.07,
       "audience": 2948
@@ -10648,7 +10648,7 @@
     {
      "rank": 13,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.63,
       "audience": 2564
@@ -10700,7 +10700,7 @@
     {
      "rank": 17,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 1.19,
       "audience": 2072
@@ -10804,7 +10804,7 @@
     {
      "rank": 25,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.21,
       "audience": 1764
@@ -10830,7 +10830,7 @@
     {
      "rank": 27,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "metrics": {
       "spins": 0.35,
       "audience": 1700
@@ -10869,7 +10869,7 @@
     {
      "rank": 30,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.21,
       "audience": 1616
@@ -11012,7 +11012,7 @@
     {
      "rank": 41,
      "title": "Coração com Buraquinhos",
-     "artist": "Chiquititas 2013",
+     "artist": "Chiquititas",
      "metrics": {
       "spins": 0.42,
       "audience": 1084
@@ -11064,7 +11064,7 @@
     {
      "rank": 45,
      "title": "Strangers",
-     "artist": "Halsey feat. Lauren Jauregui",
+     "artist": "Halsey & Lauren Jauregui",
      "metrics": {
       "spins": 2.38,
       "audience": 952
@@ -11090,7 +11090,7 @@
     {
      "rank": 47,
      "title": "Strip That Down",
-     "artist": "Liam Payne feat. Quavo",
+     "artist": "Liam Payne & Quavo",
      "metrics": {
       "spins": 2.24,
       "audience": 896
@@ -11129,7 +11129,7 @@
     {
      "rank": 50,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 0.98,
       "audience": 816
@@ -11187,7 +11187,7 @@
     {
      "rank": 4,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 2.24,
       "audience": 6172
@@ -11200,7 +11200,7 @@
     {
      "rank": 5,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.82,
       "audience": 5176
@@ -11290,8 +11290,8 @@
     },
     {
      "rank": 12,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "spins": 0.07,
       "audience": 2988
@@ -11317,7 +11317,7 @@
     {
      "rank": 14,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.28,
       "audience": 2420
@@ -11382,7 +11382,7 @@
     {
      "rank": 19,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.7,
       "audience": 2144
@@ -11460,7 +11460,7 @@
     {
      "rank": 25,
      "title": "Down",
-     "artist": "Fifth Harmony feat. Gucci Mane",
+     "artist": "Fifth Harmony & Gucci Mane",
      "metrics": {
       "spins": 4.62,
       "audience": 1848
@@ -11473,7 +11473,7 @@
     {
      "rank": 26,
      "title": "Strangers",
-     "artist": "Halsey feat. Lauren Jauregui",
+     "artist": "Halsey & Lauren Jauregui",
      "metrics": {
       "spins": 2.24,
       "audience": 1752
@@ -11538,7 +11538,7 @@
     {
      "rank": 31,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "spins": 0.07,
       "audience": 1616
@@ -11551,7 +11551,7 @@
     {
      "rank": 32,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "metrics": {
       "spins": 0.14,
       "audience": 1588
@@ -11577,7 +11577,7 @@
     {
      "rank": 34,
      "title": "Sua Cara",
-     "artist": "Major Lazer feat. Anitta & Pabllo Vittar",
+     "artist": "Major Lazer, Anitta & Pabllo Vittar",
      "metrics": {
       "spins": 3.78,
       "audience": 1512
@@ -11590,7 +11590,7 @@
     {
      "rank": 35,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.07,
       "audience": 1484
@@ -11616,7 +11616,7 @@
     {
      "rank": 37,
      "title": "Strip That Down",
-     "artist": "Liam Payne feat. Quavo",
+     "artist": "Liam Payne & Quavo",
      "metrics": {
       "spins": 1.12,
       "audience": 1256
@@ -11746,7 +11746,7 @@
     {
      "rank": 47,
      "title": "Coração com Buraquinhos",
-     "artist": "Chiquititas 2013",
+     "artist": "Chiquititas",
      "metrics": {
       "spins": 0.14,
       "audience": 1032
@@ -11843,7 +11843,7 @@
     {
      "rank": 4,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 1.61,
       "audience": 6200
@@ -11869,7 +11869,7 @@
     {
      "rank": 6,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 1.33,
       "audience": 5192
@@ -11947,7 +11947,7 @@
     {
      "rank": 12,
      "title": "Down",
-     "artist": "Fifth Harmony feat. Gucci Mane",
+     "artist": "Fifth Harmony & Gucci Mane",
      "metrics": {
       "spins": 3.15,
       "audience": 2924
@@ -11986,7 +11986,7 @@
     {
      "rank": 15,
      "title": "Strangers",
-     "artist": "Halsey feat. Lauren Jauregui",
+     "artist": "Halsey & Lauren Jauregui",
      "metrics": {
       "spins": 2.1,
       "audience": 2416
@@ -11999,7 +11999,7 @@
     {
      "rank": 16,
      "title": "Sua Cara",
-     "artist": "Major Lazer feat. Anitta & Pabllo Vittar",
+     "artist": "Major Lazer, Anitta & Pabllo Vittar",
      "metrics": {
       "spins": 2.38,
       "audience": 2312
@@ -12038,7 +12038,7 @@
     {
      "rank": 19,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.07,
       "audience": 2208
@@ -12090,7 +12090,7 @@
     {
      "rank": 23,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.28,
       "audience": 2040
@@ -12207,7 +12207,7 @@
     {
      "rank": 32,
      "title": "Strip That Down",
-     "artist": "Liam Payne feat. Quavo",
+     "artist": "Liam Payne & Quavo",
      "metrics": {
       "spins": 0.63,
       "audience": 1384
@@ -12415,7 +12415,7 @@
     {
      "rank": 48,
      "title": "Swish Swish",
-     "artist": "Katy Perry feat. Nicki Minaj",
+     "artist": "Katy Perry & Nicki Minaj",
      "metrics": {
       "spins": 2.24,
       "audience": 896
@@ -12441,7 +12441,7 @@
     {
      "rank": 50,
      "title": "Nosso Amor É Assim",
-     "artist": "Leandro",
+     "artist": "Leandro Lopes",
      "metrics": {
       "spins": 0.28,
       "audience": 864
@@ -12512,7 +12512,7 @@
     {
      "rank": 5,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
       "spins": 0.98,
       "audience": 5972
@@ -12525,7 +12525,7 @@
     {
      "rank": 6,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
       "spins": 0.77,
       "audience": 4980
@@ -12590,7 +12590,7 @@
     {
      "rank": 11,
      "title": "Down",
-     "artist": "Fifth Harmony feat. Gucci Mane",
+     "artist": "Fifth Harmony & Gucci Mane",
      "metrics": {
       "spins": 3.78,
       "audience": 4144
@@ -12629,7 +12629,7 @@
     {
      "rank": 14,
      "title": "Strangers",
-     "artist": "Halsey feat. Lauren Jauregui",
+     "artist": "Halsey & Lauren Jauregui",
      "metrics": {
       "spins": 2.52,
       "audience": 3184
@@ -12642,7 +12642,7 @@
     {
      "rank": 15,
      "title": "Sua Cara",
-     "artist": "Major Lazer feat. Anitta & Pabllo Vittar",
+     "artist": "Major Lazer, Anitta & Pabllo Vittar",
      "metrics": {
       "spins": 1.47,
       "audience": 2668
@@ -12772,7 +12772,7 @@
     {
      "rank": 25,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.07,
       "audience": 1864
@@ -12837,7 +12837,7 @@
     {
      "rank": 30,
      "title": "Strip That Down",
-     "artist": "Liam Payne feat. Quavo",
+     "artist": "Liam Payne & Quavo",
      "metrics": {
       "spins": 0.28,
       "audience": 1356
@@ -12928,7 +12928,7 @@
     {
      "rank": 37,
      "title": "Swish Swish",
-     "artist": "Katy Perry feat. Nicki Minaj",
+     "artist": "Katy Perry & Nicki Minaj",
      "metrics": {
       "spins": 0.77,
       "audience": 1116
@@ -13032,7 +13032,7 @@
     {
      "rank": 45,
      "title": "Power",
-     "artist": "Little Mix feat. Stormzy",
+     "artist": "Little Mix & Stormzy",
      "metrics": {
       "spins": 2.38,
       "audience": 952
@@ -13045,7 +13045,7 @@
     {
      "rank": 46,
      "title": "Chained to the Rhythm",
-     "artist": "Katy Perry feat. Skip Marley",
+     "artist": "Katy Perry & Skip Marley",
      "metrics": {
       "spins": 0.63,
       "audience": 908
@@ -13084,7 +13084,7 @@
     {
      "rank": 49,
      "title": "Nosso Amor É Assim",
-     "artist": "Leandro",
+     "artist": "Leandro Lopes",
      "metrics": {
       "spins": 0.07,
       "audience": 804
@@ -13392,10 +13392,10 @@
      "rank": 22,
      "title": "Bad Things (with Camila Cabello)",
      "artist": "mgk",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 22,
-     "weeks": 1,
+     "peak": 3,
+     "weeks": 23,
      "metrics": {
       "spins": 1,
       "audience": 500
@@ -13574,10 +13574,10 @@
      "rank": 36,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 36,
-     "weeks": 1,
+     "peak": 20,
+     "weeks": 5,
      "metrics": {
       "spins": 0,
       "audience": 250
@@ -14013,8 +14013,8 @@
      "artist": "mgk",
      "movement": "↓7",
      "last_week": 22,
-     "peak": 22,
-     "weeks": 2,
+     "peak": 3,
+     "weeks": 24,
      "metrics": {
       "spins": 0,
       "audience": 825
@@ -14437,8 +14437,8 @@
      "artist": "mgk",
      "movement": "↑8",
      "last_week": 29,
-     "peak": 21,
-     "weeks": 3,
+     "peak": 3,
+     "weeks": 25,
      "metrics": {
       "spins": 1,
       "audience": 2024
@@ -14991,8 +14991,8 @@
      "artist": "mgk",
      "movement": "↓2",
      "last_week": 21,
-     "peak": 21,
-     "weeks": 4,
+     "peak": 3,
+     "weeks": 26,
      "metrics": {
       "spins": 1,
       "audience": 3282
@@ -15544,8 +15544,8 @@
      "artist": "mgk",
      "movement": "↓2",
      "last_week": 23,
-     "peak": 21,
-     "weeks": 5,
+     "peak": 3,
+     "weeks": 27,
      "metrics": {
       "spins": 1,
       "audience": 4050
@@ -16059,8 +16059,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 25,
-     "peak": 21,
-     "weeks": 6,
+     "peak": 3,
+     "weeks": 28,
      "metrics": {
       "spins": 1,
       "audience": 4967
@@ -16587,8 +16587,8 @@
      "artist": "mgk",
      "movement": "0",
      "last_week": 24,
-     "peak": 21,
-     "weeks": 7,
+     "peak": 3,
+     "weeks": 29,
      "metrics": {
       "spins": 1,
       "audience": 5461
@@ -17102,8 +17102,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 24,
-     "peak": 21,
-     "weeks": 8,
+     "peak": 3,
+     "weeks": 30,
      "metrics": {
       "spins": 1,
       "audience": 5659
@@ -17669,8 +17669,8 @@
      "artist": "mgk",
      "movement": "↓3",
      "last_week": 23,
-     "peak": 21,
-     "weeks": 9,
+     "peak": 3,
+     "weeks": 31,
      "metrics": {
       "spins": 1,
       "audience": 5900
@@ -18210,8 +18210,8 @@
      "artist": "mgk",
      "movement": "↓1",
      "last_week": 26,
-     "peak": 21,
-     "weeks": 10,
+     "peak": 3,
+     "weeks": 32,
      "metrics": {
       "spins": 1,
       "audience": 5916
@@ -18712,8 +18712,8 @@
      "artist": "mgk",
      "movement": "↑2",
      "last_week": 27,
-     "peak": 21,
-     "weeks": 11,
+     "peak": 3,
+     "weeks": 33,
      "metrics": {
       "spins": 1,
       "audience": 6279
@@ -19278,8 +19278,8 @@
      "artist": "mgk",
      "movement": "↓3",
      "last_week": 25,
-     "peak": 21,
-     "weeks": 12,
+     "peak": 3,
+     "weeks": 34,
      "metrics": {
       "spins": 1,
       "audience": 6617
@@ -19792,8 +19792,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 28,
-     "peak": 21,
-     "weeks": 13,
+     "peak": 3,
+     "weeks": 35,
      "metrics": {
       "spins": 1,
       "audience": 6679
@@ -20320,8 +20320,8 @@
      "artist": "mgk",
      "movement": "0",
      "last_week": 27,
-     "peak": 21,
-     "weeks": 14,
+     "peak": 3,
+     "weeks": 36,
      "metrics": {
       "spins": 1,
       "audience": 6805
@@ -20835,8 +20835,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 27,
-     "peak": 21,
-     "weeks": 15,
+     "peak": 3,
+     "weeks": 37,
      "metrics": {
       "spins": 1,
       "audience": 6719
@@ -21376,8 +21376,8 @@
      "artist": "mgk",
      "movement": "↓1",
      "last_week": 26,
-     "peak": 21,
-     "weeks": 16,
+     "peak": 3,
+     "weeks": 38,
      "metrics": {
       "spins": 0,
       "audience": 6493
@@ -21851,8 +21851,8 @@
      "artist": "mgk",
      "movement": "↑4",
      "last_week": 27,
-     "peak": 21,
-     "weeks": 17,
+     "peak": 3,
+     "weeks": 39,
      "metrics": {
       "spins": 3,
       "audience": 8929
@@ -22327,8 +22327,8 @@
      "artist": "mgk",
      "movement": "↑4",
      "last_week": 23,
-     "peak": 19,
-     "weeks": 18,
+     "peak": 3,
+     "weeks": 40,
      "metrics": {
       "spins": 2,
       "audience": 10349
@@ -22842,8 +22842,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 19,
-     "peak": 18,
-     "weeks": 19,
+     "peak": 3,
+     "weeks": 41,
      "metrics": {
       "spins": 2,
       "audience": 11549
@@ -23370,8 +23370,8 @@
      "artist": "mgk",
      "movement": "0",
      "last_week": 18,
-     "peak": 18,
-     "weeks": 20,
+     "peak": 3,
+     "weeks": 42,
      "metrics": {
       "spins": 3,
       "audience": 13071
@@ -23859,8 +23859,8 @@
      "artist": "mgk",
      "movement": "↑3",
      "last_week": 18,
-     "peak": 15,
-     "weeks": 21,
+     "peak": 3,
+     "weeks": 43,
      "metrics": {
       "spins": 3,
       "audience": 14771
@@ -24361,8 +24361,8 @@
      "artist": "mgk",
      "movement": "↑2",
      "last_week": 15,
-     "peak": 13,
-     "weeks": 22,
+     "peak": 3,
+     "weeks": 44,
      "metrics": {
       "spins": 4,
       "audience": 17549
@@ -24810,8 +24810,8 @@
      "artist": "mgk",
      "movement": "↑6",
      "last_week": 13,
-     "peak": 7,
-     "weeks": 23,
+     "peak": 3,
+     "weeks": 45,
      "metrics": {
       "spins": 5,
       "audience": 21236
@@ -25325,8 +25325,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 7,
-     "peak": 6,
-     "weeks": 24,
+     "peak": 3,
+     "weeks": 46,
      "metrics": {
       "spins": 5,
       "audience": 23694
@@ -25839,8 +25839,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 6,
-     "peak": 5,
-     "weeks": 25,
+     "peak": 3,
+     "weeks": 47,
      "metrics": {
       "spins": 4,
       "audience": 25010
@@ -26392,8 +26392,8 @@
      "artist": "mgk",
      "movement": "↓2",
      "last_week": 5,
-     "peak": 5,
-     "weeks": 26,
+     "peak": 3,
+     "weeks": 48,
      "metrics": {
       "spins": 3,
       "audience": 25523
@@ -26959,8 +26959,8 @@
      "artist": "mgk",
      "movement": "↓3",
      "last_week": 7,
-     "peak": 5,
-     "weeks": 27,
+     "peak": 3,
+     "weeks": 49,
      "metrics": {
       "spins": 2,
       "audience": 25232
@@ -27486,8 +27486,8 @@
      "artist": "mgk",
      "movement": "0",
      "last_week": 10,
-     "peak": 5,
-     "weeks": 28,
+     "peak": 3,
+     "weeks": 50,
      "metrics": {
       "spins": 3,
       "audience": 25904
