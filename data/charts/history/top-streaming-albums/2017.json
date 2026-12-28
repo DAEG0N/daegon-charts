@@ -257,8 +257,8 @@
     },
     {
      "rank": 9,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 8080
      },
@@ -400,8 +400,8 @@
     },
     {
      "rank": 9,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 12240
      },
@@ -543,8 +543,8 @@
     },
     {
      "rank": 9,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 14320
      },
@@ -702,7 +702,7 @@
     {
      "rank": 7,
      "title": "TINI (Martina Stoessel)",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "streams": 27040
      },
@@ -746,8 +746,8 @@
     },
     {
      "rank": 10,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 15360
      },
@@ -762,7 +762,7 @@
     {
      "rank": 11,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 15080
      },
@@ -919,7 +919,7 @@
     {
      "rank": 6,
      "title": "TINI (Martina Stoessel)",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "streams": 34080
      },
@@ -950,7 +950,7 @@
     {
      "rank": 8,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 24720
      },
@@ -1024,8 +1024,8 @@
     },
     {
      "rank": 13,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 7800
      },
@@ -1091,7 +1091,7 @@
     {
      "rank": 4,
      "title": "TINI (Martina Stoessel)",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "streams": 36680
      },
@@ -1152,7 +1152,7 @@
     {
      "rank": 8,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 29640
      },
@@ -1294,7 +1294,7 @@
     {
      "rank": 5,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 32240
      },
@@ -1543,7 +1543,7 @@
     {
      "rank": 9,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 18720
      },
@@ -1821,7 +1821,7 @@
     {
      "rank": 13,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 10160
      },
@@ -2084,7 +2084,7 @@
     },
     {
      "rank": 16,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 7280
@@ -2272,7 +2272,7 @@
     },
     {
      "rank": 12,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 11160
@@ -2414,7 +2414,7 @@
     },
     {
      "rank": 6,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 38760
@@ -2444,7 +2444,7 @@
     },
     {
      "rank": 8,
-     "title": "Wings",
+     "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "streams": 35360
@@ -2678,7 +2678,7 @@
     },
     {
      "rank": 5,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 48360
@@ -2723,7 +2723,7 @@
     },
     {
      "rank": 8,
-     "title": "Wings",
+     "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "streams": 46800
@@ -2768,7 +2768,7 @@
     },
     {
      "rank": 11,
-     "title": "Four",
+     "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "streams": 42120
@@ -2858,7 +2858,7 @@
     },
     {
      "rank": 17,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "streams": 32480
@@ -3062,7 +3062,7 @@
     },
     {
      "rank": 7,
-     "title": "Four",
+     "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "streams": 62680
@@ -3092,7 +3092,7 @@
     },
     {
      "rank": 9,
-     "title": "Wings",
+     "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "streams": 50960
@@ -3137,7 +3137,7 @@
     },
     {
      "rank": 12,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 45240
@@ -3182,7 +3182,7 @@
     },
     {
      "rank": 15,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "streams": 42120
@@ -3416,7 +3416,7 @@
     },
     {
      "rank": 7,
-     "title": "Four",
+     "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "streams": 68120
@@ -3476,7 +3476,7 @@
     },
     {
      "rank": 11,
-     "title": "Wings",
+     "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "streams": 52000
@@ -3536,7 +3536,7 @@
     },
     {
      "rank": 15,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "streams": 45760
@@ -3581,7 +3581,7 @@
     },
     {
      "rank": 18,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 42400
@@ -3845,7 +3845,7 @@
     },
     {
      "rank": 7,
-     "title": "Four",
+     "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "streams": 69680
@@ -3920,7 +3920,7 @@
     },
     {
      "rank": 12,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "streams": 46280
@@ -3995,7 +3995,7 @@
     },
     {
      "rank": 17,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
       "streams": 35880
@@ -4131,7 +4131,7 @@
     },
     {
      "rank": 26,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "streams": 15360
@@ -4147,7 +4147,7 @@
     {
      "rank": 27,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 8320
      },
@@ -4303,7 +4303,7 @@
     },
     {
      "rank": 10,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
       "streams": 46560
@@ -4364,7 +4364,7 @@
     {
      "rank": 14,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 42640
      },
@@ -4627,7 +4627,7 @@
     {
      "rank": 7,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 54320
      },
@@ -4656,7 +4656,7 @@
     },
     {
      "rank": 9,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
       "streams": 50440
@@ -4912,8 +4912,8 @@
     },
     {
      "rank": 26,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 7280
      },
@@ -4980,7 +4980,7 @@
     {
      "rank": 4,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 59280
      },
@@ -5009,7 +5009,7 @@
     },
     {
      "rank": 6,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
       "streams": 50960
@@ -5145,8 +5145,8 @@
     },
     {
      "rank": 15,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 11160
      },
@@ -5243,7 +5243,7 @@
     {
      "rank": 5,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 52280
      },
@@ -5347,8 +5347,8 @@
     },
     {
      "rank": 12,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 13240
      },
@@ -5581,7 +5581,7 @@
     {
      "rank": 11,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 18720
      },
@@ -5595,8 +5595,8 @@
     },
     {
      "rank": 12,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 14320
      },
@@ -5828,8 +5828,8 @@
     },
     {
      "rank": 12,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "streams": 7560
      },
@@ -5844,7 +5844,7 @@
     {
      "rank": 13,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "streams": 7560
      },
@@ -6550,15 +6550,15 @@
      "rank": 33,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 33,
-     "weeks": 1,
+     "peak": 8,
+     "weeks": 5,
      "metrics": {
       "streams": 1000
      },
      "totals": {
-      "streams": 1000
+      "streams": 186120
      }
     },
     {
@@ -8052,15 +8052,15 @@
      "rank": 48,
      "title": "C' est La Vie",
      "artist": "Rouge",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 48,
-     "weeks": 1,
+     "peak": 5,
+     "weeks": 8,
      "metrics": {
       "streams": 1000
      },
      "totals": {
-      "streams": 1000
+      "streams": 209560
      }
     },
     {
@@ -9558,13 +9558,13 @@
      "artist": "Rouge",
      "movement": "RE",
      "last_week": null,
-     "peak": 47,
-     "weeks": 2,
+     "peak": 5,
+     "weeks": 9,
      "metrics": {
       "streams": 1000
      },
      "totals": {
-      "streams": 2000
+      "streams": 210560
      }
     },
     {
@@ -11566,15 +11566,15 @@
      "rank": 29,
      "title": "As 20 +",
      "artist": "Calcinha Preta",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 29,
-     "weeks": 1,
+     "peak": 6,
+     "weeks": 5,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 6000
+      "streams": 189840
      }
     },
     {
@@ -12251,13 +12251,13 @@
      "artist": "Calcinha Preta",
      "movement": "↑",
      "last_week": 29,
-     "peak": 24,
-     "weeks": 2,
+     "peak": 6,
+     "weeks": 6,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 12000
+      "streams": 195840
      }
     },
     {
@@ -13057,13 +13057,13 @@
      "artist": "Calcinha Preta",
      "movement": "↓",
      "last_week": 24,
-     "peak": 24,
-     "weeks": 3,
+     "peak": 6,
+     "weeks": 7,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 18000
+      "streams": 201840
      }
     },
     {
@@ -14762,13 +14762,13 @@
      "artist": "Rouge",
      "movement": "RE",
      "last_week": null,
-     "peak": 39,
-     "weeks": 3,
+     "peak": 5,
+     "weeks": 10,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 5000
+      "streams": 213560
      }
     },
     {
@@ -15282,13 +15282,13 @@
      "artist": "Rouge",
      "movement": "↑",
      "last_week": 39,
-     "peak": 23,
-     "weeks": 4,
+     "peak": 5,
+     "weeks": 11,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 10000
+      "streams": 218560
      }
     },
     {
@@ -16044,13 +16044,13 @@
      "artist": "Rouge",
      "movement": "0",
      "last_week": 23,
-     "peak": 23,
-     "weeks": 5,
+     "peak": 5,
+     "weeks": 12,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 15000
+      "streams": 223560
      }
     },
     {
@@ -16791,13 +16791,13 @@
      "artist": "Rouge",
      "movement": "↑",
      "last_week": 23,
-     "peak": 22,
-     "weeks": 6,
+     "peak": 5,
+     "weeks": 13,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 20000
+      "streams": 228560
      }
     },
     {
@@ -17792,13 +17792,13 @@
      "artist": "Rouge",
      "movement": "↓",
      "last_week": 22,
-     "peak": 22,
-     "weeks": 7,
+     "peak": 5,
+     "weeks": 14,
      "metrics": {
       "streams": 2000
      },
      "totals": {
-      "streams": 22000
+      "streams": 230560
      }
     },
     {
@@ -19435,13 +19435,13 @@
      "artist": "Rouge",
      "movement": "RE",
      "last_week": null,
-     "peak": 22,
-     "weeks": 8,
+     "peak": 5,
+     "weeks": 15,
      "metrics": {
       "streams": 2000
      },
      "totals": {
-      "streams": 24000
+      "streams": 232560
      }
     },
     {
@@ -20182,28 +20182,28 @@
      "artist": "Rouge",
      "movement": "↑",
      "last_week": 46,
-     "peak": 22,
-     "weeks": 9,
+     "peak": 5,
+     "weeks": 16,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 27000
+      "streams": 235560
      }
     },
     {
      "rank": 46,
      "title": "Chiquititas",
      "artist": "Chiquititas",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 46,
-     "weeks": 1,
+     "peak": 9,
+     "weeks": 11,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 3000
+      "streams": 114360
      }
     },
     {
@@ -21019,13 +21019,13 @@
      "artist": "Rouge",
      "movement": "↓",
      "last_week": 45,
-     "peak": 22,
-     "weeks": 10,
+     "peak": 5,
+     "weeks": 17,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 30000
+      "streams": 238560
      }
     }
    ]
@@ -21735,13 +21735,13 @@
      "artist": "Rouge",
      "movement": "↑",
      "last_week": 50,
-     "peak": 22,
-     "weeks": 11,
+     "peak": 5,
+     "weeks": 18,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 33000
+      "streams": 241560
      }
     },
     {
@@ -21750,13 +21750,13 @@
      "artist": "Chiquititas",
      "movement": "RE",
      "last_week": null,
-     "peak": 46,
-     "weeks": 2,
+     "peak": 9,
+     "weeks": 12,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 6000
+      "streams": 117360
      }
     },
     {
@@ -24065,13 +24065,13 @@
      "artist": "BTS",
      "movement": "RE",
      "last_week": null,
-     "peak": 33,
-     "weeks": 2,
+     "peak": 8,
+     "weeks": 6,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 7000
+      "streams": 192120
      }
     }
    ]
@@ -24498,13 +24498,13 @@
      "artist": "Rouge",
      "movement": "RE",
      "last_week": null,
-     "peak": 22,
-     "weeks": 12,
+     "peak": 5,
+     "weeks": 19,
      "metrics": {
       "streams": 13000
      },
      "totals": {
-      "streams": 46000
+      "streams": 254560
      }
     },
     {
@@ -25232,13 +25232,13 @@
      "artist": "Rouge",
      "movement": "↑",
      "last_week": 28,
-     "peak": 22,
-     "weeks": 13,
+     "peak": 5,
+     "weeks": 20,
      "metrics": {
       "streams": 13000
      },
      "totals": {
-      "streams": 59000
+      "streams": 267560
      }
     },
     {
@@ -26072,13 +26072,13 @@
      "artist": "Rouge",
      "movement": "↓",
      "last_week": 26,
-     "peak": 22,
-     "weeks": 14,
+     "peak": 5,
+     "weeks": 21,
      "metrics": {
       "streams": 13000
      },
      "totals": {
-      "streams": 72000
+      "streams": 280560
      }
     },
     {
@@ -26714,13 +26714,13 @@
      "artist": "Rouge",
      "movement": "↑",
      "last_week": 31,
-     "peak": 22,
-     "weeks": 15,
+     "peak": 5,
+     "weeks": 22,
      "metrics": {
       "streams": 14000
      },
      "totals": {
-      "streams": 86000
+      "streams": 294560
      }
     },
     {

@@ -197,8 +197,8 @@
     },
     {
      "rank": 5,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "sales": 14240
      },
@@ -355,8 +355,8 @@
     },
     {
      "rank": 6,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "sales": 7360
      },
@@ -559,8 +559,8 @@
     },
     {
      "rank": 10,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "sales": 3680
      },
@@ -610,7 +610,7 @@
     {
      "rank": 1,
      "title": "TINI (Martina Stoessel)",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "sales": 47840
      },
@@ -641,7 +641,7 @@
     {
      "rank": 3,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 26680
      },
@@ -794,8 +794,8 @@
     },
     {
      "rank": 13,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "sales": 1840
      },
@@ -831,7 +831,7 @@
     {
      "rank": 2,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 17000
      },
@@ -862,7 +862,7 @@
     {
      "rank": 4,
      "title": "TINI (Martina Stoessel)",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "sales": 12400
      },
@@ -1069,7 +1069,7 @@
     {
      "rank": 5,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 8720
      },
@@ -1131,7 +1131,7 @@
     {
      "rank": 9,
      "title": "TINI (Martina Stoessel)",
-     "artist": "TINI",
+     "artist": "Tini",
      "metrics": {
       "sales": 4600
      },
@@ -1308,7 +1308,7 @@
     {
      "rank": 8,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 4600
      },
@@ -1529,7 +1529,7 @@
     {
      "rank": 11,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 2760
      },
@@ -1750,7 +1750,7 @@
     {
      "rank": 13,
      "title": "5 Seconds of Summer",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 1840
      },
@@ -1877,7 +1877,7 @@
     },
     {
      "rank": 8,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 12880
@@ -2144,7 +2144,7 @@
     },
     {
      "rank": 10,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 6880
@@ -2242,7 +2242,7 @@
     },
     {
      "rank": 2,
-     "title": "Wings",
+     "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "sales": 62560
@@ -2303,7 +2303,7 @@
     },
     {
      "rank": 6,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 48760
@@ -2568,7 +2568,7 @@
     },
     {
      "rank": 5,
-     "title": "Four",
+     "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "sales": 74520
@@ -2583,7 +2583,7 @@
     },
     {
      "rank": 6,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "sales": 57520
@@ -2659,7 +2659,7 @@
     },
     {
      "rank": 11,
-     "title": "Wings",
+     "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "sales": 20240
@@ -2689,7 +2689,7 @@
     },
     {
      "rank": 13,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 17000
@@ -2954,7 +2954,7 @@
     },
     {
      "rank": 9,
-     "title": "Four",
+     "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "sales": 36320
@@ -2984,7 +2984,7 @@
     },
     {
      "rank": 11,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "sales": 17000
@@ -3061,7 +3061,7 @@
     },
     {
      "rank": 16,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 7360
@@ -3076,7 +3076,7 @@
     },
     {
      "rank": 17,
-     "title": "Wings",
+     "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "sales": 7360
@@ -3429,7 +3429,7 @@
     },
     {
      "rank": 18,
-     "title": "Four",
+     "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "sales": 9640
@@ -3476,7 +3476,7 @@
     },
     {
      "rank": 21,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "sales": 6440
@@ -3521,7 +3521,7 @@
     },
     {
      "rank": 24,
-     "title": "C'est La Vie",
+     "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 1840
@@ -3536,7 +3536,7 @@
     },
     {
      "rank": 25,
-     "title": "Wings",
+     "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "sales": 1840
@@ -3587,7 +3587,7 @@
     },
     {
      "rank": 2,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
       "sales": 63480
@@ -3756,7 +3756,7 @@
     {
      "rank": 13,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 14720
      },
@@ -3935,7 +3935,7 @@
     },
     {
      "rank": 25,
-     "title": "Four",
+     "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "sales": 2760
@@ -4003,7 +4003,7 @@
     {
      "rank": 4,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 60720
      },
@@ -4017,7 +4017,7 @@
     },
     {
      "rank": 5,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
       "sales": 18840
@@ -4388,7 +4388,7 @@
     {
      "rank": 6,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 20680
      },
@@ -4418,8 +4418,8 @@
     },
     {
      "rank": 8,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "sales": 12880
      },
@@ -4463,7 +4463,7 @@
     },
     {
      "rank": 11,
-     "title": "As 20+",
+     "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
       "sales": 6880
@@ -4729,7 +4729,7 @@
     {
      "rank": 7,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 8720
      },
@@ -4743,8 +4743,8 @@
     },
     {
      "rank": 8,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "sales": 6880
      },
@@ -4994,8 +4994,8 @@
     },
     {
      "rank": 11,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "sales": 3680
      },
@@ -5010,7 +5010,7 @@
     {
      "rank": 12,
      "title": "Sounds Good Feels Good",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 2320
      },
@@ -5184,8 +5184,8 @@
     },
     {
      "rank": 11,
-     "title": "Chiquititas 2013",
-     "artist": "Chiquititas 2013",
+     "title": "Chiquititas",
+     "artist": "Chiquititas",
      "metrics": {
       "sales": 1840
      },
@@ -6161,15 +6161,15 @@
      "rank": 43,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 43,
-     "weeks": 1,
+     "peak": 2,
+     "weeks": 5,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 1000
+      "sales": 93000
      }
     },
     {
@@ -6948,15 +6948,15 @@
      "rank": 14,
      "title": "C' est La Vie",
      "artist": "Rouge",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 14,
-     "weeks": 1,
+     "peak": 6,
+     "weeks": 7,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 1000
+      "sales": 95720
      }
     },
     {
@@ -8695,15 +8695,15 @@
      "rank": 4,
      "title": "As 20 +",
      "artist": "Calcinha Preta",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 4,
-     "weeks": 1,
+     "peak": 2,
+     "weeks": 4,
      "metrics": {
       "sales": 6000
      },
      "totals": {
-      "sales": 6000
+      "sales": 95200
      }
     },
     {
@@ -9825,13 +9825,13 @@
      "artist": "Rouge",
      "movement": "RE",
      "last_week": null,
-     "peak": 14,
-     "weeks": 2,
+     "peak": 6,
+     "weeks": 8,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 2000
+      "sales": 96720
      }
     },
     {
@@ -11618,13 +11618,13 @@
      "artist": "Rouge",
      "movement": "RE",
      "last_week": null,
-     "peak": 14,
-     "weeks": 3,
+     "peak": 6,
+     "weeks": 9,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 5000
+      "sales": 99720
      }
     },
     {
@@ -12095,13 +12095,13 @@
      "artist": "Rouge",
      "movement": "↑",
      "last_week": 15,
-     "peak": 12,
-     "weeks": 4,
+     "peak": 6,
+     "weeks": 10,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 7000
+      "sales": 101720
      }
     },
     {
@@ -14442,13 +14442,13 @@
      "artist": "Rouge",
      "movement": "RE",
      "last_week": null,
-     "peak": 12,
-     "weeks": 5,
+     "peak": 6,
+     "weeks": 11,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 10000
+      "sales": 104720
      }
     },
     {
@@ -14978,15 +14978,15 @@
      "rank": 18,
      "title": "Chiquititas",
      "artist": "Chiquititas",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 18,
-     "weeks": 1,
+     "peak": 5,
+     "weeks": 9,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 3000
+      "sales": 55400
      }
     },
     {
@@ -17116,13 +17116,13 @@
      "artist": "BTS",
      "movement": "RE",
      "last_week": null,
-     "peak": 43,
-     "weeks": 2,
+     "peak": 2,
+     "weeks": 6,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 3000
+      "sales": 95000
      }
     },
     {
@@ -18198,13 +18198,13 @@
      "artist": "BTS",
      "movement": "RE",
      "last_week": null,
-     "peak": 33,
-     "weeks": 3,
+     "peak": 2,
+     "weeks": 7,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 7000
+      "sales": 99000
      }
     },
     {
@@ -18537,12 +18537,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 5,
-     "weeks": 6,
+     "weeks": 12,
      "metrics": {
       "sales": 13000
      },
      "totals": {
-      "sales": 23000
+      "sales": 117720
      }
     },
     {
