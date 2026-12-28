@@ -1083,6 +1083,14 @@ async function resolveImage(e,cfg){
     return 'https://lastfm.freetls.fastly.net/i/u/770x0/907ddb337ebf0e67be1673368c94d8ea.jpg';
   }
 
+  // Ego (2013) left the Apple catalog; use its official cover from the
+  // Cover Art Archive for the album and every track credited to it.
+  if(comparable(e.artist||'')==='charlie puth' &&
+     ((cfg.kind==='album'&&comparable(e.name||'')==='ego')||
+      (cfg.kind==='song'&&comparable(e.album||'')==='ego'))){
+    return 'https://coverartarchive.org/release/06d37134-5a90-4ed0-9fd8-10e4c8b0ac84/18834398937-1200.jpg';
+  }
+
   if(DC_SQUARE_ART&&cfg.kind==='artist'){
     if(typeof window.DaegonDeezerArtist!=='function')await new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})});
     return (await window.DaegonDeezerArtist?.(e.name||e.artist))||'';
