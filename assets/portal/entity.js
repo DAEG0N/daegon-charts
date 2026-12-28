@@ -154,7 +154,7 @@ function detailOfficialTotals(runs,kind){
   const reportedCert=[...runs].reverse().map(e=>String(e.certification??'').trim()).find(v=>v&&v!=='-'&&v!=='—'&&v!=='0'&&v.toLowerCase()!=='none');
   let cert='';
   if(kind!=='artist'){
-    const calculated=units!==null&&typeof certification==='function'?certification(units,kind):'';
+    const calculated=units!==null&&typeof certification==='function'?certification(units*1000,kind):'';
     // Source certifications are often icons (e.g. 💿💿). Translate them into readable tiers.
     if(reportedCert&&/[A-Za-z]/.test(reportedCert))cert=reportedCert;
     else if(reportedCert){
