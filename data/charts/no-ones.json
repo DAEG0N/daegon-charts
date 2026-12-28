@@ -3066,50 +3066,50 @@
    },
    {
     "date": "2017-01-14",
-    "name": "Purpose",
-    "artist": "Justin Bieber",
+    "name": "Nine Track Mind",
+    "artist": "Charlie Puth",
     "album": ""
    },
    {
     "date": "2017-01-21",
-    "name": "Purpose",
-    "artist": "Justin Bieber",
+    "name": "Nine Track Mind",
+    "artist": "Charlie Puth",
     "album": ""
    },
    {
     "date": "2017-01-28",
+    "name": "Cry Baby",
+    "artist": "Melanie Martinez",
+    "album": ""
+   },
+   {
+    "date": "2017-02-04",
+    "name": "TINI (Martina Stoessel)",
+    "artist": "Tini",
+    "album": ""
+   },
+   {
+    "date": "2017-02-11",
+    "name": "Cry Baby",
+    "artist": "Melanie Martinez",
+    "album": ""
+   },
+   {
+    "date": "2017-02-18",
+    "name": "Cry Baby",
+    "artist": "Melanie Martinez",
+    "album": ""
+   },
+   {
+    "date": "2017-02-25",
     "name": "Dangerous Woman",
     "artist": "Ariana Grande",
     "album": ""
    },
    {
-    "date": "2017-02-04",
-    "name": "7/27",
-    "artist": "Fifth Harmony",
-    "album": ""
-   },
-   {
-    "date": "2017-02-11",
-    "name": "7/27",
-    "artist": "Fifth Harmony",
-    "album": ""
-   },
-   {
-    "date": "2017-02-18",
-    "name": "7/27",
-    "artist": "Fifth Harmony",
-    "album": ""
-   },
-   {
-    "date": "2017-02-25",
-    "name": "7/27",
-    "artist": "Fifth Harmony",
-    "album": ""
-   },
-   {
     "date": "2017-03-04",
-    "name": "7/27",
-    "artist": "Fifth Harmony",
+    "name": "Demi",
+    "artist": "Demi Lovato",
     "album": ""
    },
    {
@@ -3120,8 +3120,8 @@
    },
    {
     "date": "2017-03-18",
-    "name": "7/27",
-    "artist": "Fifth Harmony",
+    "name": "Mind of Mine",
+    "artist": "ZAYN",
     "album": ""
    },
    {
@@ -3162,13 +3162,13 @@
    },
    {
     "date": "2017-05-06",
-    "name": "Mind of Mine",
-    "artist": "ZAYN",
+    "name": "Reflection",
+    "artist": "Fifth Harmony",
     "album": ""
    },
    {
     "date": "2017-05-13",
-    "name": "7/27",
+    "name": "Reflection",
     "artist": "Fifth Harmony",
     "album": ""
    },
@@ -3180,8 +3180,8 @@
    },
    {
     "date": "2017-05-27",
-    "name": "7/27",
-    "artist": "Fifth Harmony",
+    "name": "Mind of Mine",
+    "artist": "ZAYN",
     "album": ""
    },
    {
@@ -6110,8 +6110,8 @@
   "artists": [
    {
     "date": "2017-01-07",
-    "name": "Fifth Harmony",
-    "artist": "Fifth Harmony",
+    "name": "Charlie Puth",
+    "artist": "Charlie Puth",
     "album": ""
    },
    {
