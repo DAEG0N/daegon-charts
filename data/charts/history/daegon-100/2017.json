@@ -132,6 +132,7 @@
      "rank": 7,
      "title": "This Town",
      "artist": "Niall Horan",
+     "album": "Flicker",
      "metrics": {
       "sales": 3200,
       "streams": 22600,
@@ -657,6 +658,7 @@
      "rank": 10,
      "title": "This Town",
      "artist": "Niall Horan",
+     "album": "Flicker",
      "metrics": {
       "sales": 1600,
       "streams": 21040,
@@ -776,6 +778,7 @@
      "rank": 16,
      "title": "U Smile",
      "artist": "Justin Bieber",
+     "album": "My World 2.0",
      "metrics": {
       "sales": 3800,
       "streams": 7400,
@@ -1161,6 +1164,7 @@
      "rank": 16,
      "title": "This Town",
      "artist": "Niall Horan",
+     "album": "Flicker",
      "metrics": {
       "sales": 800,
       "streams": 17160,
@@ -1200,6 +1204,7 @@
      "rank": 18,
      "title": "U Smile",
      "artist": "Justin Bieber",
+     "album": "My World 2.0",
      "metrics": {
       "sales": 2000,
       "streams": 11320,
@@ -1725,6 +1730,7 @@
      "rank": 24,
      "title": "U Smile",
      "artist": "Justin Bieber",
+     "album": "My World 2.0",
      "metrics": {
       "sales": 1000,
       "streams": 13240,
@@ -2530,6 +2536,7 @@
      "rank": 24,
      "title": "U Smile",
      "artist": "Justin Bieber",
+     "album": "My World 2.0",
      "metrics": {
       "sales": 600,
       "streams": 14440,
@@ -3839,6 +3846,26 @@
     },
     {
      "rank": 20,
+     "title": "Sober",
+     "artist": "Selena Gomez",
+     "album": "Revival",
+     "metrics": {
+      "sales": 5600,
+      "streams": 10920,
+      "airplay": 728
+     },
+     "points": 39.4,
+     "units": 16520,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 16520
+     },
+     "peak": 20,
+     "weeks": 1
+    },
+    {
+     "rank": 21,
      "title": "Stone Cold",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -3858,7 +3885,7 @@
      "weeks": 5
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -3878,7 +3905,7 @@
      "weeks": 4
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "American",
      "artist": "Lana Del Rey",
      "album": "Born to Die",
@@ -3898,7 +3925,7 @@
      "weeks": 3
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Stars",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -3914,11 +3941,11 @@
      "totals": {
       "units": 15320
      },
-     "peak": 23,
+     "peak": 24,
      "weeks": 1
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Blá Blá Blá",
      "artist": "Rouge",
      "album": "Blá Blá Blá",
@@ -3938,7 +3965,7 @@
      "weeks": 2
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Stickwitu",
      "artist": "The Pussycat Dolls",
      "album": "PCD",
@@ -3958,28 +3985,10 @@
      "weeks": 2
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
-     "metrics": {
-      "sales": 4800,
-      "streams": 9360,
-      "airplay": 616
-     },
-     "points": 33.7,
-     "units": 14160,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 14160
-     },
-     "peak": 26,
-     "weeks": 1
-    },
-    {
-     "rank": 27,
-     "title": "Talk Me Down",
-     "artist": "Troye Sivan",
+     "album": "I Am... Sasha Fierce",
      "metrics": {
       "sales": 4800,
       "streams": 9360,
@@ -3997,6 +4006,26 @@
     },
     {
      "rank": 28,
+     "title": "Talk Me Down",
+     "artist": "Troye Sivan",
+     "album": "Blue Neighbourhood",
+     "metrics": {
+      "sales": 4800,
+      "streams": 9360,
+      "airplay": 616
+     },
+     "points": 33.7,
+     "units": 14160,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 14160
+     },
+     "peak": 28,
+     "weeks": 1
+    },
+    {
+     "rank": 29,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -4016,7 +4045,7 @@
      "weeks": 4
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Great Escape",
      "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
@@ -4036,7 +4065,7 @@
      "weeks": 3
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "Siempre Brillarás",
      "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
@@ -4056,7 +4085,7 @@
      "weeks": 3
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Cool for the Summer",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -4072,7 +4101,7 @@
      "totals": {
       "units": 10640
      },
-     "peak": 31,
+     "peak": 32,
      "weeks": 1
     }
    ]
@@ -4364,6 +4393,26 @@
     },
     {
      "rank": 15,
+     "title": "Sober",
+     "artist": "Selena Gomez",
+     "album": "Revival",
+     "metrics": {
+      "sales": 3400,
+      "streams": 17560,
+      "airplay": 1076
+     },
+     "points": 46.4,
+     "units": 20960,
+     "last_week": 20,
+     "movement": "↑",
+     "totals": {
+      "units": 37480
+     },
+     "peak": 15,
+     "weeks": 2
+    },
+    {
+     "rank": 16,
      "title": "Love",
      "artist": "Lana Del Rey",
      "album": "Lust for Life",
@@ -4379,11 +4428,11 @@
      "totals": {
       "units": 36280
      },
-     "peak": 15,
+     "peak": 16,
      "weeks": 2
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -4399,11 +4448,31 @@
      "totals": {
       "units": 17680
      },
-     "peak": 16,
+     "peak": 17,
      "weeks": 1
     },
     {
-     "rank": 17,
+     "rank": 18,
+     "title": "There's Nothing Holdin' Me Back",
+     "artist": "Shawn Mendes",
+     "album": "Illuminate",
+     "metrics": {
+      "sales": 6000,
+      "streams": 11680,
+      "airplay": 784
+     },
+     "points": 42.2,
+     "units": 17680,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 17680
+     },
+     "peak": 18,
+     "weeks": 1
+    },
+    {
+     "rank": 19,
      "title": "Stone Cold",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -4414,7 +4483,7 @@
      },
      "points": 41.1,
      "units": 18400,
-     "last_week": 20,
+     "last_week": 21,
      "movement": "↑",
      "totals": {
       "units": 110800
@@ -4423,7 +4492,7 @@
      "weeks": 6
     },
     {
-     "rank": 18,
+     "rank": 20,
      "title": "Touch",
      "artist": "Little Mix",
      "album": "Glory Days",
@@ -4443,7 +4512,7 @@
      "weeks": 6
     },
     {
-     "rank": 19,
+     "rank": 21,
      "title": "Confident",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -4463,7 +4532,7 @@
      "weeks": 2
     },
     {
-     "rank": 20,
+     "rank": 22,
      "title": "Into You",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -4479,11 +4548,11 @@
      "totals": {
       "units": 59960
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 4
     },
     {
-     "rank": 21,
+     "rank": 23,
      "title": "K.O.",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -4499,11 +4568,11 @@
      "totals": {
       "units": 15920
      },
-     "peak": 21,
+     "peak": 23,
      "weeks": 1
     },
     {
-     "rank": 22,
+     "rank": 24,
      "title": "American",
      "artist": "Lana Del Rey",
      "album": "Born to Die",
@@ -4514,8 +4583,8 @@
      },
      "points": 37.7,
      "units": 18160,
-     "last_week": 22,
-     "movement": "0",
+     "last_week": 23,
+     "movement": "↓",
      "totals": {
       "units": 66320
      },
@@ -4523,7 +4592,7 @@
      "weeks": 4
     },
     {
-     "rank": 23,
+     "rank": 25,
      "title": "Stars",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -4534,16 +4603,16 @@
      },
      "points": 37.7,
      "units": 17200,
-     "last_week": 23,
-     "movement": "0",
+     "last_week": 24,
+     "movement": "↓",
      "totals": {
       "units": 32520
      },
-     "peak": 23,
+     "peak": 24,
      "weeks": 2
     },
     {
-     "rank": 24,
+     "rank": 26,
      "title": "Blá Blá Blá",
      "artist": "Rouge",
      "album": "Blá Blá Blá",
@@ -4554,8 +4623,8 @@
      },
      "points": 37.2,
      "units": 17560,
-     "last_week": 24,
-     "movement": "0",
+     "last_week": 25,
+     "movement": "↓",
      "totals": {
       "units": 48160
      },
@@ -4563,7 +4632,7 @@
      "weeks": 3
     },
     {
-     "rank": 25,
+     "rank": 27,
      "title": "Stickwitu",
      "artist": "The Pussycat Dolls",
      "album": "PCD",
@@ -4574,8 +4643,8 @@
      },
      "points": 36.4,
      "units": 17200,
-     "last_week": 25,
-     "movement": "0",
+     "last_week": 26,
+     "movement": "↓",
      "totals": {
       "units": 46800
      },
@@ -4583,28 +4652,10 @@
      "weeks": 3
     },
     {
-     "rank": 26,
+     "rank": 28,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
-     "metrics": {
-      "sales": 2400,
-      "streams": 14040,
-      "airplay": 836
-     },
-     "points": 36.1,
-     "units": 16440,
-     "last_week": 26,
-     "movement": "0",
-     "totals": {
-      "units": 30600
-     },
-     "peak": 26,
-     "weeks": 2
-    },
-    {
-     "rank": 27,
-     "title": "Talk Me Down",
-     "artist": "Troye Sivan",
+     "album": "I Am... Sasha Fierce",
      "metrics": {
       "sales": 2400,
       "streams": 14040,
@@ -4613,7 +4664,7 @@
      "points": 36.1,
      "units": 16440,
      "last_week": 27,
-     "movement": "0",
+     "movement": "↓",
      "totals": {
       "units": 30600
      },
@@ -4621,7 +4672,27 @@
      "weeks": 2
     },
     {
-     "rank": 28,
+     "rank": 29,
+     "title": "Talk Me Down",
+     "artist": "Troye Sivan",
+     "album": "Blue Neighbourhood",
+     "metrics": {
+      "sales": 2400,
+      "streams": 14040,
+      "airplay": 836
+     },
+     "points": 36.1,
+     "units": 16440,
+     "last_week": 28,
+     "movement": "↓",
+     "totals": {
+      "units": 30600
+     },
+     "peak": 28,
+     "weeks": 2
+    },
+    {
+     "rank": 30,
      "title": "Side to Side (feat. Nicki Minaj)",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -4641,9 +4712,10 @@
      "weeks": 4
     },
     {
-     "rank": 29,
+     "rank": 31,
      "title": "Stereo Hearts (feat. Adam Levine)",
      "artist": "Gym Class Heroes",
+     "album": "The Papercut Chronicles II",
      "metrics": {
       "sales": 4600,
       "streams": 8960,
@@ -4656,11 +4728,11 @@
      "totals": {
       "units": 13560
      },
-     "peak": 29,
+     "peak": 31,
      "weeks": 1
     },
     {
-     "rank": 30,
+     "rank": 32,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -4680,7 +4752,7 @@
      "weeks": 4
     },
     {
-     "rank": 31,
+     "rank": 33,
      "title": "History",
      "artist": "One Direction",
      "album": "Made in the A.M.",
@@ -4700,7 +4772,7 @@
      "weeks": 5
     },
     {
-     "rank": 32,
+     "rank": 34,
      "title": "Gonna Get Better",
      "artist": "Fifth Harmony",
      "album": "7/27",
@@ -4720,7 +4792,7 @@
      "weeks": 5
     },
     {
-     "rank": 33,
+     "rank": 35,
      "title": "Cool for the Summer",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -4731,57 +4803,17 @@
      },
      "points": 27.0,
      "units": 12320,
-     "last_week": 31,
+     "last_week": 32,
      "movement": "↓",
      "totals": {
       "units": 22960
      },
-     "peak": 31,
+     "peak": 32,
      "weeks": 2
     },
     {
-     "rank": 34,
-     "title": "Corpo Sensual (feat. Mateus Carrilho)",
-     "artist": "Pabllo Vittar",
-     "album": "Vai Passar Mal",
-     "metrics": {
-      "sales": 600,
-      "streams": 1160,
-      "airplay": 28
-     },
-     "points": 4.2,
-     "units": 1760,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 1760
-     },
-     "peak": 34,
-     "weeks": 1
-    },
-    {
-     "rank": 35,
-     "title": "Ele é o Tal (feat. Laura Taylor, Lia Clark & DJ Gorky)",
-     "artist": "Pabllo Vittar",
-     "album": "Vai Passar Mal",
-     "metrics": {
-      "sales": 600,
-      "streams": 1160,
-      "airplay": 28
-     },
-     "points": 4.2,
-     "units": 1760,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 1760
-     },
-     "peak": 35,
-     "weeks": 1
-    },
-    {
      "rank": 36,
-     "title": "Então Vai (feat. Diplo)",
+     "title": "Corpo Sensual (feat. Mateus Carrilho)",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -4801,7 +4833,7 @@
     },
     {
      "rank": 37,
-     "title": "Indestrutível",
+     "title": "Ele é o Tal (feat. Laura Taylor, Lia Clark & DJ Gorky)",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -4821,7 +4853,7 @@
     },
     {
      "rank": 38,
-     "title": "Irregular",
+     "title": "Então Vai (feat. Diplo)",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -4841,7 +4873,7 @@
     },
     {
      "rank": 39,
-     "title": "Pode Apontar",
+     "title": "Indestrutível",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -4861,7 +4893,7 @@
     },
     {
      "rank": 40,
-     "title": "Tara",
+     "title": "Irregular",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -4881,7 +4913,7 @@
     },
     {
      "rank": 41,
-     "title": "Todo Dia (feat. Rico Dalasam)",
+     "title": "Pode Apontar",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -4897,6 +4929,46 @@
       "units": 1760
      },
      "peak": 41,
+     "weeks": 1
+    },
+    {
+     "rank": 42,
+     "title": "Tara",
+     "artist": "Pabllo Vittar",
+     "album": "Vai Passar Mal",
+     "metrics": {
+      "sales": 600,
+      "streams": 1160,
+      "airplay": 28
+     },
+     "points": 4.2,
+     "units": 1760,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 1760
+     },
+     "peak": 42,
+     "weeks": 1
+    },
+    {
+     "rank": 43,
+     "title": "Todo Dia (feat. Rico Dalasam)",
+     "artist": "Pabllo Vittar",
+     "album": "Vai Passar Mal",
+     "metrics": {
+      "sales": 600,
+      "streams": 1160,
+      "airplay": 28
+     },
+     "points": 4.2,
+     "units": 1760,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 1760
+     },
+     "peak": 43,
      "weeks": 1
     }
    ]
@@ -5128,6 +5200,26 @@
     },
     {
      "rank": 12,
+     "title": "Sober",
+     "artist": "Selena Gomez",
+     "album": "Revival",
+     "metrics": {
+      "sales": 1800,
+      "streams": 21040,
+      "airplay": 1164
+     },
+     "points": 48.6,
+     "units": 22840,
+     "last_week": 15,
+     "movement": "↑",
+     "totals": {
+      "units": 60320
+     },
+     "peak": 12,
+     "weeks": 3
+    },
+    {
+     "rank": 13,
      "title": "Kiss Me",
      "artist": "Charlie Puth",
      "album": "Ego",
@@ -5143,11 +5235,11 @@
      "totals": {
       "units": 20040
      },
-     "peak": 12,
+     "peak": 13,
      "weeks": 1
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "My Gospel",
      "artist": "Charlie Puth",
      "album": "Nine Track Mind",
@@ -5167,7 +5259,7 @@
      "weeks": 8
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -5178,16 +5270,36 @@
      },
      "points": 46.6,
      "units": 21160,
-     "last_week": 16,
+     "last_week": 17,
      "movement": "↑",
      "totals": {
       "units": 38840
      },
-     "peak": 14,
+     "peak": 15,
      "weeks": 2
     },
     {
-     "rank": 15,
+     "rank": 16,
+     "title": "There's Nothing Holdin' Me Back",
+     "artist": "Shawn Mendes",
+     "album": "Illuminate",
+     "metrics": {
+      "sales": 3200,
+      "streams": 17960,
+      "airplay": 1096
+     },
+     "points": 46.6,
+     "units": 21160,
+     "last_week": 18,
+     "movement": "↑",
+     "totals": {
+      "units": 38840
+     },
+     "peak": 16,
+     "weeks": 2
+    },
+    {
+     "rank": 17,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -5207,7 +5319,7 @@
      "weeks": 5
     },
     {
-     "rank": 16,
+     "rank": 18,
      "title": "Love",
      "artist": "Lana Del Rey",
      "album": "Lust for Life",
@@ -5218,16 +5330,16 @@
      },
      "points": 45.6,
      "units": 21480,
-     "last_week": 15,
+     "last_week": 16,
      "movement": "↓",
      "totals": {
       "units": 57760
      },
-     "peak": 15,
+     "peak": 16,
      "weeks": 3
     },
     {
-     "rank": 17,
+     "rank": 19,
      "title": "Beautiful Corruption",
      "artist": "Charlie Puth",
      "album": "Ego",
@@ -5243,11 +5355,11 @@
      "totals": {
       "units": 18280
      },
-     "peak": 17,
+     "peak": 19,
      "weeks": 1
     },
     {
-     "rank": 18,
+     "rank": 20,
      "title": "K.O.",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -5258,16 +5370,16 @@
      },
      "points": 41.4,
      "units": 18800,
-     "last_week": 21,
+     "last_week": 23,
      "movement": "↑",
      "totals": {
       "units": 34720
      },
-     "peak": 18,
+     "peak": 20,
      "weeks": 2
     },
     {
-     "rank": 19,
+     "rank": 21,
      "title": "Stone Cold",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -5278,7 +5390,7 @@
      },
      "points": 40.8,
      "units": 18960,
-     "last_week": 17,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "units": 129760
@@ -5287,7 +5399,7 @@
      "weeks": 7
     },
     {
-     "rank": 20,
+     "rank": 22,
      "title": "Confident",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -5298,7 +5410,7 @@
      },
      "points": 39.9,
      "units": 18960,
-     "last_week": 19,
+     "last_week": 21,
      "movement": "↓",
      "totals": {
       "units": 54080
@@ -5307,7 +5419,7 @@
      "weeks": 3
     },
     {
-     "rank": 21,
+     "rank": 23,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -5323,11 +5435,11 @@
      "totals": {
       "units": 16520
      },
-     "peak": 21,
+     "peak": 23,
      "weeks": 1
     },
     {
-     "rank": 22,
+     "rank": 24,
      "title": "Blá Blá Blá",
      "artist": "Rouge",
      "album": "Blá Blá Blá",
@@ -5338,7 +5450,7 @@
      },
      "points": 37.7,
      "units": 18160,
-     "last_week": 24,
+     "last_week": 26,
      "movement": "↑",
      "totals": {
       "units": 66320
@@ -5347,7 +5459,7 @@
      "weeks": 4
     },
     {
-     "rank": 23,
+     "rank": 25,
      "title": "Stars",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -5358,37 +5470,19 @@
      },
      "points": 37.4,
      "units": 17760,
-     "last_week": 23,
+     "last_week": 25,
      "movement": "0",
      "totals": {
       "units": 50280
-     },
-     "peak": 23,
-     "weeks": 3
-    },
-    {
-     "rank": 24,
-     "title": "Broken-Hearted Girl",
-     "artist": "Beyoncé",
-     "metrics": {
-      "sales": 1200,
-      "streams": 16360,
-      "airplay": 864
-     },
-     "points": 37.2,
-     "units": 17560,
-     "last_week": 26,
-     "movement": "↑",
-     "totals": {
-      "units": 48160
      },
      "peak": 24,
      "weeks": 3
     },
     {
-     "rank": 25,
-     "title": "Talk Me Down",
-     "artist": "Troye Sivan",
+     "rank": 26,
+     "title": "Broken-Hearted Girl",
+     "artist": "Beyoncé",
+     "album": "I Am... Sasha Fierce",
      "metrics": {
       "sales": 1200,
       "streams": 16360,
@@ -5396,16 +5490,36 @@
      },
      "points": 37.2,
      "units": 17560,
-     "last_week": 27,
+     "last_week": 28,
      "movement": "↑",
      "totals": {
       "units": 48160
      },
-     "peak": 25,
+     "peak": 26,
      "weeks": 3
     },
     {
-     "rank": 26,
+     "rank": 27,
+     "title": "Talk Me Down",
+     "artist": "Troye Sivan",
+     "album": "Blue Neighbourhood",
+     "metrics": {
+      "sales": 1200,
+      "streams": 16360,
+      "airplay": 864
+     },
+     "points": 37.2,
+     "units": 17560,
+     "last_week": 29,
+     "movement": "↑",
+     "totals": {
+      "units": 48160
+     },
+     "peak": 27,
+     "weeks": 3
+    },
+    {
+     "rank": 28,
      "title": "Stickwitu",
      "artist": "The Pussycat Dolls",
      "album": "PCD",
@@ -5416,7 +5530,7 @@
      },
      "points": 36.9,
      "units": 17760,
-     "last_week": 25,
+     "last_week": 27,
      "movement": "↓",
      "totals": {
       "units": 64560
@@ -5425,7 +5539,7 @@
      "weeks": 4
     },
     {
-     "rank": 27,
+     "rank": 29,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "album": "Doll Domination",
@@ -5441,13 +5555,14 @@
      "totals": {
       "units": 15320
      },
-     "peak": 27,
+     "peak": 29,
      "weeks": 1
     },
     {
-     "rank": 28,
+     "rank": 30,
      "title": "Stereo Hearts (feat. Adam Levine)",
      "artist": "Gym Class Heroes",
+     "album": "The Papercut Chronicles II",
      "metrics": {
       "sales": 2400,
       "streams": 13640,
@@ -5455,16 +5570,16 @@
      },
      "points": 35.3,
      "units": 16040,
-     "last_week": 29,
+     "last_week": 31,
      "movement": "↑",
      "totals": {
       "units": 29600
      },
-     "peak": 28,
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 29,
+     "rank": 31,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -5480,11 +5595,11 @@
      "totals": {
       "units": 14160
      },
-     "peak": 29,
+     "peak": 31,
      "weeks": 1
     },
     {
-     "rank": 30,
+     "rank": 32,
      "title": "Amnesia",
      "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
@@ -5504,7 +5619,7 @@
      "weeks": 5
     },
     {
-     "rank": 31,
+     "rank": 33,
      "title": "Really Don't Care (feat. Cher Lloyd)",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -5520,11 +5635,11 @@
      "totals": {
       "units": 12960
      },
-     "peak": 31,
+     "peak": 33,
      "weeks": 1
     },
     {
-     "rank": 32,
+     "rank": 34,
      "title": "English Love Affair",
      "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
@@ -5544,7 +5659,7 @@
      "weeks": 5
     },
     {
-     "rank": 33,
+     "rank": 35,
      "title": "Into You",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -5555,16 +5670,16 @@
      },
      "points": 30.1,
      "units": 13680,
-     "last_week": 20,
+     "last_week": 22,
      "movement": "↓",
      "totals": {
       "units": 73640
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 5
     },
     {
-     "rank": 34,
+     "rank": 36,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -5584,7 +5699,7 @@
      "weeks": 5
     },
     {
-     "rank": 35,
+     "rank": 37,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -5600,11 +5715,11 @@
      "totals": {
       "units": 11800
      },
-     "peak": 35,
+     "peak": 37,
      "weeks": 1
     },
     {
-     "rank": 36,
+     "rank": 38,
      "title": "Touch",
      "artist": "Little Mix",
      "album": "Glory Days",
@@ -5615,7 +5730,7 @@
      },
      "points": 26.4,
      "units": 11920,
-     "last_week": 18,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "units": 227120
@@ -5624,7 +5739,7 @@
      "weeks": 7
     },
     {
-     "rank": 37,
+     "rank": 39,
      "title": "Cool for the Summer",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -5635,16 +5750,16 @@
      },
      "points": 25.7,
      "units": 12280,
-     "last_week": 33,
+     "last_week": 35,
      "movement": "↓",
      "totals": {
       "units": 35240
      },
-     "peak": 31,
+     "peak": 32,
      "weeks": 3
     },
     {
-     "rank": 38,
+     "rank": 40,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -5660,11 +5775,11 @@
      "totals": {
       "units": 10640
      },
-     "peak": 38,
+     "peak": 40,
      "weeks": 1
     },
     {
-     "rank": 39,
+     "rank": 41,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -5675,7 +5790,7 @@
      },
      "points": 25.2,
      "units": 11520,
-     "last_week": 30,
+     "last_week": 32,
      "movement": "↓",
      "totals": {
       "units": 56760
@@ -5684,7 +5799,7 @@
      "weeks": 5
     },
     {
-     "rank": 40,
+     "rank": 42,
      "title": "Side to Side (feat. Nicki Minaj)",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -5695,7 +5810,7 @@
      },
      "points": 24.8,
      "units": 11320,
-     "last_week": 28,
+     "last_week": 30,
      "movement": "↓",
      "totals": {
       "units": 62640
@@ -5704,7 +5819,7 @@
      "weeks": 5
     },
     {
-     "rank": 41,
+     "rank": 43,
      "title": "Animal",
      "artist": "Glee Cast",
      "album": "Glee: The Music, The Complete Season Two",
@@ -5720,11 +5835,11 @@
      "totals": {
       "units": 8280
      },
-     "peak": 41,
+     "peak": 43,
      "weeks": 1
     },
     {
-     "rank": 42,
+     "rank": 44,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -5740,11 +5855,11 @@
      "totals": {
       "units": 8280
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 1
     },
     {
-     "rank": 43,
+     "rank": 45,
      "title": "Raise Your Glass",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -5760,52 +5875,12 @@
      "totals": {
       "units": 7680
      },
-     "peak": 43,
-     "weeks": 1
-    },
-    {
-     "rank": 44,
-     "title": "Full of It",
-     "artist": "Charlie Puth",
-     "album": "Ego",
-     "metrics": {
-      "sales": 1600,
-      "streams": 3120,
-      "airplay": 168
-     },
-     "points": 11.2,
-     "units": 4720,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 4720
-     },
-     "peak": 44,
-     "weeks": 1
-    },
-    {
-     "rank": 45,
-     "title": "In the Dark",
-     "artist": "Charlie Puth",
-     "album": "Ego",
-     "metrics": {
-      "sales": 1600,
-      "streams": 3120,
-      "airplay": 168
-     },
-     "points": 11.2,
-     "units": 4720,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 4720
-     },
      "peak": 45,
      "weeks": 1
     },
     {
      "rank": 46,
-     "title": "Lights Go Out",
+     "title": "Full of It",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -5825,7 +5900,7 @@
     },
     {
      "rank": 47,
-     "title": "Look at Me Now",
+     "title": "In the Dark",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -5845,7 +5920,7 @@
     },
     {
      "rank": 48,
-     "title": "Ride to Melrose (feat. Mike Ballz)",
+     "title": "Lights Go Out",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -5865,7 +5940,7 @@
     },
     {
      "rank": 49,
-     "title": "Seventeen",
+     "title": "Look at Me Now",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -5885,7 +5960,7 @@
     },
     {
      "rank": 50,
-     "title": "Tangerine Dreams",
+     "title": "Ride to Melrose (feat. Mike Ballz)",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -5905,7 +5980,7 @@
     },
     {
      "rank": 51,
-     "title": "Your Name (The Ukulele Song)",
+     "title": "Seventeen",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -5921,6 +5996,46 @@
       "units": 4720
      },
      "peak": 51,
+     "weeks": 1
+    },
+    {
+     "rank": 52,
+     "title": "Tangerine Dreams",
+     "artist": "Charlie Puth",
+     "album": "Ego",
+     "metrics": {
+      "sales": 1600,
+      "streams": 3120,
+      "airplay": 168
+     },
+     "points": 11.2,
+     "units": 4720,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 4720
+     },
+     "peak": 52,
+     "weeks": 1
+    },
+    {
+     "rank": 53,
+     "title": "Your Name (The Ukulele Song)",
+     "artist": "Charlie Puth",
+     "album": "Ego",
+     "metrics": {
+      "sales": 1600,
+      "streams": 3120,
+      "airplay": 168
+     },
+     "points": 11.2,
+     "units": 4720,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 4720
+     },
+     "peak": 53,
      "weeks": 1
     }
    ]
@@ -6162,7 +6277,7 @@
      },
      "points": 53.6,
      "units": 23160,
-     "last_week": 34,
+     "last_week": 36,
      "movement": "↑",
      "totals": {
       "units": 117800
@@ -6182,16 +6297,36 @@
      },
      "points": 52.6,
      "units": 23880,
-     "last_week": 12,
-     "movement": "↓",
+     "last_week": 13,
+     "movement": "0",
      "totals": {
       "units": 43920
      },
-     "peak": 12,
+     "peak": 13,
      "weeks": 2
     },
     {
      "rank": 14,
+     "title": "Sober",
+     "artist": "Selena Gomez",
+     "album": "Revival",
+     "metrics": {
+      "sales": 1000,
+      "streams": 23000,
+      "airplay": 1132
+     },
+     "points": 50.1,
+     "units": 24000,
+     "last_week": 12,
+     "movement": "↓",
+     "totals": {
+      "units": 84320
+     },
+     "peak": 12,
+     "weeks": 4
+    },
+    {
+     "rank": 15,
      "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -6202,16 +6337,36 @@
      },
      "points": 48.0,
      "units": 22640,
-     "last_week": 14,
+     "last_week": 15,
      "movement": "0",
      "totals": {
       "units": 61480
      },
-     "peak": 14,
+     "peak": 15,
      "weeks": 3
     },
     {
-     "rank": 15,
+     "rank": 16,
+     "title": "There's Nothing Holdin' Me Back",
+     "artist": "Shawn Mendes",
+     "album": "Illuminate",
+     "metrics": {
+      "sales": 1600,
+      "streams": 21040,
+      "airplay": 1156
+     },
+     "points": 48.0,
+     "units": 22640,
+     "last_week": 16,
+     "movement": "0",
+     "totals": {
+      "units": 61480
+     },
+     "peak": 16,
+     "weeks": 3
+    },
+    {
+     "rank": 17,
      "title": "Beautiful Corruption",
      "artist": "Charlie Puth",
      "album": "Ego",
@@ -6222,16 +6377,16 @@
      },
      "points": 47.4,
      "units": 21520,
-     "last_week": 17,
+     "last_week": 19,
      "movement": "↑",
      "totals": {
       "units": 39800
      },
-     "peak": 15,
+     "peak": 17,
      "weeks": 2
     },
     {
-     "rank": 16,
+     "rank": 18,
      "title": "Love",
      "artist": "Lana Del Rey",
      "album": "Lust for Life",
@@ -6242,16 +6397,16 @@
      },
      "points": 46.3,
      "units": 22240,
-     "last_week": 16,
+     "last_week": 18,
      "movement": "0",
      "totals": {
       "units": 80000
      },
-     "peak": 15,
+     "peak": 16,
      "weeks": 4
     },
     {
-     "rank": 17,
+     "rank": 19,
      "title": "Worth It (feat. Kid Ink)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -6271,7 +6426,7 @@
      "weeks": 6
     },
     {
-     "rank": 18,
+     "rank": 20,
      "title": "K.O.",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -6282,16 +6437,16 @@
      },
      "points": 42.6,
      "units": 20120,
-     "last_week": 18,
+     "last_week": 20,
      "movement": "0",
      "totals": {
       "units": 54840
      },
-     "peak": 18,
+     "peak": 20,
      "weeks": 3
     },
     {
-     "rank": 19,
+     "rank": 21,
      "title": "Stone Cold",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -6302,7 +6457,7 @@
      },
      "points": 42.0,
      "units": 19920,
-     "last_week": 19,
+     "last_week": 21,
      "movement": "0",
      "totals": {
       "units": 149680
@@ -6311,7 +6466,7 @@
      "weeks": 8
     },
     {
-     "rank": 20,
+     "rank": 22,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -6322,16 +6477,16 @@
      },
      "points": 40.8,
      "units": 18600,
-     "last_week": 21,
+     "last_week": 23,
      "movement": "↑",
      "totals": {
       "units": 35120
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 2
     },
     {
-     "rank": 21,
+     "rank": 23,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -6342,7 +6497,7 @@
      },
      "points": 40.7,
      "units": 19120,
-     "last_week": 15,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "units": 127800
@@ -6351,7 +6506,7 @@
      "weeks": 6
     },
     {
-     "rank": 22,
+     "rank": 24,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "album": "Doll Domination",
@@ -6362,18 +6517,19 @@
      },
      "points": 40.5,
      "units": 18400,
-     "last_week": 27,
+     "last_week": 29,
      "movement": "↑",
      "totals": {
       "units": 33720
      },
-     "peak": 22,
+     "peak": 24,
      "weeks": 2
     },
     {
-     "rank": 23,
+     "rank": 25,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
+     "album": "Handwritten",
      "metrics": {
       "sales": 5400,
       "streams": 10520,
@@ -6386,13 +6542,14 @@
      "totals": {
       "units": 15920
      },
-     "peak": 23,
+     "peak": 25,
      "weeks": 1
     },
     {
-     "rank": 24,
+     "rank": 26,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
+     "album": "I Am... Sasha Fierce",
      "metrics": {
       "sales": 600,
       "streams": 17560,
@@ -6400,18 +6557,19 @@
      },
      "points": 37.7,
      "units": 18160,
-     "last_week": 24,
+     "last_week": 26,
      "movement": "0",
      "totals": {
       "units": 66320
      },
-     "peak": 24,
+     "peak": 26,
      "weeks": 4
     },
     {
-     "rank": 25,
+     "rank": 27,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
+     "album": "Blue Neighbourhood",
      "metrics": {
       "sales": 600,
       "streams": 17560,
@@ -6419,16 +6577,16 @@
      },
      "points": 37.7,
      "units": 18160,
-     "last_week": 25,
+     "last_week": 27,
      "movement": "0",
      "totals": {
       "units": 66320
      },
-     "peak": 25,
+     "peak": 27,
      "weeks": 4
     },
     {
-     "rank": 26,
+     "rank": 28,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -6448,9 +6606,10 @@
      "weeks": 5
     },
     {
-     "rank": 27,
+     "rank": 29,
      "title": "Stereo Hearts (feat. Adam Levine)",
      "artist": "Gym Class Heroes",
+     "album": "The Papercut Chronicles II",
      "metrics": {
       "sales": 1200,
       "streams": 16000,
@@ -6458,16 +6617,16 @@
      },
      "points": 36.4,
      "units": 17200,
-     "last_week": 28,
+     "last_week": 30,
      "movement": "↑",
      "totals": {
       "units": 46800
      },
-     "peak": 27,
+     "peak": 29,
      "weeks": 3
     },
     {
-     "rank": 28,
+     "rank": 30,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -6478,16 +6637,16 @@
      },
      "points": 31.9,
      "units": 14680,
-     "last_week": 29,
+     "last_week": 31,
      "movement": "↑",
      "totals": {
       "units": 28840
      },
-     "peak": 28,
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 29,
+     "rank": 31,
      "title": "Really Don't Care (feat. Cher Lloyd)",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -6498,16 +6657,16 @@
      },
      "points": 31.7,
      "units": 14480,
-     "last_week": 31,
+     "last_week": 33,
      "movement": "↑",
      "totals": {
       "units": 27440
      },
-     "peak": 29,
+     "peak": 31,
      "weeks": 2
     },
     {
-     "rank": 30,
+     "rank": 32,
      "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -6523,11 +6682,11 @@
      "totals": {
       "units": 12960
      },
-     "peak": 30,
+     "peak": 32,
      "weeks": 1
     },
     {
-     "rank": 31,
+     "rank": 33,
      "title": "The Way (feat. Mac Miller)",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -6543,11 +6702,11 @@
      "totals": {
       "units": 12960
      },
-     "peak": 31,
+     "peak": 33,
      "weeks": 1
     },
     {
-     "rank": 32,
+     "rank": 34,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -6558,16 +6717,16 @@
      },
      "points": 30.0,
      "units": 13680,
-     "last_week": 35,
+     "last_week": 37,
      "movement": "↑",
      "totals": {
       "units": 25480
      },
-     "peak": 32,
+     "peak": 34,
      "weeks": 2
     },
     {
-     "rank": 33,
+     "rank": 35,
      "title": "My Gospel",
      "artist": "Charlie Puth",
      "album": "Nine Track Mind",
@@ -6578,7 +6737,7 @@
      },
      "points": 29.2,
      "units": 13480,
-     "last_week": 13,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "units": 177000
@@ -6587,7 +6746,7 @@
      "weeks": 9
     },
     {
-     "rank": 34,
+     "rank": 36,
      "title": "Into You",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -6598,16 +6757,16 @@
      },
      "points": 27.0,
      "units": 12680,
-     "last_week": 33,
+     "last_week": 35,
      "movement": "↓",
      "totals": {
       "units": 86320
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 6
     },
     {
-     "rank": 35,
+     "rank": 37,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -6623,11 +6782,11 @@
      "totals": {
       "units": 10640
      },
-     "peak": 35,
+     "peak": 37,
      "weeks": 1
     },
     {
-     "rank": 36,
+     "rank": 38,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -6643,11 +6802,11 @@
      "totals": {
       "units": 10640
      },
-     "peak": 36,
+     "peak": 38,
      "weeks": 1
     },
     {
-     "rank": 37,
+     "rank": 39,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -6658,16 +6817,16 @@
      },
      "points": 24.3,
      "units": 11160,
-     "last_week": 38,
+     "last_week": 40,
      "movement": "↑",
      "totals": {
       "units": 21800
      },
-     "peak": 37,
+     "peak": 39,
      "weeks": 2
     },
     {
-     "rank": 38,
+     "rank": 40,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -6678,7 +6837,7 @@
      },
      "points": 23.4,
      "units": 10920,
-     "last_week": 39,
+     "last_week": 41,
      "movement": "↑",
      "totals": {
       "units": 67680
@@ -6687,7 +6846,7 @@
      "weeks": 6
     },
     {
-     "rank": 39,
+     "rank": 41,
      "title": "BO$$",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -6703,11 +6862,11 @@
      "totals": {
       "units": 9440
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 1
     },
     {
-     "rank": 40,
+     "rank": 42,
      "title": "The Life",
      "artist": "Fifth Harmony",
      "album": "7/27",
@@ -6723,11 +6882,11 @@
      "totals": {
       "units": 9440
      },
-     "peak": 40,
+     "peak": 42,
      "weeks": 1
     },
     {
-     "rank": 41,
+     "rank": 43,
      "title": "Right There (feat. Big Sean)",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -6743,11 +6902,11 @@
      "totals": {
       "units": 8840
      },
-     "peak": 41,
+     "peak": 43,
      "weeks": 1
     },
     {
-     "rank": 42,
+     "rank": 44,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -6758,16 +6917,16 @@
      },
      "points": 21.0,
      "units": 9600,
-     "last_week": 42,
+     "last_week": 44,
      "movement": "0",
      "totals": {
       "units": 17880
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 2
     },
     {
-     "rank": 43,
+     "rank": 45,
      "title": "Animal",
      "artist": "Glee Cast",
      "album": "Glee: The Music, The Complete Season Two",
@@ -6778,16 +6937,16 @@
      },
      "points": 18.2,
      "units": 8400,
-     "last_week": 41,
+     "last_week": 43,
      "movement": "↓",
      "totals": {
       "units": 16680
      },
-     "peak": 41,
+     "peak": 43,
      "weeks": 2
     },
     {
-     "rank": 44,
+     "rank": 46,
      "title": "Raise Your Glass",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -6798,57 +6957,17 @@
      },
      "points": 17.4,
      "units": 8040,
-     "last_week": 43,
-     "movement": "↓",
-     "totals": {
-      "units": 15720
-     },
-     "peak": 43,
-     "weeks": 2
-    },
-    {
-     "rank": 45,
-     "title": "Full of It",
-     "artist": "Charlie Puth",
-     "album": "Ego",
-     "metrics": {
-      "sales": 600,
-      "streams": 4280,
-      "airplay": 180
-     },
-     "points": 10.5,
-     "units": 4880,
-     "last_week": 44,
-     "movement": "↓",
-     "totals": {
-      "units": 9600
-     },
-     "peak": 44,
-     "weeks": 2
-    },
-    {
-     "rank": 46,
-     "title": "In the Dark",
-     "artist": "Charlie Puth",
-     "album": "Ego",
-     "metrics": {
-      "sales": 600,
-      "streams": 4280,
-      "airplay": 180
-     },
-     "points": 10.5,
-     "units": 4880,
      "last_week": 45,
      "movement": "↓",
      "totals": {
-      "units": 9600
+      "units": 15720
      },
      "peak": 45,
      "weeks": 2
     },
     {
      "rank": 47,
-     "title": "Lights Go Out",
+     "title": "Full of It",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -6868,7 +6987,7 @@
     },
     {
      "rank": 48,
-     "title": "Look at Me Now",
+     "title": "In the Dark",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -6888,7 +7007,7 @@
     },
     {
      "rank": 49,
-     "title": "Ride to Melrose (feat. Mike Ballz)",
+     "title": "Lights Go Out",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -6908,7 +7027,7 @@
     },
     {
      "rank": 50,
-     "title": "Seventeen",
+     "title": "Look at Me Now",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -6928,7 +7047,7 @@
     },
     {
      "rank": 51,
-     "title": "Tangerine Dreams",
+     "title": "Ride to Melrose (feat. Mike Ballz)",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -6948,7 +7067,7 @@
     },
     {
      "rank": 52,
-     "title": "Your Name (The Ukulele Song)",
+     "title": "Seventeen",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -6964,6 +7083,46 @@
       "units": 9600
      },
      "peak": 51,
+     "weeks": 2
+    },
+    {
+     "rank": 53,
+     "title": "Tangerine Dreams",
+     "artist": "Charlie Puth",
+     "album": "Ego",
+     "metrics": {
+      "sales": 600,
+      "streams": 4280,
+      "airplay": 180
+     },
+     "points": 10.5,
+     "units": 4880,
+     "last_week": 52,
+     "movement": "↓",
+     "totals": {
+      "units": 9600
+     },
+     "peak": 52,
+     "weeks": 2
+    },
+    {
+     "rank": 54,
+     "title": "Your Name (The Ukulele Song)",
+     "artist": "Charlie Puth",
+     "album": "Ego",
+     "metrics": {
+      "sales": 600,
+      "streams": 4280,
+      "airplay": 180
+     },
+     "points": 10.5,
+     "units": 4880,
+     "last_week": 53,
+     "movement": "↓",
+     "totals": {
+      "units": 9600
+     },
+     "peak": 53,
      "weeks": 2
     }
    ]
@@ -7225,7 +7384,7 @@
      },
      "points": 54.3,
      "units": 24280,
-     "last_week": 17,
+     "last_week": 19,
      "movement": "↑",
      "totals": {
       "units": 130400
@@ -7245,7 +7404,7 @@
      },
      "points": 51.7,
      "units": 24240,
-     "last_week": 15,
+     "last_week": 17,
      "movement": "↑",
      "totals": {
       "units": 64040
@@ -7285,16 +7444,36 @@
      },
      "points": 48.7,
      "units": 23400,
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "units": 84880
      },
-     "peak": 14,
+     "peak": 15,
      "weeks": 4
     },
     {
      "rank": 17,
+     "title": "There's Nothing Holdin' Me Back",
+     "artist": "Shawn Mendes",
+     "album": "Illuminate",
+     "metrics": {
+      "sales": 800,
+      "streams": 22600,
+      "airplay": 1096
+     },
+     "points": 48.7,
+     "units": 23400,
+     "last_week": 16,
+     "movement": "↓",
+     "totals": {
+      "units": 84880
+     },
+     "peak": 16,
+     "weeks": 4
+    },
+    {
+     "rank": 18,
      "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -7310,11 +7489,11 @@
      "totals": {
       "units": 20040
      },
-     "peak": 17,
+     "peak": 18,
      "weeks": 1
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -7325,7 +7504,7 @@
      },
      "points": 45.3,
      "units": 20160,
-     "last_week": 26,
+     "last_week": 28,
      "movement": "↑",
      "totals": {
       "units": 115080
@@ -7334,7 +7513,7 @@
      "weeks": 6
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -7350,11 +7529,11 @@
      "totals": {
       "units": 69160
      },
-     "peak": 19,
+     "peak": 20,
      "weeks": 5
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "K.O.",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -7365,16 +7544,16 @@
      },
      "points": 43.9,
      "units": 21080,
-     "last_week": 18,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "units": 75920
      },
-     "peak": 18,
+     "peak": 20,
      "weeks": 4
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "album": "Doll Domination",
@@ -7385,18 +7564,19 @@
      },
      "points": 41.8,
      "units": 19720,
-     "last_week": 22,
+     "last_week": 24,
      "movement": "↑",
      "totals": {
       "units": 53440
      },
-     "peak": 21,
+     "peak": 22,
      "weeks": 3
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
+     "album": "Handwritten",
      "metrics": {
       "sales": 2800,
       "streams": 16000,
@@ -7404,16 +7584,16 @@
      },
      "points": 41.4,
      "units": 18800,
-     "last_week": 23,
+     "last_week": 25,
      "movement": "↑",
      "totals": {
       "units": 34720
      },
-     "peak": 22,
+     "peak": 23,
      "weeks": 2
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -7424,39 +7604,19 @@
      },
      "points": 39.9,
      "units": 18960,
-     "last_week": 20,
+     "last_week": 22,
      "movement": "↓",
      "totals": {
       "units": 54080
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 3
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "album": "C' est La Vie",
-     "metrics": {
-      "sales": 5600,
-      "streams": 10920,
-      "airplay": 728
-     },
-     "points": 39.4,
-     "units": 16520,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 16520
-     },
-     "peak": 24,
-     "weeks": 1
-    },
-    {
-     "rank": 25,
-     "title": "Problem (feat. Iggy Azalea)",
-     "artist": "Ariana Grande",
-     "album": "My Everything",
      "metrics": {
       "sales": 5600,
       "streams": 10920,
@@ -7474,6 +7634,26 @@
     },
     {
      "rank": 26,
+     "title": "Problem (feat. Iggy Azalea)",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
+     "metrics": {
+      "sales": 5600,
+      "streams": 10920,
+      "airplay": 728
+     },
+     "points": 39.4,
+     "units": 16520,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 16520
+     },
+     "peak": 26,
+     "weeks": 1
+    },
+    {
+     "rank": 27,
      "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -7484,18 +7664,19 @@
      },
      "points": 37.3,
      "units": 16840,
-     "last_week": 30,
+     "last_week": 32,
      "movement": "↑",
      "totals": {
       "units": 29800
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 2
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "Stereo Hearts (feat. Adam Levine)",
      "artist": "Gym Class Heroes",
+     "album": "The Papercut Chronicles II",
      "metrics": {
       "sales": 600,
       "streams": 17160,
@@ -7503,39 +7684,19 @@
      },
      "points": 36.9,
      "units": 17760,
-     "last_week": 27,
-     "movement": "0",
+     "last_week": 29,
+     "movement": "↑",
      "totals": {
       "units": 64560
      },
-     "peak": 27,
+     "peak": 28,
      "weeks": 4
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "Befour",
      "artist": "ZAYN",
      "album": "Mind of Mine",
-     "metrics": {
-      "sales": 4800,
-      "streams": 9360,
-      "airplay": 616
-     },
-     "points": 33.7,
-     "units": 14160,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 14160
-     },
-     "peak": 28,
-     "weeks": 1
-    },
-    {
-     "rank": 29,
-     "title": "Break Free (feat. Zedd)",
-     "artist": "Ariana Grande",
-     "album": "My Everything",
      "metrics": {
       "sales": 4800,
       "streams": 9360,
@@ -7553,6 +7714,26 @@
     },
     {
      "rank": 30,
+     "title": "Break Free (feat. Zedd)",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
+     "metrics": {
+      "sales": 4800,
+      "streams": 9360,
+      "airplay": 616
+     },
+     "points": 33.7,
+     "units": 14160,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 14160
+     },
+     "peak": 30,
+     "weeks": 1
+    },
+    {
+     "rank": 31,
      "title": "Good for You (feat. A$AP Rocky)",
      "artist": "Selena Gomez",
      "album": "Revival",
@@ -7572,7 +7753,7 @@
      "weeks": 5
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "album": "Revival",
@@ -7592,7 +7773,7 @@
      "weeks": 5
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Really Don't Care (feat. Cher Lloyd)",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -7603,16 +7784,16 @@
      },
      "points": 31.2,
      "units": 14840,
-     "last_week": 29,
+     "last_week": 31,
      "movement": "↓",
      "totals": {
       "units": 42280
      },
-     "peak": 29,
+     "peak": 31,
      "weeks": 3
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "album": "My Everything",
@@ -7628,11 +7809,11 @@
      "totals": {
       "units": 12960
      },
-     "peak": 33,
+     "peak": 34,
      "weeks": 1
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -7643,16 +7824,16 @@
      },
      "points": 30.6,
      "units": 14640,
-     "last_week": 28,
+     "last_week": 30,
      "movement": "↓",
      "totals": {
       "units": 43480
      },
-     "peak": 28,
+     "peak": 30,
      "weeks": 3
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -7663,16 +7844,16 @@
      },
      "points": 29.9,
      "units": 13520,
-     "last_week": 36,
+     "last_week": 38,
      "movement": "↑",
      "totals": {
       "units": 24160
      },
-     "peak": 35,
+     "peak": 36,
      "weeks": 2
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -7683,16 +7864,36 @@
      },
      "points": 29.6,
      "units": 14040,
-     "last_week": 32,
+     "last_week": 34,
      "movement": "↓",
      "totals": {
       "units": 39520
      },
-     "peak": 32,
+     "peak": 34,
      "weeks": 3
     },
     {
-     "rank": 37,
+     "rank": 38,
+     "title": "Sober",
+     "artist": "Selena Gomez",
+     "album": "Revival",
+     "metrics": {
+      "sales": 600,
+      "streams": 13240,
+      "airplay": 1048
+     },
+     "points": 29.3,
+     "units": 13840,
+     "last_week": 14,
+     "movement": "↓",
+     "totals": {
+      "units": 98160
+     },
+     "peak": 12,
+     "weeks": 5
+    },
+    {
+     "rank": 39,
      "title": "The Way (feat. Mac Miller)",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -7703,16 +7904,16 @@
      },
      "points": 28.8,
      "units": 13280,
-     "last_week": 31,
+     "last_week": 33,
      "movement": "↓",
      "totals": {
       "units": 26240
      },
-     "peak": 31,
+     "peak": 33,
      "weeks": 2
     },
     {
-     "rank": 38,
+     "rank": 40,
      "title": "She",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -7728,11 +7929,11 @@
      "totals": {
       "units": 11800
      },
-     "peak": 38,
+     "peak": 40,
      "weeks": 1
     },
     {
-     "rank": 39,
+     "rank": 41,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -7743,16 +7944,16 @@
      },
      "points": 27.0,
      "units": 12320,
-     "last_week": 35,
+     "last_week": 37,
      "movement": "↓",
      "totals": {
       "units": 22960
      },
-     "peak": 35,
+     "peak": 37,
      "weeks": 2
     },
     {
-     "rank": 40,
+     "rank": 42,
      "title": "BO$$",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -7763,16 +7964,16 @@
      },
      "points": 26.8,
      "units": 12120,
-     "last_week": 39,
+     "last_week": 41,
      "movement": "↓",
      "totals": {
       "units": 21560
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 2
     },
     {
-     "rank": 41,
+     "rank": 43,
      "title": "The Life",
      "artist": "Fifth Harmony",
      "album": "7/27",
@@ -7783,59 +7984,19 @@
      },
      "points": 26.8,
      "units": 12120,
-     "last_week": 40,
+     "last_week": 42,
      "movement": "↓",
      "totals": {
       "units": 21560
      },
-     "peak": 40,
+     "peak": 42,
      "weeks": 2
     },
     {
-     "rank": 42,
+     "rank": 44,
      "title": "Drunk",
      "artist": "ZAYN",
      "album": "Mind of Mine",
-     "metrics": {
-      "sales": 3600,
-      "streams": 7040,
-      "airplay": 448
-     },
-     "points": 25.3,
-     "units": 10640,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 10640
-     },
-     "peak": 42,
-     "weeks": 1
-    },
-    {
-     "rank": 43,
-     "title": "I Got You",
-     "artist": "Bebe Rexha",
-     "album": "All Your Fault: Pt. 1",
-     "metrics": {
-      "sales": 3600,
-      "streams": 7040,
-      "airplay": 448
-     },
-     "points": 25.3,
-     "units": 10640,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 10640
-     },
-     "peak": 43,
-     "weeks": 1
-    },
-    {
-     "rank": 44,
-     "title": "One Last Time",
-     "artist": "Ariana Grande",
-     "album": "My Everything",
      "metrics": {
       "sales": 3600,
       "streams": 7040,
@@ -7853,6 +8014,46 @@
     },
     {
      "rank": 45,
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
+     "metrics": {
+      "sales": 3600,
+      "streams": 7040,
+      "airplay": 448
+     },
+     "points": 25.3,
+     "units": 10640,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 10640
+     },
+     "peak": 45,
+     "weeks": 1
+    },
+    {
+     "rank": 46,
+     "title": "One Last Time",
+     "artist": "Ariana Grande",
+     "album": "My Everything",
+     "metrics": {
+      "sales": 3600,
+      "streams": 7040,
+      "airplay": 448
+     },
+     "points": 25.3,
+     "units": 10640,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 10640
+     },
+     "peak": 46,
+     "weeks": 1
+    },
+    {
+     "rank": 47,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -7863,16 +8064,16 @@
      },
      "points": 24.2,
      "units": 11520,
-     "last_week": 37,
+     "last_week": 39,
      "movement": "↓",
      "totals": {
       "units": 33320
      },
-     "peak": 37,
+     "peak": 39,
      "weeks": 3
     },
     {
-     "rank": 46,
+     "rank": 48,
      "title": "Bang Bang",
      "artist": "Jessie J, Ariana Grande & Nicki Minaj",
      "album": "My Everything",
@@ -7888,11 +8089,11 @@
      "totals": {
       "units": 9440
      },
-     "peak": 46,
+     "peak": 48,
      "weeks": 1
     },
     {
-     "rank": 47,
+     "rank": 49,
      "title": "Wrong (feat. Kehlani)",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -7908,11 +8109,11 @@
      "totals": {
       "units": 9440
      },
-     "peak": 47,
+     "peak": 49,
      "weeks": 1
     },
     {
-     "rank": 48,
+     "rank": 50,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -7923,16 +8124,16 @@
      },
      "points": 21.0,
      "units": 9960,
-     "last_week": 42,
+     "last_week": 44,
      "movement": "↓",
      "totals": {
       "units": 27840
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 3
     },
     {
-     "rank": 49,
+     "rank": 51,
      "title": "Right There (feat. Big Sean)",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -7943,57 +8144,17 @@
      },
      "points": 20.4,
      "units": 9400,
-     "last_week": 41,
+     "last_week": 43,
      "movement": "↓",
      "totals": {
       "units": 18240
      },
-     "peak": 41,
+     "peak": 43,
      "weeks": 2
     },
     {
-     "rank": 50,
-     "title": "Bad Bitch (feat. Ty Dolla $ign)",
-     "artist": "Bebe Rexha",
-     "album": "All Your Fault: Pt. 1",
-     "metrics": {
-      "sales": 1600,
-      "streams": 3120,
-      "airplay": 168
-     },
-     "points": 11.2,
-     "units": 4720,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 4720
-     },
-     "peak": 50,
-     "weeks": 1
-    },
-    {
-     "rank": 51,
-     "title": "F.F.F. (feat. G-Eazy)",
-     "artist": "Bebe Rexha",
-     "album": "All Your Fault: Pt. 1",
-     "metrics": {
-      "sales": 1600,
-      "streams": 3120,
-      "airplay": 168
-     },
-     "points": 11.2,
-     "units": 4720,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 4720
-     },
-     "peak": 51,
-     "weeks": 1
-    },
-    {
      "rank": 52,
-     "title": "Gateway Drug",
+     "title": "Bad Bitch (feat. Ty Dolla $ign)",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
@@ -8013,7 +8174,7 @@
     },
     {
      "rank": 53,
-     "title": "Small Doses",
+     "title": "F.F.F. (feat. G-Eazy)",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
@@ -8029,6 +8190,46 @@
       "units": 4720
      },
      "peak": 53,
+     "weeks": 1
+    },
+    {
+     "rank": 54,
+     "title": "Gateway Drug",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
+     "metrics": {
+      "sales": 1600,
+      "streams": 3120,
+      "airplay": 168
+     },
+     "points": 11.2,
+     "units": 4720,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 4720
+     },
+     "peak": 54,
+     "weeks": 1
+    },
+    {
+     "rank": 55,
+     "title": "Small Doses",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
+     "metrics": {
+      "sales": 1600,
+      "streams": 3120,
+      "airplay": 168
+     },
+     "points": 11.2,
+     "units": 4720,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 4720
+     },
+     "peak": 55,
      "weeks": 1
     }
    ]
@@ -8270,7 +8471,7 @@
      },
      "points": 63.0,
      "units": 27840,
-     "last_week": 41,
+     "last_week": 43,
      "movement": "↑",
      "totals": {
       "units": 49400
@@ -8370,8 +8571,8 @@
      },
      "points": 52.6,
      "units": 23880,
-     "last_week": 17,
-     "movement": "0",
+     "last_week": 18,
+     "movement": "↑",
      "totals": {
       "units": 43920
      },
@@ -8410,7 +8611,7 @@
      },
      "points": 50.2,
      "units": 22360,
-     "last_week": 28,
+     "last_week": 29,
      "movement": "↑",
      "totals": {
       "units": 36520
@@ -8462,6 +8663,7 @@
      "rank": 22,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 6800,
       "streams": 13240,
@@ -8489,7 +8691,7 @@
      },
      "points": 47.6,
      "units": 22080,
-     "last_week": 18,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "units": 137160
@@ -8509,12 +8711,12 @@
      },
      "points": 47.0,
      "units": 21160,
-     "last_week": 19,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "units": 90320
      },
-     "peak": 19,
+     "peak": 20,
      "weeks": 6
     },
     {
@@ -8529,12 +8731,12 @@
      },
      "points": 43.5,
      "units": 19760,
-     "last_week": 24,
-     "movement": "↓",
+     "last_week": 25,
+     "movement": "0",
      "totals": {
       "units": 36280
      },
-     "peak": 24,
+     "peak": 25,
      "weeks": 2
     },
     {
@@ -8549,18 +8751,19 @@
      },
      "points": 43.1,
      "units": 20680,
-     "last_week": 21,
+     "last_week": 22,
      "movement": "↓",
      "totals": {
       "units": 74120
      },
-     "peak": 21,
+     "peak": 22,
      "weeks": 4
     },
     {
      "rank": 27,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
+     "album": "Handwritten",
      "metrics": {
       "sales": 1400,
       "streams": 18720,
@@ -8568,18 +8771,19 @@
      },
      "points": 42.6,
      "units": 20120,
-     "last_week": 22,
+     "last_week": 23,
      "movement": "↓",
      "totals": {
       "units": 54840
      },
-     "peak": 22,
+     "peak": 23,
      "weeks": 3
     },
     {
      "rank": 28,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
+     "album": "Handwritten (Revisited)",
      "metrics": {
       "sales": 6000,
       "streams": 11680,
@@ -8646,12 +8850,12 @@
      },
      "points": 38.6,
      "units": 18160,
-     "last_week": 26,
+     "last_week": 27,
      "movement": "↓",
      "totals": {
       "units": 47960
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 3
     },
     {
@@ -8666,12 +8870,12 @@
      },
      "points": 37.9,
      "units": 17400,
-     "last_week": 25,
+     "last_week": 26,
      "movement": "↓",
      "totals": {
       "units": 33920
      },
-     "peak": 25,
+     "peak": 26,
      "weeks": 2
     },
     {
@@ -8691,11 +8895,50 @@
      "totals": {
       "units": 101240
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 7
     },
     {
      "rank": 34,
+     "title": "Mo Bounce",
+     "artist": "Iggy Azalea",
+     "metrics": {
+      "sales": 4800,
+      "streams": 9360,
+      "airplay": 616
+     },
+     "points": 33.7,
+     "units": 14160,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 14160
+     },
+     "peak": 34,
+     "weeks": 1
+    },
+    {
+     "rank": 35,
+     "title": "Who's That Boy",
+     "artist": "Demi Lovato",
+     "album": "Unbroken",
+     "metrics": {
+      "sales": 4800,
+      "streams": 9360,
+      "airplay": 616
+     },
+     "points": 33.7,
+     "units": 14160,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 14160
+     },
+     "peak": 35,
+     "weeks": 1
+    },
+    {
+     "rank": 36,
      "title": "Break Free (feat. Zedd)",
      "artist": "Ariana Grande",
      "album": "My Everything",
@@ -8706,16 +8949,16 @@
      },
      "points": 31.9,
      "units": 14680,
-     "last_week": 29,
+     "last_week": 30,
      "movement": "↓",
      "totals": {
       "units": 28840
      },
-     "peak": 29,
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 35,
+     "rank": 37,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -8726,16 +8969,16 @@
      },
      "points": 31.6,
      "units": 14840,
-     "last_week": 35,
-     "movement": "0",
+     "last_week": 36,
+     "movement": "↓",
      "totals": {
       "units": 39000
      },
-     "peak": 35,
+     "peak": 36,
      "weeks": 3
     },
     {
-     "rank": 36,
+     "rank": 38,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -8755,7 +8998,7 @@
      "weeks": 7
     },
     {
-     "rank": 37,
+     "rank": 39,
      "title": "She",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -8766,16 +9009,16 @@
      },
      "points": 30.0,
      "units": 13680,
-     "last_week": 38,
+     "last_week": 40,
      "movement": "↑",
      "totals": {
       "units": 25480
      },
-     "peak": 37,
+     "peak": 39,
      "weeks": 2
     },
     {
-     "rank": 38,
+     "rank": 40,
      "title": "Blue",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -8791,11 +9034,11 @@
      "totals": {
       "units": 12560
      },
-     "peak": 38,
+     "peak": 40,
      "weeks": 1
     },
     {
-     "rank": 39,
+     "rank": 41,
      "title": "Bright",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -8811,11 +9054,11 @@
      "totals": {
       "units": 12560
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 1
     },
     {
-     "rank": 40,
+     "rank": 42,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "album": "My Everything",
@@ -8826,16 +9069,16 @@
      },
      "points": 28.8,
      "units": 13280,
-     "last_week": 33,
+     "last_week": 34,
      "movement": "↓",
      "totals": {
       "units": 26240
      },
-     "peak": 33,
+     "peak": 34,
      "weeks": 2
     },
     {
-     "rank": 41,
+     "rank": 43,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -8846,16 +9089,16 @@
      },
      "points": 28.6,
      "units": 13480,
-     "last_week": 39,
+     "last_week": 41,
      "movement": "↓",
      "totals": {
       "units": 36440
      },
-     "peak": 35,
+     "peak": 37,
      "weeks": 3
     },
     {
-     "rank": 42,
+     "rank": 44,
      "title": "The Way (feat. Mac Miller)",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -8866,16 +9109,16 @@
      },
      "points": 28.2,
      "units": 13480,
-     "last_week": 37,
+     "last_week": 39,
      "movement": "↓",
      "totals": {
       "units": 39720
      },
-     "peak": 31,
+     "peak": 33,
      "weeks": 3
     },
     {
-     "rank": 43,
+     "rank": 45,
      "title": "BO$$",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -8886,16 +9129,16 @@
      },
      "points": 27.8,
      "units": 13080,
-     "last_week": 40,
+     "last_week": 42,
      "movement": "↓",
      "totals": {
       "units": 34640
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 3
     },
     {
-     "rank": 44,
+     "rank": 46,
      "title": "Drunk",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -8906,16 +9149,16 @@
      },
      "points": 27.0,
      "units": 12320,
-     "last_week": 42,
+     "last_week": 44,
      "movement": "↓",
      "totals": {
       "units": 22960
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 2
     },
     {
-     "rank": 45,
+     "rank": 47,
      "title": "Side to Side (feat. Nicki Minaj)",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -8935,7 +9178,7 @@
      "weeks": 6
     },
     {
-     "rank": 46,
+     "rank": 48,
      "title": "I Got You",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -8946,16 +9189,16 @@
      },
      "points": 24.3,
      "units": 11160,
-     "last_week": 43,
+     "last_week": 45,
      "movement": "↓",
      "totals": {
       "units": 21800
      },
-     "peak": 43,
+     "peak": 45,
      "weeks": 2
     },
     {
-     "rank": 47,
+     "rank": 49,
      "title": "One Last Time",
      "artist": "Ariana Grande",
      "album": "My Everything",
@@ -8966,16 +9209,16 @@
      },
      "points": 24.3,
      "units": 11160,
-     "last_week": 44,
+     "last_week": 46,
      "movement": "↓",
      "totals": {
       "units": 21800
      },
-     "peak": 44,
+     "peak": 46,
      "weeks": 2
     },
     {
-     "rank": 48,
+     "rank": 50,
      "title": "Wrong (feat. Kehlani)",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -8986,16 +9229,16 @@
      },
      "points": 24.0,
      "units": 10960,
-     "last_week": 47,
+     "last_week": 49,
      "movement": "↓",
      "totals": {
       "units": 20400
      },
-     "peak": 47,
+     "peak": 49,
      "weeks": 2
     },
     {
-     "rank": 49,
+     "rank": 51,
      "title": "Bang Bang",
      "artist": "Jessie J, Ariana Grande & Nicki Minaj",
      "album": "My Everything",
@@ -9006,37 +9249,17 @@
      },
      "points": 21.2,
      "units": 9760,
-     "last_week": 46,
+     "last_week": 48,
      "movement": "↓",
      "totals": {
       "units": 19200
      },
-     "peak": 46,
+     "peak": 48,
      "weeks": 2
     },
     {
-     "rank": 50,
+     "rank": 52,
      "title": "F.F.F. (feat. G-Eazy)",
-     "artist": "Bebe Rexha",
-     "album": "All Your Fault: Pt. 1",
-     "metrics": {
-      "sales": 800,
-      "streams": 4680,
-      "airplay": 208
-     },
-     "points": 12.0,
-     "units": 5480,
-     "last_week": 51,
-     "movement": "↑",
-     "totals": {
-      "units": 10200
-     },
-     "peak": 50,
-     "weeks": 2
-    },
-    {
-     "rank": 51,
-     "title": "Small Doses",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
@@ -9051,32 +9274,32 @@
      "totals": {
       "units": 10200
      },
-     "peak": 51,
-     "weeks": 2
-    },
-    {
-     "rank": 52,
-     "title": "Bad Bitch (feat. Ty Dolla $ign)",
-     "artist": "Bebe Rexha",
-     "album": "All Your Fault: Pt. 1",
-     "metrics": {
-      "sales": 600,
-      "streams": 4280,
-      "airplay": 180
-     },
-     "points": 10.5,
-     "units": 4880,
-     "last_week": 50,
-     "movement": "↓",
-     "totals": {
-      "units": 9600
-     },
-     "peak": 50,
+     "peak": 52,
      "weeks": 2
     },
     {
      "rank": 53,
-     "title": "Gateway Drug",
+     "title": "Small Doses",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
+     "metrics": {
+      "sales": 800,
+      "streams": 4680,
+      "airplay": 208
+     },
+     "points": 12.0,
+     "units": 5480,
+     "last_week": 55,
+     "movement": "↑",
+     "totals": {
+      "units": 10200
+     },
+     "peak": 53,
+     "weeks": 2
+    },
+    {
+     "rank": 54,
+     "title": "Bad Bitch (feat. Ty Dolla $ign)",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
      "metrics": {
@@ -9092,6 +9315,26 @@
       "units": 9600
      },
      "peak": 52,
+     "weeks": 2
+    },
+    {
+     "rank": 55,
+     "title": "Gateway Drug",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
+     "metrics": {
+      "sales": 600,
+      "streams": 4280,
+      "airplay": 180
+     },
+     "points": 10.5,
+     "units": 4880,
+     "last_week": 54,
+     "movement": "↓",
+     "totals": {
+      "units": 9600
+     },
+     "peak": 54,
      "weeks": 2
     }
    ]
@@ -9394,7 +9637,7 @@
      },
      "points": 59.8,
      "units": 26280,
-     "last_week": 38,
+     "last_week": 40,
      "movement": "↑",
      "totals": {
       "units": 38840
@@ -9414,7 +9657,7 @@
      },
      "points": 59.8,
      "units": 26280,
-     "last_week": 39,
+     "last_week": 41,
      "movement": "↑",
      "totals": {
       "units": 38840
@@ -9466,6 +9709,7 @@
      "rank": 19,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 3600,
       "streams": 20280,
@@ -9578,7 +9822,7 @@
      "totals": {
       "units": 112960
      },
-     "peak": 19,
+     "peak": 20,
      "weeks": 7
     },
     {
@@ -9645,6 +9889,7 @@
      "rank": 28,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
+     "album": "Handwritten (Revisited)",
      "metrics": {
       "sales": 3200,
       "streams": 17960,
@@ -9684,6 +9929,7 @@
      "rank": 30,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
+     "album": "Handwritten",
      "metrics": {
       "sales": 800,
       "streams": 20280,
@@ -9696,7 +9942,7 @@
      "totals": {
       "units": 75920
      },
-     "peak": 22,
+     "peak": 23,
      "weeks": 4
     },
     {
@@ -9835,7 +10081,7 @@
      "totals": {
       "units": 67080
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 4
     },
     {
@@ -9850,7 +10096,7 @@
      },
      "points": 39.6,
      "units": 18000,
-     "last_week": 46,
+     "last_week": 48,
      "movement": "↑",
      "totals": {
       "units": 39800
@@ -9895,7 +10141,7 @@
      "totals": {
       "units": 51480
      },
-     "peak": 25,
+     "peak": 26,
      "weeks": 3
     },
     {
@@ -9920,6 +10166,45 @@
     },
     {
      "rank": 42,
+     "title": "Mo Bounce",
+     "artist": "Iggy Azalea",
+     "metrics": {
+      "sales": 2400,
+      "streams": 14040,
+      "airplay": 836
+     },
+     "points": 36.1,
+     "units": 16440,
+     "last_week": 34,
+     "movement": "↓",
+     "totals": {
+      "units": 30600
+     },
+     "peak": 34,
+     "weeks": 2
+    },
+    {
+     "rank": 43,
+     "title": "Who's That Boy",
+     "artist": "Demi Lovato",
+     "album": "Unbroken",
+     "metrics": {
+      "sales": 2400,
+      "streams": 14040,
+      "airplay": 836
+     },
+     "points": 36.1,
+     "units": 16440,
+     "last_week": 35,
+     "movement": "↓",
+     "totals": {
+      "units": 30600
+     },
+     "peak": 35,
+     "weeks": 2
+    },
+    {
+     "rank": 44,
      "title": "Beautiful",
      "artist": "Christina Aguilera",
      "album": "Stripped",
@@ -9935,11 +10220,11 @@
      "totals": {
       "units": 14760
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 1
     },
     {
-     "rank": 43,
+     "rank": 45,
      "title": "She",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -9950,59 +10235,19 @@
      },
      "points": 33.8,
      "units": 15840,
-     "last_week": 37,
+     "last_week": 39,
      "movement": "↓",
      "totals": {
       "units": 41320
      },
-     "peak": 37,
+     "peak": 39,
      "weeks": 3
     },
     {
-     "rank": 44,
+     "rank": 46,
      "title": "Brilha La Luna",
      "artist": "Rouge",
      "album": "C' est La Vie",
-     "metrics": {
-      "sales": 4800,
-      "streams": 9360,
-      "airplay": 616
-     },
-     "points": 33.7,
-     "units": 14160,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 14160
-     },
-     "peak": 44,
-     "weeks": 1
-    },
-    {
-     "rank": 45,
-     "title": "One Thing",
-     "artist": "One Direction",
-     "album": "Up All Night",
-     "metrics": {
-      "sales": 4800,
-      "streams": 9360,
-      "airplay": 616
-     },
-     "points": 33.7,
-     "units": 14160,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 14160
-     },
-     "peak": 45,
-     "weeks": 1
-    },
-    {
-     "rank": 46,
-     "title": "Salute",
-     "artist": "Little Mix",
-     "album": "Salute",
      "metrics": {
       "sales": 4800,
       "streams": 9360,
@@ -10020,6 +10265,46 @@
     },
     {
      "rank": 47,
+     "title": "One Thing",
+     "artist": "One Direction",
+     "album": "Up All Night",
+     "metrics": {
+      "sales": 4800,
+      "streams": 9360,
+      "airplay": 616
+     },
+     "points": 33.7,
+     "units": 14160,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 14160
+     },
+     "peak": 47,
+     "weeks": 1
+    },
+    {
+     "rank": 48,
+     "title": "Salute",
+     "artist": "Little Mix",
+     "album": "Salute",
+     "metrics": {
+      "sales": 4800,
+      "streams": 9360,
+      "airplay": 616
+     },
+     "points": 33.7,
+     "units": 14160,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 14160
+     },
+     "peak": 48,
+     "weeks": 1
+    },
+    {
+     "rank": 49,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -10030,16 +10315,16 @@
      },
      "points": 32.1,
      "units": 15400,
-     "last_week": 35,
+     "last_week": 37,
      "movement": "↓",
      "totals": {
       "units": 54400
      },
-     "peak": 35,
+     "peak": 36,
      "weeks": 4
     },
     {
-     "rank": 48,
+     "rank": 50,
      "title": "Shout Out to My Ex",
      "artist": "Little Mix",
      "album": "Glory Days",
@@ -10059,7 +10344,7 @@
      "weeks": 12
     },
     {
-     "rank": 49,
+     "rank": 51,
      "title": "Drunk",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -10070,16 +10355,16 @@
      },
      "points": 31.4,
      "units": 14640,
-     "last_week": 44,
+     "last_week": 46,
      "movement": "↓",
      "totals": {
       "units": 37600
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 3
     },
     {
-     "rank": 50,
+     "rank": 52,
      "title": "Falling Down",
      "artist": "Selena Gomez & the Scene",
      "album": "Kiss & Tell",
@@ -10095,11 +10380,11 @@
      "totals": {
       "units": 12960
      },
-     "peak": 50,
+     "peak": 52,
      "weeks": 1
     },
     {
-     "rank": 51,
+     "rank": 53,
      "title": "Break Free (feat. Zedd)",
      "artist": "Ariana Grande",
      "album": "My Everything",
@@ -10110,16 +10395,16 @@
      },
      "points": 30.6,
      "units": 14640,
-     "last_week": 34,
+     "last_week": 36,
      "movement": "↓",
      "totals": {
       "units": 43480
      },
-     "peak": 29,
+     "peak": 30,
      "weeks": 3
     },
     {
-     "rank": 52,
+     "rank": 54,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -10130,16 +10415,16 @@
      },
      "points": 29.7,
      "units": 14240,
-     "last_week": 41,
+     "last_week": 43,
      "movement": "↓",
      "totals": {
       "units": 50680
      },
-     "peak": 35,
+     "peak": 37,
      "weeks": 4
     },
     {
-     "rank": 53,
+     "rank": 55,
      "title": "BO$$",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -10150,16 +10435,16 @@
      },
      "points": 28.8,
      "units": 13840,
-     "last_week": 43,
+     "last_week": 45,
      "movement": "↓",
      "totals": {
       "units": 48480
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 4
     },
     {
-     "rank": 54,
+     "rank": 56,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "album": "My Everything",
@@ -10170,59 +10455,19 @@
      },
      "points": 28.2,
      "units": 13480,
-     "last_week": 40,
+     "last_week": 42,
      "movement": "↓",
      "totals": {
       "units": 39720
      },
-     "peak": 33,
+     "peak": 34,
      "weeks": 3
     },
     {
-     "rank": 55,
+     "rank": 57,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "album": "Better Together",
-     "metrics": {
-      "sales": 4000,
-      "streams": 7800,
-      "airplay": 504
-     },
-     "points": 28.1,
-     "units": 11800,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 11800
-     },
-     "peak": 55,
-     "weeks": 1
-    },
-    {
-     "rank": 56,
-     "title": "I Want",
-     "artist": "One Direction",
-     "album": "Up All Night",
-     "metrics": {
-      "sales": 4000,
-      "streams": 7800,
-      "airplay": 504
-     },
-     "points": 28.1,
-     "units": 11800,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 11800
-     },
-     "peak": 56,
-     "weeks": 1
-    },
-    {
-     "rank": 57,
-     "title": "Lie",
-     "artist": "BTS",
-     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "sales": 4000,
       "streams": 7800,
@@ -10240,6 +10485,46 @@
     },
     {
      "rank": 58,
+     "title": "I Want",
+     "artist": "One Direction",
+     "album": "Up All Night",
+     "metrics": {
+      "sales": 4000,
+      "streams": 7800,
+      "airplay": 504
+     },
+     "points": 28.1,
+     "units": 11800,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 11800
+     },
+     "peak": 58,
+     "weeks": 1
+    },
+    {
+     "rank": 59,
+     "title": "Lie",
+     "artist": "BTS",
+     "album": "YOU NEVER WALK ALONE",
+     "metrics": {
+      "sales": 4000,
+      "streams": 7800,
+      "airplay": 504
+     },
+     "points": 28.1,
+     "units": 11800,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 11800
+     },
+     "peak": 59,
+     "weeks": 1
+    },
+    {
+     "rank": 60,
      "title": "Wrong (feat. Kehlani)",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -10250,16 +10535,16 @@
      },
      "points": 27.6,
      "units": 12880,
-     "last_week": 48,
+     "last_week": 50,
      "movement": "↓",
      "totals": {
       "units": 33280
      },
-     "peak": 47,
+     "peak": 49,
      "weeks": 3
     },
     {
-     "rank": 59,
+     "rank": 61,
      "title": "Into You",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -10275,11 +10560,11 @@
      "totals": {
       "units": 113560
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 8
     },
     {
-     "rank": 60,
+     "rank": 62,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -10290,7 +10575,7 @@
      },
      "points": 26.2,
      "units": 11920,
-     "last_week": 36,
+     "last_week": 38,
      "movement": "↓",
      "totals": {
       "units": 92920
@@ -10299,50 +10584,10 @@
      "weeks": 8
     },
     {
-     "rank": 61,
+     "rank": 63,
      "title": "Crush",
      "artist": "Selena Gomez & the Scene",
      "album": "Kiss & Tell",
-     "metrics": {
-      "sales": 3600,
-      "streams": 7040,
-      "airplay": 448
-     },
-     "points": 25.3,
-     "units": 10640,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 10640
-     },
-     "peak": 61,
-     "weeks": 1
-    },
-    {
-     "rank": 62,
-     "title": "Don't Wanna Dance Alone",
-     "artist": "Fifth Harmony",
-     "album": "Better Together",
-     "metrics": {
-      "sales": 3600,
-      "streams": 7040,
-      "airplay": 448
-     },
-     "points": 25.3,
-     "units": 10640,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 10640
-     },
-     "peak": 62,
-     "weeks": 1
-    },
-    {
-     "rank": 63,
-     "title": "Gotta Be You",
-     "artist": "One Direction",
-     "album": "Up All Night",
      "metrics": {
       "sales": 3600,
       "streams": 7040,
@@ -10360,9 +10605,9 @@
     },
     {
      "rank": 64,
-     "title": "Little Me",
-     "artist": "Little Mix",
-     "album": "Salute",
+     "title": "Don't Wanna Dance Alone",
+     "artist": "Fifth Harmony",
+     "album": "Better Together",
      "metrics": {
       "sales": 3600,
       "streams": 7040,
@@ -10380,9 +10625,9 @@
     },
     {
      "rank": 65,
-     "title": "Um Anjo Veio Me Falar (Angel in My Heart)",
-     "artist": "Rouge",
-     "album": "C' est La Vie",
+     "title": "Gotta Be You",
+     "artist": "One Direction",
+     "album": "Up All Night",
      "metrics": {
       "sales": 3600,
       "streams": 7040,
@@ -10400,6 +10645,46 @@
     },
     {
      "rank": 66,
+     "title": "Little Me",
+     "artist": "Little Mix",
+     "album": "Salute",
+     "metrics": {
+      "sales": 3600,
+      "streams": 7040,
+      "airplay": 448
+     },
+     "points": 25.3,
+     "units": 10640,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 10640
+     },
+     "peak": 66,
+     "weeks": 1
+    },
+    {
+     "rank": 67,
+     "title": "Um Anjo Veio Me Falar (Angel in My Heart)",
+     "artist": "Rouge",
+     "album": "C' est La Vie",
+     "metrics": {
+      "sales": 3600,
+      "streams": 7040,
+      "airplay": 448
+     },
+     "points": 25.3,
+     "units": 10640,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 10640
+     },
+     "peak": 67,
+     "weeks": 1
+    },
+    {
+     "rank": 68,
      "title": "One Last Time",
      "artist": "Ariana Grande",
      "album": "My Everything",
@@ -10410,59 +10695,19 @@
      },
      "points": 24.2,
      "units": 11520,
-     "last_week": 47,
+     "last_week": 49,
      "movement": "↓",
      "totals": {
       "units": 33320
      },
-     "peak": 44,
+     "peak": 46,
      "weeks": 3
     },
     {
-     "rank": 67,
+     "rank": 69,
      "title": "Begin",
      "artist": "BTS",
      "album": "YOU NEVER WALK ALONE",
-     "metrics": {
-      "sales": 3200,
-      "streams": 6240,
-      "airplay": 392
-     },
-     "points": 22.5,
-     "units": 9440,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 9440
-     },
-     "peak": 67,
-     "weeks": 1
-    },
-    {
-     "rank": 68,
-     "title": "Boy",
-     "artist": "Little Mix",
-     "album": "Salute",
-     "metrics": {
-      "sales": 3200,
-      "streams": 6240,
-      "airplay": 392
-     },
-     "points": 22.5,
-     "units": 9440,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 9440
-     },
-     "peak": 68,
-     "weeks": 1
-    },
-    {
-     "rank": 69,
-     "title": "Kiss & Tell",
-     "artist": "Selena Gomez & the Scene",
-     "album": "Kiss & Tell",
      "metrics": {
       "sales": 3200,
       "streams": 6240,
@@ -10480,9 +10725,9 @@
     },
     {
      "rank": 70,
-     "title": "Up All Night",
-     "artist": "One Direction",
-     "album": "Up All Night",
+     "title": "Boy",
+     "artist": "Little Mix",
+     "album": "Salute",
      "metrics": {
       "sales": 3200,
       "streams": 6240,
@@ -10500,6 +10745,46 @@
     },
     {
      "rank": 71,
+     "title": "Kiss & Tell",
+     "artist": "Selena Gomez & the Scene",
+     "album": "Kiss & Tell",
+     "metrics": {
+      "sales": 3200,
+      "streams": 6240,
+      "airplay": 392
+     },
+     "points": 22.5,
+     "units": 9440,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 9440
+     },
+     "peak": 71,
+     "weeks": 1
+    },
+    {
+     "rank": 72,
+     "title": "Up All Night",
+     "artist": "One Direction",
+     "album": "Up All Night",
+     "metrics": {
+      "sales": 3200,
+      "streams": 6240,
+      "airplay": 392
+     },
+     "points": 22.5,
+     "units": 9440,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 9440
+     },
+     "peak": 72,
+     "weeks": 1
+    },
+    {
+     "rank": 73,
      "title": "Side to Side (feat. Nicki Minaj)",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -10510,7 +10795,7 @@
      },
      "points": 20.4,
      "units": 9200,
-     "last_week": 45,
+     "last_week": 47,
      "movement": "↓",
      "totals": {
       "units": 83200
@@ -10519,7 +10804,7 @@
      "weeks": 7
     },
     {
-     "rank": 72,
+     "rank": 74,
      "title": "First Love",
      "artist": "BTS",
      "album": "YOU NEVER WALK ALONE",
@@ -10535,11 +10820,11 @@
      "totals": {
       "units": 8280
      },
-     "peak": 72,
+     "peak": 74,
      "weeks": 1
     },
     {
-     "rank": 73,
+     "rank": 75,
      "title": "Me Faz Feliz",
      "artist": "Rouge",
      "album": "C' est La Vie",
@@ -10555,11 +10840,11 @@
      "totals": {
       "units": 8280
      },
-     "peak": 73,
+     "peak": 75,
      "weeks": 1
     },
     {
-     "rank": 74,
+     "rank": 76,
      "title": "Towers",
      "artist": "Little Mix",
      "album": "Salute",
@@ -10575,11 +10860,11 @@
      "totals": {
       "units": 7680
      },
-     "peak": 74,
+     "peak": 76,
      "weeks": 1
     },
     {
-     "rank": 75,
+     "rank": 77,
      "title": "F.F.F. (feat. G-Eazy)",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -10590,16 +10875,16 @@
      },
      "points": 18.0,
      "units": 8240,
-     "last_week": 50,
+     "last_week": 52,
      "movement": "↓",
      "totals": {
       "units": 18440
      },
-     "peak": 50,
+     "peak": 52,
      "weeks": 3
     },
     {
-     "rank": 76,
+     "rank": 78,
      "title": "Small Doses",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -10610,16 +10895,16 @@
      },
      "points": 18.0,
      "units": 8240,
-     "last_week": 51,
+     "last_week": 53,
      "movement": "↓",
      "totals": {
       "units": 18440
      },
-     "peak": 51,
+     "peak": 53,
      "weeks": 3
     },
     {
-     "rank": 77,
+     "rank": 79,
      "title": "Bad Bitch (feat. Ty Dolla $ign)",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -10630,16 +10915,16 @@
      },
      "points": 17.2,
      "units": 7840,
-     "last_week": 52,
+     "last_week": 54,
      "movement": "↓",
      "totals": {
       "units": 17440
      },
-     "peak": 50,
+     "peak": 52,
      "weeks": 3
     },
     {
-     "rank": 78,
+     "rank": 80,
      "title": "Gateway Drug",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -10650,57 +10935,17 @@
      },
      "points": 17.2,
      "units": 7840,
-     "last_week": 53,
+     "last_week": 55,
      "movement": "↓",
      "totals": {
       "units": 17440
      },
-     "peak": 52,
+     "peak": 54,
      "weeks": 3
     },
     {
-     "rank": 79,
-     "title": "Bordersz",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
-     "metrics": {
-      "sales": 800,
-      "streams": 3120,
-      "airplay": 56
-     },
-     "points": 8.7,
-     "units": 3920,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 3920
-     },
-     "peak": 79,
-     "weeks": 1
-    },
-    {
-     "rank": 80,
-     "title": "Fool for You",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
-     "metrics": {
-      "sales": 800,
-      "streams": 3120,
-      "airplay": 56
-     },
-     "points": 8.7,
-     "units": 3920,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 3920
-     },
-     "peak": 80,
-     "weeks": 1
-    },
-    {
      "rank": 81,
-     "title": "Intermission: Flower",
+     "title": "Bordersz",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -10720,7 +10965,7 @@
     },
     {
      "rank": 82,
-     "title": "Like I Would",
+     "title": "Fool for You",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -10740,7 +10985,7 @@
     },
     {
      "rank": 83,
-     "title": "Lucozade",
+     "title": "Intermission: Flower",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -10760,7 +11005,7 @@
     },
     {
      "rank": 84,
-     "title": "Mind of Mindd (Intro)",
+     "title": "Like I Would",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -10780,7 +11025,7 @@
     },
     {
      "rank": 85,
-     "title": "Rear View",
+     "title": "Lucozade",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -10800,7 +11045,7 @@
     },
     {
      "rank": 86,
-     "title": "She Don't Love Me",
+     "title": "Mind of Mindd (Intro)",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -10820,7 +11065,7 @@
     },
     {
      "rank": 87,
-     "title": "Tio",
+     "title": "Rear View",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -10840,7 +11085,7 @@
     },
     {
      "rank": 88,
-     "title": "Truth",
+     "title": "She Don't Love Me",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -10860,6 +11105,46 @@
     },
     {
      "rank": 89,
+     "title": "Tio",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
+     "metrics": {
+      "sales": 800,
+      "streams": 3120,
+      "airplay": 56
+     },
+     "points": 8.7,
+     "units": 3920,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 3920
+     },
+     "peak": 89,
+     "weeks": 1
+    },
+    {
+     "rank": 90,
+     "title": "Truth",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
+     "metrics": {
+      "sales": 800,
+      "streams": 3120,
+      "airplay": 56
+     },
+     "points": 8.7,
+     "units": 3920,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 3920
+     },
+     "peak": 90,
+     "weeks": 1
+    },
+    {
+     "rank": 91,
      "title": "Leave My Heart Out of This",
      "artist": "Fifth Harmony",
      "album": "Better Together",
@@ -10875,11 +11160,11 @@
      "totals": {
       "units": 2360
      },
-     "peak": 89,
+     "peak": 91,
      "weeks": 1
     },
     {
-     "rank": 90,
+     "rank": 92,
      "title": "Who Are You",
      "artist": "Fifth Harmony",
      "album": "Better Together",
@@ -10895,7 +11180,7 @@
      "totals": {
       "units": 2360
      },
-     "peak": 90,
+     "peak": 92,
      "weeks": 1
     }
    ]
@@ -11230,6 +11515,7 @@
      "rank": 17,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 2200,
       "streams": 24560,
@@ -11289,6 +11575,7 @@
      "rank": 20,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
+     "album": "Handwritten (Revisited)",
      "metrics": {
       "sales": 2000,
       "streams": 21840,
@@ -11341,7 +11628,7 @@
      "totals": {
       "units": 136360
      },
-     "peak": 19,
+     "peak": 20,
      "weeks": 8
     },
     {
@@ -11595,7 +11882,7 @@
      },
      "points": 40.8,
      "units": 19160,
-     "last_week": 43,
+     "last_week": 45,
      "movement": "↑",
      "totals": {
       "units": 60480
@@ -11635,7 +11922,7 @@
      },
      "points": 40.3,
      "units": 18200,
-     "last_week": 45,
+     "last_week": 47,
      "movement": "↑",
      "totals": {
       "units": 32360
@@ -11775,12 +12062,12 @@
      },
      "points": 38.3,
      "units": 17960,
-     "last_week": 49,
+     "last_week": 51,
      "movement": "↑",
      "totals": {
       "units": 55560
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 4
     },
     {
@@ -11795,12 +12082,12 @@
      },
      "points": 38.3,
      "units": 17400,
-     "last_week": 42,
+     "last_week": 44,
      "movement": "↓",
      "totals": {
       "units": 32160
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 2
     },
     {
@@ -11825,6 +12112,45 @@
     },
     {
      "rank": 47,
+     "title": "Mo Bounce",
+     "artist": "Iggy Azalea",
+     "metrics": {
+      "sales": 1200,
+      "streams": 16360,
+      "airplay": 864
+     },
+     "points": 37.2,
+     "units": 17560,
+     "last_week": 42,
+     "movement": "↓",
+     "totals": {
+      "units": 48160
+     },
+     "peak": 34,
+     "weeks": 3
+    },
+    {
+     "rank": 48,
+     "title": "Who's That Boy",
+     "artist": "Demi Lovato",
+     "album": "Unbroken",
+     "metrics": {
+      "sales": 1200,
+      "streams": 16360,
+      "airplay": 864
+     },
+     "points": 37.2,
+     "units": 17560,
+     "last_week": 43,
+     "movement": "↓",
+     "totals": {
+      "units": 48160
+     },
+     "peak": 35,
+     "weeks": 3
+    },
+    {
+     "rank": 49,
      "title": "History",
      "artist": "One Direction",
      "album": "Made in the A.M.",
@@ -11844,7 +12170,7 @@
      "weeks": 6
     },
     {
-     "rank": 48,
+     "rank": 50,
      "title": "Live While We're Young",
      "artist": "One Direction",
      "album": "Take Me Home",
@@ -11860,11 +12186,11 @@
      "totals": {
       "units": 15320
      },
-     "peak": 48,
+     "peak": 50,
      "weeks": 1
     },
     {
-     "rank": 49,
+     "rank": 51,
      "title": "Bad Things (with Camila Cabello)",
      "artist": "mgk",
      "album": "Bloom",
@@ -11884,7 +12210,7 @@
      "weeks": 14
     },
     {
-     "rank": 50,
+     "rank": 52,
      "title": "Wrong (feat. Kehlani)",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -11895,16 +12221,16 @@
      },
      "points": 33.8,
      "units": 15840,
-     "last_week": 58,
+     "last_week": 60,
      "movement": "↑",
      "totals": {
       "units": 49120
      },
-     "peak": 47,
+     "peak": 49,
      "weeks": 4
     },
     {
-     "rank": 51,
+     "rank": 53,
      "title": "Hotter Than Hell",
      "artist": "Dua Lipa",
      "album": "Dua Lipa",
@@ -11920,11 +12246,11 @@
      "totals": {
       "units": 14160
      },
-     "peak": 51,
+     "peak": 53,
      "weeks": 1
     },
     {
-     "rank": 52,
+     "rank": 54,
      "title": "Love Yourself",
      "artist": "Justin Bieber",
      "album": "Purpose",
@@ -11944,7 +12270,7 @@
      "weeks": 14
     },
     {
-     "rank": 53,
+     "rank": 55,
      "title": "Worth It (feat. Kid Ink)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -11964,7 +12290,7 @@
      "weeks": 10
     },
     {
-     "rank": 54,
+     "rank": 56,
      "title": "I Want",
      "artist": "One Direction",
      "album": "Up All Night",
@@ -11975,39 +12301,19 @@
      },
      "points": 32.9,
      "units": 14880,
-     "last_week": 56,
+     "last_week": 58,
      "movement": "↑",
      "totals": {
       "units": 26680
      },
-     "peak": 54,
+     "peak": 56,
      "weeks": 2
     },
     {
-     "rank": 55,
+     "rank": 57,
      "title": "Brilha La Luna",
      "artist": "Rouge",
      "album": "C' est La Vie",
-     "metrics": {
-      "sales": 1800,
-      "streams": 12880,
-      "airplay": 752
-     },
-     "points": 31.9,
-     "units": 14680,
-     "last_week": 44,
-     "movement": "↓",
-     "totals": {
-      "units": 28840
-     },
-     "peak": 44,
-     "weeks": 2
-    },
-    {
-     "rank": 56,
-     "title": "Salute",
-     "artist": "Little Mix",
-     "album": "Salute",
      "metrics": {
       "sales": 1800,
       "streams": 12880,
@@ -12024,7 +12330,27 @@
      "weeks": 2
     },
     {
-     "rank": 57,
+     "rank": 58,
+     "title": "Salute",
+     "artist": "Little Mix",
+     "album": "Salute",
+     "metrics": {
+      "sales": 1800,
+      "streams": 12880,
+      "airplay": 752
+     },
+     "points": 31.9,
+     "units": 14680,
+     "last_week": 48,
+     "movement": "↓",
+     "totals": {
+      "units": 28840
+     },
+     "peak": 48,
+     "weeks": 2
+    },
+    {
+     "rank": 59,
      "title": "18",
      "artist": "One Direction",
      "album": "FOUR",
@@ -12040,11 +12366,11 @@
      "totals": {
       "units": 12960
      },
-     "peak": 57,
+     "peak": 59,
      "weeks": 1
     },
     {
-     "rank": 58,
+     "rank": 60,
      "title": "Diana",
      "artist": "One Direction",
      "album": "Midnight Memories",
@@ -12060,11 +12386,11 @@
      "totals": {
       "units": 12960
      },
-     "peak": 58,
+     "peak": 60,
      "weeks": 1
     },
     {
-     "rank": 59,
+     "rank": 61,
      "title": "Gotta Be You",
      "artist": "One Direction",
      "album": "Up All Night",
@@ -12075,16 +12401,16 @@
      },
      "points": 29.9,
      "units": 13520,
-     "last_week": 63,
+     "last_week": 65,
      "movement": "↑",
      "totals": {
       "units": 24160
      },
-     "peak": 59,
+     "peak": 61,
      "weeks": 2
     },
     {
-     "rank": 60,
+     "rank": 62,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -12104,7 +12430,7 @@
      "weeks": 9
     },
     {
-     "rank": 61,
+     "rank": 63,
      "title": "Falling Down",
      "artist": "Selena Gomez & the Scene",
      "album": "Kiss & Tell",
@@ -12115,59 +12441,19 @@
      },
      "points": 28.8,
      "units": 13280,
-     "last_week": 50,
+     "last_week": 52,
      "movement": "↓",
      "totals": {
       "units": 26240
      },
-     "peak": 50,
+     "peak": 52,
      "weeks": 2
     },
     {
-     "rank": 62,
+     "rank": 64,
      "title": "Last Dance",
      "artist": "Dua Lipa",
      "album": "Dua Lipa",
-     "metrics": {
-      "sales": 4000,
-      "streams": 7800,
-      "airplay": 504
-     },
-     "points": 28.1,
-     "units": 11800,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 11800
-     },
-     "peak": 62,
-     "weeks": 1
-    },
-    {
-     "rank": 63,
-     "title": "Midnight Memories",
-     "artist": "One Direction",
-     "album": "Midnight Memories",
-     "metrics": {
-      "sales": 4000,
-      "streams": 7800,
-      "airplay": 504
-     },
-     "points": 28.1,
-     "units": 11800,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 11800
-     },
-     "peak": 63,
-     "weeks": 1
-    },
-    {
-     "rank": 64,
-     "title": "Pra Te Esquecer",
-     "artist": "Banda Calypso",
-     "album": "As 20 +",
      "metrics": {
       "sales": 4000,
       "streams": 7800,
@@ -12185,9 +12471,9 @@
     },
     {
      "rank": 65,
-     "title": "Rock Me",
+     "title": "Midnight Memories",
      "artist": "One Direction",
-     "album": "Take Me Home",
+     "album": "Midnight Memories",
      "metrics": {
       "sales": 4000,
       "streams": 7800,
@@ -12205,29 +12491,49 @@
     },
     {
      "rank": 66,
-     "title": "Better Together",
-     "artist": "Fifth Harmony",
-     "album": "Better Together",
+     "title": "Pra Te Esquecer",
+     "artist": "Banda Calypso",
+     "album": "As 20 +",
      "metrics": {
-      "sales": 1600,
-      "streams": 10920,
-      "airplay": 620
+      "sales": 4000,
+      "streams": 7800,
+      "airplay": 504
      },
-     "points": 27.2,
-     "units": 12520,
-     "last_week": 55,
-     "movement": "↓",
+     "points": 28.1,
+     "units": 11800,
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "units": 24320
+      "units": 11800
      },
-     "peak": 55,
-     "weeks": 2
+     "peak": 66,
+     "weeks": 1
     },
     {
      "rank": 67,
-     "title": "Lie",
-     "artist": "BTS",
-     "album": "YOU NEVER WALK ALONE",
+     "title": "Rock Me",
+     "artist": "One Direction",
+     "album": "Take Me Home",
+     "metrics": {
+      "sales": 4000,
+      "streams": 7800,
+      "airplay": 504
+     },
+     "points": 28.1,
+     "units": 11800,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 11800
+     },
+     "peak": 67,
+     "weeks": 1
+    },
+    {
+     "rank": 68,
+     "title": "Better Together",
+     "artist": "Fifth Harmony",
+     "album": "Better Together",
      "metrics": {
       "sales": 1600,
       "streams": 10920,
@@ -12244,7 +12550,27 @@
      "weeks": 2
     },
     {
-     "rank": 68,
+     "rank": 69,
+     "title": "Lie",
+     "artist": "BTS",
+     "album": "YOU NEVER WALK ALONE",
+     "metrics": {
+      "sales": 1600,
+      "streams": 10920,
+      "airplay": 620
+     },
+     "points": 27.2,
+     "units": 12520,
+     "last_week": 59,
+     "movement": "↓",
+     "totals": {
+      "units": 24320
+     },
+     "peak": 59,
+     "weeks": 2
+    },
+    {
+     "rank": 70,
      "title": "Up All Night",
      "artist": "One Direction",
      "album": "Up All Night",
@@ -12255,59 +12581,19 @@
      },
      "points": 26.8,
      "units": 12120,
-     "last_week": 70,
+     "last_week": 72,
      "movement": "↑",
      "totals": {
       "units": 21560
      },
-     "peak": 68,
+     "peak": 70,
      "weeks": 2
     },
     {
-     "rank": 69,
+     "rank": 71,
      "title": "Dançando Calypso",
      "artist": "Banda Calypso",
      "album": "As 20 +",
-     "metrics": {
-      "sales": 3600,
-      "streams": 7040,
-      "airplay": 448
-     },
-     "points": 25.3,
-     "units": 10640,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 10640
-     },
-     "peak": 69,
-     "weeks": 1
-    },
-    {
-     "rank": 70,
-     "title": "Fireproof",
-     "artist": "One Direction",
-     "album": "FOUR",
-     "metrics": {
-      "sales": 3600,
-      "streams": 7040,
-      "airplay": 448
-     },
-     "points": 25.3,
-     "units": 10640,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 10640
-     },
-     "peak": 70,
-     "weeks": 1
-    },
-    {
-     "rank": 71,
-     "title": "Heart Attack",
-     "artist": "One Direction",
-     "album": "Take Me Home",
      "metrics": {
       "sales": 3600,
       "streams": 7040,
@@ -12325,9 +12611,9 @@
     },
     {
      "rank": 72,
-     "title": "Infinity",
+     "title": "Fireproof",
      "artist": "One Direction",
-     "album": "Made in the A.M.",
+     "album": "FOUR",
      "metrics": {
       "sales": 3600,
       "streams": 7040,
@@ -12345,9 +12631,9 @@
     },
     {
      "rank": 73,
-     "title": "You & I",
+     "title": "Heart Attack",
      "artist": "One Direction",
-     "album": "Midnight Memories",
+     "album": "Take Me Home",
      "metrics": {
       "sales": 3600,
       "streams": 7040,
@@ -12365,6 +12651,46 @@
     },
     {
      "rank": 74,
+     "title": "Infinity",
+     "artist": "One Direction",
+     "album": "Made in the A.M.",
+     "metrics": {
+      "sales": 3600,
+      "streams": 7040,
+      "airplay": 448
+     },
+     "points": 25.3,
+     "units": 10640,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 10640
+     },
+     "peak": 74,
+     "weeks": 1
+    },
+    {
+     "rank": 75,
+     "title": "You & I",
+     "artist": "One Direction",
+     "album": "Midnight Memories",
+     "metrics": {
+      "sales": 3600,
+      "streams": 7040,
+      "airplay": 448
+     },
+     "points": 25.3,
+     "units": 10640,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 10640
+     },
+     "peak": 75,
+     "weeks": 1
+    },
+    {
+     "rank": 76,
      "title": "Into You",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -12375,16 +12701,16 @@
      },
      "points": 24.8,
      "units": 11520,
-     "last_week": 59,
+     "last_week": 61,
      "movement": "↓",
      "totals": {
       "units": 125080
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 9
     },
     {
-     "rank": 75,
+     "rank": 77,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -12395,7 +12721,7 @@
      },
      "points": 24.4,
      "units": 11320,
-     "last_week": 60,
+     "last_week": 62,
      "movement": "↓",
      "totals": {
       "units": 104240
@@ -12404,7 +12730,7 @@
      "weeks": 9
     },
     {
-     "rank": 76,
+     "rank": 78,
      "title": "Crush",
      "artist": "Selena Gomez & the Scene",
      "album": "Kiss & Tell",
@@ -12415,39 +12741,19 @@
      },
      "points": 24.3,
      "units": 11160,
-     "last_week": 61,
+     "last_week": 63,
      "movement": "↓",
      "totals": {
       "units": 21800
      },
-     "peak": 61,
+     "peak": 63,
      "weeks": 2
     },
     {
-     "rank": 77,
+     "rank": 79,
      "title": "Don't Wanna Dance Alone",
      "artist": "Fifth Harmony",
      "album": "Better Together",
-     "metrics": {
-      "sales": 1400,
-      "streams": 9760,
-      "airplay": 544
-     },
-     "points": 24.3,
-     "units": 11160,
-     "last_week": 62,
-     "movement": "↓",
-     "totals": {
-      "units": 21800
-     },
-     "peak": 62,
-     "weeks": 2
-    },
-    {
-     "rank": 78,
-     "title": "Little Me",
-     "artist": "Little Mix",
-     "album": "Salute",
      "metrics": {
       "sales": 1400,
       "streams": 9760,
@@ -12464,7 +12770,27 @@
      "weeks": 2
     },
     {
-     "rank": 79,
+     "rank": 80,
+     "title": "Little Me",
+     "artist": "Little Mix",
+     "album": "Salute",
+     "metrics": {
+      "sales": 1400,
+      "streams": 9760,
+      "airplay": 544
+     },
+     "points": 24.3,
+     "units": 11160,
+     "last_week": 66,
+     "movement": "↓",
+     "totals": {
+      "units": 21800
+     },
+     "peak": 66,
+     "weeks": 2
+    },
+    {
+     "rank": 81,
      "title": "Um Anjo Veio Me Falar (Angel in My Heart)",
      "artist": "Rouge",
      "album": "C' est La Vie",
@@ -12475,16 +12801,16 @@
      },
      "points": 24.3,
      "units": 11160,
-     "last_week": 65,
+     "last_week": 67,
      "movement": "↓",
      "totals": {
       "units": 21800
      },
-     "peak": 65,
+     "peak": 67,
      "weeks": 2
     },
     {
-     "rank": 80,
+     "rank": 82,
      "title": "Clouds",
      "artist": "One Direction",
      "album": "FOUR",
@@ -12500,11 +12826,11 @@
      "totals": {
       "units": 9440
      },
-     "peak": 80,
+     "peak": 82,
      "weeks": 1
     },
     {
-     "rank": 81,
+     "rank": 83,
      "title": "Hey Angel",
      "artist": "One Direction",
      "album": "Made in the A.M.",
@@ -12520,11 +12846,11 @@
      "totals": {
       "units": 9440
      },
-     "peak": 81,
+     "peak": 83,
      "weeks": 1
     },
     {
-     "rank": 82,
+     "rank": 84,
      "title": "Shout Out to My Ex",
      "artist": "Little Mix",
      "album": "Glory Days",
@@ -12535,7 +12861,7 @@
      },
      "points": 21.8,
      "units": 9560,
-     "last_week": 48,
+     "last_week": 50,
      "movement": "↓",
      "totals": {
       "units": 357160
@@ -12544,7 +12870,7 @@
      "weeks": 13
     },
     {
-     "rank": 83,
+     "rank": 85,
      "title": "F.F.F. (feat. G-Eazy)",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -12555,16 +12881,16 @@
      },
      "points": 21.3,
      "units": 9960,
-     "last_week": 75,
+     "last_week": 77,
      "movement": "↓",
      "totals": {
       "units": 28400
      },
-     "peak": 50,
+     "peak": 52,
      "weeks": 4
     },
     {
-     "rank": 84,
+     "rank": 86,
      "title": "Small Doses",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -12575,59 +12901,19 @@
      },
      "points": 21.3,
      "units": 9960,
-     "last_week": 76,
+     "last_week": 78,
      "movement": "↓",
      "totals": {
       "units": 28400
      },
-     "peak": 51,
+     "peak": 53,
      "weeks": 4
     },
     {
-     "rank": 85,
+     "rank": 87,
      "title": "Begin",
      "artist": "BTS",
      "album": "YOU NEVER WALK ALONE",
-     "metrics": {
-      "sales": 1200,
-      "streams": 8560,
-      "airplay": 464
-     },
-     "points": 21.2,
-     "units": 9760,
-     "last_week": 67,
-     "movement": "↓",
-     "totals": {
-      "units": 19200
-     },
-     "peak": 67,
-     "weeks": 2
-    },
-    {
-     "rank": 86,
-     "title": "Boy",
-     "artist": "Little Mix",
-     "album": "Salute",
-     "metrics": {
-      "sales": 1200,
-      "streams": 8560,
-      "airplay": 464
-     },
-     "points": 21.2,
-     "units": 9760,
-     "last_week": 68,
-     "movement": "↓",
-     "totals": {
-      "units": 19200
-     },
-     "peak": 68,
-     "weeks": 2
-    },
-    {
-     "rank": 87,
-     "title": "Kiss & Tell",
-     "artist": "Selena Gomez & the Scene",
-     "album": "Kiss & Tell",
      "metrics": {
       "sales": 1200,
       "streams": 8560,
@@ -12645,6 +12931,46 @@
     },
     {
      "rank": 88,
+     "title": "Boy",
+     "artist": "Little Mix",
+     "album": "Salute",
+     "metrics": {
+      "sales": 1200,
+      "streams": 8560,
+      "airplay": 464
+     },
+     "points": 21.2,
+     "units": 9760,
+     "last_week": 70,
+     "movement": "↓",
+     "totals": {
+      "units": 19200
+     },
+     "peak": 70,
+     "weeks": 2
+    },
+    {
+     "rank": 89,
+     "title": "Kiss & Tell",
+     "artist": "Selena Gomez & the Scene",
+     "album": "Kiss & Tell",
+     "metrics": {
+      "sales": 1200,
+      "streams": 8560,
+      "airplay": 464
+     },
+     "points": 21.2,
+     "units": 9760,
+     "last_week": 71,
+     "movement": "↓",
+     "totals": {
+      "units": 19200
+     },
+     "peak": 71,
+     "weeks": 2
+    },
+    {
+     "rank": 90,
      "title": "Odalisca",
      "artist": "Banda Calypso",
      "album": "As 20 +",
@@ -12660,11 +12986,11 @@
      "totals": {
       "units": 8840
      },
-     "peak": 88,
+     "peak": 90,
      "weeks": 1
     },
     {
-     "rank": 89,
+     "rank": 91,
      "title": "Bad Bitch (feat. Ty Dolla $ign)",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -12675,16 +13001,16 @@
      },
      "points": 20.4,
      "units": 9560,
-     "last_week": 77,
+     "last_week": 79,
      "movement": "↓",
      "totals": {
       "units": 27000
      },
-     "peak": 50,
+     "peak": 52,
      "weeks": 4
     },
     {
-     "rank": 90,
+     "rank": 92,
      "title": "Gateway Drug",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -12695,16 +13021,16 @@
      },
      "points": 20.4,
      "units": 9560,
-     "last_week": 78,
+     "last_week": 80,
      "movement": "↓",
      "totals": {
       "units": 27000
      },
-     "peak": 52,
+     "peak": 54,
      "weeks": 4
     },
     {
-     "rank": 91,
+     "rank": 93,
      "title": "Cúmbia do Amor",
      "artist": "Banda Calypso",
      "album": "As 20 +",
@@ -12720,11 +13046,11 @@
      "totals": {
       "units": 8280
      },
-     "peak": 91,
+     "peak": 93,
      "weeks": 1
     },
     {
-     "rank": 92,
+     "rank": 94,
      "title": "First Love",
      "artist": "BTS",
      "album": "YOU NEVER WALK ALONE",
@@ -12735,16 +13061,16 @@
      },
      "points": 18.2,
      "units": 8400,
-     "last_week": 72,
+     "last_week": 74,
      "movement": "↓",
      "totals": {
       "units": 16680
      },
-     "peak": 72,
+     "peak": 74,
      "weeks": 2
     },
     {
-     "rank": 93,
+     "rank": 95,
      "title": "Me Faz Feliz",
      "artist": "Rouge",
      "album": "C' est La Vie",
@@ -12755,16 +13081,16 @@
      },
      "points": 18.2,
      "units": 8400,
-     "last_week": 73,
+     "last_week": 75,
      "movement": "↓",
      "totals": {
       "units": 16680
      },
-     "peak": 73,
+     "peak": 75,
      "weeks": 2
     },
     {
-     "rank": 94,
+     "rank": 96,
      "title": "Towers",
      "artist": "Little Mix",
      "album": "Salute",
@@ -12775,57 +13101,17 @@
      },
      "points": 17.4,
      "units": 8040,
-     "last_week": 74,
+     "last_week": 76,
      "movement": "↓",
      "totals": {
       "units": 15720
      },
-     "peak": 74,
-     "weeks": 2
-    },
-    {
-     "rank": 95,
-     "title": "Bordersz",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
-     "metrics": {
-      "sales": 1200,
-      "streams": 5480,
-      "airplay": 164
-     },
-     "points": 14.7,
-     "units": 6680,
-     "last_week": 79,
-     "movement": "↓",
-     "totals": {
-      "units": 10600
-     },
-     "peak": 79,
-     "weeks": 2
-    },
-    {
-     "rank": 96,
-     "title": "Fool for You",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
-     "metrics": {
-      "sales": 1200,
-      "streams": 5480,
-      "airplay": 164
-     },
-     "points": 14.7,
-     "units": 6680,
-     "last_week": 80,
-     "movement": "↓",
-     "totals": {
-      "units": 10600
-     },
-     "peak": 80,
+     "peak": 76,
      "weeks": 2
     },
     {
      "rank": 97,
-     "title": "Intermission: Flower",
+     "title": "Bordersz",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -12845,7 +13131,7 @@
     },
     {
      "rank": 98,
-     "title": "Like I Would",
+     "title": "Fool for You",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -12865,7 +13151,7 @@
     },
     {
      "rank": 99,
-     "title": "Lucozade",
+     "title": "Intermission: Flower",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -12885,7 +13171,7 @@
     },
     {
      "rank": 100,
-     "title": "Mind of Mindd (Intro)",
+     "title": "Like I Would",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -13235,6 +13521,7 @@
      "rank": 17,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 1200,
       "streams": 26920,
@@ -13354,6 +13641,7 @@
      "rank": 23,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
+     "album": "Handwritten (Revisited)",
      "metrics": {
       "sales": 1000,
       "streams": 23800,
@@ -13580,7 +13868,7 @@
      },
      "points": 45.3,
      "units": 20160,
-     "last_week": 47,
+     "last_week": 49,
      "movement": "↑",
      "totals": {
       "units": 138520
@@ -13620,7 +13908,7 @@
      },
      "points": 44.8,
      "units": 20160,
-     "last_week": 48,
+     "last_week": 50,
      "movement": "↑",
      "totals": {
       "units": 35480
@@ -13720,7 +14008,7 @@
      },
      "points": 41.0,
      "units": 18960,
-     "last_week": 54,
+     "last_week": 56,
      "movement": "↑",
      "totals": {
       "units": 45640
@@ -13830,8 +14118,48 @@
     },
     {
      "rank": 47,
+     "title": "Mo Bounce",
+     "artist": "Iggy Azalea",
+     "metrics": {
+      "sales": 600,
+      "streams": 17560,
+      "airplay": 804
+     },
+     "points": 37.7,
+     "units": 18160,
+     "last_week": 47,
+     "movement": "0",
+     "totals": {
+      "units": 66320
+     },
+     "peak": 34,
+     "weeks": 4
+    },
+    {
+     "rank": 48,
+     "title": "Who's That Boy",
+     "artist": "Demi Lovato",
+     "album": "Unbroken",
+     "metrics": {
+      "sales": 600,
+      "streams": 17560,
+      "airplay": 804
+     },
+     "points": 37.7,
+     "units": 18160,
+     "last_week": 48,
+     "movement": "0",
+     "totals": {
+      "units": 66320
+     },
+     "peak": 35,
+     "weeks": 4
+    },
+    {
+     "rank": 49,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
+     "album": "Blue Neighbourhood",
      "metrics": {
       "sales": 5200,
       "streams": 10120,
@@ -13844,11 +14172,11 @@
      "totals": {
       "units": 81640
      },
-     "peak": 25,
+     "peak": 27,
      "weeks": 5
     },
     {
-     "rank": 48,
+     "rank": 50,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -13868,7 +14196,7 @@
      "weeks": 5
     },
     {
-     "rank": 49,
+     "rank": 51,
      "title": "Move",
      "artist": "Little Mix",
      "album": "Salute",
@@ -13888,7 +14216,7 @@
      "weeks": 3
     },
     {
-     "rank": 50,
+     "rank": 52,
      "title": "Beep Beep",
      "artist": "Little Mix",
      "album": "Glory Days",
@@ -13904,11 +14232,11 @@
      "totals": {
       "units": 15320
      },
-     "peak": 50,
+     "peak": 52,
      "weeks": 1
     },
     {
-     "rank": 51,
+     "rank": 53,
      "title": "Hotter Than Hell",
      "artist": "Dua Lipa",
      "album": "Dua Lipa",
@@ -13919,16 +14247,16 @@
      },
      "points": 36.1,
      "units": 16440,
-     "last_week": 51,
+     "last_week": 53,
      "movement": "0",
      "totals": {
       "units": 30600
      },
-     "peak": 51,
+     "peak": 53,
      "weeks": 2
     },
     {
-     "rank": 52,
+     "rank": 54,
      "title": "Gotta Be You",
      "artist": "One Direction",
      "album": "Up All Night",
@@ -13939,16 +14267,16 @@
      },
      "points": 34.4,
      "units": 16040,
-     "last_week": 59,
+     "last_week": 61,
      "movement": "↑",
      "totals": {
       "units": 40200
      },
-     "peak": 52,
+     "peak": 54,
      "weeks": 3
     },
     {
-     "rank": 53,
+     "rank": 55,
      "title": "I Got You",
      "artist": "Bebe Rexha",
      "album": "All Your Fault: Pt. 1",
@@ -13968,7 +14296,7 @@
      "weeks": 5
     },
     {
-     "rank": 54,
+     "rank": 56,
      "title": "18",
      "artist": "One Direction",
      "album": "FOUR",
@@ -13979,16 +14307,16 @@
      },
      "points": 33.1,
      "units": 15080,
-     "last_week": 57,
+     "last_week": 59,
      "movement": "↑",
      "totals": {
       "units": 28040
      },
-     "peak": 54,
+     "peak": 56,
      "weeks": 2
     },
     {
-     "rank": 55,
+     "rank": 57,
      "title": "Diana",
      "artist": "One Direction",
      "album": "Midnight Memories",
@@ -13999,39 +14327,19 @@
      },
      "points": 33.1,
      "units": 15080,
-     "last_week": 58,
+     "last_week": 60,
      "movement": "↑",
      "totals": {
       "units": 28040
      },
-     "peak": 55,
+     "peak": 57,
      "weeks": 2
     },
     {
-     "rank": 56,
+     "rank": 58,
      "title": "Midnight Memories",
      "artist": "One Direction",
      "album": "Midnight Memories",
-     "metrics": {
-      "sales": 2400,
-      "streams": 12480,
-      "airplay": 732
-     },
-     "points": 32.9,
-     "units": 14880,
-     "last_week": 63,
-     "movement": "↑",
-     "totals": {
-      "units": 26680
-     },
-     "peak": 56,
-     "weeks": 2
-    },
-    {
-     "rank": 57,
-     "title": "Rock Me",
-     "artist": "One Direction",
-     "album": "Take Me Home",
      "metrics": {
       "sales": 2400,
       "streams": 12480,
@@ -14044,11 +14352,31 @@
      "totals": {
       "units": 26680
      },
-     "peak": 57,
+     "peak": 58,
      "weeks": 2
     },
     {
-     "rank": 58,
+     "rank": 59,
+     "title": "Rock Me",
+     "artist": "One Direction",
+     "album": "Take Me Home",
+     "metrics": {
+      "sales": 2400,
+      "streams": 12480,
+      "airplay": 732
+     },
+     "points": 32.9,
+     "units": 14880,
+     "last_week": 67,
+     "movement": "↑",
+     "totals": {
+      "units": 26680
+     },
+     "peak": 59,
+     "weeks": 2
+    },
+    {
+     "rank": 60,
      "title": "She",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -14068,7 +14396,7 @@
      "weeks": 5
     },
     {
-     "rank": 59,
+     "rank": 61,
      "title": "Dollhouse",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -14088,7 +14416,7 @@
      "weeks": 5
     },
     {
-     "rank": 60,
+     "rank": 62,
      "title": "Drunk",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -14104,11 +14432,11 @@
      "totals": {
       "units": 69640
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 5
     },
     {
-     "rank": 61,
+     "rank": 63,
      "title": "Up All Night",
      "artist": "One Direction",
      "album": "Up All Night",
@@ -14119,16 +14447,16 @@
      },
      "points": 30.6,
      "units": 14280,
-     "last_week": 68,
+     "last_week": 70,
      "movement": "↑",
      "totals": {
       "units": 35840
      },
-     "peak": 61,
+     "peak": 63,
      "weeks": 3
     },
     {
-     "rank": 62,
+     "rank": 64,
      "title": "Brilha La Luna",
      "artist": "Rouge",
      "album": "C' est La Vie",
@@ -14139,16 +14467,16 @@
      },
      "points": 30.6,
      "units": 14640,
-     "last_week": 55,
+     "last_week": 57,
      "movement": "↓",
      "totals": {
       "units": 43480
      },
-     "peak": 44,
+     "peak": 46,
      "weeks": 3
     },
     {
-     "rank": 63,
+     "rank": 65,
      "title": "Salute",
      "artist": "Little Mix",
      "album": "Salute",
@@ -14159,16 +14487,16 @@
      },
      "points": 30.6,
      "units": 14640,
-     "last_week": 56,
+     "last_week": 58,
      "movement": "↓",
      "totals": {
       "units": 43480
      },
-     "peak": 46,
+     "peak": 48,
      "weeks": 3
     },
     {
-     "rank": 64,
+     "rank": 66,
      "title": "Last Dance",
      "artist": "Dua Lipa",
      "album": "Dua Lipa",
@@ -14179,16 +14507,16 @@
      },
      "points": 30.0,
      "units": 13680,
-     "last_week": 62,
+     "last_week": 64,
      "movement": "↓",
      "totals": {
       "units": 25480
      },
-     "peak": 62,
+     "peak": 64,
      "weeks": 2
     },
     {
-     "rank": 65,
+     "rank": 67,
      "title": "Wrong (feat. Kehlani)",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -14199,16 +14527,16 @@
      },
      "points": 28.2,
      "units": 12920,
-     "last_week": 50,
+     "last_week": 52,
      "movement": "↓",
      "totals": {
       "units": 62040
      },
-     "peak": 47,
+     "peak": 49,
      "weeks": 5
     },
     {
-     "rank": 66,
+     "rank": 68,
      "title": "Falling Down",
      "artist": "Selena Gomez & the Scene",
      "album": "Kiss & Tell",
@@ -14219,16 +14547,16 @@
      },
      "points": 28.2,
      "units": 13480,
-     "last_week": 61,
+     "last_week": 63,
      "movement": "↓",
      "totals": {
       "units": 39720
      },
-     "peak": 50,
+     "peak": 52,
      "weeks": 3
     },
     {
-     "rank": 67,
+     "rank": 69,
      "title": "Worth It (feat. Kid Ink)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -14239,7 +14567,7 @@
      },
      "points": 28.0,
      "units": 12320,
-     "last_week": 53,
+     "last_week": 55,
      "movement": "↓",
      "totals": {
       "units": 211400
@@ -14248,7 +14576,7 @@
      "weeks": 11
     },
     {
-     "rank": 68,
+     "rank": 70,
      "title": "Shout Out to My Ex",
      "artist": "Little Mix",
      "album": "Glory Days",
@@ -14259,7 +14587,7 @@
      },
      "points": 27.4,
      "units": 11560,
-     "last_week": 82,
+     "last_week": 84,
      "movement": "↑",
      "totals": {
       "units": 368720
@@ -14268,7 +14596,7 @@
      "weeks": 14
     },
     {
-     "rank": 69,
+     "rank": 71,
      "title": "Pra Te Esquecer",
      "artist": "Banda Calypso",
      "album": "As 20 +",
@@ -14279,59 +14607,19 @@
      },
      "points": 27.2,
      "units": 12520,
-     "last_week": 64,
+     "last_week": 66,
      "movement": "↓",
      "totals": {
       "units": 24320
      },
-     "peak": 64,
-     "weeks": 2
-    },
-    {
-     "rank": 70,
-     "title": "Fireproof",
-     "artist": "One Direction",
-     "album": "FOUR",
-     "metrics": {
-      "sales": 1800,
-      "streams": 10520,
-      "airplay": 600
-     },
-     "points": 27.0,
-     "units": 12320,
-     "last_week": 70,
-     "movement": "0",
-     "totals": {
-      "units": 22960
-     },
-     "peak": 70,
-     "weeks": 2
-    },
-    {
-     "rank": 71,
-     "title": "Heart Attack",
-     "artist": "One Direction",
-     "album": "Take Me Home",
-     "metrics": {
-      "sales": 1800,
-      "streams": 10520,
-      "airplay": 600
-     },
-     "points": 27.0,
-     "units": 12320,
-     "last_week": 71,
-     "movement": "0",
-     "totals": {
-      "units": 22960
-     },
-     "peak": 71,
+     "peak": 66,
      "weeks": 2
     },
     {
      "rank": 72,
-     "title": "Infinity",
+     "title": "Fireproof",
      "artist": "One Direction",
-     "album": "Made in the A.M.",
+     "album": "FOUR",
      "metrics": {
       "sales": 1800,
       "streams": 10520,
@@ -14349,9 +14637,9 @@
     },
     {
      "rank": 73,
-     "title": "You & I",
+     "title": "Heart Attack",
      "artist": "One Direction",
-     "album": "Midnight Memories",
+     "album": "Take Me Home",
      "metrics": {
       "sales": 1800,
       "streams": 10520,
@@ -14369,6 +14657,46 @@
     },
     {
      "rank": 74,
+     "title": "Infinity",
+     "artist": "One Direction",
+     "album": "Made in the A.M.",
+     "metrics": {
+      "sales": 1800,
+      "streams": 10520,
+      "airplay": 600
+     },
+     "points": 27.0,
+     "units": 12320,
+     "last_week": 74,
+     "movement": "0",
+     "totals": {
+      "units": 22960
+     },
+     "peak": 74,
+     "weeks": 2
+    },
+    {
+     "rank": 75,
+     "title": "You & I",
+     "artist": "One Direction",
+     "album": "Midnight Memories",
+     "metrics": {
+      "sales": 1800,
+      "streams": 10520,
+      "airplay": 600
+     },
+     "points": 27.0,
+     "units": 12320,
+     "last_week": 75,
+     "movement": "0",
+     "totals": {
+      "units": 22960
+     },
+     "peak": 75,
+     "weeks": 2
+    },
+    {
+     "rank": 76,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "album": "Better Together",
@@ -14379,16 +14707,16 @@
      },
      "points": 26.6,
      "units": 12680,
-     "last_week": 66,
+     "last_week": 68,
      "movement": "↓",
      "totals": {
       "units": 37000
      },
-     "peak": 55,
+     "peak": 57,
      "weeks": 3
     },
     {
-     "rank": 75,
+     "rank": 77,
      "title": "Lie",
      "artist": "BTS",
      "album": "YOU NEVER WALK ALONE",
@@ -14399,16 +14727,16 @@
      },
      "points": 26.6,
      "units": 12680,
-     "last_week": 67,
+     "last_week": 69,
      "movement": "↓",
      "totals": {
       "units": 37000
      },
-     "peak": 57,
+     "peak": 59,
      "weeks": 3
     },
     {
-     "rank": 76,
+     "rank": 78,
      "title": "Brave Honest Beautiful (feat. Meghan Trainor)",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -14424,11 +14752,11 @@
      "totals": {
       "units": 78640
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 5
     },
     {
-     "rank": 77,
+     "rank": 79,
      "title": "Pity Party",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -14448,7 +14776,7 @@
      "weeks": 4
     },
     {
-     "rank": 78,
+     "rank": 80,
      "title": "Bad Things (with Camila Cabello)",
      "artist": "mgk",
      "album": "Bloom",
@@ -14459,7 +14787,7 @@
      },
      "points": 24.3,
      "units": 10360,
-     "last_week": 49,
+     "last_week": 51,
      "movement": "↓",
      "totals": {
       "units": 570280
@@ -14468,7 +14796,7 @@
      "weeks": 15
     },
     {
-     "rank": 79,
+     "rank": 81,
      "title": "Dançando Calypso",
      "artist": "Banda Calypso",
      "album": "As 20 +",
@@ -14479,59 +14807,19 @@
      },
      "points": 24.3,
      "units": 11160,
-     "last_week": 69,
+     "last_week": 71,
      "movement": "↓",
      "totals": {
       "units": 21800
      },
-     "peak": 69,
+     "peak": 71,
      "weeks": 2
     },
     {
-     "rank": 80,
+     "rank": 82,
      "title": "Crush",
      "artist": "Selena Gomez & the Scene",
      "album": "Kiss & Tell",
-     "metrics": {
-      "sales": 600,
-      "streams": 10920,
-      "airplay": 516
-     },
-     "points": 24.2,
-     "units": 11520,
-     "last_week": 76,
-     "movement": "↓",
-     "totals": {
-      "units": 33320
-     },
-     "peak": 61,
-     "weeks": 3
-    },
-    {
-     "rank": 81,
-     "title": "Don't Wanna Dance Alone",
-     "artist": "Fifth Harmony",
-     "album": "Better Together",
-     "metrics": {
-      "sales": 600,
-      "streams": 10920,
-      "airplay": 516
-     },
-     "points": 24.2,
-     "units": 11520,
-     "last_week": 77,
-     "movement": "↓",
-     "totals": {
-      "units": 33320
-     },
-     "peak": 62,
-     "weeks": 3
-    },
-    {
-     "rank": 82,
-     "title": "Little Me",
-     "artist": "Little Mix",
-     "album": "Salute",
      "metrics": {
       "sales": 600,
       "streams": 10920,
@@ -14544,14 +14832,14 @@
      "totals": {
       "units": 33320
      },
-     "peak": 64,
+     "peak": 63,
      "weeks": 3
     },
     {
      "rank": 83,
-     "title": "Um Anjo Veio Me Falar (Angel in My Heart)",
-     "artist": "Rouge",
-     "album": "C' est La Vie",
+     "title": "Don't Wanna Dance Alone",
+     "artist": "Fifth Harmony",
+     "album": "Better Together",
      "metrics": {
       "sales": 600,
       "streams": 10920,
@@ -14564,11 +14852,51 @@
      "totals": {
       "units": 33320
      },
-     "peak": 65,
+     "peak": 64,
      "weeks": 3
     },
     {
      "rank": 84,
+     "title": "Little Me",
+     "artist": "Little Mix",
+     "album": "Salute",
+     "metrics": {
+      "sales": 600,
+      "streams": 10920,
+      "airplay": 516
+     },
+     "points": 24.2,
+     "units": 11520,
+     "last_week": 80,
+     "movement": "↓",
+     "totals": {
+      "units": 33320
+     },
+     "peak": 66,
+     "weeks": 3
+    },
+    {
+     "rank": 85,
+     "title": "Um Anjo Veio Me Falar (Angel in My Heart)",
+     "artist": "Rouge",
+     "album": "C' est La Vie",
+     "metrics": {
+      "sales": 600,
+      "streams": 10920,
+      "airplay": 516
+     },
+     "points": 24.2,
+     "units": 11520,
+     "last_week": 81,
+     "movement": "↓",
+     "totals": {
+      "units": 33320
+     },
+     "peak": 67,
+     "weeks": 3
+    },
+    {
+     "rank": 86,
      "title": "Clouds",
      "artist": "One Direction",
      "album": "FOUR",
@@ -14579,16 +14907,16 @@
      },
      "points": 24.0,
      "units": 10960,
-     "last_week": 80,
+     "last_week": 82,
      "movement": "↓",
      "totals": {
       "units": 20400
      },
-     "peak": 80,
+     "peak": 82,
      "weeks": 2
     },
     {
-     "rank": 85,
+     "rank": 87,
      "title": "Hey Angel",
      "artist": "One Direction",
      "album": "Made in the A.M.",
@@ -14599,16 +14927,16 @@
      },
      "points": 24.0,
      "units": 10960,
-     "last_week": 81,
+     "last_week": 83,
      "movement": "↓",
      "totals": {
       "units": 20400
      },
-     "peak": 81,
+     "peak": 83,
      "weeks": 2
     },
     {
-     "rank": 86,
+     "rank": 88,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -14619,7 +14947,7 @@
      },
      "points": 23.1,
      "units": 10920,
-     "last_week": 75,
+     "last_week": 77,
      "movement": "↓",
      "totals": {
       "units": 115160
@@ -14628,7 +14956,7 @@
      "weeks": 10
     },
     {
-     "rank": 87,
+     "rank": 89,
      "title": "Love Yourself",
      "artist": "Justin Bieber",
      "album": "Purpose",
@@ -14639,7 +14967,7 @@
      },
      "points": 22.8,
      "units": 9560,
-     "last_week": 52,
+     "last_week": 54,
      "movement": "↓",
      "totals": {
       "units": 536560
@@ -14648,7 +14976,7 @@
      "weeks": 15
     },
     {
-     "rank": 88,
+     "rank": 90,
      "title": "Play Date",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -14664,11 +14992,11 @@
      "totals": {
       "units": 9440
      },
-     "peak": 88,
+     "peak": 90,
      "weeks": 1
     },
     {
-     "rank": 89,
+     "rank": 91,
      "title": "BO$$",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -14684,11 +15012,11 @@
      "totals": {
       "units": 58280
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 5
     },
     {
-     "rank": 90,
+     "rank": 92,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -14704,11 +15032,11 @@
      "totals": {
       "units": 64000
      },
-     "peak": 35,
+     "peak": 36,
      "weeks": 5
     },
     {
-     "rank": 91,
+     "rank": 93,
      "title": "Tio",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -14724,11 +15052,11 @@
      "totals": {
       "units": 13320
      },
-     "peak": 87,
+     "peak": 89,
      "weeks": 2
     },
     {
-     "rank": 92,
+     "rank": 94,
      "title": "Odalisca",
      "artist": "Banda Calypso",
      "album": "As 20 +",
@@ -14739,59 +15067,19 @@
      },
      "points": 20.4,
      "units": 9400,
-     "last_week": 88,
+     "last_week": 90,
      "movement": "↓",
      "totals": {
       "units": 18240
      },
-     "peak": 88,
+     "peak": 90,
      "weeks": 2
     },
     {
-     "rank": 93,
+     "rank": 95,
      "title": "Begin",
      "artist": "BTS",
      "album": "YOU NEVER WALK ALONE",
-     "metrics": {
-      "sales": 400,
-      "streams": 9360,
-      "airplay": 416
-     },
-     "points": 20.3,
-     "units": 9760,
-     "last_week": 85,
-     "movement": "↓",
-     "totals": {
-      "units": 28960
-     },
-     "peak": 67,
-     "weeks": 3
-    },
-    {
-     "rank": 94,
-     "title": "Boy",
-     "artist": "Little Mix",
-     "album": "Salute",
-     "metrics": {
-      "sales": 400,
-      "streams": 9360,
-      "airplay": 416
-     },
-     "points": 20.3,
-     "units": 9760,
-     "last_week": 86,
-     "movement": "↓",
-     "totals": {
-      "units": 28960
-     },
-     "peak": 68,
-     "weeks": 3
-    },
-    {
-     "rank": 95,
-     "title": "Kiss & Tell",
-     "artist": "Selena Gomez & the Scene",
-     "album": "Kiss & Tell",
      "metrics": {
       "sales": 400,
       "streams": 9360,
@@ -14809,47 +15097,47 @@
     },
     {
      "rank": 96,
-     "title": "Bordersz",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
+     "title": "Boy",
+     "artist": "Little Mix",
+     "album": "Salute",
      "metrics": {
-      "sales": 1400,
-      "streams": 7400,
-      "airplay": 288
+      "sales": 400,
+      "streams": 9360,
+      "airplay": 416
      },
-     "points": 19.3,
-     "units": 8800,
-     "last_week": 95,
+     "points": 20.3,
+     "units": 9760,
+     "last_week": 88,
      "movement": "↓",
      "totals": {
-      "units": 19400
+      "units": 28960
      },
-     "peak": 79,
+     "peak": 70,
      "weeks": 3
     },
     {
      "rank": 97,
-     "title": "Fool for You",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
+     "title": "Kiss & Tell",
+     "artist": "Selena Gomez & the Scene",
+     "album": "Kiss & Tell",
      "metrics": {
-      "sales": 1400,
-      "streams": 7400,
-      "airplay": 288
+      "sales": 400,
+      "streams": 9360,
+      "airplay": 416
      },
-     "points": 19.3,
-     "units": 8800,
-     "last_week": 96,
+     "points": 20.3,
+     "units": 9760,
+     "last_week": 89,
      "movement": "↓",
      "totals": {
-      "units": 19400
+      "units": 28960
      },
-     "peak": 80,
+     "peak": 71,
      "weeks": 3
     },
     {
      "rank": 98,
-     "title": "Intermission: Flower",
+     "title": "Bordersz",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -14869,7 +15157,7 @@
     },
     {
      "rank": 99,
-     "title": "Like I Would",
+     "title": "Fool for You",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -14889,7 +15177,7 @@
     },
     {
      "rank": 100,
-     "title": "Lucozade",
+     "title": "Intermission: Flower",
      "artist": "ZAYN",
      "album": "Mind of Mine",
      "metrics": {
@@ -15206,7 +15494,7 @@
      },
      "points": 67.1,
      "units": 27880,
-     "last_week": 78,
+     "last_week": 80,
      "movement": "↑",
      "totals": {
       "units": 598160
@@ -15407,7 +15695,7 @@
      },
      "points": 51.6,
      "units": 23480,
-     "last_week": 66,
+     "last_week": 68,
      "movement": "↑",
      "totals": {
       "units": 63200
@@ -15807,7 +16095,7 @@
      },
      "points": 41.9,
      "units": 19160,
-     "last_week": 80,
+     "last_week": 82,
      "movement": "↑",
      "totals": {
       "units": 52480
@@ -15839,6 +16127,7 @@
      "rank": 47,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
+     "album": "Blue Neighbourhood",
      "metrics": {
       "sales": 2800,
       "streams": 15600,
@@ -15846,12 +16135,12 @@
      },
      "points": 41.0,
      "units": 18400,
-     "last_week": 47,
-     "movement": "0",
+     "last_week": 49,
+     "movement": "↑",
      "totals": {
       "units": 100040
      },
-     "peak": 25,
+     "peak": 27,
      "weeks": 6
     },
     {
@@ -15866,8 +16155,8 @@
      },
      "points": 40.8,
      "units": 18400,
-     "last_week": 48,
-     "movement": "0",
+     "last_week": 50,
+     "movement": "↑",
      "totals": {
       "units": 100040
      },
@@ -15906,8 +16195,8 @@
      },
      "points": 40.5,
      "units": 18400,
-     "last_week": 50,
-     "movement": "0",
+     "last_week": 52,
+     "movement": "↑",
      "totals": {
       "units": 33720
      },
@@ -15986,12 +16275,12 @@
      },
      "points": 37.2,
      "units": 17560,
-     "last_week": 51,
+     "last_week": 53,
      "movement": "↓",
      "totals": {
       "units": 48160
      },
-     "peak": 51,
+     "peak": 53,
      "weeks": 3
     },
     {
@@ -16066,12 +16355,12 @@
      },
      "points": 35.1,
      "units": 16800,
-     "last_week": 52,
+     "last_week": 54,
      "movement": "↓",
      "totals": {
       "units": 57000
      },
-     "peak": 52,
+     "peak": 54,
      "weeks": 4
     },
     {
@@ -16086,12 +16375,12 @@
      },
      "points": 34.0,
      "units": 16000,
-     "last_week": 56,
+     "last_week": 58,
      "movement": "↓",
      "totals": {
       "units": 42680
      },
-     "peak": 56,
+     "peak": 58,
      "weeks": 3
     },
     {
@@ -16106,12 +16395,12 @@
      },
      "points": 34.0,
      "units": 16000,
-     "last_week": 57,
+     "last_week": 59,
      "movement": "↓",
      "totals": {
       "units": 42680
      },
-     "peak": 57,
+     "peak": 59,
      "weeks": 3
     },
     {
@@ -16226,7 +16515,7 @@
      },
      "points": 33.5,
      "units": 15080,
-     "last_week": 59,
+     "last_week": 61,
      "movement": "↓",
      "totals": {
       "units": 108040
@@ -16238,6 +16527,7 @@
      "rank": 67,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 600,
       "streams": 14800,
@@ -16285,12 +16575,12 @@
      },
      "points": 32.0,
      "units": 15240,
-     "last_week": 54,
+     "last_week": 56,
      "movement": "↓",
      "totals": {
       "units": 43280
      },
-     "peak": 54,
+     "peak": 56,
      "weeks": 3
     },
     {
@@ -16305,12 +16595,12 @@
      },
      "points": 32.0,
      "units": 15240,
-     "last_week": 55,
+     "last_week": 57,
      "movement": "↓",
      "totals": {
       "units": 43280
      },
-     "peak": 55,
+     "peak": 57,
      "weeks": 3
     },
     {
@@ -16325,12 +16615,12 @@
      },
      "points": 31.9,
      "units": 15240,
-     "last_week": 61,
+     "last_week": 63,
      "movement": "↓",
      "totals": {
       "units": 51080
      },
-     "peak": 61,
+     "peak": 63,
      "weeks": 4
     },
     {
@@ -16365,12 +16655,12 @@
      },
      "points": 31.0,
      "units": 14640,
-     "last_week": 64,
+     "last_week": 66,
      "movement": "↓",
      "totals": {
       "units": 40120
      },
-     "peak": 62,
+     "peak": 64,
      "weeks": 3
     },
     {
@@ -16437,6 +16727,7 @@
      "rank": 77,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
+     "album": "Handwritten (Revisited)",
      "metrics": {
       "sales": 600,
       "streams": 13240,
@@ -16544,7 +16835,7 @@
      },
      "points": 27.2,
      "units": 12320,
-     "last_week": 77,
+     "last_week": 79,
      "movement": "↓",
      "totals": {
       "units": 55080
@@ -16564,12 +16855,12 @@
      },
      "points": 26.6,
      "units": 12680,
-     "last_week": 69,
+     "last_week": 71,
      "movement": "↓",
      "totals": {
       "units": 37000
      },
-     "peak": 64,
+     "peak": 66,
      "weeks": 3
     },
     {
@@ -16584,7 +16875,7 @@
      },
      "points": 25.7,
      "units": 11160,
-     "last_week": 68,
+     "last_week": 70,
      "movement": "↓",
      "totals": {
       "units": 379880
@@ -16604,12 +16895,12 @@
      },
      "points": 25.7,
      "units": 12280,
-     "last_week": 70,
+     "last_week": 72,
      "movement": "↓",
      "totals": {
       "units": 35240
      },
-     "peak": 70,
+     "peak": 72,
      "weeks": 3
     },
     {
@@ -16624,12 +16915,12 @@
      },
      "points": 25.7,
      "units": 12280,
-     "last_week": 71,
+     "last_week": 73,
      "movement": "↓",
      "totals": {
       "units": 35240
      },
-     "peak": 71,
+     "peak": 73,
      "weeks": 3
     },
     {
@@ -16644,12 +16935,12 @@
      },
      "points": 25.7,
      "units": 12280,
-     "last_week": 72,
+     "last_week": 74,
      "movement": "↓",
      "totals": {
       "units": 35240
      },
-     "peak": 72,
+     "peak": 74,
      "weeks": 3
     },
     {
@@ -16664,12 +16955,12 @@
      },
      "points": 25.7,
      "units": 12280,
-     "last_week": 73,
+     "last_week": 75,
      "movement": "↓",
      "totals": {
       "units": 35240
      },
-     "peak": 73,
+     "peak": 75,
      "weeks": 3
     },
     {
@@ -16704,7 +16995,7 @@
      },
      "points": 24.3,
      "units": 11320,
-     "last_week": 58,
+     "last_week": 60,
      "movement": "↓",
      "totals": {
       "units": 86280
@@ -16724,12 +17015,12 @@
      },
      "points": 24.3,
      "units": 11320,
-     "last_week": 60,
+     "last_week": 62,
      "movement": "↓",
      "totals": {
       "units": 80960
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 6
     },
     {
@@ -16744,12 +17035,12 @@
      },
      "points": 24.2,
      "units": 11520,
-     "last_week": 79,
+     "last_week": 81,
      "movement": "↓",
      "totals": {
       "units": 33320
      },
-     "peak": 69,
+     "peak": 71,
      "weeks": 3
     },
     {
@@ -16764,12 +17055,12 @@
      },
      "points": 24.0,
      "units": 10960,
-     "last_week": 88,
+     "last_week": 90,
      "movement": "↓",
      "totals": {
       "units": 20400
      },
-     "peak": 88,
+     "peak": 90,
      "weeks": 2
     },
     {
@@ -16784,12 +17075,12 @@
      },
      "points": 23.3,
      "units": 11120,
-     "last_week": 84,
+     "last_week": 86,
      "movement": "↓",
      "totals": {
       "units": 31520
      },
-     "peak": 80,
+     "peak": 82,
      "weeks": 3
     },
     {
@@ -16804,12 +17095,12 @@
      },
      "points": 23.3,
      "units": 11120,
-     "last_week": 85,
+     "last_week": 87,
      "movement": "↓",
      "totals": {
       "units": 31520
      },
-     "peak": 81,
+     "peak": 83,
      "weeks": 3
     },
     {
@@ -16824,12 +17115,12 @@
      },
      "points": 23.2,
      "units": 11120,
-     "last_week": 95,
-     "movement": "↓",
+     "last_week": 97,
+     "movement": "↑",
      "totals": {
       "units": 40080
      },
-     "peak": 69,
+     "peak": 71,
      "weeks": 4
     },
     {
@@ -16864,12 +17155,12 @@
      },
      "points": 22.6,
      "units": 10560,
-     "last_week": 65,
+     "last_week": 67,
      "movement": "↓",
      "totals": {
       "units": 72600
      },
-     "peak": 47,
+     "peak": 49,
      "weeks": 6
     },
     {
@@ -17564,6 +17855,7 @@
      "rank": 33,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
+     "album": "Blue Neighbourhood",
      "metrics": {
       "sales": 1400,
       "streams": 18320,
@@ -17576,7 +17868,7 @@
      "totals": {
       "units": 119760
      },
-     "peak": 25,
+     "peak": 27,
      "weeks": 7
     },
     {
@@ -18716,7 +19008,7 @@
      "totals": {
       "units": 87800
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 6
     },
     {
@@ -18796,7 +19088,7 @@
      "totals": {
       "units": 66680
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 6
     },
     {
@@ -18816,7 +19108,7 @@
      "totals": {
       "units": 72000
      },
-     "peak": 35,
+     "peak": 36,
      "weeks": 6
     },
     {
@@ -19551,6 +19843,7 @@
      "rank": 33,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
+     "album": "Blue Neighbourhood",
      "metrics": {
       "sales": 800,
       "streams": 19880,
@@ -19563,7 +19856,7 @@
      "totals": {
       "units": 140440
      },
-     "peak": 25,
+     "peak": 27,
      "weeks": 8
     },
     {
@@ -19623,7 +19916,7 @@
      "totals": {
       "units": 90440
      },
-     "peak": 35,
+     "peak": 36,
      "weeks": 7
     },
     {
@@ -20503,7 +20796,7 @@
      "totals": {
       "units": 77240
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 7
     },
     {
@@ -21417,8 +21710,9 @@
     },
     {
      "rank": 31,
-     "title": "Stay",
-     "artist": "Alessia Cara",
+     "title": "Stay (with Alessia Cara)",
+     "artist": "Zedd",
+     "album": "Stay",
      "metrics": {
       "sales": 6000,
       "streams": 11680,
@@ -21598,6 +21892,7 @@
      "rank": 40,
      "title": "Problem",
      "artist": "Glee Cast",
+     "album": "Glee: The Music, The Complete Season Five",
      "metrics": {
       "sales": 5200,
       "streams": 10120,
@@ -21677,6 +21972,7 @@
      "rank": 44,
      "title": "When I Was Your Man",
      "artist": "Glee Cast",
+     "album": "Glee: The Music, The Complete Season Four",
      "metrics": {
       "sales": 4800,
       "streams": 9360,
@@ -22029,7 +22325,7 @@
      "totals": {
       "units": 84480
      },
-     "peak": 39,
+     "peak": 41,
      "weeks": 8
     },
     {
@@ -22525,6 +22821,7 @@
      "rank": 23,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 7200,
       "streams": 14800,
@@ -22682,8 +22979,9 @@
     },
     {
      "rank": 31,
-     "title": "Stay",
-     "artist": "Alessia Cara",
+     "title": "Stay (with Alessia Cara)",
+     "artist": "Zedd",
+     "album": "Stay",
      "metrics": {
       "sales": 3200,
       "streams": 17960,
@@ -22783,6 +23081,7 @@
      "rank": 36,
      "title": "Problem",
      "artist": "Glee Cast",
+     "album": "Glee: The Music, The Complete Season Five",
      "metrics": {
       "sales": 2800,
       "streams": 15600,
@@ -22802,6 +23101,7 @@
      "rank": 37,
      "title": "Wide Awake",
      "artist": "Katy Perry",
+     "album": "Teenage Dream: The Complete Confection",
      "metrics": {
       "sales": 5600,
       "streams": 10920,
@@ -22861,6 +23161,7 @@
      "rank": 40,
      "title": "When I Was Your Man",
      "artist": "Glee Cast",
+     "album": "Glee: The Music, The Complete Season Four",
      "metrics": {
       "sales": 2400,
       "streams": 14040,
@@ -23093,7 +23394,7 @@
      "totals": {
       "units": 84080
      },
-     "peak": 42,
+     "peak": 44,
      "weeks": 7
     },
     {
@@ -23113,7 +23414,7 @@
      "totals": {
       "units": 75720
      },
-     "peak": 47,
+     "peak": 49,
      "weeks": 7
     },
     {
@@ -23191,10 +23492,10 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "units": 22520
+      "units": 13720
      },
      "peak": 56,
-     "weeks": 4
+     "weeks": 3
     },
     {
      "rank": 57,
@@ -23211,10 +23512,10 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "units": 22520
+      "units": 7040
      },
      "peak": 57,
-     "weeks": 4
+     "weeks": 2
     },
     {
      "rank": 58,
@@ -23231,10 +23532,10 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "units": 13720
+      "units": 7040
      },
      "peak": 58,
-     "weeks": 3
+     "weeks": 2
     },
     {
      "rank": 59,
@@ -23709,6 +24010,7 @@
      "rank": 21,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 3800,
       "streams": 21440,
@@ -23846,8 +24148,9 @@
     },
     {
      "rank": 28,
-     "title": "Stay",
-     "artist": "Alessia Cara",
+     "title": "Stay (with Alessia Cara)",
+     "artist": "Zedd",
+     "album": "Stay",
      "metrics": {
       "sales": 1600,
       "streams": 21040,
@@ -23987,6 +24290,7 @@
      "rank": 35,
      "title": "Wide Awake",
      "artist": "Katy Perry",
+     "album": "Teenage Dream: The Complete Confection",
      "metrics": {
       "sales": 3000,
       "streams": 16760,
@@ -24046,6 +24350,7 @@
      "rank": 38,
      "title": "Treat You Better",
      "artist": "Shawn Mendes",
+     "album": "Illuminate",
      "metrics": {
       "sales": 6000,
       "streams": 11680,
@@ -24065,6 +24370,7 @@
      "rank": 39,
      "title": "Problem",
      "artist": "Glee Cast",
+     "album": "Glee: The Music, The Complete Season Five",
      "metrics": {
       "sales": 1400,
       "streams": 18320,
@@ -24204,6 +24510,7 @@
      "rank": 46,
      "title": "When I Was Your Man",
      "artist": "Glee Cast",
+     "album": "Glee: The Music, The Complete Season Four",
      "metrics": {
       "sales": 1200,
       "streams": 16360,
@@ -24355,7 +24662,7 @@
      "totals": {
       "units": 138040
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 10
     },
     {
@@ -25071,6 +25378,7 @@
      "rank": 22,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 2400,
       "streams": 26120,
@@ -25190,6 +25498,7 @@
      "rank": 28,
      "title": "Treat You Better",
      "artist": "Shawn Mendes",
+     "album": "Illuminate",
      "metrics": {
       "sales": 3600,
       "streams": 18720,
@@ -25207,8 +25516,9 @@
     },
     {
      "rank": 29,
-     "title": "Stay",
-     "artist": "Alessia Cara",
+     "title": "Stay (with Alessia Cara)",
+     "artist": "Zedd",
+     "album": "Stay",
      "metrics": {
       "sales": 800,
       "streams": 22600,
@@ -25409,6 +25719,7 @@
      "rank": 39,
      "title": "Wide Awake",
      "artist": "Katy Perry",
+     "album": "Teenage Dream: The Complete Confection",
      "metrics": {
       "sales": 1600,
       "streams": 19880,
@@ -25488,6 +25799,7 @@
      "rank": 43,
      "title": "Problem",
      "artist": "Glee Cast",
+     "album": "Glee: The Music, The Complete Season Five",
      "metrics": {
       "sales": 800,
       "streams": 19880,
@@ -25567,6 +25879,7 @@
      "rank": 47,
      "title": "When I Was Your Man",
      "artist": "Glee Cast",
+     "album": "Glee: The Music, The Complete Season Four",
      "metrics": {
       "sales": 600,
       "streams": 17560,
@@ -25758,7 +26071,7 @@
      "totals": {
       "units": 151320
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 11
     },
     {
@@ -26494,6 +26807,7 @@
      "rank": 22,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 1200,
       "streams": 28480,
@@ -26613,6 +26927,7 @@
      "rank": 28,
      "title": "Treat You Better",
      "artist": "Shawn Mendes",
+     "album": "Illuminate",
      "metrics": {
       "sales": 1800,
       "streams": 22240,
@@ -26652,6 +26967,7 @@
      "rank": 30,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
+     "album": "Handwritten (Revisited)",
      "metrics": {
       "sales": 6800,
       "streams": 13240,
@@ -26731,6 +27047,7 @@
      "rank": 34,
      "title": "Wide Awake",
      "artist": "Katy Perry",
+     "album": "Teenage Dream: The Complete Confection",
      "metrics": {
       "sales": 800,
       "streams": 21440,
@@ -27143,7 +27460,7 @@
      "totals": {
       "units": 164800
      },
-     "peak": 20,
+     "peak": 22,
      "weeks": 12
     },
     {
@@ -27679,6 +27996,7 @@
      "rank": 20,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
+     "album": "Handwritten (Revisited)",
      "metrics": {
       "sales": 5000,
       "streams": 23000,
@@ -27878,6 +28196,7 @@
      "rank": 30,
      "title": "Treat You Better",
      "artist": "Shawn Mendes",
+     "album": "Illuminate",
      "metrics": {
       "sales": 1000,
       "streams": 24160,
@@ -27915,7 +28234,7 @@
     },
     {
      "rank": 32,
-     "title": "Power (feat. Stormzy)",
+     "title": "Power",
      "artist": "Little Mix",
      "album": "Glory Days",
      "metrics": {
@@ -27948,10 +28267,10 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "units": 43360
+      "units": 27880
      },
      "peak": 33,
-     "weeks": 5
+     "weeks": 3
     },
     {
      "rank": 34,
@@ -28276,6 +28595,7 @@
      "rank": 50,
      "title": "Hey Ma (feat. Camila Cabello)",
      "artist": "Pitbull & J Balvin",
+     "album": "The Fate of the Furious: The Album",
      "metrics": {
       "sales": 600,
       "streams": 15600,
@@ -28948,7 +29268,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 22,
-     "weeks": 5,
+     "weeks": 4,
      "metrics": {
       "sales": 5000,
       "streams": 5000,
@@ -28957,7 +29277,7 @@
      "points": 25,
      "units": 10000,
      "totals": {
-      "units": 32520
+      "units": 23720
      }
     },
     {
@@ -29068,7 +29388,7 @@
      "movement": "↑",
      "last_week": 33,
      "peak": 28,
-     "weeks": 6,
+     "weeks": 4,
      "metrics": {
       "sales": 4000,
       "streams": 4000,
@@ -29077,7 +29397,7 @@
      "points": 20,
      "units": 8000,
      "totals": {
-      "units": 51360
+      "units": 35880
      }
     },
     {
@@ -29245,10 +29565,10 @@
      "title": "Power",
      "artist": "Little Mix",
      "album": "Glory Days",
-     "movement": "NEW",
-     "last_week": null,
-     "peak": 37,
-     "weeks": 1,
+     "movement": "↓",
+     "last_week": 32,
+     "peak": 32,
+     "weeks": 2,
      "metrics": {
       "sales": 3000,
       "streams": 3000,
@@ -29257,7 +29577,7 @@
      "points": 16,
      "units": 6000,
      "totals": {
-      "units": 6000
+      "units": 27240
      }
     },
     {
@@ -29648,7 +29968,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 57,
-     "weeks": 4,
+     "weeks": 3,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -29657,7 +29977,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 17720
+      "units": 11040
      }
     },
     {
@@ -29907,7 +30227,7 @@
      "album": "Doll Domination",
      "movement": "RE",
      "last_week": null,
-     "peak": 21,
+     "peak": 22,
      "weeks": 5,
      "metrics": {
       "sales": 1000,
@@ -30447,7 +30767,7 @@
      "album": "Salute",
      "movement": "RE",
      "last_week": null,
-     "peak": 68,
+     "peak": 70,
      "weeks": 4,
      "metrics": {
       "sales": 1000,
@@ -31215,8 +31535,8 @@
      "album": "Glory Days",
      "movement": "↑",
      "last_week": 37,
-     "peak": 35,
-     "weeks": 2,
+     "peak": 32,
+     "weeks": 3,
      "metrics": {
       "sales": 1000,
       "streams": 4000,
@@ -31225,7 +31545,7 @@
      "points": 12,
      "units": 5000,
      "totals": {
-      "units": 11000
+      "units": 32240
      }
     },
     {
@@ -31436,7 +31756,7 @@
      "movement": "↓",
      "last_week": 22,
      "peak": 22,
-     "weeks": 6,
+     "weeks": 5,
      "metrics": {
       "sales": 0,
       "streams": 5000,
@@ -31445,7 +31765,7 @@
      "points": 10,
      "units": 5000,
      "totals": {
-      "units": 37520
+      "units": 28720
      }
     },
     {
@@ -31536,7 +31856,7 @@
      "movement": "↓",
      "last_week": 28,
      "peak": 28,
-     "weeks": 7,
+     "weeks": 5,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -31545,7 +31865,7 @@
      "points": 8,
      "units": 4000,
      "totals": {
-      "units": 55360
+      "units": 39880
      }
     },
     {
@@ -32375,7 +32695,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 18,
+     "peak": 20,
      "weeks": 5,
      "metrics": {
       "sales": 1000,
@@ -32395,7 +32715,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 38,
+     "peak": 40,
      "weeks": 2,
      "metrics": {
       "sales": 1000,
@@ -32415,7 +32735,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 40,
+     "peak": 42,
      "weeks": 2,
      "metrics": {
       "sales": 1000,
@@ -32435,7 +32755,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 41,
+     "peak": 43,
      "weeks": 2,
      "metrics": {
       "sales": 1000,
@@ -32475,7 +32795,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 35,
+     "peak": 37,
      "weeks": 2,
      "metrics": {
       "sales": 1000,
@@ -33224,7 +33544,7 @@
      "movement": "↑",
      "last_week": 46,
      "peak": 22,
-     "weeks": 7,
+     "weeks": 6,
      "metrics": {
       "sales": 1000,
       "streams": 6000,
@@ -33233,7 +33553,7 @@
      "points": 15,
      "units": 7000,
      "totals": {
-      "units": 44520
+      "units": 35720
      }
     },
     {
@@ -33501,10 +33821,10 @@
      "title": "Stay (with Alessia Cara)",
      "artist": "Zedd",
      "album": "Stay",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 49,
-     "weeks": 1,
+     "peak": 28,
+     "weeks": 5,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -33513,7 +33833,7 @@
      "points": 12,
      "units": 5000,
      "totals": {
-      "units": 5000
+      "units": 89880
      }
     },
     {
@@ -33783,8 +34103,8 @@
      "album": "Glory Days",
      "movement": "↓",
      "last_week": 35,
-     "peak": 35,
-     "weeks": 3,
+     "peak": 32,
+     "weeks": 4,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -33793,7 +34113,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 15000
+      "units": 36240
      }
     },
     {
@@ -33824,7 +34144,7 @@
      "movement": "↓",
      "last_week": 51,
      "peak": 28,
-     "weeks": 8,
+     "weeks": 6,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -33833,7 +34153,7 @@
      "points": 8,
      "units": 4000,
      "totals": {
-      "units": 59360
+      "units": 43880
      }
     },
     {
@@ -35472,8 +35792,8 @@
      "album": "Glory Days",
      "movement": "↑",
      "last_week": 63,
-     "peak": 35,
-     "weeks": 4,
+     "peak": 32,
+     "weeks": 5,
      "metrics": {
       "sales": 1000,
       "streams": 5000,
@@ -35482,7 +35802,7 @@
      "points": 15,
      "units": 6000,
      "totals": {
-      "units": 21000
+      "units": 42240
      }
     },
     {
@@ -35793,7 +36113,7 @@
      "movement": "↓",
      "last_week": 35,
      "peak": 22,
-     "weeks": 8,
+     "weeks": 7,
      "metrics": {
       "sales": 0,
       "streams": 6000,
@@ -35802,7 +36122,7 @@
      "points": 12,
      "units": 6000,
      "totals": {
-      "units": 50520
+      "units": 41720
      }
     },
     {
@@ -36113,7 +36433,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 57,
-     "weeks": 5,
+     "weeks": 4,
      "metrics": {
       "sales": 1000,
       "streams": 3000,
@@ -36122,7 +36442,7 @@
      "points": 9,
      "units": 4000,
      "totals": {
-      "units": 21720
+      "units": 15040
      }
     },
     {
@@ -36153,7 +36473,7 @@
      "movement": "↓",
      "last_week": 65,
      "peak": 28,
-     "weeks": 9,
+     "weeks": 7,
      "metrics": {
       "sales": 0,
       "streams": 4000,
@@ -36162,7 +36482,7 @@
      "points": 8,
      "units": 4000,
      "totals": {
-      "units": 63360
+      "units": 47880
      }
     },
     {
@@ -36332,8 +36652,8 @@
      "album": "Stay",
      "movement": "↓",
      "last_week": 49,
-     "peak": 49,
-     "weeks": 2,
+     "peak": 28,
+     "weeks": 6,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -36342,7 +36662,7 @@
      "points": 7,
      "units": 3000,
      "totals": {
-      "units": 8000
+      "units": 92880
      }
     },
     {
@@ -36392,7 +36712,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 18,
+     "peak": 20,
      "weeks": 6,
      "metrics": {
       "sales": 1000,
@@ -37702,7 +38022,7 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 93,
-     "peak": 18,
+     "peak": 20,
      "weeks": 7,
      "metrics": {
       "sales": 1000,
@@ -37822,8 +38142,8 @@
      "album": "Stay",
      "movement": "↑",
      "last_week": 90,
-     "peak": 49,
-     "weeks": 3,
+     "peak": 28,
+     "weeks": 7,
      "metrics": {
       "sales": 0,
       "streams": 3000,
@@ -37832,7 +38152,7 @@
      "points": 8,
      "units": 3000,
      "totals": {
-      "units": 11000
+      "units": 95880
      }
     },
     {
@@ -38182,8 +38502,8 @@
      "album": "Glory Days",
      "movement": "↓",
      "last_week": 47,
-     "peak": 35,
-     "weeks": 5,
+     "peak": 32,
+     "weeks": 6,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -38192,7 +38512,7 @@
      "points": 7,
      "units": 2000,
      "totals": {
-      "units": 23000
+      "units": 44240
      }
     },
     {
@@ -38462,7 +38782,7 @@
      "album": "Glee: The Music, The Complete Season Two",
      "movement": "RE",
      "last_week": null,
-     "peak": 41,
+     "peak": 43,
      "weeks": 3,
      "metrics": {
       "sales": 1000,
@@ -39453,8 +39773,8 @@
      "album": "Stay",
      "movement": "↑",
      "last_week": 64,
-     "peak": 45,
-     "weeks": 4,
+     "peak": 28,
+     "weeks": 8,
      "metrics": {
       "sales": 1000,
       "streams": 3000,
@@ -39463,7 +39783,7 @@
      "points": 11,
      "units": 4000,
      "totals": {
-      "units": 15000
+      "units": 99880
      }
     },
     {
@@ -39693,7 +40013,7 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 58,
-     "peak": 18,
+     "peak": 20,
      "weeks": 8,
      "metrics": {
       "sales": 1000,
@@ -40114,7 +40434,7 @@
      "album": "Lust for Life",
      "movement": "RE",
      "last_week": null,
-     "peak": 15,
+     "peak": 16,
      "weeks": 5,
      "metrics": {
       "sales": 1000,
@@ -40434,7 +40754,7 @@
      "album": "Made in the A.M.",
      "movement": "RE",
      "last_week": null,
-     "peak": 81,
+     "peak": 83,
      "weeks": 4,
      "metrics": {
       "sales": 1000,
@@ -40494,7 +40814,7 @@
      "album": "Made in the A.M.",
      "movement": "RE",
      "last_week": null,
-     "peak": 72,
+     "peak": 74,
      "weeks": 4,
      "metrics": {
       "sales": 1000,
@@ -41025,7 +41345,7 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 57,
-     "peak": 18,
+     "peak": 20,
      "weeks": 9,
      "metrics": {
       "sales": 2000,
@@ -42066,7 +42386,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 41,
+     "peak": 43,
      "weeks": 3,
      "metrics": {
       "sales": 1000,
@@ -42367,7 +42687,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 22,
-     "weeks": 9,
+     "weeks": 8,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -42376,7 +42696,7 @@
      "points": 5,
      "units": 2000,
      "totals": {
-      "units": 52520
+      "units": 43720
      }
     },
     {
@@ -42899,7 +43219,7 @@
      "movement": "↑",
      "last_week": 90,
      "peak": 16,
-     "weeks": 10,
+     "weeks": 9,
      "metrics": {
       "sales": 6000,
       "streams": 7000,
@@ -42908,7 +43228,7 @@
      "points": 37,
      "units": 13000,
      "totals": {
-      "units": 65520
+      "units": 56720
      }
     },
     {
@@ -43280,7 +43600,7 @@
      "album": "Vai Passar Mal",
      "movement": "↓",
      "last_week": 23,
-     "peak": 18,
+     "peak": 20,
      "weeks": 10,
      "metrics": {
       "sales": 1000,
@@ -43481,7 +43801,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 28,
-     "weeks": 10,
+     "weeks": 8,
      "metrics": {
       "sales": 2000,
       "streams": 3000,
@@ -43490,7 +43810,7 @@
      "points": 12,
      "units": 5000,
      "totals": {
-      "units": 68360
+      "units": 52880
      }
     },
     {
@@ -43560,7 +43880,7 @@
      "album": "Ego",
      "movement": "RE",
      "last_week": null,
-     "peak": 44,
+     "peak": 46,
      "weeks": 3,
      "metrics": {
       "sales": 2000,
@@ -44020,7 +44340,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 38,
+     "peak": 40,
      "weeks": 3,
      "metrics": {
       "sales": 1000,
@@ -44080,7 +44400,7 @@
      "album": "Made in the A.M.",
      "movement": "RE",
      "last_week": null,
-     "peak": 72,
+     "peak": 74,
      "weeks": 5,
      "metrics": {
       "sales": 1000,
@@ -44934,7 +45254,7 @@
      "movement": "↓",
      "last_week": 16,
      "peak": 16,
-     "weeks": 11,
+     "weeks": 10,
      "metrics": {
       "sales": 1000,
       "streams": 8000,
@@ -44943,7 +45263,7 @@
      "points": 25,
      "units": 9000,
      "totals": {
-      "units": 74520
+      "units": 65720
      }
     },
     {
@@ -45114,7 +45434,7 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 35,
-     "peak": 18,
+     "peak": 20,
      "weeks": 11,
      "metrics": {
       "sales": 1000,
@@ -46495,7 +46815,7 @@
      "album": "Reflection",
      "movement": "RE",
      "last_week": null,
-     "peak": 39,
+     "peak": 41,
      "weeks": 9,
      "metrics": {
       "sales": 1000,
@@ -46989,7 +47309,7 @@
      "movement": "↓",
      "last_week": 17,
      "peak": 16,
-     "weeks": 12,
+     "weeks": 11,
      "metrics": {
       "sales": 0,
       "streams": 8000,
@@ -46998,7 +47318,7 @@
      "points": 23,
      "units": 8000,
      "totals": {
-      "units": 82520
+      "units": 73720
      }
     },
     {
@@ -47330,7 +47650,7 @@
      "album": "Vai Passar Mal",
      "movement": "↓",
      "last_week": 26,
-     "peak": 18,
+     "peak": 20,
      "weeks": 12,
      "metrics": {
       "sales": 0,
@@ -49245,7 +49565,7 @@
      "movement": "↓",
      "last_week": 19,
      "peak": 16,
-     "weeks": 13,
+     "weeks": 12,
      "metrics": {
       "sales": 0,
       "streams": 7000,
@@ -49254,7 +49574,7 @@
      "points": 21,
      "units": 7000,
      "totals": {
-      "units": 89520
+      "units": 80720
      }
     },
     {
@@ -49867,7 +50187,7 @@
      "album": "Vai Passar Mal",
      "movement": "↓",
      "last_week": 36,
-     "peak": 18,
+     "peak": 20,
      "weeks": 13,
      "metrics": {
       "sales": 0,
@@ -50528,7 +50848,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 28,
-     "weeks": 11,
+     "weeks": 9,
      "metrics": {
       "sales": 0,
       "streams": 2000,
@@ -50537,7 +50857,7 @@
      "points": 4,
      "units": 2000,
      "totals": {
-      "units": 70360
+      "units": 54880
      }
     },
     {
@@ -50627,7 +50947,7 @@
      "album": "Ego",
      "movement": "RE",
      "last_week": null,
-     "peak": 44,
+     "peak": 46,
      "weeks": 4,
      "metrics": {
       "sales": 0,
@@ -51624,7 +51944,7 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 62,
-     "peak": 18,
+     "peak": 20,
      "weeks": 14,
      "metrics": {
       "sales": 1000,
@@ -51664,7 +51984,7 @@
      "album": "C' est La Vie",
      "movement": "RE",
      "last_week": null,
-     "peak": 44,
+     "peak": 46,
      "weeks": 4,
      "metrics": {
       "sales": 2000,
@@ -51765,7 +52085,7 @@
      "movement": "↓",
      "last_week": 31,
      "peak": 16,
-     "weeks": 14,
+     "weeks": 13,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -51774,7 +52094,7 @@
      "points": 9,
      "units": 1000,
      "totals": {
-      "units": 90520
+      "units": 81720
      }
     },
     {
@@ -52444,7 +52764,7 @@
      "album": "Dangerous Woman",
      "movement": "RE",
      "last_week": null,
-     "peak": 20,
+     "peak": 22,
      "weeks": 13,
      "metrics": {
       "sales": 1000,
@@ -53484,7 +53804,7 @@
      "movement": "↑",
      "last_week": 56,
      "peak": 16,
-     "weeks": 15,
+     "weeks": 14,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -53493,7 +53813,7 @@
      "points": 12,
      "units": 2000,
      "totals": {
-      "units": 92520
+      "units": 83720
      }
     },
     {
@@ -53904,7 +54224,7 @@
      "album": "C' est La Vie",
      "movement": "↓",
      "last_week": 51,
-     "peak": 44,
+     "peak": 46,
      "weeks": 5,
      "metrics": {
       "sales": 1000,
@@ -54224,7 +54544,7 @@
      "album": "Vai Passar Mal",
      "movement": "↓",
      "last_week": 49,
-     "peak": 18,
+     "peak": 20,
      "weeks": 15,
      "metrics": {
       "sales": 0,
@@ -55985,7 +56305,7 @@
      "movement": "↓",
      "last_week": 41,
      "peak": 16,
-     "weeks": 16,
+     "weeks": 15,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -55994,7 +56314,7 @@
      "points": 9,
      "units": 1000,
      "totals": {
-      "units": 93520
+      "units": 84720
      }
     },
     {
@@ -56184,7 +56504,7 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 78,
-     "peak": 18,
+     "peak": 20,
      "weeks": 16,
      "metrics": {
       "sales": 0,
@@ -56264,7 +56584,7 @@
      "album": "C' est La Vie",
      "movement": "↓",
      "last_week": 62,
-     "peak": 44,
+     "peak": 46,
      "weeks": 6,
      "metrics": {
       "sales": 0,
@@ -56584,7 +56904,7 @@
      "album": "Lust for Life",
      "movement": "RE",
      "last_week": null,
-     "peak": 15,
+     "peak": 16,
      "weeks": 6,
      "metrics": {
       "sales": 1000,
@@ -57725,7 +58045,7 @@
      "movement": "↑",
      "last_week": 65,
      "peak": 16,
-     "weeks": 17,
+     "weeks": 16,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -57734,7 +58054,7 @@
      "points": 9,
      "units": 1000,
      "totals": {
-      "units": 94520
+      "units": 85720
      }
     },
     {
@@ -58024,7 +58344,7 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 75,
-     "peak": 18,
+     "peak": 20,
      "weeks": 17,
      "metrics": {
       "sales": 0,
@@ -58204,7 +58524,7 @@
      "album": "C' est La Vie",
      "movement": "↑",
      "last_week": 79,
-     "peak": 44,
+     "peak": 46,
      "weeks": 7,
      "metrics": {
       "sales": 0,
@@ -59602,10 +59922,10 @@
      "title": "Sober",
      "artist": "Selena Gomez",
      "album": "Revival",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 44,
-     "weeks": 1,
+     "peak": 12,
+     "weeks": 6,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -59614,7 +59934,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 4000
+      "units": 102160
      }
     },
     {
@@ -59725,7 +60045,7 @@
      "movement": "↑",
      "last_week": 51,
      "peak": 16,
-     "weeks": 18,
+     "weeks": 17,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -59734,7 +60054,7 @@
      "points": 9,
      "units": 1000,
      "totals": {
-      "units": 95520
+      "units": 86720
      }
     },
     {
@@ -60346,7 +60666,7 @@
      "album": "Vai Passar Mal",
      "movement": "↓",
      "last_week": 66,
-     "peak": 18,
+     "peak": 20,
      "weeks": 18,
      "metrics": {
       "sales": 0,
@@ -62151,7 +62471,7 @@
      "movement": "↓",
      "last_week": 50,
      "peak": 16,
-     "weeks": 19,
+     "weeks": 18,
      "metrics": {
       "sales": 0,
       "streams": 0,
@@ -62160,7 +62480,7 @@
      "points": 6,
      "units": 0,
      "totals": {
-      "units": 95520
+      "units": 86720
      }
     },
     {
@@ -63595,7 +63915,7 @@
      "movement": "↑",
      "last_week": 70,
      "peak": 16,
-     "weeks": 20,
+     "weeks": 19,
      "metrics": {
       "sales": 1000,
       "streams": 1000,
@@ -63604,7 +63924,7 @@
      "points": 11,
      "units": 2000,
      "totals": {
-      "units": 97520
+      "units": 88720
      }
     },
     {
@@ -66380,7 +66700,7 @@
      "movement": "↓",
      "last_week": 41,
      "peak": 16,
-     "weeks": 21,
+     "weeks": 20,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -66389,7 +66709,7 @@
      "points": 8,
      "units": 1000,
      "totals": {
-      "units": 98520
+      "units": 89720
      }
     },
     {
@@ -68447,7 +68767,7 @@
      "movement": "↓",
      "last_week": 79,
      "peak": 16,
-     "weeks": 22,
+     "weeks": 21,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -68456,7 +68776,7 @@
      "points": 7,
      "units": 1000,
      "totals": {
-      "units": 99520
+      "units": 90720
      }
     },
     {
@@ -70413,7 +70733,7 @@
      "movement": "↑",
      "last_week": 81,
      "peak": 16,
-     "weeks": 23,
+     "weeks": 22,
      "metrics": {
       "sales": 0,
       "streams": 1000,
@@ -70422,7 +70742,7 @@
      "points": 7,
      "units": 1000,
      "totals": {
-      "units": 100520
+      "units": 91720
      }
     },
     {
@@ -75713,7 +76033,7 @@
      "album": "Dangerous Woman",
      "movement": "RE",
      "last_week": null,
-     "peak": 20,
+     "peak": 22,
      "weeks": 14,
      "metrics": {
       "sales": 4000,
@@ -76341,7 +76661,7 @@
      "album": "My Everything",
      "movement": "RE",
      "last_week": null,
-     "peak": 44,
+     "peak": 46,
      "weeks": 4,
      "metrics": {
       "sales": 2000,
@@ -76643,7 +76963,7 @@
      "album": "Confident",
      "movement": "RE",
      "last_week": null,
-     "peak": 23,
+     "peak": 24,
      "weeks": 4,
      "metrics": {
       "sales": 2000,
@@ -78715,7 +79035,7 @@
      "album": "C' est La Vie",
      "movement": "RE",
      "last_week": null,
-     "peak": 65,
+     "peak": 67,
      "weeks": 4,
      "metrics": {
       "sales": 2000,
@@ -78875,7 +79195,7 @@
      "album": "Dangerous Woman",
      "movement": "↓",
      "last_week": 39,
-     "peak": 20,
+     "peak": 22,
      "weeks": 15,
      "metrics": {
       "sales": 0,
@@ -80199,7 +80519,7 @@
      "album": "Yours Truly",
      "movement": "RE",
      "last_week": null,
-     "peak": 41,
+     "peak": 43,
      "weeks": 3,
      "metrics": {
       "sales": 3000,
@@ -80219,7 +80539,7 @@
      "album": "Dangerous Woman",
      "movement": "↑",
      "last_week": 95,
-     "peak": 20,
+     "peak": 22,
      "weeks": 16,
      "metrics": {
       "sales": 1000,
@@ -80885,7 +81205,7 @@
      "album": "Yours Truly",
      "movement": "RE",
      "last_week": null,
-     "peak": 31,
+     "peak": 33,
      "weeks": 4,
      "metrics": {
       "sales": 2000,
@@ -82978,7 +83298,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 28,
-     "weeks": 12,
+     "weeks": 10,
      "metrics": {
       "sales": 2000,
       "streams": 2000,
@@ -82987,7 +83307,7 @@
      "points": 10,
      "units": 4000,
      "totals": {
-      "units": 74360
+      "units": 58880
      }
     },
     {
@@ -84826,7 +85146,7 @@
      "album": "Vai Passar Mal",
      "movement": "RE",
      "last_week": null,
-     "peak": 18,
+     "peak": 20,
      "weeks": 19,
      "metrics": {
       "sales": 2000,
