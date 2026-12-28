@@ -663,7 +663,10 @@ async function loadStaticWeekly(chartId,{partial=false,latestOnly=false}={}){
 
 const weeklyJobs=new Map();
 function loadWeekly(chartId,opts={}){
-  if(!DC_MODERN&&!charts[chartId]?.staticOnly){if(state.cache.has(chartId))return Promise.resolve(state.cache.get(chartId));return loadWeeklyUncached(chartId)}
+  // Static weekly history first in every profile (legacy included), so the
+  // reconstructed first half of 2017 reaches weekly, period, entity and
+  // catalog pages. The sheet is only a fallback when static data is
+  // missing or stale (see the catch below).
   const cached=state.cache.get(chartId);
   if(cached&&(!cached.partial||opts.partial||opts.latestOnly)&&!(opts.partial&&cached.latestOnly))return Promise.resolve(cached);
   const jobKey=chartId+'|'+(opts.latestOnly?'latest':opts.partial?'partial':'full');
@@ -676,7 +679,7 @@ function loadWeekly(chartId,opts={}){
       return data;
     }catch(e){
       if(charts[chartId]?.staticOnly)throw e;
-      // Safe fallback: the published sheet still covers every week.
+      // Safe fallback: the published sheet covers the Last.fm era weeks.
       return loadWeeklyUncached(chartId);
     }
   })();
@@ -688,7 +691,7 @@ async function loadWeeklyUncached(chartId){
   const cfg=charts[chartId];
   const primaryRows=await fetchRows(cfg.url);
   const entriesByDate=parseSheet(primaryRows,cfg);
-  if(DC_MODERN)for(const d of Object.keys(entriesByDate)){
+  for(const d of Object.keys(entriesByDate)){
     if(d<PUBLIC_CHART_START)delete entriesByDate[d];
   }
   const dates=Object.keys(entriesByDate).sort();

@@ -451,7 +451,7 @@ async function renderGoat(chartSeg){
             '<a class="exact-back-card" href="'+appHref('/goat')+'"><i class="fas fa-arrow-left"></i> All Greatest of All Time</a>'+
           '</aside>'+
           '<main class="exact-goat-content">'+
-            '<div class="exact-goat-heading"><div class="exact-goat-bg">Greatest of All Time</div><h1>'+esc(cfg.title)+'</h1><p>'+sorted.length+' greatest of all time '+(chartSeg==='goatTopMusicVideos'?'June 5, 2021-present':'June 24, 2017-present')+'</p></div>'+
+            '<div class="exact-goat-heading"><div class="exact-goat-bg">Greatest of All Time</div><h1>'+esc(cfg.title)+'</h1><p>'+sorted.length+' greatest of all time '+(chartSeg==='goatTopMusicVideos'?'June 5, 2021-present':'January 7, 2017-present')+'</p></div>'+
             '<div class="exact-goat-search-wrap"><input id="exactGoatSearch" value="'+escAttr(search)+'" placeholder="Search...">'+(search?'<button id="exactGoatClear">×</button>':'')+'</div>'+
             '<div class="exact-results-count">'+filtered.length+' item'+(filtered.length===1?'':'s')+' found'+(search?' matching “'+esc(search)+'”':'')+'</div>'+
             '<div class="exact-chart-list'+(videoChart?' video-list':'')+'">'+cards+'</div>'+

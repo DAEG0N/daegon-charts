@@ -126,7 +126,7 @@ async function renderYearEndIndex(){
     bindLinks();hydratePortalImages();
   }
   const draw=()=>{
-    const main='<div class="orig-page yec-editorial">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual calendar-year rankings from June 24, 2017 onward')+
+    const main='<div class="orig-page yec-editorial">'+originalHero('YEAR-END CHARTS','Year-End Charts','Annual calendar-year rankings from January 7, 2017 onward')+
       yec2026Promo('Explore 2026')+
       editorialBlock(
         'How the Year-End Charts work',
@@ -287,12 +287,12 @@ async function renderGoatIndex(){
     if(cards.some(x=>x.status==='rejected'))root.insertAdjacentHTML('beforeend','<p role="status">Some charts could not be loaded. Change the category to retry.</p>');
     bindLinks();hydratePortalImages();
   }
-  const main='<div class="orig-page yec-editorial">'+originalHero('GREATEST OF ALL TIME','Greatest of All Time','All-time rankings from the weekly spreadsheets since June 24, 2017')+
+  const main='<div class="orig-page yec-editorial">'+originalHero('GREATEST OF ALL TIME','Greatest of All Time','All-time rankings from the weekly charts since January 7, 2017')+
     editorialBlock(
       'What Greatest of All Time means here',
       [
-        'All GOAT rankings use only the weekly spreadsheet records from June 24, 2017 onward. Earlier charts and Supabase historical data are not counted.',
-        'GOAT Songs defaults to Total Points: the sum of the original Points column from each weekly Daegon 100 appearance since June 24, 2017. Chart Performance is an alternate ranking based on weekly positions (100 for No. 1 through 1 for No. 100).',
+        'All GOAT rankings use only the published weekly chart records from January 7, 2017 onward. Earlier charts and Supabase historical data are not counted.',
+        'GOAT Songs defaults to Total Points: the sum of the Points from each weekly Daegon 100 appearance since January 7, 2017. Chart Performance is an alternate ranking based on weekly positions (100 for No. 1 through 1 for No. 100).',
         'GOAT Albums, Artists and Radio retain their existing chart-performance methodology. Additional sales, streaming and artist rankings use accumulated weekly metrics from the corresponding charts; artist categories follow the Year-End metadata. Weeks on Chart remains available as a separate longevity view.'
       ],
       [['/methodology','How chart metrics are calculated'],['/number-ones','Browse every No. 1']]
@@ -347,7 +347,8 @@ async function renderNumberOnes(){
 }
 
 function statsDebutMetric(e,chartId){
-  // Read the raw spreadsheet metric corresponding to the selected chart.
+  // Read the weekly metric corresponding to the selected chart, in the
+  // same scaled units the static history and the sheet fallback share.
   const field=chartId==='streamingSongs'||chartId==='topStreamingAlbums'||chartId==='topMusicVideos'?'streams':
     chartId==='radioSongs'?'audience':
     chartId==='digitalSongsSales'||chartId==='topAlbumSales'?'sales':
@@ -502,27 +503,17 @@ async function renderStats(){
   }
   if(statsTab==='awards')loadAwardsStats();
   const ids=['songs','streamingSongs','radioSongs','digitalSongsSales','albums','topStreamingAlbums','topAlbumSales','artists','topMusicVideos'];
-  // Stats uses spreadsheet chart rows only, starting with the first active week (2017-06-24).
+  // Stats reads the static weekly history through loadWeekly (sheet only
+  // as fallback inside it), starting with the first published week,
+  // 2017-01-07, so the reconstructed first half of 2017 counts.
   // Apply this boundary before calculating any category or cumulative artist totals.
-  const STATS_FIRST_WEEK='2017-06-24';
+  const STATS_FIRST_WEEK='2017-01-07';
   const loaded=await Promise.all(ids.map(async id=>{
     try{
-      // Stats must read only the primary spreadsheet, never secondary Supabase data.
       const cfg=charts[id];
-      if(cfg.staticOnly){
-        // Top Music Videos has no spreadsheet tab; its archive is the
-        // static weekly JSON (2021 onward), read through loadWeekly.
-        const weekly=await loadWeekly(id);
-        const dates=(weekly.dates||[]).filter(date=>date>=STATS_FIRST_WEEK).sort();
-        return {id,data:{kind:cfg.kind,dates,entriesByDate:Object.fromEntries(dates.map(d=>[d,weekly.entriesByDate[d]||[]]))}};
-      }
-      const spreadsheetRows=await fetchRows(cfg.url);
-      const entries=parseSheet(spreadsheetRows,cfg);
-      const source={kind:cfg.kind,dates:Object.keys(entries).sort(),entriesByDate:entries};
-      const dates=(source.dates||[]).filter(date=>date>=STATS_FIRST_WEEK).sort();
-      const entriesByDate={};
-      for(const date of dates)entriesByDate[date]=source.entriesByDate?.[date]||[];
-      return {id,data:{...source,dates,entriesByDate}};
+      const weekly=await loadWeekly(id);
+      const dates=(weekly.dates||[]).filter(date=>date>=STATS_FIRST_WEEK).sort();
+      return {id,data:{kind:cfg.kind,dates,entriesByDate:Object.fromEntries(dates.map(d=>[d,weekly.entriesByDate[d]||[]]))}};
     }catch{return null}
   }));
   const chartStats={},availableYears=new Set();
@@ -620,7 +611,7 @@ async function renderStats(){
     const artistWeeks=artistCat(number([...artistWeeksMap.values()],x=>x.weeksTotal,v=>v+' weeks','fa-calendar-days','Artists with Most Weeks on Chart'));
     artistWeeks.records.forEach(x=>{x.details=x.itemCount+' chart '+(x.itemCount===1?'entry':'entries')+' · '+x.leadItems+' lead · '+x.featuredItems+' featured · summed weeks';});
     // Biggest Debuts: actual debut-week metric, descending, exactly formatted with separators.
-    // Do not substitute chart position or extrapolated values for missing spreadsheet data.
+    // Do not substitute chart position or extrapolated values for missing weekly data.
     const debutLabel=v=>id==='streamingSongs'||id==='topStreamingAlbums'||id==='topMusicVideos'||id==='radioSongs'?fmtAbbreviated(v*1000):id==='digitalSongsSales'||id==='topAlbumSales'||id==='albums'?fmtAbbreviated(v):v.toLocaleString('en-US',{maximumFractionDigits:1});
     const debuts=number(raw.filter(x=>x.debutMetric>0),x=>x.debutMetric,debutLabel,'fa-rocket','Biggest Debuts');
     debuts.records.forEach(x=>{x.valueLabel=debutLabel(x.debutMetric)});

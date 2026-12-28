@@ -264,7 +264,7 @@ function daegonSongWeeklyPoints(entry){
   const value=String(entry.points??'').trim();
   return value===''?0:metricNumber(value);
 }
-// All GOAT charts are based solely on published weekly spreadsheet rows from 7 January 2017 onward.
+// All GOAT charts are based solely on published weekly chart records from 7 January 2017 onward.
 const PERIOD_FIRST_WEEK='2017-01-07';
 const GOAT_SHEET_START=PERIOD_FIRST_WEEK;
 const officialPeriodCache=new Map();
