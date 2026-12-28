@@ -1392,6 +1392,23 @@
     },
     {
      "rank": 4,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 37240,
+      "streams": 21040
+     },
+     "units": 58280,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 58280
+     },
+     "peak": 4,
+     "weeks": 1
+    },
+    {
+     "rank": 5,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -1408,7 +1425,7 @@
      "weeks": 8
     },
     {
-     "rank": 5,
+     "rank": 6,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -1417,7 +1434,7 @@
      },
      "units": 45040,
      "last_week": 5,
-     "movement": "0",
+     "movement": "▼",
      "totals": {
       "units": 538800
      },
@@ -1426,7 +1443,7 @@
      "weeks_at_1": 2
     },
     {
-     "rank": 6,
+     "rank": 7,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -1443,7 +1460,7 @@
      "weeks": 8
     },
     {
-     "rank": 7,
+     "rank": 8,
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
@@ -1452,7 +1469,7 @@
      },
      "units": 36840,
      "last_week": 8,
-     "movement": "▲",
+     "movement": "0",
      "totals": {
       "units": 158680
      },
@@ -1460,7 +1477,7 @@
      "weeks": 4
     },
     {
-     "rank": 8,
+     "rank": 9,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -1469,7 +1486,7 @@
      },
      "units": 28240,
      "last_week": 9,
-     "movement": "▲",
+     "movement": "0",
      "totals": {
       "units": 474200
      },
@@ -1478,7 +1495,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -1493,23 +1510,6 @@
      },
      "peak": 2,
      "weeks": 5
-    },
-    {
-     "rank": 10,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "sales": 13800,
-      "streams": 7800
-     },
-     "units": 21600,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 21600
-     },
-     "peak": 10,
-     "weeks": 1
     },
     {
      "rank": 11,
@@ -1594,7 +1594,7 @@
       "streams": 41880
      },
      "units": 73160,
-     "last_week": 5,
+     "last_week": 6,
      "movement": "▲",
      "totals": {
       "units": 611960
@@ -1664,7 +1664,7 @@
       "streams": 36400
      },
      "units": 45600,
-     "last_week": 4,
+     "last_week": 5,
      "movement": "▼",
      "totals": {
       "units": 319800
@@ -1674,6 +1674,23 @@
     },
     {
      "rank": 9,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 13800,
+      "streams": 28880
+     },
+     "units": 42680,
+     "last_week": 4,
+     "movement": "▼",
+     "totals": {
+      "units": 100960
+     },
+     "peak": 4,
+     "weeks": 2
+    },
+    {
+     "rank": 10,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -1681,7 +1698,7 @@
       "streams": 24960
      },
      "units": 37360,
-     "last_week": 6,
+     "last_week": 7,
      "movement": "▼",
      "totals": {
       "units": 515600
@@ -1690,7 +1707,7 @@
      "weeks": 9
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
@@ -1703,11 +1720,11 @@
      "totals": {
       "units": 25920
      },
-     "peak": 10,
+     "peak": 11,
      "weeks": 1
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
@@ -1715,30 +1732,13 @@
       "streams": 18720
      },
      "units": 21480,
-     "last_week": 7,
+     "last_week": 8,
      "movement": "▼",
      "totals": {
       "units": 180160
      },
      "peak": 7,
      "weeks": 5
-    },
-    {
-     "rank": 12,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "sales": 7360,
-      "streams": 11960
-     },
-     "units": 19320,
-     "last_week": 10,
-     "movement": "▼",
-     "totals": {
-      "units": 40920
-     },
-     "peak": 10,
-     "weeks": 2
     },
     {
      "rank": 13,
@@ -1749,7 +1749,7 @@
       "streams": 15360
      },
      "units": 17680,
-     "last_week": 8,
+     "last_week": 9,
      "movement": "▼",
      "totals": {
       "units": 491880
@@ -1938,6 +1938,23 @@
     },
     {
      "rank": 11,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 6880,
+      "streams": 32760
+     },
+     "units": 39640,
+     "last_week": 9,
+     "movement": "▼",
+     "totals": {
+      "units": 140600
+     },
+     "peak": 4,
+     "weeks": 3
+    },
+    {
+     "rank": 12,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -1945,7 +1962,7 @@
       "streams": 25240
      },
      "units": 33040,
-     "last_week": 9,
+     "last_week": 10,
      "movement": "▼",
      "totals": {
       "units": 548640
@@ -1954,7 +1971,7 @@
      "weeks": 10
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
@@ -1962,30 +1979,13 @@
       "streams": 15360
      },
      "units": 25920,
-     "last_week": 10,
+     "last_week": 11,
      "movement": "▼",
      "totals": {
       "units": 51840
      },
-     "peak": 10,
+     "peak": 11,
      "weeks": 2
-    },
-    {
-     "rank": 13,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "sales": 3680,
-      "streams": 14040
-     },
-     "units": 17720,
-     "last_week": 12,
-     "movement": "▼",
-     "totals": {
-      "units": 58640
-     },
-     "peak": 10,
-     "weeks": 3
     },
     {
      "rank": 14,
@@ -1996,7 +1996,7 @@
       "streams": 10160
      },
      "units": 12000,
-     "last_week": 11,
+     "last_week": 12,
      "movement": "▼",
      "totals": {
       "units": 192160
@@ -2036,7 +2036,7 @@
       "streams": 67880
      },
      "units": 160800,
-     "last_week": 12,
+     "last_week": 13,
      "movement": "▲",
      "totals": {
       "units": 212640
@@ -2097,6 +2097,23 @@
     },
     {
      "rank": 6,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 38640,
+      "streams": 21840
+     },
+     "units": 60480,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 60480
+     },
+     "peak": 6,
+     "weeks": 1
+    },
+    {
+     "rank": 7,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2113,7 +2130,7 @@
      "weeks": 6
     },
     {
-     "rank": 7,
+     "rank": 8,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -2131,7 +2148,7 @@
      "weeks_at_1": 2
     },
     {
-     "rank": 8,
+     "rank": 9,
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
@@ -2148,7 +2165,7 @@
      "weeks": 3
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2166,7 +2183,24 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 10,
+     "rank": 11,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 3680,
+      "streams": 34840
+     },
+     "units": 38520,
+     "last_week": 11,
+     "movement": "0",
+     "totals": {
+      "units": 179120
+     },
+     "peak": 4,
+     "weeks": 4
+    },
+    {
+     "rank": 12,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -2184,7 +2218,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 11,
+     "rank": 13,
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
@@ -2201,7 +2235,7 @@
      "weeks": 3
     },
     {
-     "rank": 12,
+     "rank": 14,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -2209,7 +2243,7 @@
       "streams": 25240
      },
      "units": 29840,
-     "last_week": 11,
+     "last_week": 12,
      "movement": "▼",
      "totals": {
       "units": 578480
@@ -2218,7 +2252,7 @@
      "weeks": 11
     },
     {
-     "rank": 13,
+     "rank": 15,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -2235,7 +2269,7 @@
      "weeks": 6
     },
     {
-     "rank": 14,
+     "rank": 16,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -2252,7 +2286,7 @@
      "weeks": 11
     },
     {
-     "rank": 15,
+     "rank": 17,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -2265,25 +2299,8 @@
      "totals": {
       "units": 20160
      },
-     "peak": 15,
+     "peak": 17,
      "weeks": 1
-    },
-    {
-     "rank": 16,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "sales": 1840,
-      "streams": 15080
-     },
-     "units": 16920,
-     "last_week": 13,
-     "movement": "▼",
-     "totals": {
-      "units": 75560
-     },
-     "peak": 10,
-     "weeks": 4
     }
    ]
   },
@@ -2352,7 +2369,7 @@
       "streams": 37680
      },
      "units": 81840,
-     "last_week": 9,
+     "last_week": 10,
      "movement": "▲",
      "totals": {
       "units": 590160
@@ -2397,6 +2414,23 @@
     },
     {
      "rank": 7,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 17920,
+      "streams": 32000
+     },
+     "units": 49920,
+     "last_week": 6,
+     "movement": "▼",
+     "totals": {
+      "units": 110400
+     },
+     "peak": 6,
+     "weeks": 2
+    },
+    {
+     "rank": 8,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2404,7 +2438,7 @@
       "streams": 41080
      },
      "units": 49360,
-     "last_week": 6,
+     "last_week": 7,
      "movement": "▼",
      "totals": {
       "units": 252680
@@ -2413,7 +2447,7 @@
      "weeks": 7
     },
     {
-     "rank": 8,
+     "rank": 9,
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
@@ -2421,7 +2455,7 @@
       "streams": 42640
      },
      "units": 45400,
-     "last_week": 8,
+     "last_week": 9,
      "movement": "0",
      "totals": {
       "units": 222600
@@ -2430,7 +2464,7 @@
      "weeks": 4
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -2438,7 +2472,7 @@
       "streams": 37680
      },
      "units": 44120,
-     "last_week": 7,
+     "last_week": 8,
      "movement": "▼",
      "totals": {
       "units": 773720
@@ -2448,7 +2482,7 @@
      "weeks_at_1": 2
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -2456,8 +2490,8 @@
       "streams": 21320
      },
      "units": 34200,
-     "last_week": 10,
-     "movement": "0",
+     "last_week": 12,
+     "movement": "▲",
      "totals": {
       "units": 563880
      },
@@ -2466,7 +2500,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
@@ -2479,11 +2513,11 @@
      "totals": {
       "units": 27360
      },
-     "peak": 11,
+     "peak": 12,
      "weeks": 1
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -2491,7 +2525,7 @@
       "streams": 11960
      },
      "units": 19320,
-     "last_week": 13,
+     "last_week": 15,
      "movement": "▲",
      "totals": {
       "units": 347760
@@ -2500,7 +2534,7 @@
      "weeks": 7
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -2508,8 +2542,8 @@
       "streams": 15600
      },
      "units": 18360,
-     "last_week": 12,
-     "movement": "▼",
+     "last_week": 14,
+     "movement": "0",
      "totals": {
       "units": 596840
      },
@@ -2517,7 +2551,7 @@
      "weeks": 12
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -2525,16 +2559,33 @@
       "streams": 11160
      },
      "units": 18040,
-     "last_week": 15,
+     "last_week": 17,
      "movement": "▲",
      "totals": {
       "units": 38200
      },
-     "peak": 14,
+     "peak": 15,
      "weeks": 2
     },
     {
-     "rank": 15,
+     "rank": 16,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 1840,
+      "streams": 14840
+     },
+     "units": 16680,
+     "last_week": 11,
+     "movement": "▼",
+     "totals": {
+      "units": 195800
+     },
+     "peak": 4,
+     "weeks": 5
+    },
+    {
+     "rank": 17,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -2542,7 +2593,7 @@
       "streams": 10400
      },
      "units": 12240,
-     "last_week": 14,
+     "last_week": 16,
      "movement": "▼",
      "totals": {
       "units": 396120
@@ -2651,7 +2702,7 @@
       "streams": 38760
      },
      "units": 87520,
-     "last_week": 14,
+     "last_week": 15,
      "movement": "▲",
      "totals": {
       "units": 125720
@@ -2661,6 +2712,23 @@
     },
     {
      "rank": 7,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 32200,
+      "streams": 50200
+     },
+     "units": 82400,
+     "last_week": 7,
+     "movement": "0",
+     "totals": {
+      "units": 192800
+     },
+     "peak": 6,
+     "weeks": 3
+    },
+    {
+     "rank": 8,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
@@ -2673,30 +2741,13 @@
      "totals": {
       "units": 81360
      },
-     "peak": 7,
-     "weeks": 1
-    },
-    {
-     "rank": 8,
-     "title": "Better Together",
-     "artist": "Fifth Harmony",
-     "metrics": {
-      "sales": 47840,
-      "streams": 27040
-     },
-     "units": 74880,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "units": 74880
-     },
      "peak": 8,
      "weeks": 1
     },
     {
      "rank": 9,
-     "title": "Kiss & Tell",
-     "artist": "Selena Gomez & the Scene",
+     "title": "Better Together",
+     "artist": "Fifth Harmony",
      "metrics": {
       "sales": 47840,
       "streams": 27040
@@ -2712,6 +2763,23 @@
     },
     {
      "rank": 10,
+     "title": "Kiss & Tell",
+     "artist": "Selena Gomez & the Scene",
+     "metrics": {
+      "sales": 47840,
+      "streams": 27040
+     },
+     "units": 74880,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "units": 74880
+     },
+     "peak": 10,
+     "weeks": 1
+    },
+    {
+     "rank": 11,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -2728,7 +2796,7 @@
      "weeks": 5
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2745,7 +2813,7 @@
      "weeks": 3
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2763,7 +2831,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2771,7 +2839,7 @@
       "streams": 42120
      },
      "units": 45320,
-     "last_week": 7,
+     "last_week": 8,
      "movement": "▼",
      "totals": {
       "units": 298000
@@ -2780,7 +2848,7 @@
      "weeks": 8
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -2788,7 +2856,7 @@
       "streams": 25240
      },
      "units": 34440,
-     "last_week": 10,
+     "last_week": 11,
      "movement": "▼",
      "totals": {
       "units": 598320
@@ -2798,7 +2866,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
@@ -2806,16 +2874,16 @@
       "streams": 16120
      },
      "units": 27160,
-     "last_week": 11,
+     "last_week": 12,
      "movement": "▼",
      "totals": {
       "units": 54520
      },
-     "peak": 11,
+     "peak": 12,
      "weeks": 2
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -2823,8 +2891,8 @@
       "streams": 13000
      },
      "units": 26800,
-     "last_week": 15,
-     "movement": "▼",
+     "last_week": 17,
+     "movement": "0",
      "totals": {
       "units": 422920
      },
@@ -2832,7 +2900,7 @@
      "weeks": 13
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -2840,7 +2908,7 @@
       "streams": 22080
      },
      "units": 25760,
-     "last_week": 9,
+     "last_week": 10,
      "movement": "▼",
      "totals": {
       "units": 799480
@@ -2850,7 +2918,7 @@
      "weeks_at_1": 2
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -2858,7 +2926,7 @@
       "streams": 14040
      },
      "units": 17720,
-     "last_week": 12,
+     "last_week": 13,
      "movement": "▼",
      "totals": {
       "units": 365480
@@ -2867,7 +2935,7 @@
      "weeks": 8
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -2875,7 +2943,7 @@
       "streams": 9640
      },
      "units": 11480,
-     "last_week": 13,
+     "last_week": 14,
      "movement": "▼",
      "totals": {
       "units": 608320
@@ -3011,6 +3079,23 @@
     },
     {
      "rank": 8,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 28520,
+      "streams": 66320
+     },
+     "units": 94840,
+     "last_week": 7,
+     "movement": "▼",
+     "totals": {
+      "units": 287640
+     },
+     "peak": 6,
+     "weeks": 4
+    },
+    {
+     "rank": 9,
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
@@ -3023,11 +3108,11 @@
      "totals": {
       "units": 90000
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 1
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
@@ -3035,16 +3120,16 @@
       "streams": 36400
      },
      "units": 72280,
-     "last_week": 15,
+     "last_week": 16,
      "movement": "▲",
      "totals": {
       "units": 126800
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 3
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
@@ -3061,7 +3146,7 @@
      "weeks": 2
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -3078,7 +3163,7 @@
      "weeks": 4
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -3095,7 +3180,7 @@
      "weeks": 11
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -3103,16 +3188,16 @@
       "streams": 38760
      },
      "units": 59440,
-     "last_week": 8,
+     "last_week": 9,
      "movement": "▼",
      "totals": {
       "units": 134320
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 2
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
@@ -3120,16 +3205,16 @@
       "streams": 39280
      },
      "units": 56760,
-     "last_week": 7,
+     "last_week": 8,
      "movement": "▼",
      "totals": {
       "units": 138120
      },
-     "peak": 7,
+     "peak": 8,
      "weeks": 2
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -3137,16 +3222,16 @@
       "streams": 35360
      },
      "units": 50080,
-     "last_week": 9,
+     "last_week": 10,
      "movement": "▼",
      "totals": {
       "units": 124960
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 2
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -3154,7 +3239,7 @@
       "streams": 33280
      },
      "units": 44320,
-     "last_week": 10,
+     "last_week": 11,
      "movement": "▼",
      "totals": {
       "units": 424080
@@ -3163,7 +3248,7 @@
      "weeks": 6
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3171,7 +3256,7 @@
       "streams": 37200
      },
      "units": 43160,
-     "last_week": 12,
+     "last_week": 13,
      "movement": "▼",
      "totals": {
       "units": 684320
@@ -3181,7 +3266,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -3189,7 +3274,7 @@
       "streams": 28880
      },
      "units": 36680,
-     "last_week": 14,
+     "last_week": 15,
      "movement": "▼",
      "totals": {
       "units": 635000
@@ -3199,7 +3284,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -3207,7 +3292,7 @@
       "streams": 14560
      },
      "units": 21920,
-     "last_week": 16,
+     "last_week": 17,
      "movement": "▼",
      "totals": {
       "units": 444840
@@ -3216,7 +3301,7 @@
      "weeks": 14
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3224,7 +3309,7 @@
       "streams": 17440
      },
      "units": 19280,
-     "last_week": 13,
+     "last_week": 14,
      "movement": "▼",
      "totals": {
       "units": 317280
@@ -3233,7 +3318,7 @@
      "weeks": 9
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -3241,7 +3326,7 @@
       "streams": 15080
      },
      "units": 16920,
-     "last_week": 18,
+     "last_week": 19,
      "movement": "▼",
      "totals": {
       "units": 382400
@@ -3250,7 +3335,7 @@
      "weeks": 9
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -3258,7 +3343,7 @@
       "streams": 12760
      },
      "units": 14600,
-     "last_week": 17,
+     "last_week": 18,
      "movement": "▼",
      "totals": {
       "units": 814080
@@ -3385,7 +3470,7 @@
       "streams": 42400
      },
      "units": 104480,
-     "last_week": 21,
+     "last_week": 22,
      "movement": "▲",
      "totals": {
       "units": 486880
@@ -3419,7 +3504,7 @@
       "streams": 51240
      },
      "units": 88960,
-     "last_week": 12,
+     "last_week": 13,
      "movement": "▲",
      "totals": {
       "units": 672280
@@ -3436,16 +3521,33 @@
       "streams": 47840
      },
      "units": 68080,
-     "last_week": 9,
-     "movement": "▼",
+     "last_week": 10,
+     "movement": "0",
      "totals": {
       "units": 194880
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 4
     },
     {
      "rank": 11,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 14240,
+      "streams": 52520
+     },
+     "units": 66760,
+     "last_week": 8,
+     "movement": "▼",
+     "totals": {
+      "units": 354400
+     },
+     "peak": 6,
+     "weeks": 5
+    },
+    {
+     "rank": 12,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -3453,16 +3555,16 @@
       "streams": 47600
      },
      "units": 63240,
-     "last_week": 13,
+     "last_week": 14,
      "movement": "▲",
      "totals": {
       "units": 197560
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 3
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
@@ -3470,16 +3572,16 @@
       "streams": 42120
      },
      "units": 59120,
-     "last_week": 8,
+     "last_week": 9,
      "movement": "▼",
      "totals": {
       "units": 149120
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 2
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
@@ -3487,7 +3589,7 @@
       "streams": 50960
      },
      "units": 58320,
-     "last_week": 10,
+     "last_week": 11,
      "movement": "▼",
      "totals": {
       "units": 223280
@@ -3496,7 +3598,7 @@
      "weeks": 3
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -3504,7 +3606,7 @@
       "streams": 45240
      },
      "units": 52600,
-     "last_week": 11,
+     "last_week": 12,
      "movement": "▼",
      "totals": {
       "units": 243680
@@ -3513,7 +3615,7 @@
      "weeks": 5
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
@@ -3521,16 +3623,16 @@
       "streams": 42880
      },
      "units": 49320,
-     "last_week": 14,
+     "last_week": 15,
      "movement": "▼",
      "totals": {
       "units": 187440
      },
-     "peak": 7,
+     "peak": 8,
      "weeks": 3
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -3538,16 +3640,16 @@
       "streams": 38480
      },
      "units": 44000,
-     "last_week": 15,
+     "last_week": 16,
      "movement": "▼",
      "totals": {
       "units": 168960
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 3
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -3555,7 +3657,7 @@
       "streams": 25480
      },
      "units": 40640,
-     "last_week": 18,
+     "last_week": 19,
      "movement": "▲",
      "totals": {
       "units": 675640
@@ -3565,7 +3667,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3573,7 +3675,7 @@
       "streams": 37200
      },
      "units": 39040,
-     "last_week": 17,
+     "last_week": 18,
      "movement": "▼",
      "totals": {
       "units": 723360
@@ -3583,7 +3685,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -3591,7 +3693,7 @@
       "streams": 31200
      },
      "units": 37160,
-     "last_week": 16,
+     "last_week": 17,
      "movement": "▼",
      "totals": {
       "units": 461240
@@ -3600,7 +3702,7 @@
      "weeks": 7
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -3617,7 +3719,7 @@
      "weeks": 14
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -3625,7 +3727,7 @@
       "streams": 15080
      },
      "units": 18760,
-     "last_week": 19,
+     "last_week": 20,
      "movement": "▼",
      "totals": {
       "units": 463600
@@ -3634,7 +3736,7 @@
      "weeks": 15
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
@@ -3651,7 +3753,7 @@
      "weeks": 5
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3659,7 +3761,7 @@
       "streams": 9120
      },
      "units": 11880,
-     "last_week": 20,
+     "last_week": 21,
      "movement": "▼",
      "totals": {
       "units": 329160
@@ -3751,7 +3853,7 @@
       "streams": 47320
      },
      "units": 106200,
-     "last_week": 21,
+     "last_week": 22,
      "movement": "▲",
      "totals": {
       "units": 569800
@@ -3768,7 +3870,7 @@
       "streams": 61360
      },
      "units": 101840,
-     "last_week": 16,
+     "last_week": 17,
      "movement": "▲",
      "totals": {
       "units": 270800
@@ -3972,12 +4074,12 @@
       "streams": 51240
      },
      "units": 57680,
-     "last_week": 11,
+     "last_week": 12,
      "movement": "▼",
      "totals": {
       "units": 255240
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 4
     },
     {
@@ -3994,7 +4096,7 @@
      "totals": {
       "units": 250840
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 5
     },
     {
@@ -4006,7 +4108,7 @@
       "streams": 52000
      },
      "units": 53840,
-     "last_week": 13,
+     "last_week": 14,
      "movement": "▼",
      "totals": {
       "units": 277120
@@ -4016,6 +4118,23 @@
     },
     {
      "rank": 21,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 6440,
+      "streams": 46000
+     },
+     "units": 52440,
+     "last_week": 11,
+     "movement": "▼",
+     "totals": {
+      "units": 406840
+     },
+     "peak": 6,
+     "weeks": 6
+    },
+    {
+     "rank": 22,
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
@@ -4023,16 +4142,16 @@
       "streams": 45760
      },
      "units": 52200,
-     "last_week": 12,
+     "last_week": 13,
      "movement": "▼",
      "totals": {
       "units": 201320
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 3
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -4040,7 +4159,7 @@
       "streams": 42400
      },
      "units": 44240,
-     "last_week": 14,
+     "last_week": 15,
      "movement": "▼",
      "totals": {
       "units": 287920
@@ -4049,7 +4168,7 @@
      "weeks": 6
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -4057,7 +4176,7 @@
       "streams": 23400
      },
      "units": 32600,
-     "last_week": 17,
+     "last_week": 18,
      "movement": "▼",
      "totals": {
       "units": 708240
@@ -4067,7 +4186,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -4075,7 +4194,7 @@
       "streams": 16880
      },
      "units": 26520,
-     "last_week": 20,
+     "last_week": 21,
      "movement": "▼",
      "totals": {
       "units": 664840
@@ -4084,7 +4203,7 @@
      "weeks": 15
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -4092,7 +4211,7 @@
       "streams": 19520
      },
      "units": 22720,
-     "last_week": 19,
+     "last_week": 20,
      "movement": "▼",
      "totals": {
       "units": 483960
@@ -4101,7 +4220,7 @@
      "weeks": 8
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
@@ -4109,7 +4228,7 @@
       "streams": 7800
      },
      "units": 13320,
-     "last_week": 22,
+     "last_week": 23,
      "movement": "▼",
      "totals": {
       "units": 115640
@@ -4118,7 +4237,7 @@
      "weeks": 6
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -4126,7 +4245,7 @@
       "streams": 5480
      },
      "units": 7320,
-     "last_week": 23,
+     "last_week": 24,
      "movement": "▼",
      "totals": {
       "units": 336480
@@ -4444,7 +4563,7 @@
      "totals": {
       "units": 299840
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 6
     },
     {
@@ -4456,7 +4575,7 @@
       "streams": 28880
      },
      "units": 47720,
-     "last_week": 23,
+     "last_week": 24,
      "movement": "▲",
      "totals": {
       "units": 755960
@@ -4474,7 +4593,7 @@
       "streams": 27040
      },
      "units": 46800,
-     "last_week": 24,
+     "last_week": 25,
      "movement": "▲",
      "totals": {
       "units": 711640
@@ -4535,6 +4654,23 @@
     },
     {
      "rank": 24,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 1840,
+      "streams": 28880
+     },
+     "units": 30720,
+     "last_week": 21,
+     "movement": "▼",
+     "totals": {
+      "units": 437560
+     },
+     "peak": 6,
+     "weeks": 7
+    },
+    {
+     "rank": 25,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -4547,11 +4683,11 @@
      "totals": {
       "units": 284440
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 5
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
@@ -4564,11 +4700,11 @@
      "totals": {
       "units": 23040
      },
-     "peak": 25,
+     "peak": 26,
      "weeks": 1
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -4576,7 +4712,7 @@
       "streams": 12480
      },
      "units": 14320,
-     "last_week": 25,
+     "last_week": 26,
      "movement": "▼",
      "totals": {
       "units": 498280
@@ -4651,7 +4787,7 @@
       "streams": 42640
      },
      "units": 103360,
-     "last_week": 25,
+     "last_week": 26,
      "movement": "▲",
      "totals": {
       "units": 126400
@@ -4872,12 +5008,12 @@
       "streams": 23640
      },
      "units": 40200,
-     "last_week": 24,
+     "last_week": 25,
      "movement": "▲",
      "totals": {
       "units": 324640
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 6
     },
     {
@@ -4980,7 +5116,7 @@
      "totals": {
       "units": 328880
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 7
     }
    ]
@@ -5259,7 +5395,7 @@
      "totals": {
       "units": 354560
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 7
     },
     {
@@ -5345,7 +5481,7 @@
      "totals": {
       "units": 344760
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 8
     }
    ]
@@ -5522,7 +5658,7 @@
      "totals": {
       "units": 381280
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 8
     },
     {
@@ -5752,7 +5888,7 @@
      "totals": {
       "units": 407640
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 9
     },
     {
@@ -5964,7 +6100,7 @@
      "totals": {
       "units": 423920
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 10
     },
     {
@@ -6406,14 +6542,14 @@
      "movement": "RE",
      "last_week": null,
      "peak": 4,
-     "weeks": 5,
+     "weeks": 6,
      "metrics": {
       "sales": 16000,
       "streams": 16000
      },
      "units": 24000,
      "totals": {
-      "units": 99560
+      "units": 219800
      }
     },
     {
@@ -6474,7 +6610,7 @@
      "artist": "Little Mix",
      "movement": "RE",
      "last_week": null,
-     "peak": 7,
+     "peak": 8,
      "weeks": 4,
      "metrics": {
       "sales": 8000,
@@ -7197,14 +7333,14 @@
      "movement": "▼",
      "last_week": 4,
      "peak": 4,
-     "weeks": 6,
+     "weeks": 7,
      "metrics": {
       "sales": 8000,
       "streams": 24000
      },
      "units": 20000,
      "totals": {
-      "units": 119560
+      "units": 239800
      }
     },
     {
@@ -7401,7 +7537,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 8,
-     "peak": 7,
+     "peak": 8,
      "weeks": 5,
      "metrics": {
       "sales": 0,
@@ -7623,7 +7759,7 @@
      "artist": "Fifth Harmony",
      "movement": "RE",
      "last_week": null,
-     "peak": 8,
+     "peak": 9,
      "weeks": 11,
      "metrics": {
       "sales": 1000,
@@ -8295,14 +8431,14 @@
      "movement": "▼",
      "last_week": 6,
      "peak": 4,
-     "weeks": 7,
+     "weeks": 8,
      "metrics": {
       "sales": 0,
       "streams": 24000
      },
      "units": 12000,
      "totals": {
-      "units": 131560
+      "units": 251800
      }
     },
     {
@@ -8398,7 +8534,7 @@
      "artist": "Little Mix",
      "movement": "▲",
      "last_week": 18,
-     "peak": 7,
+     "peak": 8,
      "weeks": 6,
      "metrics": {
       "sales": 0,
@@ -9011,7 +9147,7 @@
      "artist": "Fifth Harmony",
      "movement": "▼",
      "last_week": 31,
-     "peak": 8,
+     "peak": 9,
      "weeks": 12,
      "metrics": {
       "sales": 0,
@@ -9565,14 +9701,14 @@
      "movement": "▼",
      "last_week": 9,
      "peak": 4,
-     "weeks": 8,
+     "weeks": 9,
      "metrics": {
       "sales": 1000,
       "streams": 25000
      },
      "units": 13500,
      "totals": {
-      "units": 145060
+      "units": 265300
      }
     },
     {
@@ -9701,7 +9837,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 15,
-     "peak": 7,
+     "peak": 8,
      "weeks": 7,
      "metrics": {
       "sales": 0,
@@ -10365,7 +10501,7 @@
      "artist": "Fifth Harmony",
      "movement": "▼",
      "last_week": 51,
-     "peak": 8,
+     "peak": 9,
      "weeks": 13,
      "metrics": {
       "sales": 0,
@@ -11073,14 +11209,14 @@
      "movement": "▼",
      "last_week": 13,
      "peak": 4,
-     "weeks": 9,
+     "weeks": 10,
      "metrics": {
       "sales": 2000,
       "streams": 11000
      },
      "units": 7500,
      "totals": {
-      "units": 152560
+      "units": 272800
      }
     },
     {
@@ -11448,7 +11584,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 21,
-     "peak": 7,
+     "peak": 8,
      "weeks": 8,
      "metrics": {
       "sales": 1000,
@@ -11737,7 +11873,7 @@
      "artist": "Fifth Harmony",
      "movement": "▲",
      "last_week": 60,
-     "peak": 8,
+     "peak": 9,
      "weeks": 14,
      "metrics": {
       "sales": 0,
@@ -12275,14 +12411,14 @@
      "movement": "▲",
      "last_week": 19,
      "peak": 4,
-     "weeks": 10,
+     "weeks": 11,
      "metrics": {
       "sales": 5000,
       "streams": 8000
      },
      "units": 9000,
      "totals": {
-      "units": 161560
+      "units": 281800
      }
     },
     {
@@ -12532,7 +12668,7 @@
      "artist": "Fifth Harmony",
      "movement": "▲",
      "last_week": 58,
-     "peak": 8,
+     "peak": 9,
      "weeks": 15,
      "metrics": {
       "sales": 3000,
@@ -13331,7 +13467,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 41,
-     "peak": 7,
+     "peak": 8,
      "weeks": 9,
      "metrics": {
       "sales": 0,
@@ -13562,14 +13698,14 @@
      "movement": "▲",
      "last_week": 11,
      "peak": 4,
-     "weeks": 11,
+     "weeks": 12,
      "metrics": {
       "sales": 4000,
       "streams": 12000
      },
      "units": 10000,
      "totals": {
-      "units": 171560
+      "units": 291800
      }
     },
     {
@@ -13938,7 +14074,7 @@
      "artist": "Fifth Harmony",
      "movement": "▼",
      "last_week": 26,
-     "peak": 8,
+     "peak": 9,
      "weeks": 16,
      "metrics": {
       "sales": 1000,
@@ -14789,7 +14925,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 73,
-     "peak": 7,
+     "peak": 8,
      "weeks": 10,
      "metrics": {
       "sales": 0,
@@ -15122,14 +15258,14 @@
      "movement": "▼",
      "last_week": 9,
      "peak": 4,
-     "weeks": 12,
+     "weeks": 13,
      "metrics": {
       "sales": 4000,
       "streams": 15000
      },
      "units": 11500,
      "totals": {
-      "units": 183060
+      "units": 303300
      }
     },
     {
@@ -15719,7 +15855,7 @@
      "artist": "Fifth Harmony",
      "movement": "▼",
      "last_week": 31,
-     "peak": 8,
+     "peak": 9,
      "weeks": 17,
      "metrics": {
       "sales": 0,
@@ -16801,14 +16937,14 @@
      "movement": "▲",
      "last_week": 16,
      "peak": 4,
-     "weeks": 13,
+     "weeks": 14,
      "metrics": {
       "sales": 2000,
       "streams": 15000
      },
      "units": 9500,
      "totals": {
-      "units": 192560
+      "units": 312800
      }
     },
     {
@@ -16987,7 +17123,7 @@
      "artist": "Fifth Harmony",
      "movement": "▲",
      "last_week": 51,
-     "peak": 8,
+     "peak": 9,
      "weeks": 18,
      "metrics": {
       "sales": 2000,
@@ -18482,14 +18618,14 @@
      "movement": "▲",
      "last_week": 14,
      "peak": 4,
-     "weeks": 14,
+     "weeks": 15,
      "metrics": {
       "sales": 2000,
       "streams": 12000
      },
      "units": 8000,
      "totals": {
-      "units": 200560
+      "units": 320800
      }
     },
     {
@@ -18583,7 +18719,7 @@
      "artist": "Fifth Harmony",
      "movement": "▲",
      "last_week": 25,
-     "peak": 8,
+     "peak": 9,
      "weeks": 19,
      "metrics": {
       "sales": 3000,
@@ -19386,7 +19522,7 @@
      "artist": "Little Mix",
      "movement": "RE",
      "last_week": null,
-     "peak": 7,
+     "peak": 8,
      "weeks": 11,
      "metrics": {
       "sales": 1000,
@@ -20402,14 +20538,14 @@
      "movement": "▼",
      "last_week": 12,
      "peak": 4,
-     "weeks": 15,
+     "weeks": 16,
      "metrics": {
       "sales": 0,
       "streams": 8000
      },
      "units": 4000,
      "totals": {
-      "units": 204560
+      "units": 324800
      }
     },
     {
@@ -20554,7 +20690,7 @@
      "artist": "Fifth Harmony",
      "movement": "▼",
      "last_week": 18,
-     "peak": 8,
+     "peak": 9,
      "weeks": 20,
      "metrics": {
       "sales": 0,
@@ -21914,14 +22050,14 @@
      "movement": "▲",
      "last_week": 24,
      "peak": 4,
-     "weeks": 16,
+     "weeks": 17,
      "metrics": {
       "sales": 4000,
       "streams": 8000
      },
      "units": 8000,
      "totals": {
-      "units": 212560
+      "units": 332800
      }
     },
     {
@@ -22339,7 +22475,7 @@
      "artist": "Fifth Harmony",
      "movement": "▼",
      "last_week": 33,
-     "peak": 8,
+     "peak": 9,
      "weeks": 21,
      "metrics": {
       "sales": 0,
@@ -22458,7 +22594,7 @@
      "artist": "Little Mix",
      "movement": "RE",
      "last_week": null,
-     "peak": 7,
+     "peak": 8,
      "weeks": 12,
      "metrics": {
       "sales": 1000,
@@ -23784,14 +23920,14 @@
      "movement": "▼",
      "last_week": 12,
      "peak": 4,
-     "weeks": 17,
+     "weeks": 18,
      "metrics": {
       "sales": 0,
       "streams": 6000
      },
      "units": 3000,
      "totals": {
-      "units": 215560
+      "units": 335800
      }
     },
     {
@@ -23902,7 +24038,7 @@
      "artist": "Fifth Harmony",
      "movement": "▼",
      "last_week": 37,
-     "peak": 8,
+     "peak": 9,
      "weeks": 22,
      "metrics": {
       "sales": 0,
@@ -24039,7 +24175,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 44,
-     "peak": 7,
+     "peak": 8,
      "weeks": 13,
      "metrics": {
       "sales": 0,
@@ -25092,14 +25228,14 @@
      "movement": "▼",
      "last_week": 32,
      "peak": 4,
-     "weeks": 18,
+     "weeks": 19,
      "metrics": {
       "sales": 0,
       "streams": 4000
      },
      "units": 2000,
      "totals": {
-      "units": 217560
+      "units": 337800
      }
     },
     {
@@ -25534,7 +25670,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 47,
-     "peak": 7,
+     "peak": 8,
      "weeks": 14,
      "metrics": {
       "sales": 0,
@@ -26314,14 +26450,14 @@
      "movement": "▼",
      "last_week": 40,
      "peak": 4,
-     "weeks": 19,
+     "weeks": 20,
      "metrics": {
       "sales": 0,
       "streams": 4000
      },
      "units": 2000,
      "totals": {
-      "units": 219560
+      "units": 339800
      }
     },
     {
@@ -26790,7 +26926,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 66,
-     "peak": 7,
+     "peak": 8,
      "weeks": 15,
      "metrics": {
       "sales": 0,
@@ -28487,14 +28623,14 @@
      "movement": "RE",
      "last_week": null,
      "peak": 4,
-     "weeks": 20,
+     "weeks": 21,
      "metrics": {
       "sales": 4000,
       "streams": 4000
      },
      "units": 6000,
      "totals": {
-      "units": 225560
+      "units": 345800
      }
     },
     {
@@ -29709,7 +29845,7 @@
      "artist": "Little Mix",
      "movement": "RE",
      "last_week": null,
-     "peak": 7,
+     "peak": 8,
      "weeks": 16,
      "metrics": {
       "sales": 4000,
@@ -30052,14 +30188,14 @@
      "movement": "▼",
      "last_week": 25,
      "peak": 4,
-     "weeks": 21,
+     "weeks": 22,
      "metrics": {
       "sales": 0,
       "streams": 4000
      },
      "units": 2000,
      "totals": {
-      "units": 227560
+      "units": 347800
      }
     },
     {
@@ -31069,7 +31205,7 @@
      "artist": "Little Mix",
      "movement": "0",
      "last_week": 20,
-     "peak": 7,
+     "peak": 8,
      "weeks": 17,
      "metrics": {
       "sales": 6000,
@@ -31667,14 +31803,14 @@
      "movement": "▼",
      "last_week": 40,
      "peak": 4,
-     "weeks": 22,
+     "weeks": 23,
      "metrics": {
       "sales": 0,
       "streams": 4000
      },
      "units": 2000,
      "totals": {
-      "units": 229560
+      "units": 349800
      }
     },
     {
@@ -32601,14 +32737,14 @@
      "movement": "▲",
      "last_week": 55,
      "peak": 4,
-     "weeks": 23,
+     "weeks": 24,
      "metrics": {
       "sales": 4000,
       "streams": 8000
      },
      "units": 8000,
      "totals": {
-      "units": 237560
+      "units": 357800
      }
     },
     {
@@ -32685,7 +32821,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 20,
-     "peak": 7,
+     "peak": 8,
      "weeks": 18,
      "metrics": {
       "sales": 1000,
@@ -34420,7 +34556,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 24,
-     "peak": 7,
+     "peak": 8,
      "weeks": 19,
      "metrics": {
       "sales": 0,
@@ -34898,14 +35034,14 @@
      "movement": "▼",
      "last_week": 19,
      "peak": 4,
-     "weeks": 24,
+     "weeks": 25,
      "metrics": {
       "sales": 0,
       "streams": 4000
      },
      "units": 2000,
      "totals": {
-      "units": 239560
+      "units": 359800
      }
     },
     {
@@ -36513,7 +36649,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 25,
-     "peak": 7,
+     "peak": 8,
      "weeks": 20,
      "metrics": {
       "sales": 0,
@@ -36735,14 +36871,14 @@
      "movement": "▼",
      "last_week": 53,
      "peak": 4,
-     "weeks": 25,
+     "weeks": 26,
      "metrics": {
       "sales": 0,
       "streams": 4000
      },
      "units": 2000,
      "totals": {
-      "units": 241560
+      "units": 361800
      }
     },
     {
@@ -38095,7 +38231,7 @@
      "artist": "Fifth Harmony",
      "movement": "RE",
      "last_week": null,
-     "peak": 8,
+     "peak": 9,
      "weeks": 23,
      "metrics": {
       "sales": 2000,
@@ -38352,14 +38488,14 @@
      "movement": "▲",
      "last_week": 65,
      "peak": 4,
-     "weeks": 26,
+     "weeks": 27,
      "metrics": {
       "sales": 0,
       "streams": 4000
      },
      "units": 2000,
      "totals": {
-      "units": 243560
+      "units": 363800
      }
     },
     {
@@ -38897,7 +39033,7 @@
      "artist": "Little Mix",
      "movement": "▼",
      "last_week": 52,
-     "peak": 7,
+     "peak": 8,
      "weeks": 21,
      "metrics": {
       "sales": 0,
@@ -40429,7 +40565,7 @@
      "artist": "Fifth Harmony",
      "movement": "▼",
      "last_week": 44,
-     "peak": 8,
+     "peak": 9,
      "weeks": 24,
      "metrics": {
       "sales": 0,
@@ -43243,14 +43379,14 @@
      "movement": "RE",
      "last_week": null,
      "peak": 4,
-     "weeks": 27,
+     "weeks": 28,
      "metrics": {
       "sales": 4000,
       "streams": 4000
      },
      "units": 6000,
      "totals": {
-      "units": 249560
+      "units": 369800
      }
     },
     {
@@ -45648,14 +45784,14 @@
      "movement": "▼",
      "last_week": 48,
      "peak": 4,
-     "weeks": 28,
+     "weeks": 29,
      "metrics": {
       "sales": 0,
       "streams": 4000
      },
      "units": 2000,
      "totals": {
-      "units": 251560
+      "units": 371800
      }
     },
     {
@@ -45732,7 +45868,7 @@
      "artist": "Fifth Harmony",
      "movement": "RE",
      "last_week": null,
-     "peak": 8,
+     "peak": 9,
      "weeks": 25,
      "metrics": {
       "sales": 1000,
@@ -46066,14 +46202,14 @@
      "movement": "▲",
      "last_week": 88,
      "peak": 4,
-     "weeks": 29,
+     "weeks": 30,
      "metrics": {
       "sales": 14000,
       "streams": 18000
      },
      "units": 23000,
      "totals": {
-      "units": 274560
+      "units": 394800
      }
     },
     {
