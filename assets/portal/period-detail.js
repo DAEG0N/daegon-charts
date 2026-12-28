@@ -29,6 +29,7 @@ async function renderPeriod(type,chartSeg){
     const arr=sort==='official'?official:yecSortRows(alternative?.entriesByYear[selected]||[],sort,official.length);
     const visibleIds=exactYearEndIds;
 
+    const videoChart=chartSeg==='yearEndTopMusicVideos';
     const desktopCards=arr.map((entry,i)=>{
       const e={...entry,position:entry.position||i+1};
       const key='yec-'+selected+'-'+e.position+'-'+slugify(e.name);
@@ -46,14 +47,14 @@ async function renderPeriod(type,chartSeg){
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
           '<div class="rank-wrap"><div class="rank-num '+(isFirst?'one':'')+'">'+e.position+'</div></div>'+
-          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
+          '<div class="cover '+(isFirst?'one':'')+(videoChart?' video-thumb':'')+'">'+refThumb(e,kind,true,videoChart?'topMusicVideos':'')+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistHtml+'</div>':'')+metricLine+'</div>'+
           '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
-          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
+          '<div class="m-cover '+(isFirst?'one':'')+(videoChart?' video-thumb':'')+'">'+refThumb(e,kind,true,videoChart?'topMusicVideos':'')+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistHtml+'</div>':'')+
             '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
@@ -90,7 +91,7 @@ async function renderPeriod(type,chartSeg){
               '<button type="button" class="yec-cat-step" data-detailperiod-next aria-label="Next year" '+(!(years.indexOf(selected)>0)?'disabled':'')+'><i class="fas fa-chevron-right" aria-hidden="true"></i></button>'+
             '</div>'+
           '</div>'+
-          '<div class="exact-chart-list">'+desktopCards+'</div>'+
+          '<div class="exact-chart-list'+(videoChart?' video-list':'')+'">'+desktopCards+'</div>'+
           (!arr.length?'<div class="exact-empty">'+(selected?'No data for this year.':'Select a year.')+'</div>':'')+
         '</main>'+
       '</div>';
@@ -248,6 +249,7 @@ async function renderDecadeDetailExact(chartSeg){
     const values=decades.map(x=>x+'s');
     const selectedLabel=selected+'s';
 
+    const videoChart=weeklyId==='topMusicVideos';
     const cards=arr.map((entry,i)=>{
       const e={...entry,position:i+1};
       const key='decade-'+chartSeg+'-'+selected+'-'+e.position+'-'+slugify(e.name);
@@ -259,14 +261,14 @@ async function renderDecadeDetailExact(chartSeg){
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
           '<div class="rank-wrap"><div class="rank-num '+(isFirst?'one':'')+'">'+e.position+'</div></div>'+
-          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
+          '<div class="cover '+(isFirst?'one':'')+(videoChart?' video-thumb':'')+'">'+refThumb(e,kind,true,videoChart?'topMusicVideos':'')+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
           '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
-          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,kind,true)+'</div>'+
+          '<div class="m-cover '+(isFirst?'one':'')+(videoChart?' video-thumb':'')+'">'+refThumb(e,kind,true,videoChart?'topMusicVideos':'')+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,kind)+'</div>'+(kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
             '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
@@ -292,7 +294,7 @@ async function renderDecadeDetailExact(chartSeg){
       '<main class="exact-goat-content">'+
         '<div class="exact-goat-heading"><div class="exact-goat-bg">Decade-End</div><h1>'+esc(title)+'</h1><p>'+arr.length+' items · '+esc(selectedLabel)+(chartSeg==='top-music-videos'?' · Archive starts June 5, 2021':'')+'</p></div>'+
         originalYearControls('Decade',values,selectedLabel,'decadedetail')+
-        '<div class="exact-chart-list">'+cards+'</div>'+
+        '<div class="exact-chart-list'+(videoChart?' video-list':'')+'">'+cards+'</div>'+
       '</main></div></div>';
 
     if(routeStamp!==routeEpoch)return;
@@ -404,6 +406,7 @@ async function renderGoat(chartSeg){
         '</div>'+
       '</div>';
 
+    const videoChart=cfg.weeklyId==='topMusicVideos';
     const cards=displayed.map(e=>{
       const key='goat-'+chartSeg+'-'+e.position+'-'+slugify(e.name);
       const isFirst=e.position===1;
@@ -414,14 +417,14 @@ async function renderGoat(chartSeg){
       return '<article class="chart-card goat-weekly-card '+(isFirst?'goat-weekly-first':'')+'">'+
         '<div class="desktop-row">'+
           '<div class="rank-wrap"><div class="rank-num '+(isFirst?'one':'')+'">'+e.position+'</div></div>'+
-          '<div class="cover '+(isFirst?'one':'')+'">'+refThumb(e,data.kind,true)+'</div>'+
+          '<div class="cover '+(isFirst?'one':'')+(videoChart?' video-thumb':'')+'">'+refThumb(e,data.kind,true,videoChart?'topMusicVideos':'')+'</div>'+
           '<div class="goat-weekly-spacer" aria-hidden="true"></div>'+
           '<div class="entry"><div class="entry-title '+(isFirst?'one':'')+'">'+entityLink(e,data.kind)+'</div>'+(data.kind!=='artist'?'<div class="artist '+(isFirst?'one':'')+'">'+artistLink(e.artist||'')+'</div>':'')+'</div>'+
           '<div class="right"><div class="actions">'+toggler+'</div></div>'+
         '</div>'+
         '<div class="mobile-row">'+
           '<div class="m-rank"><div class="m-rank-num">'+e.position+'</div></div>'+
-          '<div class="m-cover '+(isFirst?'one':'')+'">'+refThumb(e,data.kind,true)+'</div>'+
+          '<div class="m-cover '+(isFirst?'one':'')+(videoChart?' video-thumb':'')+'">'+refThumb(e,data.kind,true,videoChart?'topMusicVideos':'')+'</div>'+
           '<div class="m-entry"><div class="m-title">'+entityLink(e,data.kind)+'</div>'+(data.kind!=='artist'?'<div class="m-artist">'+artistLink(e.artist||'')+'</div>':'')+
             '</div>'+
           '<div class="m-actions">'+toggler+'</div>'+
@@ -451,7 +454,7 @@ async function renderGoat(chartSeg){
             '<div class="exact-goat-heading"><div class="exact-goat-bg">Greatest of All Time</div><h1>'+esc(cfg.title)+'</h1><p>'+sorted.length+' greatest of all time '+(chartSeg==='goatTopMusicVideos'?'June 5, 2021-present':'June 24, 2017-present')+'</p></div>'+
             '<div class="exact-goat-search-wrap"><input id="exactGoatSearch" value="'+escAttr(search)+'" placeholder="Search...">'+(search?'<button id="exactGoatClear">×</button>':'')+'</div>'+
             '<div class="exact-results-count">'+filtered.length+' item'+(filtered.length===1?'':'s')+' found'+(search?' matching “'+esc(search)+'”':'')+'</div>'+
-            '<div class="exact-chart-list">'+cards+'</div>'+
+            '<div class="exact-chart-list'+(videoChart?' video-list':'')+'">'+cards+'</div>'+
             (totalPages>1?'<div class="exact-pagination"><button id="exactGoatPrev" '+(page<=1?'disabled':'')+'><i class="fas fa-chevron-left"></i></button><span>Page '+page+' of '+totalPages+'</span><button id="exactGoatNext" '+(page>=totalPages?'disabled':'')+'><i class="fas fa-chevron-right"></i></button></div>':'')+
           '</main>'+
         '</div>'+

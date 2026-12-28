@@ -317,7 +317,7 @@ function hydratePortalImages(){
     const kind=node.dataset.kind,name=node.dataset.name,artist=node.dataset.artist||name;
     const artwork=window.DaegonArtwork||{observe:(el,fn)=>fn(),resolve:(entry,cfg,resolver)=>resolver(entry,cfg)};
     artwork.observe(node,async()=>{
-      const cfg={kind};
+      const cfg={kind,id:node.dataset.chart||undefined};
       const entry={name,artist,album:node.dataset.album||''};
       const url=await artwork.resolve(entry,cfg,resolveImage);
       if(url&&node.isConnected)node.innerHTML='<img class="dc-art-reveal" src="'+escAttr(url)+'" alt="" loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover">';
@@ -524,9 +524,11 @@ function aggregateFeaturedArtists(songsData){
   }
   return map;
 }
-function refThumb(e,kind,period=false){
+function refThumb(e,kind,period=false,chartId=''){
   const round=kind==='artist'?' period-deezer-square':'';
-  return '<div class="ref-thumb'+round+'" data-portal-image data-kind="'+kind+'" data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist||e.name)+'"><i class="fas '+iconFor(kind)+'"></i></div>';
+  const video=chartId==='topMusicVideos'?' video-thumb':'';
+  const chart=chartId?' data-chart="'+escAttr(chartId)+'"':'';
+  return '<div class="ref-thumb'+round+video+'" data-portal-image data-kind="'+kind+'"'+chart+' data-name="'+escAttr(e.name)+'" data-artist="'+escAttr(e.artist||e.name)+'"><i class="fas '+(chartId==='topMusicVideos'?'fa-play':iconFor(kind))+'"></i></div>';
 }
 function refHero(word,title,sub){
   return '<div class="ref-hero"><div class="ref-hero-bg">'+esc(word)+'</div><h1>'+esc(title)+'</h1><p>'+esc(sub)+'</p></div>';

@@ -30,6 +30,10 @@ function ensurePeriodDesktopStyle(){
  body.portal-mode .exact-goat-page .goat-weekly-card .goat-weekly-spacer{display:none!important}
  body.portal-mode .exact-goat-page .goat-weekly-card .cover{width:96px!important;height:96px!important;margin:0!important}
  body.portal-mode .exact-goat-page .goat-weekly-card.goat-weekly-first .cover.one{width:180px!important;height:180px!important;margin:0!important}
+ body.portal-mode .exact-goat-page .exact-chart-list.video-list .goat-weekly-card .desktop-row,
+ body.portal-mode .exact-goat-page .exact-chart-list.video-list .goat-weekly-card.goat-weekly-first .desktop-row{grid-template-columns:64px 168px minmax(0,1fr) auto!important}
+ body.portal-mode .exact-goat-page .exact-chart-list.video-list .goat-weekly-card .cover,
+ body.portal-mode .exact-goat-page .exact-chart-list.video-list .goat-weekly-card.goat-weekly-first .cover.one{width:168px!important;height:95px!important;margin:0!important}
  body.portal-mode .exact-goat-page .goat-weekly-card .entry{min-width:0!important;overflow-wrap:anywhere}
  body.portal-mode .exact-goat-page .goat-weekly-card .entry-title a,
  body.portal-mode .exact-goat-page .goat-weekly-card .artist a{white-space:normal!important;overflow-wrap:anywhere}
@@ -521,7 +525,7 @@ function editorialLeaderCards(cards){
   const entries=cards.filter(c=>c&&c.entry);
   if(!entries.length)return '<p>No rankings available for this category.</p>';
   return '<div class="yec-browser-grid">'+entries.map(c=>{
-    const e=c.entry,art='<div class="yec-browser-art">'+refThumb(e,c.kind,true)+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
+    const e=c.entry,art='<div class="yec-browser-art">'+refThumb(e,c.kind,true,/top-?music-?videos/i.test(c.path||'')?'topMusicVideos':'')+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
     const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(formatArtistCredit(e.artist)):'')+'</span>';
     return '<a class="yec-browser-card" href="'+escAttr(appHref(c.path))+'" data-portal-link="'+escAttr(c.path)+'">'+art+copy+'</a>';
   }).join('')+'</div>';

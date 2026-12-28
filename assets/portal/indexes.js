@@ -102,7 +102,7 @@ async function renderYearEndIndex(){
     if(!root.isConnected||year!==selected||category!==browserSelected)return;
     const entries=cards.filter(x=>x.status==='fulfilled').flatMap(x=>x.value).filter(x=>x.rows.length);
     root.innerHTML=entries.length?'<div class="yec-browser-grid">'+entries.map((c,i)=>{
-      const e=c.rows[0],art='<div class="yec-browser-art">'+refThumb(e,c.kind,true)+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
+      const e=c.rows[0],art='<div class="yec-browser-art">'+refThumb(e,c.kind,true,c.id==='yearEndTopMusicVideos'?'topMusicVideos':'')+'<span class="yec-browser-rank">#1</span><span class="yec-browser-arrow" aria-hidden="true">›</span></div>';
       const copy='<span class="yec-browser-title">'+esc(c.title)+'</span><span class="yec-browser-leader">'+esc(e.name)+(c.kind!=='artist'&&e.artist?' · '+esc(formatArtistCredit(e.artist)):'')+'</span>';
       if(c.id){const path='/year-end/'+c.id+'?year='+encodeURIComponent(year);return '<a class="yec-browser-card" href="'+escAttr(appHref(path))+'" data-portal-link="'+escAttr(path)+'">'+art+copy+'</a>'}
       return '<button type="button" class="yec-browser-card" data-yec-browser-card="'+i+'" aria-expanded="false">'+art+copy+'</button>';
@@ -325,7 +325,7 @@ async function renderNumberOnes(){
     const cards=datasets.map((data,i)=>{
       const id=ids[i],cfg=charts[id],entry=(data.entriesByDate[selected]||[]).find(e=>e.position===1);
       if(!entry)return '<div class="ref-no1-card"><div class="ref-no1-empty">No data</div></div>';
-      return '<div class="ref-no1-card"><div class="ref-no1-body">'+refThumb(entry,cfg.kind)+'<div class="ref-no1-copy"><div class="ref-no1-chart">'+esc(cfg.title)+'</div><div class="ref-no1-title">'+entityLink(entry,cfg.kind)+'</div>'+(cfg.kind!=='artist'?'<div class="ref-no1-artist">'+artistLink(entry.artist)+'</div>':'')+'</div></div><a class="ref-no1-view" href="'+appHref(chartPath(id,selected))+'">View Chart →</a></div>';
+      return '<div class="ref-no1-card"><div class="ref-no1-body">'+refThumb(entry,cfg.kind,false,id)+'<div class="ref-no1-copy"><div class="ref-no1-chart">'+esc(cfg.title)+'</div><div class="ref-no1-title">'+entityLink(entry,cfg.kind)+'</div>'+(cfg.kind!=='artist'?'<div class="ref-no1-artist">'+artistLink(entry.artist)+'</div>':'')+'</div></div><a class="ref-no1-view" href="'+appHref(chartPath(id,selected))+'">View Chart →</a></div>';
     }).join('');
     if(routeStamp!==routeEpoch)return;
     portalEl.innerHTML=shellHtml(
@@ -674,7 +674,7 @@ async function renderStats(){
     else if(sort==='value-asc'||sort==='value-desc')records.sort((a,b)=>(cat.metric(a)-cat.metric(b))*(sort==='value-asc'?1:-1));
     const pages=Math.max(1,Math.ceil(records.length/PAGE_SIZE));page=Math.max(1,Math.min(page,pages));
     const summary=cats.map(c=>{const x=c.records[0],catKind=c.artistRecord?'artist':charts[active]?.kind||'song';return '<div class="orig-summary-card"><div class="orig-summary-head"><span class="orig-summary-icon"><i class="fas '+c.icon+'"></i></span><span>'+esc(c.title)+'</span></div>'+(x?'<div class="orig-summary-name">'+esc(portalText(x.name))+'</div>'+(catKind!=='artist'?'<div class="orig-summary-artist">'+artistLink(x.artist||'')+'</div>':'')+'<div class="orig-summary-value">'+esc(c.value(x))+'</div>':'')+'</div>'}).join('');
-    const rows=records.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).map((x,i)=>'<div class="orig-record-row"><div class="orig-record-rank '+(i+(page-1)*PAGE_SIZE<3?'top':'')+'">'+(i+1+(page-1)*PAGE_SIZE)+'</div>'+refThumb(x,kind)+'<div class="orig-record-main"><div class="orig-record-name">'+entityLink(x,kind)+'</div>'+(kind!=='artist'?'<div class="orig-record-artist">'+artistLink(x.artist||'')+'</div>':'')+'</div><div class="orig-record-value">'+esc(cat.value(x))+(x.peak?'<small>Peak #'+x.peak+'</small>':'')+(cat.artistRecord&&x.firstDate?'<small>'+esc(fmtDate(x.firstDate))+'</small>':'')+'</div></div>').join('');
+    const rows=records.slice((page-1)*PAGE_SIZE,page*PAGE_SIZE).map((x,i)=>'<div class="orig-record-row"><div class="orig-record-rank '+(i+(page-1)*PAGE_SIZE<3?'top':'')+'">'+(i+1+(page-1)*PAGE_SIZE)+'</div>'+refThumb(x,kind,false,kind==='artist'?'':active)+'<div class="orig-record-main"><div class="orig-record-name">'+entityLink(x,kind)+'</div>'+(kind!=='artist'?'<div class="orig-record-artist">'+artistLink(x.artist||'')+'</div>':'')+'</div><div class="orig-record-value">'+esc(cat.value(x))+(x.peak?'<small>Peak #'+x.peak+'</small>':'')+(cat.artistRecord&&x.firstDate?'<small>'+esc(fmtDate(x.firstDate))+'</small>':'')+'</div></div>').join('');
     const select=(id,options,selected)=>'<select id="'+id+'">'+options.map(o=>'<option value="'+escAttr(String(o[0]))+'" '+(String(o[0])===String(selected)?'selected':'')+'>'+esc(String(o[1]))+'</option>').join('')+'</select>';
     const main=
       '<section class="orig-stats-tools">'+
