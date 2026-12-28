@@ -3767,7 +3767,7 @@
     },
     {
      "rank": 28,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -3814,6 +3814,22 @@
     },
     {
      "rank": 31,
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
+     "album": "Vai Passar Mal",
+     "metrics": {
+      "streams": 10520
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 10520
+     },
+     "peak": 31,
+     "weeks": 1
+    },
+    {
+     "rank": 32,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -3829,7 +3845,7 @@
      "weeks": 5
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Cool for the Summer",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -3841,11 +3857,11 @@
      "totals": {
       "streams": 17560
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 2
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "Same Old Love",
      "artist": "Selena Gomez",
      "album": "Revival",
@@ -3861,7 +3877,7 @@
      "weeks": 5
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
@@ -3872,11 +3888,11 @@
      "totals": {
       "streams": 8960
      },
-     "peak": 34,
+     "peak": 35,
      "weeks": 1
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -3892,7 +3908,7 @@
      "weeks": 5
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -3908,7 +3924,7 @@
      "weeks": 5
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "Moonlight",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -4120,7 +4136,7 @@
     },
     {
      "rank": 13,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -4246,6 +4262,22 @@
     },
     {
      "rank": 21,
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
+     "album": "Vai Passar Mal",
+     "metrics": {
+      "streams": 16000
+     },
+     "last_week": 31,
+     "movement": "↑",
+     "totals": {
+      "streams": 26520
+     },
+     "peak": 21,
+     "weeks": 2
+    },
+    {
+     "rank": 22,
      "title": "Squeeze",
      "artist": "Fifth Harmony",
      "album": "7/27",
@@ -4257,11 +4289,11 @@
      "totals": {
       "streams": 14800
      },
-     "peak": 21,
+     "peak": 22,
      "weeks": 1
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Amnesia",
      "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
@@ -4277,7 +4309,7 @@
      "weeks": 5
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Pillowtalk",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -4289,26 +4321,26 @@
      "totals": {
       "streams": 14040
      },
-     "peak": 23,
+     "peak": 24,
      "weeks": 1
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "streams": 13640
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "↑",
      "totals": {
       "streams": 22600
      },
-     "peak": 24,
+     "peak": 25,
      "weeks": 2
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "English Love Affair",
      "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
@@ -4324,7 +4356,7 @@
      "weeks": 5
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "Kiss Me",
      "artist": "Charlie Puth",
      "album": "Ego",
@@ -4336,11 +4368,11 @@
      "totals": {
       "streams": 13240
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 1
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -4356,7 +4388,7 @@
      "weeks": 5
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "Beautiful Corruption",
      "artist": "Charlie Puth",
      "album": "Ego",
@@ -4368,11 +4400,11 @@
      "totals": {
       "streams": 12080
      },
-     "peak": 28,
+     "peak": 29,
      "weeks": 1
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Into You",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -4388,23 +4420,23 @@
      "weeks": 5
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "Cool for the Summer",
      "artist": "Demi Lovato",
      "album": "Confident",
      "metrics": {
       "streams": 11680
      },
-     "last_week": 32,
+     "last_week": 33,
      "movement": "↑",
      "totals": {
       "streams": 29240
      },
-     "peak": 30,
+     "peak": 31,
      "weeks": 3
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Touch",
      "artist": "Little Mix",
      "album": "Glory Days",
@@ -4420,7 +4452,7 @@
      "weeks": 7
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -4432,11 +4464,11 @@
      "totals": {
       "streams": 10920
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 1
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "album": "Doll Domination",
@@ -4448,18 +4480,18 @@
      "totals": {
       "streams": 10120
      },
-     "peak": 33,
+     "peak": 34,
      "weeks": 1
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 10120
      },
-     "last_week": 31,
+     "last_week": 32,
      "movement": "↓",
      "totals": {
       "streams": 58840
@@ -4468,7 +4500,7 @@
      "weeks": 6
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Side to Side",
      "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
@@ -4483,7 +4515,7 @@
      "weeks": 5
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -4495,11 +4527,11 @@
      "totals": {
       "streams": 9360
      },
-     "peak": 36,
+     "peak": 37,
      "weeks": 1
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "American",
      "artist": "Lana Del Rey",
      "album": "Born to Die",
@@ -4515,7 +4547,7 @@
      "weeks": 5
     },
     {
-     "rank": 38,
+     "rank": 39,
      "title": "Really Don't Care",
      "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
@@ -4526,11 +4558,11 @@
      "totals": {
       "streams": 8560
      },
-     "peak": 38,
+     "peak": 39,
      "weeks": 1
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -4542,11 +4574,11 @@
      "totals": {
       "streams": 7800
      },
-     "peak": 39,
+     "peak": 40,
      "weeks": 1
     },
     {
-     "rank": 40,
+     "rank": 41,
      "title": "Gonna Get Better",
      "artist": "Fifth Harmony",
      "album": "7/27",
@@ -4562,7 +4594,7 @@
      "weeks": 6
     },
     {
-     "rank": 41,
+     "rank": 42,
      "title": "History",
      "artist": "One Direction",
      "album": "Made in the A.M.",
@@ -4578,7 +4610,7 @@
      "weeks": 6
     },
     {
-     "rank": 42,
+     "rank": 43,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -4590,30 +4622,14 @@
      "totals": {
       "streams": 7040
      },
-     "peak": 42,
-     "weeks": 1
-    },
-    {
-     "rank": 43,
-     "title": "Animal",
-     "artist": "Glee Cast",
-     "album": "Glee: The Music Presents the Warblers",
-     "metrics": {
-      "streams": 5480
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 5480
-     },
      "peak": 43,
      "weeks": 1
     },
     {
      "rank": 44,
-     "title": "Made in the USA",
-     "artist": "Demi Lovato",
-     "album": "Demi",
+     "title": "Animal",
+     "artist": "Glee Cast",
+     "album": "Glee: The Music Presents the Warblers",
      "metrics": {
       "streams": 5480
      },
@@ -4627,6 +4643,22 @@
     },
     {
      "rank": 45,
+     "title": "Made in the USA",
+     "artist": "Demi Lovato",
+     "album": "Demi",
+     "metrics": {
+      "streams": 5480
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 5480
+     },
+     "peak": 45,
+     "weeks": 1
+    },
+    {
+     "rank": 46,
      "title": "Raise Your Glass",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
@@ -4638,28 +4670,12 @@
      "totals": {
       "streams": 5080
      },
-     "peak": 45,
-     "weeks": 1
-    },
-    {
-     "rank": 46,
-     "title": "Full of It",
-     "artist": "Charlie Puth",
-     "album": "Ego",
-     "metrics": {
-      "streams": 3120
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 3120
-     },
      "peak": 46,
      "weeks": 1
     },
     {
      "rank": 47,
-     "title": "In the Dark",
+     "title": "Full of It",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -4675,7 +4691,7 @@
     },
     {
      "rank": 48,
-     "title": "Lights Go Out",
+     "title": "In the Dark",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -4691,7 +4707,7 @@
     },
     {
      "rank": 49,
-     "title": "Look at Me Now",
+     "title": "Lights Go Out",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
@@ -4707,8 +4723,9 @@
     },
     {
      "rank": 50,
-     "title": "Ride to Melrose",
-     "artist": "Charlie Puth & Mike Ballz",
+     "title": "Look at Me Now",
+     "artist": "Charlie Puth",
+     "album": "Ego",
      "metrics": {
       "streams": 3120
      },
@@ -4875,7 +4892,7 @@
      "metrics": {
       "streams": 23400
      },
-     "last_week": 21,
+     "last_week": 22,
      "movement": "↑",
      "totals": {
       "streams": 38200
@@ -4891,7 +4908,7 @@
      "metrics": {
       "streams": 23000
      },
-     "last_week": 23,
+     "last_week": 24,
      "movement": "↑",
      "totals": {
       "streams": 37040
@@ -4917,7 +4934,7 @@
     },
     {
      "rank": 13,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -4939,7 +4956,7 @@
      "metrics": {
       "streams": 20280
      },
-     "last_week": 26,
+     "last_week": 27,
      "movement": "↑",
      "totals": {
       "streams": 33520
@@ -4965,6 +4982,22 @@
     },
     {
      "rank": 16,
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
+     "album": "Vai Passar Mal",
+     "metrics": {
+      "streams": 18720
+     },
+     "last_week": 21,
+     "movement": "↑",
+     "totals": {
+      "streams": 45240
+     },
+     "peak": 16,
+     "weeks": 3
+    },
+    {
+     "rank": 17,
      "title": "Confident",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -4980,23 +5013,23 @@
      "weeks": 4
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Beautiful Corruption",
      "artist": "Charlie Puth",
      "album": "Ego",
      "metrics": {
       "streams": 18320
      },
-     "last_week": 28,
+     "last_week": 29,
      "movement": "↑",
      "totals": {
       "streams": 30400
      },
-     "peak": 17,
+     "peak": 18,
      "weeks": 2
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -5012,14 +5045,14 @@
      "weeks": 7
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
      "metrics": {
       "streams": 17560
      },
-     "last_week": 27,
+     "last_week": 28,
      "movement": "↑",
      "totals": {
       "streams": 100200
@@ -5028,7 +5061,7 @@
      "weeks": 6
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
      "metrics": {
@@ -5043,7 +5076,7 @@
      "weeks": 4
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
      "metrics": {
@@ -5058,7 +5091,7 @@
      "weeks": 4
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Stars",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -5074,70 +5107,70 @@
      "weeks": 4
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "album": "Demi",
      "metrics": {
       "streams": 16000
      },
-     "last_week": 32,
+     "last_week": 33,
      "movement": "↑",
      "totals": {
       "streams": 26920
      },
-     "peak": 23,
+     "peak": 24,
      "weeks": 2
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "streams": 16000
      },
-     "last_week": 24,
+     "last_week": 25,
      "movement": "0",
      "totals": {
       "streams": 38600
      },
-     "peak": 24,
+     "peak": 25,
      "weeks": 3
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "album": "Doll Domination",
      "metrics": {
       "streams": 15600
      },
-     "last_week": 33,
+     "last_week": 34,
      "movement": "↑",
      "totals": {
       "streams": 25720
-     },
-     "peak": 25,
-     "weeks": 2
-    },
-    {
-     "rank": 26,
-     "title": "Teenage Dream",
-     "artist": "Glee Cast",
-     "album": "Glee: The Music Presents the Warblers",
-     "metrics": {
-      "streams": 12880
-     },
-     "last_week": 36,
-     "movement": "↑",
-     "totals": {
-      "streams": 22240
      },
      "peak": 26,
      "weeks": 2
     },
     {
      "rank": 27,
+     "title": "Teenage Dream",
+     "artist": "Glee Cast",
+     "album": "Glee: The Music Presents the Warblers",
+     "metrics": {
+      "streams": 12880
+     },
+     "last_week": 37,
+     "movement": "↑",
+     "totals": {
+      "streams": 22240
+     },
+     "peak": 27,
+     "weeks": 2
+    },
+    {
+     "rank": 28,
      "title": "My Gospel",
      "artist": "Charlie Puth",
      "album": "Nine Track Mind",
@@ -5153,7 +5186,7 @@
      "weeks": 10
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
@@ -5168,29 +5201,29 @@
      "weeks": 7
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Really Don't Care",
      "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
       "streams": 12480
      },
-     "last_week": 38,
+     "last_week": 39,
      "movement": "↑",
      "totals": {
       "streams": 21040
      },
-     "peak": 29,
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "Into You",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 12080
      },
-     "last_week": 29,
+     "last_week": 30,
      "movement": "↓",
      "totals": {
       "streams": 72920
@@ -5199,23 +5232,23 @@
      "weeks": 6
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "album": "Demi",
      "metrics": {
       "streams": 11680
      },
-     "last_week": 39,
+     "last_week": 40,
      "movement": "↑",
      "totals": {
       "streams": 19480
      },
-     "peak": 31,
+     "peak": 32,
      "weeks": 2
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
      "metrics": {
@@ -5226,11 +5259,11 @@
      "totals": {
       "streams": 10520
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 1
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -5246,14 +5279,14 @@
      "weeks": 6
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 10120
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "0",
      "totals": {
       "streams": 68960
@@ -5262,29 +5295,29 @@
      "weeks": 7
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
      "metrics": {
       "streams": 9760
      },
-     "last_week": 42,
+     "last_week": 43,
      "movement": "↑",
      "totals": {
       "streams": 16800
      },
-     "peak": 35,
+     "peak": 36,
      "weeks": 2
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "Side to Side",
      "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "streams": 9760
      },
-     "last_week": 35,
+     "last_week": 36,
      "movement": "↓",
      "totals": {
       "streams": 61600
@@ -5293,7 +5326,7 @@
      "weeks": 6
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "Blá Blá Blá",
      "artist": "Rouge",
      "album": "Blá Blá Blá",
@@ -5309,7 +5342,7 @@
      "weeks": 5
     },
     {
-     "rank": 38,
+     "rank": 39,
      "title": "Stickwitu",
      "artist": "The Pussycat Dolls",
      "album": "PCD",
@@ -5325,24 +5358,9 @@
      "weeks": 5
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "Brave Honest Beautiful",
      "artist": "Fifth Harmony & Meghan Trainor",
-     "metrics": {
-      "streams": 8560
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 8560
-     },
-     "peak": 39,
-     "weeks": 1
-    },
-    {
-     "rank": 40,
-     "title": "The Way",
-     "artist": "Ariana Grande & Mac Miller",
      "metrics": {
       "streams": 8560
      },
@@ -5356,29 +5374,44 @@
     },
     {
      "rank": 41,
+     "title": "The Way",
+     "artist": "Ariana Grande & Mac Miller",
+     "metrics": {
+      "streams": 8560
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 8560
+     },
+     "peak": 41,
+     "weeks": 1
+    },
+    {
+     "rank": 42,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "album": "Demi",
      "metrics": {
       "streams": 8200
      },
-     "last_week": 44,
+     "last_week": 45,
      "movement": "↑",
      "totals": {
       "streams": 13680
      },
-     "peak": 41,
+     "peak": 42,
      "weeks": 2
     },
     {
-     "rank": 42,
+     "rank": 43,
      "title": "Amnesia",
      "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 7800
      },
-     "last_week": 22,
+     "last_week": 23,
      "movement": "↓",
      "totals": {
       "streams": 101000
@@ -5387,30 +5420,30 @@
      "weeks": 6
     },
     {
-     "rank": 43,
+     "rank": 44,
      "title": "Animal",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
      "metrics": {
       "streams": 7400
      },
-     "last_week": 43,
+     "last_week": 44,
      "movement": "0",
      "totals": {
       "streams": 12880
      },
-     "peak": 43,
+     "peak": 44,
      "weeks": 2
     },
     {
-     "rank": 44,
+     "rank": 45,
      "title": "English Love Affair",
      "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 7400
      },
-     "last_week": 25,
+     "last_week": 26,
      "movement": "↓",
      "totals": {
       "streams": 94760
@@ -5419,26 +5452,10 @@
      "weeks": 6
     },
     {
-     "rank": 45,
+     "rank": 46,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
-     "metrics": {
-      "streams": 7040
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 7040
-     },
-     "peak": 45,
-     "weeks": 1
-    },
-    {
-     "rank": 46,
-     "title": "Sledgehammer",
-     "artist": "Fifth Harmony",
-     "album": "Reflection",
      "metrics": {
       "streams": 7040
      },
@@ -5452,29 +5469,45 @@
     },
     {
      "rank": 47,
+     "title": "Sledgehammer",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
+     "metrics": {
+      "streams": 7040
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 7040
+     },
+     "peak": 47,
+     "weeks": 1
+    },
+    {
+     "rank": 48,
      "title": "Raise Your Glass",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
      "metrics": {
       "streams": 7040
      },
-     "last_week": 45,
+     "last_week": 46,
      "movement": "↓",
      "totals": {
       "streams": 12120
      },
-     "peak": 45,
+     "peak": 46,
      "weeks": 2
     },
     {
-     "rank": 48,
+     "rank": 49,
      "title": "Touch",
      "artist": "Little Mix",
      "album": "Glory Days",
      "metrics": {
       "streams": 7040
      },
-     "last_week": 31,
+     "last_week": 32,
      "movement": "↓",
      "totals": {
       "streams": 207960
@@ -5483,26 +5516,10 @@
      "weeks": 8
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "BO$$",
      "artist": "Fifth Harmony",
      "album": "Reflection",
-     "metrics": {
-      "streams": 6240
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 6240
-     },
-     "peak": 49,
-     "weeks": 1
-    },
-    {
-     "rank": 50,
-     "title": "The Life",
-     "artist": "Fifth Harmony",
-     "album": "7/27",
      "metrics": {
       "streams": 6240
      },
@@ -5696,7 +5713,7 @@
     },
     {
      "rank": 12,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -5718,7 +5735,7 @@
      "metrics": {
       "streams": 22240
      },
-     "last_week": 17,
+     "last_week": 18,
      "movement": "↑",
      "totals": {
       "streams": 52640
@@ -5733,7 +5750,7 @@
      "metrics": {
       "streams": 20280
      },
-     "last_week": 28,
+     "last_week": 29,
      "movement": "↑",
      "totals": {
       "streams": 116600
@@ -5743,13 +5760,29 @@
     },
     {
      "rank": 15,
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
+     "album": "Vai Passar Mal",
+     "metrics": {
+      "streams": 20280
+     },
+     "last_week": 16,
+     "movement": "↑",
+     "totals": {
+      "streams": 65520
+     },
+     "peak": 15,
+     "weeks": 4
+    },
+    {
+     "rank": 16,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
      "metrics": {
       "streams": 19880
      },
-     "last_week": 19,
+     "last_week": 20,
      "movement": "↑",
      "totals": {
       "streams": 120080
@@ -5758,30 +5791,30 @@
      "weeks": 7
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "album": "Doll Domination",
      "metrics": {
       "streams": 18320
      },
-     "last_week": 25,
+     "last_week": 26,
      "movement": "↑",
      "totals": {
       "streams": 44040
      },
-     "peak": 16,
+     "peak": 17,
      "weeks": 3
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 18320
      },
-     "last_week": 18,
+     "last_week": 19,
      "movement": "↑",
      "totals": {
       "streams": 147760
@@ -5790,23 +5823,23 @@
      "weeks": 8
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "album": "Demi",
      "metrics": {
       "streams": 17960
      },
-     "last_week": 23,
+     "last_week": 24,
      "movement": "↑",
      "totals": {
       "streams": 44880
      },
-     "peak": 18,
+     "peak": 19,
      "weeks": 3
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Dangerously",
      "artist": "Charlie Puth",
      "album": "Nine Track Mind",
@@ -5822,29 +5855,29 @@
      "weeks": 8
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "streams": 17160
      },
-     "last_week": 24,
+     "last_week": 25,
      "movement": "↑",
      "totals": {
       "streams": 55760
      },
-     "peak": 20,
+     "peak": 21,
      "weeks": 4
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "album": "Reflection",
      "metrics": {
       "streams": 16760
      },
-     "last_week": 33,
+     "last_week": 34,
      "movement": "↑",
      "totals": {
       "streams": 107160
@@ -5853,22 +5886,22 @@
      "weeks": 7
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
      "metrics": {
       "streams": 16000
      },
-     "last_week": 32,
+     "last_week": 33,
      "movement": "↑",
      "totals": {
       "streams": 26520
      },
-     "peak": 22,
+     "peak": 23,
      "weeks": 2
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
@@ -5883,7 +5916,7 @@
      "weeks": 5
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "album": "Revival",
@@ -5899,53 +5932,53 @@
      "weeks": 5
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Brave Honest Beautiful",
      "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "streams": 14040
      },
-     "last_week": 39,
+     "last_week": 40,
      "movement": "↑",
      "totals": {
       "streams": 22600
      },
-     "peak": 25,
+     "peak": 26,
      "weeks": 2
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "Really Don't Care",
      "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
       "streams": 14040
      },
-     "last_week": 29,
+     "last_week": 30,
      "movement": "↑",
      "totals": {
       "streams": 35080
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 3
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
      "metrics": {
       "streams": 14040
      },
-     "last_week": 26,
+     "last_week": 27,
      "movement": "↓",
      "totals": {
       "streams": 36280
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 3
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "All Your Fault",
      "artist": "Bebe Rexha",
      "metrics": {
@@ -5956,27 +5989,27 @@
      "totals": {
       "streams": 13240
      },
-     "peak": 28,
+     "peak": 29,
      "weeks": 1
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "album": "Demi",
      "metrics": {
       "streams": 13240
      },
-     "last_week": 31,
+     "last_week": 32,
      "movement": "↑",
      "totals": {
       "streams": 32720
      },
-     "peak": 29,
+     "peak": 30,
      "weeks": 3
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "album": "Cry Baby",
@@ -5992,38 +6025,38 @@
      "weeks": 6
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "The Way",
      "artist": "Ariana Grande & Mac Miller",
      "metrics": {
       "streams": 11680
      },
-     "last_week": 40,
+     "last_week": 41,
      "movement": "↑",
      "totals": {
       "streams": 20240
-     },
-     "peak": 31,
-     "weeks": 2
-    },
-    {
-     "rank": 32,
-     "title": "Sledgehammer",
-     "artist": "Fifth Harmony",
-     "album": "Reflection",
-     "metrics": {
-      "streams": 11320
-     },
-     "last_week": 46,
-     "movement": "↑",
-     "totals": {
-      "streams": 18360
      },
      "peak": 32,
      "weeks": 2
     },
     {
      "rank": 33,
+     "title": "Sledgehammer",
+     "artist": "Fifth Harmony",
+     "album": "Reflection",
+     "metrics": {
+      "streams": 11320
+     },
+     "last_week": 47,
+     "movement": "↑",
+     "totals": {
+      "streams": 18360
+     },
+     "peak": 33,
+     "weeks": 2
+    },
+    {
+     "rank": 34,
      "title": "Love",
      "artist": "Lana Del Rey",
      "album": "Lust for Life",
@@ -6039,25 +6072,10 @@
      "weeks": 5
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "album": "C' est La Vie",
-     "metrics": {
-      "streams": 10920
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 10920
-     },
-     "peak": 34,
-     "weeks": 1
-    },
-    {
-     "rank": 35,
-     "title": "Problem",
-     "artist": "Ariana Grande & Iggy Azalea",
      "metrics": {
       "streams": 10920
      },
@@ -6071,38 +6089,53 @@
     },
     {
      "rank": 36,
+     "title": "Problem",
+     "artist": "Ariana Grande & Iggy Azalea",
+     "metrics": {
+      "streams": 10920
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 10920
+     },
+     "peak": 36,
+     "weeks": 1
+    },
+    {
+     "rank": 37,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "album": "Glee: The Music Presents the Warblers",
      "metrics": {
       "streams": 10920
      },
-     "last_week": 35,
+     "last_week": 36,
      "movement": "↓",
      "totals": {
       "streams": 27720
      },
-     "peak": 35,
+     "peak": 36,
      "weeks": 3
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
      "metrics": {
       "streams": 10520
      },
-     "last_week": 45,
+     "last_week": 46,
      "movement": "↑",
      "totals": {
       "streams": 17560
      },
-     "peak": 37,
+     "peak": 38,
      "weeks": 2
     },
     {
-     "rank": 38,
+     "rank": 39,
      "title": "Stone Cold",
      "artist": "Demi Lovato",
      "album": "Confident",
@@ -6118,26 +6151,10 @@
      "weeks": 10
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "BO$$",
      "artist": "Fifth Harmony",
      "album": "Reflection",
-     "metrics": {
-      "streams": 10120
-     },
-     "last_week": 49,
-     "movement": "↑",
-     "totals": {
-      "streams": 16360
-     },
-     "peak": 39,
-     "weeks": 2
-    },
-    {
-     "rank": 40,
-     "title": "The Life",
-     "artist": "Fifth Harmony",
-     "album": "7/27",
      "metrics": {
       "streams": 10120
      },
@@ -6151,13 +6168,29 @@
     },
     {
      "rank": 41,
+     "title": "The Life",
+     "artist": "Fifth Harmony",
+     "album": "7/27",
+     "metrics": {
+      "streams": 10120
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 10120
+     },
+     "peak": 41,
+     "weeks": 1
+    },
+    {
+     "rank": 42,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 10120
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "↓",
      "totals": {
       "streams": 79080
@@ -6166,7 +6199,7 @@
      "weeks": 8
     },
     {
-     "rank": 42,
+     "rank": 43,
      "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
@@ -6177,29 +6210,14 @@
      "totals": {
       "streams": 9760
      },
-     "peak": 42,
-     "weeks": 1
-    },
-    {
-     "rank": 43,
-     "title": "Befour",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
-     "metrics": {
-      "streams": 9360
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 9360
-     },
      "peak": 43,
      "weeks": 1
     },
     {
      "rank": 44,
-     "title": "Break Free",
-     "artist": "Ariana Grande & Zedd",
+     "title": "Befour",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "streams": 9360
      },
@@ -6213,39 +6231,39 @@
     },
     {
      "rank": 45,
+     "title": "Break Free",
+     "artist": "Ariana Grande & Zedd",
+     "metrics": {
+      "streams": 9360
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 9360
+     },
+     "peak": 45,
+     "weeks": 1
+    },
+    {
+     "rank": 46,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "album": "Demi",
      "metrics": {
       "streams": 9360
      },
-     "last_week": 41,
+     "last_week": 42,
      "movement": "↓",
      "totals": {
       "streams": 23040
      },
-     "peak": 41,
+     "peak": 42,
      "weeks": 3
     },
     {
-     "rank": 46,
+     "rank": 47,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
-     "metrics": {
-      "streams": 8960
-     },
-     "last_week": 20,
-     "movement": "↓",
-     "totals": {
-      "streams": 66280
-     },
-     "peak": 19,
-     "weeks": 5
-    },
-    {
-     "rank": 47,
-     "title": "Talk Me Down",
-     "artist": "Troye Sivan",
      "metrics": {
       "streams": 8960
      },
@@ -6254,11 +6272,26 @@
      "totals": {
       "streams": 66280
      },
-     "peak": 20,
+     "peak": 19,
      "weeks": 5
     },
     {
      "rank": 48,
+     "title": "Talk Me Down",
+     "artist": "Troye Sivan",
+     "metrics": {
+      "streams": 8960
+     },
+     "last_week": 22,
+     "movement": "↓",
+     "totals": {
+      "streams": 66280
+     },
+     "peak": 20,
+     "weeks": 5
+    },
+    {
+     "rank": 49,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "album": "My Everything",
@@ -6270,11 +6303,11 @@
      "totals": {
       "streams": 8560
      },
-     "peak": 48,
+     "peak": 49,
      "weeks": 1
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "Right There",
      "artist": "Ariana Grande & Big Sean",
      "metrics": {
@@ -6285,24 +6318,8 @@
      "totals": {
       "streams": 8200
      },
-     "peak": 49,
+     "peak": 50,
      "weeks": 1
-    },
-    {
-     "rank": 50,
-     "title": "Animal",
-     "artist": "Glee Cast",
-     "album": "Glee: The Music Presents the Warblers",
-     "metrics": {
-      "streams": 8200
-     },
-     "last_week": 43,
-     "movement": "↓",
-     "totals": {
-      "streams": 21080
-     },
-     "peak": 43,
-     "weeks": 3
     }
    ]
   },
@@ -6476,7 +6493,7 @@
      "metrics": {
       "streams": 28080
      },
-     "last_week": 19,
+     "last_week": 20,
      "movement": "↑",
      "totals": {
       "streams": 218000
@@ -6523,13 +6540,13 @@
      "metrics": {
       "streams": 21840
      },
-     "last_week": 40,
+     "last_week": 41,
      "movement": "↑",
      "totals": {
-      "streams": 38200
+      "streams": 31960
      },
      "peak": 14,
-     "weeks": 3
+     "weeks": 2
     },
     {
      "rank": 15,
@@ -6555,8 +6572,8 @@
      "metrics": {
       "streams": 21040
      },
-     "last_week": 15,
-     "movement": "↓",
+     "last_week": 16,
+     "movement": "0",
      "totals": {
       "streams": 141120
      },
@@ -6570,7 +6587,7 @@
      "metrics": {
       "streams": 20280
      },
-     "last_week": 28,
+     "last_week": 29,
      "movement": "↑",
      "totals": {
       "streams": 33520
@@ -6586,7 +6603,7 @@
      "metrics": {
       "streams": 20280
      },
-     "last_week": 21,
+     "last_week": 22,
      "movement": "↑",
      "totals": {
       "streams": 127440
@@ -6602,12 +6619,12 @@
      "metrics": {
       "streams": 19880
      },
-     "last_week": 16,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "streams": 63920
      },
-     "peak": 16,
+     "peak": 17,
      "weeks": 4
     },
     {
@@ -6617,7 +6634,7 @@
      "metrics": {
       "streams": 18720
      },
-     "last_week": 22,
+     "last_week": 23,
      "movement": "↑",
      "totals": {
       "streams": 45240
@@ -6633,12 +6650,12 @@
      "metrics": {
       "streams": 18720
      },
-     "last_week": 18,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "streams": 63600
      },
-     "peak": 18,
+     "peak": 19,
      "weeks": 4
     },
     {
@@ -6649,7 +6666,7 @@
      "metrics": {
       "streams": 17960
      },
-     "last_week": 43,
+     "last_week": 44,
      "movement": "↑",
      "totals": {
       "streams": 27320
@@ -6665,7 +6682,7 @@
      "metrics": {
       "streams": 17960
      },
-     "last_week": 30,
+     "last_week": 31,
      "movement": "↑",
      "totals": {
       "streams": 81520
@@ -6681,7 +6698,7 @@
      "metrics": {
       "streams": 17560
      },
-     "last_week": 17,
+     "last_week": 18,
      "movement": "↓",
      "totals": {
       "streams": 165320
@@ -6697,7 +6714,7 @@
      "metrics": {
       "streams": 16760
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "↑",
      "totals": {
       "streams": 27680
@@ -6712,12 +6729,12 @@
      "metrics": {
       "streams": 16760
      },
-     "last_week": 25,
-     "movement": "↓",
+     "last_week": 26,
+     "movement": "0",
      "totals": {
       "streams": 39360
      },
-     "peak": 25,
+     "peak": 26,
      "weeks": 3
     },
     {
@@ -6727,7 +6744,7 @@
      "metrics": {
       "streams": 15200
      },
-     "last_week": 35,
+     "last_week": 36,
      "movement": "↑",
      "totals": {
       "streams": 26120
@@ -6773,7 +6790,7 @@
      "metrics": {
       "streams": 14800
      },
-     "last_week": 42,
+     "last_week": 43,
      "movement": "↑",
      "totals": {
       "streams": 24560
@@ -6788,12 +6805,12 @@
      "metrics": {
       "streams": 14800
      },
-     "last_week": 26,
+     "last_week": 27,
      "movement": "↓",
      "totals": {
       "streams": 49880
      },
-     "peak": 26,
+     "peak": 27,
      "weeks": 4
     },
     {
@@ -6804,12 +6821,12 @@
      "metrics": {
       "streams": 14040
      },
-     "last_week": 29,
+     "last_week": 30,
      "movement": "↓",
      "totals": {
       "streams": 46760
      },
-     "peak": 29,
+     "peak": 30,
      "weeks": 4
     },
     {
@@ -6820,12 +6837,12 @@
      "metrics": {
       "streams": 13640
      },
-     "last_week": 32,
-     "movement": "↓",
+     "last_week": 33,
+     "movement": "0",
      "totals": {
       "streams": 32000
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 3
     },
     {
@@ -6850,7 +6867,7 @@
      "metrics": {
       "streams": 12880
      },
-     "last_week": 44,
+     "last_week": 45,
      "movement": "↑",
      "totals": {
       "streams": 22240
@@ -6865,12 +6882,12 @@
      "metrics": {
       "streams": 12880
      },
-     "last_week": 31,
+     "last_week": 32,
      "movement": "↓",
      "totals": {
       "streams": 33120
      },
-     "peak": 31,
+     "peak": 32,
      "weeks": 3
     },
     {
@@ -6881,8 +6898,8 @@
      "metrics": {
       "streams": 12480
      },
-     "last_week": 37,
-     "movement": "0",
+     "last_week": 38,
+     "movement": "↑",
      "totals": {
       "streams": 30040
      },
@@ -6897,7 +6914,7 @@
      "metrics": {
       "streams": 12080
      },
-     "last_week": 39,
+     "last_week": 40,
      "movement": "↑",
      "totals": {
       "streams": 28440
@@ -6944,7 +6961,7 @@
      "metrics": {
       "streams": 11680
      },
-     "last_week": 48,
+     "last_week": 49,
      "movement": "↑",
      "totals": {
       "streams": 20240
@@ -6954,7 +6971,7 @@
     },
     {
      "rank": 42,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
      "metrics": {
@@ -7023,7 +7040,7 @@
      "metrics": {
       "streams": 10520
      },
-     "last_week": 41,
+     "last_week": 42,
      "movement": "↓",
      "totals": {
       "streams": 89600
@@ -7049,6 +7066,22 @@
     },
     {
      "rank": 48,
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
+     "album": "Vai Passar Mal",
+     "metrics": {
+      "streams": 10520
+     },
+     "last_week": 15,
+     "movement": "↓",
+     "totals": {
+      "streams": 76040
+     },
+     "peak": 15,
+     "weeks": 5
+    },
+    {
+     "rank": 49,
      "title": "One Last Time",
      "artist": "Ariana Grande",
      "album": "My Everything",
@@ -7060,11 +7093,11 @@
      "totals": {
       "streams": 9760
      },
-     "peak": 48,
+     "peak": 49,
      "weeks": 1
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "Wrong",
      "artist": "ZAYN & Kehlani",
      "metrics": {
@@ -7075,23 +7108,8 @@
      "totals": {
       "streams": 9360
      },
-     "peak": 49,
+     "peak": 50,
      "weeks": 1
-    },
-    {
-     "rank": 50,
-     "title": "Right There",
-     "artist": "Ariana Grande & Big Sean",
-     "metrics": {
-      "streams": 8960
-     },
-     "last_week": 49,
-     "movement": "↓",
-     "totals": {
-      "streams": 17160
-     },
-     "peak": 49,
-     "weeks": 2
     }
    ]
   },
@@ -7236,10 +7254,10 @@
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 67440
+      "streams": 61200
      },
      "peak": 9,
-     "weeks": 4
+     "weeks": 3
     },
     {
      "rank": 10,
@@ -7628,7 +7646,7 @@
      "totals": {
       "streams": 46800
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 4
     },
     {
@@ -7845,7 +7863,7 @@
      "metrics": {
       "streams": 11680
      },
-     "last_week": 49,
+     "last_week": 50,
      "movement": "↑",
      "totals": {
       "streams": 21040
@@ -8093,10 +8111,10 @@
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 94360
+      "streams": 88120
      },
      "peak": 9,
-     "weeks": 5
+     "weeks": 4
     },
     {
      "rank": 14,
@@ -8966,10 +8984,10 @@
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "streams": 119320
+      "streams": 113080
      },
      "peak": 9,
-     "weeks": 6
+     "weeks": 5
     },
     {
      "rank": 19,
@@ -11668,10 +11686,10 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "streams": 136480
+      "streams": 130240
      },
      "peak": 9,
-     "weeks": 7
+     "weeks": 6
     },
     {
      "rank": 38,
@@ -11861,7 +11879,7 @@
      "totals": {
       "streams": 61240
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 5
     },
     {
@@ -12246,10 +12264,10 @@
      "last_week": 37,
      "movement": "↑",
      "totals": {
-      "streams": 159880
+      "streams": 153640
      },
      "peak": 9,
-     "weeks": 8
+     "weeks": 7
     },
     {
      "rank": 24,
@@ -12582,7 +12600,7 @@
      "totals": {
       "streams": 76840
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 6
     },
     {
@@ -12906,10 +12924,10 @@
      "last_week": 23,
      "movement": "↑",
      "totals": {
-      "streams": 187560
+      "streams": 181320
      },
      "peak": 9,
-     "weeks": 9
+     "weeks": 8
     },
     {
      "rank": 15,
@@ -13303,7 +13321,7 @@
      "totals": {
       "streams": 92840
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 7
     },
     {
@@ -13702,10 +13720,10 @@
      "last_week": 14,
      "movement": "0",
      "totals": {
-      "streams": 218760
+      "streams": 212520
      },
      "peak": 9,
-     "weeks": 10
+     "weeks": 9
     },
     {
      "rank": 15,
@@ -14033,7 +14051,7 @@
      "totals": {
       "streams": 108840
      },
-     "peak": 32,
+     "peak": 33,
      "weeks": 8
     },
     {
@@ -14762,10 +14780,10 @@
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "streams": 239040
+      "streams": 232800
      },
      "peak": 9,
-     "weeks": 11
+     "weeks": 10
     },
     {
      "rank": 32,
@@ -15808,10 +15826,10 @@
      "last_week": 31,
      "movement": "↓",
      "totals": {
-      "streams": 252280
+      "streams": 246040
      },
      "peak": 9,
-     "weeks": 12
+     "weeks": 11
     },
     {
      "rank": 48,
@@ -16845,15 +16863,15 @@
      "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
      "peak": 12,
-     "weeks": 1,
+     "weeks": 6,
      "metrics": {
       "streams": 8000
      },
      "totals": {
-      "streams": 8000
+      "streams": 92960
      }
     },
     {
@@ -17056,12 +17074,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 9,
-     "weeks": 13,
+     "weeks": 12,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 256280
+      "streams": 250040
      }
     },
     {
@@ -17640,12 +17658,12 @@
      "movement": "↑",
      "last_week": 12,
      "peak": 11,
-     "weeks": 2,
+     "weeks": 7,
      "metrics": {
       "streams": 9000
      },
      "totals": {
-      "streams": 17000
+      "streams": 101960
      }
     },
     {
@@ -17992,12 +18010,12 @@
      "movement": "↓",
      "last_week": 25,
      "peak": 9,
-     "weeks": 14,
+     "weeks": 13,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 260280
+      "streams": 254040
      }
     },
     {
@@ -18544,12 +18562,12 @@
      "movement": "↓",
      "last_week": 11,
      "peak": 11,
-     "weeks": 3,
+     "weeks": 8,
      "metrics": {
       "streams": 9000
      },
      "totals": {
-      "streams": 26000
+      "streams": 110960
      }
     },
     {
@@ -18976,12 +18994,12 @@
      "movement": "↓",
      "last_week": 33,
      "peak": 9,
-     "weeks": 15,
+     "weeks": 14,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 264280
+      "streams": 258040
      }
     },
     {
@@ -19464,12 +19482,12 @@
      "movement": "↓",
      "last_week": 17,
      "peak": 11,
-     "weeks": 4,
+     "weeks": 9,
      "metrics": {
       "streams": 9000
      },
      "totals": {
-      "streams": 35000
+      "streams": 119960
      }
     },
     {
@@ -20655,15 +20673,15 @@
      "title": "K.O.",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 48,
-     "weeks": 1,
+     "peak": 15,
+     "weeks": 6,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 3000
+      "streams": 79040
      }
     },
     {
@@ -21450,13 +21468,13 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 48,
-     "peak": 47,
-     "weeks": 2,
+     "peak": 15,
+     "weeks": 7,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 6000
+      "streams": 82040
      }
     },
     {
@@ -21955,13 +21973,13 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 47,
-     "peak": 28,
-     "weeks": 3,
+     "peak": 15,
+     "weeks": 8,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 11000
+      "streams": 87040
      }
     },
     {
@@ -22718,12 +22736,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 11,
-     "weeks": 5,
+     "weeks": 10,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 41000
+      "streams": 125960
      }
     },
     {
@@ -22829,13 +22847,13 @@
      "album": "Vai Passar Mal",
      "movement": "↓",
      "last_week": 28,
-     "peak": 28,
-     "weeks": 4,
+     "peak": 15,
+     "weeks": 9,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 16000
+      "streams": 92040
      }
     },
     {
@@ -23462,12 +23480,12 @@
      "movement": "↑",
      "last_week": 25,
      "peak": 11,
-     "weeks": 6,
+     "weeks": 11,
      "metrics": {
       "streams": 7000
      },
      "totals": {
-      "streams": 48000
+      "streams": 132960
      }
     },
     {
@@ -23574,13 +23592,13 @@
      "album": "Vai Passar Mal",
      "movement": "↑",
      "last_week": 32,
-     "peak": 28,
-     "weeks": 5,
+     "peak": 15,
+     "weeks": 10,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 21000
+      "streams": 97040
      }
     },
     {
@@ -24337,12 +24355,12 @@
      "movement": "↓",
      "last_week": 21,
      "peak": 11,
-     "weeks": 7,
+     "weeks": 12,
      "metrics": {
       "streams": 5000
      },
      "totals": {
-      "streams": 53000
+      "streams": 137960
      }
     },
     {
@@ -24464,13 +24482,13 @@
      "album": "Vai Passar Mal",
      "movement": "↓",
      "last_week": 28,
-     "peak": 28,
-     "weeks": 6,
+     "peak": 15,
+     "weeks": 11,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 25000
+      "streams": 101040
      }
     },
     {
@@ -25418,12 +25436,12 @@
      "movement": "↓",
      "last_week": 25,
      "peak": 11,
-     "weeks": 8,
+     "weeks": 13,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 57000
+      "streams": 141960
      }
     },
     {
@@ -26131,12 +26149,12 @@
      "movement": "↑",
      "last_week": 42,
      "peak": 11,
-     "weeks": 9,
+     "weeks": 14,
      "metrics": {
       "streams": 3000
      },
      "totals": {
-      "streams": 60000
+      "streams": 144960
      }
     },
     {
@@ -27053,12 +27071,12 @@
      "movement": "↓",
      "last_week": 36,
      "peak": 11,
-     "weeks": 10,
+     "weeks": 15,
      "metrics": {
       "streams": 2000
      },
      "totals": {
-      "streams": 62000
+      "streams": 146960
      }
     },
     {
@@ -30734,12 +30752,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 9,
-     "weeks": 16,
+     "weeks": 15,
      "metrics": {
       "streams": 7000
      },
      "totals": {
-      "streams": 271280
+      "streams": 265040
      }
     },
     {
@@ -31560,12 +31578,12 @@
      "movement": "↓",
      "last_week": 20,
      "peak": 9,
-     "weeks": 17,
+     "weeks": 16,
      "metrics": {
       "streams": 7000
      },
      "totals": {
-      "streams": 278280
+      "streams": 272040
      }
     },
     {
@@ -32322,12 +32340,12 @@
      "movement": "↑",
      "last_week": 21,
      "peak": 9,
-     "weeks": 18,
+     "weeks": 17,
      "metrics": {
       "streams": 8000
      },
      "totals": {
-      "streams": 286280
+      "streams": 280040
      }
     },
     {
@@ -33131,12 +33149,12 @@
      "movement": "0",
      "last_week": 18,
      "peak": 9,
-     "weeks": 19,
+     "weeks": 18,
      "metrics": {
       "streams": 8000
      },
      "totals": {
-      "streams": 294280
+      "streams": 288040
      }
     },
     {

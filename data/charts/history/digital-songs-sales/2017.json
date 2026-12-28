@@ -3160,7 +3160,7 @@
     },
     {
      "rank": 5,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "metrics": {
       "sales": 6000
@@ -3175,6 +3175,21 @@
     },
     {
      "rank": 6,
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 5400
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 5400
+     },
+     "peak": 6,
+     "weeks": 1
+    },
+    {
+     "rank": 7,
      "title": "All in My Head (Flex)",
      "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
@@ -3190,7 +3205,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 7,
+     "rank": 8,
      "title": "Company",
      "artist": "Justin Bieber",
      "metrics": {
@@ -3206,7 +3221,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 8,
+     "rank": 9,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
@@ -3217,11 +3232,11 @@
      "totals": {
       "sales": 4600
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 1
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
@@ -3236,7 +3251,7 @@
      "weeks": 2
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Into You",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3247,11 +3262,11 @@
      "totals": {
       "sales": 11200
      },
-     "peak": 10,
+     "peak": 11,
      "weeks": 4
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "metrics": {
@@ -3266,7 +3281,7 @@
      "weeks": 2
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Side to Side",
      "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
@@ -3281,7 +3296,7 @@
      "weeks": 4
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Love",
      "artist": "Lana Del Rey",
      "metrics": {
@@ -3296,7 +3311,7 @@
      "weeks": 2
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Stone Cold",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3311,7 +3326,7 @@
      "weeks": 6
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3326,7 +3341,7 @@
      "weeks": 4
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3341,7 +3356,7 @@
      "weeks": 2
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
      "metrics": {
@@ -3356,7 +3371,7 @@
      "weeks": 2
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Stars",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3371,7 +3386,7 @@
      "weeks": 2
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
      "metrics": {
@@ -3386,7 +3401,7 @@
      "weeks": 2
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "My Gospel",
      "artist": "Charlie Puth",
      "metrics": {
@@ -3401,7 +3416,7 @@
      "weeks": 7
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Cool for the Summer",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3416,7 +3431,7 @@
      "weeks": 2
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Bad Things (with Camila Cabello)",
      "artist": "mgk & Camila Cabello",
      "metrics": {
@@ -3431,7 +3446,7 @@
      "weeks": 8
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Blá Blá Blá",
      "artist": "Rouge",
      "metrics": {
@@ -3446,7 +3461,7 @@
      "weeks": 3
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Love Yourself",
      "artist": "Justin Bieber",
      "metrics": {
@@ -3462,7 +3477,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Stickwitu",
      "artist": "The Pussycat Dolls",
      "metrics": {
@@ -3477,7 +3492,7 @@
      "weeks": 3
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "Amnesia",
      "artist": "5 Seconds of Summer",
      "metrics": {
@@ -3492,7 +3507,7 @@
      "weeks": 4
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "English Love Affair",
      "artist": "5 Seconds of Summer",
      "metrics": {
@@ -3507,7 +3522,7 @@
      "weeks": 4
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3522,7 +3537,7 @@
      "weeks": 4
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Touch",
      "artist": "Little Mix",
      "metrics": {
@@ -3538,7 +3553,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "American",
      "artist": "Lana Del Rey",
      "metrics": {
@@ -3553,7 +3568,52 @@
      "weeks": 4
     },
     {
-     "rank": 31,
+     "rank": 32,
+     "title": "Corpo Sensual",
+     "artist": "Pabllo Vittar & Mateus Carrilho",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 600
+     },
+     "peak": 32,
+     "weeks": 1
+    },
+    {
+     "rank": 33,
+     "title": "Ele é o Tal",
+     "artist": "Pabllo Vittar, Laura Taylor, Lia Clark & DJ Gorky",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 600
+     },
+     "peak": 33,
+     "weeks": 1
+    },
+    {
+     "rank": 34,
+     "title": "Então Vai",
+     "artist": "Pabllo Vittar & Diplo",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 600
+     },
+     "peak": 34,
+     "weeks": 1
+    },
+    {
+     "rank": 35,
      "title": "Gonna Get Better",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -3568,7 +3628,7 @@
      "weeks": 5
     },
     {
-     "rank": 32,
+     "rank": 36,
      "title": "History",
      "artist": "One Direction",
      "metrics": {
@@ -3581,6 +3641,81 @@
      },
      "peak": 5,
      "weeks": 5
+    },
+    {
+     "rank": 37,
+     "title": "Indestrutível",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 600
+     },
+     "peak": 37,
+     "weeks": 1
+    },
+    {
+     "rank": 38,
+     "title": "Irregular",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 600
+     },
+     "peak": 38,
+     "weeks": 1
+    },
+    {
+     "rank": 39,
+     "title": "Pode Apontar",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 600
+     },
+     "peak": 39,
+     "weeks": 1
+    },
+    {
+     "rank": 40,
+     "title": "Tara",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 600
+     },
+     "peak": 40,
+     "weeks": 1
+    },
+    {
+     "rank": 41,
+     "title": "Todo Dia",
+     "artist": "Pabllo Vittar & Rico Dalasam",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 600
+     },
+     "peak": 41,
+     "weeks": 1
     }
    ]
   },
@@ -3610,7 +3745,7 @@
      "metrics": {
       "sales": 7600
      },
-     "last_week": 24,
+     "last_week": 25,
      "movement": "↑",
      "totals": {
       "sales": 49600
@@ -3657,7 +3792,7 @@
      "metrics": {
       "sales": 7200
      },
-     "last_week": 22,
+     "last_week": 23,
      "movement": "↑",
      "totals": {
       "sales": 45600
@@ -3717,7 +3852,7 @@
      "metrics": {
       "sales": 6000
      },
-     "last_week": 7,
+     "last_week": 8,
      "movement": "↓",
      "totals": {
       "sales": 42600
@@ -3793,7 +3928,7 @@
      "metrics": {
       "sales": 4600
      },
-     "last_week": 6,
+     "last_week": 7,
      "movement": "↓",
      "totals": {
       "sales": 24200
@@ -3849,7 +3984,7 @@
     },
     {
      "rank": 18,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "metrics": {
       "sales": 3200
@@ -3879,6 +4014,21 @@
     },
     {
      "rank": 20,
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 2800
+     },
+     "last_week": 6,
+     "movement": "↓",
+     "totals": {
+      "sales": 8200
+     },
+     "peak": 6,
+     "weeks": 2
+    },
+    {
+     "rank": 21,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3889,11 +4039,11 @@
      "totals": {
       "sales": 2800
      },
-     "peak": 20,
+     "peak": 21,
      "weeks": 1
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Raise Your Glass",
      "artist": "Glee Cast",
      "metrics": {
@@ -3904,26 +4054,26 @@
      "totals": {
       "sales": 2600
      },
-     "peak": 21,
+     "peak": 22,
      "weeks": 1
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "sales": 2400
      },
-     "last_week": 8,
+     "last_week": 9,
      "movement": "↓",
      "totals": {
       "sales": 7000
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 2
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3938,13 +4088,13 @@
      "weeks": 5
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "sales": 2000
      },
-     "last_week": 9,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 12800
@@ -3953,13 +4103,13 @@
      "weeks": 3
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 2000
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 12200
@@ -3968,23 +4118,8 @@
      "weeks": 3
     },
     {
-     "rank": 26,
-     "title": "Full of It",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "sales": 1600
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "sales": 1600
-     },
-     "peak": 26,
-     "weeks": 1
-    },
-    {
      "rank": 27,
-     "title": "In the Dark",
+     "title": "Full of It",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 1600
@@ -3999,22 +4134,7 @@
     },
     {
      "rank": 28,
-     "title": "Into You",
-     "artist": "Ariana Grande",
-     "metrics": {
-      "sales": 1600
-     },
-     "last_week": 10,
-     "movement": "↓",
-     "totals": {
-      "sales": 12800
-     },
-     "peak": 10,
-     "weeks": 5
-    },
-    {
-     "rank": 29,
-     "title": "Lights Go Out",
+     "title": "In the Dark",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 1600
@@ -4024,12 +4144,27 @@
      "totals": {
       "sales": 1600
      },
-     "peak": 29,
+     "peak": 28,
      "weeks": 1
     },
     {
+     "rank": 29,
+     "title": "Into You",
+     "artist": "Ariana Grande",
+     "metrics": {
+      "sales": 1600
+     },
+     "last_week": 11,
+     "movement": "↓",
+     "totals": {
+      "sales": 12800
+     },
+     "peak": 11,
+     "weeks": 5
+    },
+    {
      "rank": 30,
-     "title": "Look at Me Now",
+     "title": "Lights Go Out",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 1600
@@ -4044,23 +4179,8 @@
     },
     {
      "rank": 31,
-     "title": "Love",
-     "artist": "Lana Del Rey",
-     "metrics": {
-      "sales": 1600
-     },
-     "last_week": 13,
-     "movement": "↓",
-     "totals": {
-      "sales": 10200
-     },
-     "peak": 6,
-     "weeks": 3
-    },
-    {
-     "rank": 32,
-     "title": "Ride to Melrose",
-     "artist": "Charlie Puth & Mike Ballz",
+     "title": "Look at Me Now",
+     "artist": "Charlie Puth",
      "metrics": {
       "sales": 1600
      },
@@ -4069,13 +4189,28 @@
      "totals": {
       "sales": 1600
      },
-     "peak": 32,
+     "peak": 31,
      "weeks": 1
     },
     {
+     "rank": 32,
+     "title": "Love",
+     "artist": "Lana Del Rey",
+     "metrics": {
+      "sales": 1600
+     },
+     "last_week": 14,
+     "movement": "↓",
+     "totals": {
+      "sales": 10200
+     },
+     "peak": 6,
+     "weeks": 3
+    },
+    {
      "rank": 33,
-     "title": "Seventeen",
-     "artist": "Charlie Puth",
+     "title": "Ride to Melrose",
+     "artist": "Charlie Puth & Mike Ballz",
      "metrics": {
       "sales": 1600
      },
@@ -4089,7 +4224,7 @@
     },
     {
      "rank": 34,
-     "title": "Tangerine Dreams",
+     "title": "Seventeen",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 1600
@@ -4104,7 +4239,7 @@
     },
     {
      "rank": 35,
-     "title": "Your Name (The Ukulele Song)",
+     "title": "Tangerine Dreams",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 1600
@@ -4119,12 +4254,27 @@
     },
     {
      "rank": 36,
+     "title": "Your Name (The Ukulele Song)",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "sales": 1600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 1600
+     },
+     "peak": 36,
+     "weeks": 1
+    },
+    {
+     "rank": 37,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1400
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "↓",
      "totals": {
       "sales": 9600
@@ -4133,13 +4283,13 @@
      "weeks": 5
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "Stone Cold",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 1400
      },
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "sales": 19400
@@ -4148,13 +4298,13 @@
      "weeks": 7
     },
     {
-     "rank": 38,
+     "rank": 39,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
      "metrics": {
       "sales": 1200
      },
-     "last_week": 17,
+     "last_week": 18,
      "movement": "↓",
      "totals": {
       "sales": 8400
@@ -4163,13 +4313,13 @@
      "weeks": 3
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "Side to Side",
      "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "sales": 1200
      },
-     "last_week": 12,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "sales": 10800
@@ -4178,13 +4328,13 @@
      "weeks": 5
     },
     {
-     "rank": 40,
+     "rank": 41,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
      "metrics": {
       "sales": 1200
      },
-     "last_week": 19,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "sales": 8400
@@ -4193,13 +4343,13 @@
      "weeks": 3
     },
     {
-     "rank": 41,
+     "rank": 42,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 1000
      },
-     "last_week": 16,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "sales": 9200
@@ -4208,13 +4358,13 @@
      "weeks": 3
     },
     {
-     "rank": 42,
+     "rank": 43,
      "title": "My Gospel",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 1000
      },
-     "last_week": 20,
+     "last_week": 21,
      "movement": "↓",
      "totals": {
       "sales": 21600
@@ -4223,13 +4373,13 @@
      "weeks": 8
     },
     {
-     "rank": 43,
+     "rank": 44,
      "title": "Stars",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 1000
      },
-     "last_week": 18,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "sales": 8600
@@ -4238,13 +4388,13 @@
      "weeks": 3
     },
     {
-     "rank": 44,
+     "rank": 45,
      "title": "Amnesia",
      "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 600
      },
-     "last_week": 26,
+     "last_week": 27,
      "movement": "↓",
      "totals": {
       "sales": 13400
@@ -4253,13 +4403,13 @@
      "weeks": 5
     },
     {
-     "rank": 45,
+     "rank": 46,
      "title": "Blá Blá Blá",
      "artist": "Rouge",
      "metrics": {
       "sales": 600
      },
-     "last_week": 23,
+     "last_week": 24,
      "movement": "↓",
      "totals": {
       "sales": 9000
@@ -4268,13 +4418,13 @@
      "weeks": 4
     },
     {
-     "rank": 46,
+     "rank": 47,
      "title": "Cool for the Summer",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 600
      },
-     "last_week": 21,
+     "last_week": 22,
      "movement": "↓",
      "totals": {
       "sales": 6000
@@ -4283,13 +4433,13 @@
      "weeks": 3
     },
     {
-     "rank": 47,
+     "rank": 48,
      "title": "English Love Affair",
      "artist": "5 Seconds of Summer",
      "metrics": {
       "sales": 600
      },
-     "last_week": 27,
+     "last_week": 28,
      "movement": "↓",
      "totals": {
       "sales": 12600
@@ -4298,13 +4448,13 @@
      "weeks": 5
     },
     {
-     "rank": 48,
+     "rank": 49,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 600
      },
-     "last_week": 28,
+     "last_week": 29,
      "movement": "↓",
      "totals": {
       "sales": 12000
@@ -4313,35 +4463,19 @@
      "weeks": 5
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "Stickwitu",
      "artist": "The Pussycat Dolls",
      "metrics": {
       "sales": 600
      },
-     "last_week": 25,
+     "last_week": 26,
      "movement": "↓",
      "totals": {
       "sales": 8800
      },
      "peak": 6,
      "weeks": 4
-    },
-    {
-     "rank": 50,
-     "title": "Touch",
-     "artist": "Little Mix",
-     "metrics": {
-      "sales": 600
-     },
-     "last_week": 29,
-     "movement": "↓",
-     "totals": {
-      "sales": 26200
-     },
-     "peak": 1,
-     "weeks": 7,
-     "weeks_at_1": 1
     }
    ]
   },
@@ -4418,7 +4552,7 @@
      "metrics": {
       "sales": 5600
      },
-     "last_week": 48,
+     "last_week": 49,
      "movement": "↑",
      "totals": {
       "sales": 17600
@@ -4760,7 +4894,7 @@
     },
     {
      "rank": 28,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "metrics": {
       "sales": 1600
@@ -4790,36 +4924,51 @@
     },
     {
      "rank": 30,
-     "title": "Made in the USA",
-     "artist": "Demi Lovato",
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
      "metrics": {
       "sales": 1400
      },
      "last_week": 20,
      "movement": "↓",
      "totals": {
-      "sales": 4200
+      "sales": 9600
      },
-     "peak": 20,
-     "weeks": 2
+     "peak": 6,
+     "weeks": 3
     },
     {
      "rank": 31,
+     "title": "Made in the USA",
+     "artist": "Demi Lovato",
+     "metrics": {
+      "sales": 1400
+     },
+     "last_week": 21,
+     "movement": "↓",
+     "totals": {
+      "sales": 4200
+     },
+     "peak": 21,
+     "weeks": 2
+    },
+    {
+     "rank": 32,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "sales": 1200
      },
-     "last_week": 22,
+     "last_week": 23,
      "movement": "↓",
      "totals": {
       "sales": 8200
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 3
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Animal",
      "artist": "Glee Cast",
      "metrics": {
@@ -4834,13 +4983,13 @@
      "weeks": 2
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "sales": 1000
      },
-     "last_week": 24,
+     "last_week": 25,
      "movement": "↓",
      "totals": {
       "sales": 13800
@@ -4849,13 +4998,13 @@
      "weeks": 4
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 1000
      },
-     "last_week": 25,
+     "last_week": 26,
      "movement": "↓",
      "totals": {
       "sales": 13200
@@ -4864,28 +5013,28 @@
      "weeks": 4
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Raise Your Glass",
      "artist": "Glee Cast",
      "metrics": {
       "sales": 1000
      },
-     "last_week": 21,
+     "last_week": 22,
      "movement": "↓",
      "totals": {
       "sales": 3600
      },
-     "peak": 21,
+     "peak": 22,
      "weeks": 2
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 800
      },
-     "last_week": 36,
+     "last_week": 37,
      "movement": "0",
      "totals": {
       "sales": 10400
@@ -4894,13 +5043,13 @@
      "weeks": 6
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 800
      },
-     "last_week": 23,
+     "last_week": 24,
      "movement": "↓",
      "totals": {
       "sales": 19400
@@ -4909,13 +5058,13 @@
      "weeks": 6
     },
     {
-     "rank": 38,
+     "rank": 39,
      "title": "Love",
      "artist": "Lana Del Rey",
      "metrics": {
       "sales": 800
      },
-     "last_week": 31,
+     "last_week": 32,
      "movement": "↓",
      "totals": {
       "sales": 11000
@@ -4924,13 +5073,13 @@
      "weeks": 4
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "Stone Cold",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 800
      },
-     "last_week": 37,
+     "last_week": 38,
      "movement": "↓",
      "totals": {
       "sales": 20200
@@ -4939,13 +5088,13 @@
      "weeks": 8
     },
     {
-     "rank": 40,
+     "rank": 41,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
      "metrics": {
       "sales": 600
      },
-     "last_week": 38,
+     "last_week": 39,
      "movement": "↓",
      "totals": {
       "sales": 9000
@@ -4954,23 +5103,8 @@
      "weeks": 4
     },
     {
-     "rank": 41,
-     "title": "Full of It",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "sales": 600
-     },
-     "last_week": 26,
-     "movement": "↓",
-     "totals": {
-      "sales": 2200
-     },
-     "peak": 26,
-     "weeks": 2
-    },
-    {
      "rank": 42,
-     "title": "In the Dark",
+     "title": "Full of It",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 600
@@ -4985,37 +5119,37 @@
     },
     {
      "rank": 43,
-     "title": "Into You",
-     "artist": "Ariana Grande",
+     "title": "In the Dark",
+     "artist": "Charlie Puth",
      "metrics": {
       "sales": 600
      },
      "last_week": 28,
      "movement": "↓",
      "totals": {
-      "sales": 13400
+      "sales": 2200
      },
-     "peak": 10,
-     "weeks": 6
+     "peak": 28,
+     "weeks": 2
     },
     {
      "rank": 44,
-     "title": "Lights Go Out",
-     "artist": "Charlie Puth",
+     "title": "Into You",
+     "artist": "Ariana Grande",
      "metrics": {
       "sales": 600
      },
      "last_week": 29,
      "movement": "↓",
      "totals": {
-      "sales": 2200
+      "sales": 13400
      },
-     "peak": 29,
-     "weeks": 2
+     "peak": 11,
+     "weeks": 6
     },
     {
      "rank": 45,
-     "title": "Look at Me Now",
+     "title": "Lights Go Out",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 600
@@ -5030,12 +5164,27 @@
     },
     {
      "rank": 46,
+     "title": "Look at Me Now",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": 31,
+     "movement": "↓",
+     "totals": {
+      "sales": 2200
+     },
+     "peak": 31,
+     "weeks": 2
+    },
+    {
+     "rank": 47,
      "title": "My Gospel",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 600
      },
-     "last_week": 42,
+     "last_week": 43,
      "movement": "↓",
      "totals": {
       "sales": 22200
@@ -5044,24 +5193,9 @@
      "weeks": 9
     },
     {
-     "rank": 47,
+     "rank": 48,
      "title": "Ride to Melrose",
      "artist": "Charlie Puth & Mike Ballz",
-     "metrics": {
-      "sales": 600
-     },
-     "last_week": 32,
-     "movement": "↓",
-     "totals": {
-      "sales": 2200
-     },
-     "peak": 32,
-     "weeks": 2
-    },
-    {
-     "rank": 48,
-     "title": "Seventeen",
-     "artist": "Charlie Puth",
      "metrics": {
       "sales": 600
      },
@@ -5075,22 +5209,7 @@
     },
     {
      "rank": 49,
-     "title": "Talk Me Down",
-     "artist": "Troye Sivan",
-     "metrics": {
-      "sales": 600
-     },
-     "last_week": 40,
-     "movement": "↓",
-     "totals": {
-      "sales": 9000
-     },
-     "peak": 11,
-     "weeks": 4
-    },
-    {
-     "rank": 50,
-     "title": "Tangerine Dreams",
+     "title": "Seventeen",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 600
@@ -5102,6 +5221,21 @@
      },
      "peak": 34,
      "weeks": 2
+    },
+    {
+     "rank": 50,
+     "title": "Talk Me Down",
+     "artist": "Troye Sivan",
+     "metrics": {
+      "sales": 600
+     },
+     "last_week": 41,
+     "movement": "↓",
+     "totals": {
+      "sales": 9000
+     },
+     "peak": 11,
+     "weeks": 4
     }
    ]
   },
@@ -5701,6 +5835,21 @@
     },
     {
      "rank": 40,
+     "title": "K.O.",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 800
+     },
+     "last_week": 30,
+     "movement": "↓",
+     "totals": {
+      "sales": 10400
+     },
+     "peak": 6,
+     "weeks": 4
+    },
+    {
+     "rank": 41,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "metrics": {
@@ -5715,23 +5864,8 @@
      "weeks": 3
     },
     {
-     "rank": 41,
-     "title": "Really Don't Care",
-     "artist": "Demi Lovato & Cher Lloyd",
-     "metrics": {
-      "sales": 800
-     },
-     "last_week": 26,
-     "movement": "↓",
-     "totals": {
-      "sales": 7200
-     },
-     "peak": 15,
-     "weeks": 3
-    },
-    {
      "rank": 42,
-     "title": "Vai Passar Mal",
+     "title": "Nêga",
      "artist": "Pabllo Vittar",
      "metrics": {
       "sales": 800
@@ -5746,12 +5880,27 @@
     },
     {
      "rank": 43,
+     "title": "Really Don't Care",
+     "artist": "Demi Lovato & Cher Lloyd",
+     "metrics": {
+      "sales": 800
+     },
+     "last_week": 26,
+     "movement": "↓",
+     "totals": {
+      "sales": 7200
+     },
+     "peak": 15,
+     "weeks": 3
+    },
+    {
+     "rank": 44,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "sales": 600
      },
-     "last_week": 33,
+     "last_week": 34,
      "movement": "↓",
      "totals": {
       "sales": 14400
@@ -5760,7 +5909,7 @@
      "weeks": 5
     },
     {
-     "rank": 44,
+     "rank": 45,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "metrics": {
@@ -5775,28 +5924,28 @@
      "weeks": 3
     },
     {
-     "rank": 45,
+     "rank": 46,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 600
      },
-     "last_week": 30,
+     "last_week": 31,
      "movement": "↓",
      "totals": {
       "sales": 4800
      },
-     "peak": 20,
+     "peak": 21,
      "weeks": 3
     },
     {
-     "rank": 46,
+     "rank": 47,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 600
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "↓",
      "totals": {
       "sales": 13800
@@ -5805,22 +5954,22 @@
      "weeks": 5
     },
     {
-     "rank": 47,
+     "rank": 48,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "sales": 600
      },
-     "last_week": 31,
+     "last_week": 32,
      "movement": "↓",
      "totals": {
       "sales": 8800
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 4
     },
     {
-     "rank": 48,
+     "rank": 49,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "metrics": {
@@ -6123,7 +6272,7 @@
      "totals": {
       "sales": 17000
      },
-     "peak": 10,
+     "peak": 11,
      "weeks": 7
     },
     {
@@ -13084,7 +13233,7 @@
      "totals": {
       "sales": 21400
      },
-     "peak": 10,
+     "peak": 11,
      "weeks": 8
     },
     {
@@ -14102,7 +14251,7 @@
      "totals": {
       "sales": 23000
      },
-     "peak": 10,
+     "peak": 11,
      "weeks": 9
     },
     {
@@ -15883,15 +16032,15 @@
      "rank": 12,
      "title": "Nêga",
      "artist": "Pabllo Vittar",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 12,
-     "weeks": 1,
+     "peak": 5,
+     "weeks": 5,
      "metrics": {
       "sales": 8000
      },
      "totals": {
-      "sales": 8000
+      "sales": 19600
      }
     },
     {
@@ -17048,43 +17197,43 @@
      "artist": "Pabllo Vittar",
      "movement": "↓",
      "last_week": 12,
-     "peak": 12,
-     "weeks": 2,
+     "peak": 5,
+     "weeks": 6,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 9000
+      "sales": 20600
      }
     },
     {
      "rank": 40,
      "title": "K.O.",
      "artist": "Pabllo Vittar",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 40,
-     "weeks": 1,
+     "peak": 6,
+     "weeks": 5,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 1000
+      "sales": 11400
      }
     },
     {
      "rank": 41,
      "title": "Irregular",
      "artist": "Pabllo Vittar",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 41,
-     "weeks": 1,
+     "peak": 38,
+     "weeks": 2,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 1000
+      "sales": 1600
      }
     },
     {
@@ -17106,15 +17255,15 @@
      "rank": 43,
      "title": "Tara",
      "artist": "Pabllo Vittar",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 43,
-     "weeks": 1,
+     "peak": 40,
+     "weeks": 2,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 1000
+      "sales": 1600
      }
     },
     {
@@ -18522,13 +18671,13 @@
      "artist": "Pabllo Vittar",
      "movement": "RE",
      "last_week": null,
-     "peak": 36,
-     "weeks": 2,
+     "peak": 6,
+     "weeks": 6,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 2000
+      "sales": 12400
      }
     },
     {
@@ -19635,13 +19784,13 @@
      "artist": "Pabllo Vittar",
      "movement": "RE",
      "last_week": null,
-     "peak": 9,
-     "weeks": 3,
+     "peak": 5,
+     "weeks": 7,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 12000
+      "sales": 23600
      }
     },
     {
@@ -20394,13 +20543,13 @@
      "artist": "Pabllo Vittar",
      "movement": "RE",
      "last_week": null,
-     "peak": 9,
-     "weeks": 3,
+     "peak": 6,
+     "weeks": 7,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 4000
+      "sales": 14400
      }
     },
     {
@@ -20620,13 +20769,13 @@
      "artist": "Pabllo Vittar",
      "movement": "↓",
      "last_week": 9,
-     "peak": 9,
-     "weeks": 4,
+     "peak": 5,
+     "weeks": 8,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 13000
+      "sales": 24600
      }
     },
     {
@@ -21427,13 +21576,13 @@
      "artist": "Pabllo Vittar",
      "movement": "↓",
      "last_week": 24,
-     "peak": 9,
-     "weeks": 5,
+     "peak": 5,
+     "weeks": 9,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 15000
+      "sales": 26600
      }
     },
     {
@@ -21472,7 +21621,7 @@
      "artist": "Charlie Puth",
      "movement": "RE",
      "last_week": null,
-     "peak": 26,
+     "peak": 27,
      "weeks": 3,
      "metrics": {
       "sales": 2000
@@ -30368,12 +30517,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 1,
-     "weeks": 8,
+     "weeks": 7,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 30200
+      "sales": 29600
      },
      "weeks_at_1": 1
     },
@@ -33503,7 +33652,7 @@
      "artist": "Ariana Grande",
      "movement": "RE",
      "last_week": null,
-     "peak": 10,
+     "peak": 11,
      "weeks": 10,
      "metrics": {
       "sales": 4000
