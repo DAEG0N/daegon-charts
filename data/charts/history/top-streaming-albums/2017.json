@@ -1370,6 +1370,21 @@
     },
     {
      "rank": 10,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "streams": 21040
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 21040
+     },
+     "peak": 10,
+     "weeks": 1
+    },
+    {
+     "rank": 11,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -1380,38 +1395,23 @@
      "totals": {
       "streams": 46280
      },
-     "peak": 10,
+     "peak": 11,
      "weeks": 4
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
       "streams": 8840
      },
      "last_week": 11,
-     "movement": "0",
+     "movement": "↓",
      "totals": {
       "streams": 60120
      },
      "peak": 10,
      "weeks": 5
-    },
-    {
-     "rank": 12,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "streams": 7800
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 7800
-     },
-     "peak": 12,
-     "weeks": 1
     }
    ]
   },
@@ -1512,6 +1512,21 @@
     },
     {
      "rank": 7,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "streams": 28880
+     },
+     "last_week": 10,
+     "movement": "↑",
+     "totals": {
+      "streams": 49920
+     },
+     "peak": 7,
+     "weeks": 2
+    },
+    {
+     "rank": 8,
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
@@ -1522,11 +1537,11 @@
      "totals": {
       "streams": 26520
      },
-     "peak": 7,
+     "peak": 8,
      "weeks": 1
     },
     {
-     "rank": 8,
+     "rank": 9,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -1541,7 +1556,7 @@
      "weeks": 9
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
@@ -1552,11 +1567,11 @@
      "totals": {
       "streams": 22640
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 1
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
@@ -1571,7 +1586,7 @@
      "weeks": 5
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -1585,21 +1600,6 @@
      "peak": 1,
      "weeks": 9,
      "weeks_at_1": 1
-    },
-    {
-     "rank": 12,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "streams": 11960
-     },
-     "last_week": 12,
-     "movement": "0",
-     "totals": {
-      "streams": 19760
-     },
-     "peak": 12,
-     "weeks": 2
     },
     {
      "rank": 13,
@@ -1623,12 +1623,12 @@
      "metrics": {
       "streams": 8840
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "streams": 55120
      },
-     "peak": 10,
+     "peak": 11,
      "weeks": 5
     },
     {
@@ -1638,7 +1638,7 @@
      "metrics": {
       "streams": 5200
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "streams": 65320
@@ -1735,7 +1735,7 @@
      "metrics": {
       "streams": 36920
      },
-     "last_week": 7,
+     "last_week": 8,
      "movement": "↑",
      "totals": {
       "streams": 63440
@@ -1775,6 +1775,21 @@
     },
     {
      "rank": 9,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "streams": 32760
+     },
+     "last_week": 7,
+     "movement": "↓",
+     "totals": {
+      "streams": 82680
+     },
+     "peak": 7,
+     "weeks": 3
+    },
+    {
+     "rank": 10,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -1785,32 +1800,32 @@
      "totals": {
       "streams": 85280
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 6
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
       "streams": 29400
      },
-     "last_week": 9,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "streams": 52040
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 2
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "streams": 25240
      },
-     "last_week": 8,
+     "last_week": 9,
      "movement": "↓",
      "totals": {
       "streams": 394240
@@ -1819,34 +1834,19 @@
      "weeks": 10
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
       "streams": 15360
      },
      "last_week": 13,
-     "movement": "↑",
+     "movement": "0",
      "totals": {
       "streams": 24720
      },
-     "peak": 12,
+     "peak": 13,
      "weeks": 2
-    },
-    {
-     "rank": 13,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "streams": 14040
-     },
-     "last_week": 12,
-     "movement": "↓",
-     "totals": {
-      "streams": 33800
-     },
-     "peak": 12,
-     "weeks": 3
     },
     {
      "rank": 14,
@@ -1855,7 +1855,7 @@
      "metrics": {
       "streams": 10160
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "streams": 130560
@@ -1870,7 +1870,7 @@
      "metrics": {
       "streams": 9120
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "streams": 357560
@@ -1907,7 +1907,7 @@
      "metrics": {
       "streams": 67880
      },
-     "last_week": 12,
+     "last_week": 13,
      "movement": "↑",
      "totals": {
       "streams": 92600
@@ -1998,7 +1998,7 @@
      "metrics": {
       "streams": 37680
      },
-     "last_week": 9,
+     "last_week": 10,
      "movement": "↑",
      "totals": {
       "streams": 122960
@@ -2008,6 +2008,21 @@
     },
     {
      "rank": 9,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "streams": 34840
+     },
+     "last_week": 9,
+     "movement": "0",
+     "totals": {
+      "streams": 117520
+     },
+     "peak": 7,
+     "weeks": 4
+    },
+    {
+     "rank": 10,
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2018,32 +2033,32 @@
      "totals": {
       "streams": 33280
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 1
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
       "streams": 32000
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "0",
      "totals": {
       "streams": 84040
      },
-     "peak": 9,
+     "peak": 10,
      "weeks": 3
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "streams": 25240
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "0",
      "totals": {
       "streams": 419480
@@ -2052,7 +2067,7 @@
      "weeks": 11
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
@@ -2067,7 +2082,7 @@
      "weeks": 10
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -2082,35 +2097,20 @@
      "weeks": 11
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "streams": 16640
      },
      "last_week": 15,
-     "movement": "↑",
+     "movement": "0",
      "totals": {
       "streams": 374200
      },
      "peak": 1,
      "weeks": 11,
      "weeks_at_1": 1
-    },
-    {
-     "rank": 15,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "streams": 15080
-     },
-     "last_week": 13,
-     "movement": "↓",
-     "totals": {
-      "streams": 48880
-     },
-     "peak": 12,
-     "weeks": 4
     },
     {
      "rank": 16,
@@ -2215,7 +2215,7 @@
      "metrics": {
       "streams": 43960
      },
-     "last_week": 9,
+     "last_week": 10,
      "movement": "↑",
      "totals": {
       "streams": 77240
@@ -2291,7 +2291,7 @@
      "metrics": {
       "streams": 21320
      },
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↑",
      "totals": {
       "streams": 395520
@@ -2307,8 +2307,8 @@
      "metrics": {
       "streams": 15600
      },
-     "last_week": 11,
-     "movement": "0",
+     "last_week": 12,
+     "movement": "↑",
      "totals": {
       "streams": 435080
      },
@@ -2317,6 +2317,21 @@
     },
     {
      "rank": 12,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "streams": 14840
+     },
+     "last_week": 9,
+     "movement": "↓",
+     "totals": {
+      "streams": 132360
+     },
+     "peak": 7,
+     "weeks": 5
+    },
+    {
+     "rank": 13,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -2331,7 +2346,7 @@
      "weeks": 7
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -2342,17 +2357,17 @@
      "totals": {
       "streams": 18440
      },
-     "peak": 13,
+     "peak": 14,
      "weeks": 2
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "streams": 10400
      },
-     "last_week": 13,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "streams": 272000
@@ -2361,7 +2376,7 @@
      "weeks": 12
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
@@ -2372,23 +2387,8 @@
      "totals": {
       "streams": 9880
      },
-     "peak": 15,
+     "peak": 16,
      "weeks": 1
-    },
-    {
-     "rank": 16,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "streams": 7800
-     },
-     "last_week": 15,
-     "movement": "↓",
-     "totals": {
-      "streams": 56680
-     },
-     "peak": 12,
-     "weeks": 5
     }
    ]
   },
@@ -2494,7 +2494,7 @@
      "metrics": {
       "streams": 38760
      },
-     "last_week": 13,
+     "last_week": 14,
      "movement": "↑",
      "totals": {
       "streams": 57200
@@ -2631,12 +2631,12 @@
      "metrics": {
       "streams": 16120
      },
-     "last_week": 15,
-     "movement": "↓",
+     "last_week": 16,
+     "movement": "0",
      "totals": {
       "streams": 26000
      },
-     "peak": 15,
+     "peak": 16,
      "weeks": 2
     },
     {
@@ -2646,7 +2646,7 @@
      "metrics": {
       "streams": 14040
      },
-     "last_week": 12,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "streams": 241280
@@ -2661,7 +2661,7 @@
      "metrics": {
       "streams": 13000
      },
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "streams": 285000
@@ -6258,7 +6258,7 @@
       "streams": 16000
      },
      "totals": {
-      "streams": 72680
+      "streams": 148360
      }
     },
     {
@@ -6806,7 +6806,7 @@
       "streams": 24000
      },
      "totals": {
-      "streams": 96680
+      "streams": 172360
      }
     },
     {
@@ -7579,7 +7579,7 @@
       "streams": 24000
      },
      "totals": {
-      "streams": 120680
+      "streams": 196360
      }
     },
     {
@@ -8353,7 +8353,7 @@
       "streams": 25000
      },
      "totals": {
-      "streams": 145680
+      "streams": 221360
      }
     },
     {
@@ -9188,7 +9188,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 156680
+      "streams": 232360
      }
     },
     {
@@ -10038,7 +10038,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 164680
+      "streams": 240360
      }
     },
     {
@@ -10693,7 +10693,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 176680
+      "streams": 252360
      }
     },
     {
@@ -11422,7 +11422,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 191680
+      "streams": 267360
      }
     },
     {
@@ -12167,7 +12167,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 206680
+      "streams": 282360
      }
     },
     {
@@ -12973,7 +12973,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 218680
+      "streams": 294360
      }
     },
     {
@@ -13900,7 +13900,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 226680
+      "streams": 302360
      }
     },
     {
@@ -14571,7 +14571,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 234680
+      "streams": 310360
      }
     },
     {
@@ -15408,7 +15408,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 240680
+      "streams": 316360
      }
     },
     {
@@ -16366,7 +16366,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 244680
+      "streams": 320360
      }
     },
     {
@@ -17142,7 +17142,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 248680
+      "streams": 324360
      }
     },
     {
@@ -19426,7 +19426,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 252680
+      "streams": 328360
      }
     },
     {
@@ -20248,7 +20248,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 256680
+      "streams": 332360
      }
     },
     {
@@ -20874,7 +20874,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 264680
+      "streams": 340360
      }
     },
     {
@@ -21846,7 +21846,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 268680
+      "streams": 344360
      }
     },
     {
@@ -26778,7 +26778,7 @@
       "streams": 18000
      },
      "totals": {
-      "streams": 286680
+      "streams": 362360
      }
     },
     {

@@ -1229,6 +1229,21 @@
     },
     {
      "rank": 3,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 37240
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 37240
+     },
+     "peak": 3,
+     "weeks": 1
+    },
+    {
+     "rank": 4,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
@@ -1244,7 +1259,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -1260,7 +1275,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 5,
+     "rank": 6,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -1273,21 +1288,6 @@
      },
      "peak": 3,
      "weeks": 8
-    },
-    {
-     "rank": 6,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "sales": 13800
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "sales": 13800
-     },
-     "peak": 6,
-     "weeks": 1
     },
     {
      "rank": 7,
@@ -1481,12 +1481,27 @@
     },
     {
      "rank": 8,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 13800
+     },
+     "last_week": 3,
+     "movement": "↓",
+     "totals": {
+      "sales": 51040
+     },
+     "peak": 3,
+     "weeks": 2
+    },
+    {
+     "rank": 9,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "sales": 12400
      },
-     "last_week": 4,
+     "last_week": 5,
      "movement": "↓",
      "totals": {
       "sales": 146600
@@ -1496,13 +1511,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 9200
      },
-     "last_week": 3,
+     "last_week": 4,
      "movement": "↓",
      "totals": {
       "sales": 106680
@@ -1512,34 +1527,19 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 9200
      },
-     "last_week": 5,
+     "last_week": 6,
      "movement": "↓",
      "totals": {
       "sales": 114920
      },
      "peak": 3,
      "weeks": 9
-    },
-    {
-     "rank": 11,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "sales": 7360
-     },
-     "last_week": 6,
-     "movement": "↓",
-     "totals": {
-      "sales": 21160
-     },
-     "peak": 6,
-     "weeks": 2
     },
     {
      "rank": 12,
@@ -1706,8 +1706,8 @@
      "metrics": {
       "sales": 7800
      },
-     "last_week": 8,
-     "movement": "↓",
+     "last_week": 9,
+     "movement": "0",
      "totals": {
       "sales": 154400
      },
@@ -1717,6 +1717,21 @@
     },
     {
      "rank": 10,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 6880
+     },
+     "last_week": 8,
+     "movement": "↓",
+     "totals": {
+      "sales": 57920
+     },
+     "peak": 3,
+     "weeks": 3
+    },
+    {
+     "rank": 11,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -1732,13 +1747,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 4600
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 119520
@@ -1747,13 +1762,13 @@
      "weeks": 10
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 9,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 110360
@@ -1761,21 +1776,6 @@
      "peak": 1,
      "weeks": 8,
      "weeks_at_1": 1
-    },
-    {
-     "rank": 13,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "sales": 3680
-     },
-     "last_week": 11,
-     "movement": "↓",
-     "totals": {
-      "sales": 24840
-     },
-     "peak": 6,
-     "weeks": 3
     },
     {
      "rank": 14,
@@ -1999,12 +1999,27 @@
     },
     {
      "rank": 14,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 3680
+     },
+     "last_week": 10,
+     "movement": "↓",
+     "totals": {
+      "sales": 61600
+     },
+     "peak": 3,
+     "weeks": 4
+    },
+    {
+     "rank": 15,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 2760
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 122280
@@ -2013,13 +2028,13 @@
      "weeks": 11
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 161400
@@ -2027,21 +2042,6 @@
      "peak": 1,
      "weeks": 8,
      "weeks_at_1": 1
-    },
-    {
-     "rank": 16,
-     "title": "Vai Passar Mal",
-     "artist": "Pabllo Vittar",
-     "metrics": {
-      "sales": 1840
-     },
-     "last_week": 13,
-     "movement": "↓",
-     "totals": {
-      "sales": 26680
-     },
-     "peak": 6,
-     "weeks": 4
     }
    ]
   },
@@ -2087,7 +2087,7 @@
      "metrics": {
       "sales": 44160
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "↑",
      "totals": {
       "sales": 205560
@@ -2271,13 +2271,28 @@
      "metrics": {
       "sales": 1840
      },
-     "last_week": 14,
-     "movement": "↓",
+     "last_week": 15,
+     "movement": "0",
      "totals": {
       "sales": 124120
      },
      "peak": 3,
      "weeks": 12
+    },
+    {
+     "rank": 16,
+     "title": "Vai Passar Mal",
+     "artist": "Pabllo Vittar",
+     "metrics": {
+      "sales": 1840
+     },
+     "last_week": 14,
+     "movement": "↓",
+     "totals": {
+      "sales": 63440
+     },
+     "peak": 3,
+     "weeks": 5
     }
    ]
   },
@@ -5711,13 +5726,13 @@
      "artist": "Pabllo Vittar",
      "movement": "RE",
      "last_week": null,
-     "peak": 4,
-     "weeks": 5,
+     "peak": 3,
+     "weeks": 6,
      "metrics": {
       "sales": 16000
      },
      "totals": {
-      "sales": 42680
+      "sales": 79440
      }
     },
     {
@@ -6365,12 +6380,12 @@
      "movement": "↑",
      "last_week": 4,
      "peak": 3,
-     "weeks": 6,
+     "weeks": 7,
      "metrics": {
       "sales": 8000
      },
      "totals": {
-      "sales": 50680
+      "sales": 87440
      }
     },
     {
@@ -7701,12 +7716,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 3,
-     "weeks": 7,
+     "weeks": 8,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 51680
+      "sales": 88440
      }
     },
     {
@@ -8059,12 +8074,12 @@
      "movement": "↑",
      "last_week": 32,
      "peak": 3,
-     "weeks": 8,
+     "weeks": 9,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 53680
+      "sales": 90440
      }
     },
     {
@@ -8368,12 +8383,12 @@
      "movement": "↑",
      "last_week": 22,
      "peak": 3,
-     "weeks": 9,
+     "weeks": 10,
      "metrics": {
       "sales": 5000
      },
      "totals": {
-      "sales": 58680
+      "sales": 95440
      }
     },
     {
@@ -8940,12 +8955,12 @@
      "movement": "↓",
      "last_week": 8,
      "peak": 3,
-     "weeks": 10,
+     "weeks": 11,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 62680
+      "sales": 99440
      }
     },
     {
@@ -9569,12 +9584,12 @@
      "movement": "↓",
      "last_week": 11,
      "peak": 3,
-     "weeks": 11,
+     "weeks": 12,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 66680
+      "sales": 103440
      }
     },
     {
@@ -10407,12 +10422,12 @@
      "movement": "↓",
      "last_week": 18,
      "peak": 3,
-     "weeks": 12,
+     "weeks": 13,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 68680
+      "sales": 105440
      }
     },
     {
@@ -11036,12 +11051,12 @@
      "movement": "↑",
      "last_week": 23,
      "peak": 3,
-     "weeks": 13,
+     "weeks": 14,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 70680
+      "sales": 107440
      }
     },
     {
@@ -11724,12 +11739,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 3,
-     "weeks": 14,
+     "weeks": 15,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 74680
+      "sales": 111440
      }
     },
     {
@@ -13871,12 +13886,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 3,
-     "weeks": 15,
+     "weeks": 16,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 78680
+      "sales": 115440
      }
     },
     {
@@ -15721,12 +15736,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 3,
-     "weeks": 16,
+     "weeks": 17,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 82680
+      "sales": 119440
      }
     },
     {
@@ -19791,12 +19806,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 3,
-     "weeks": 17,
+     "weeks": 18,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 86680
+      "sales": 123440
      }
     },
     {
@@ -21038,12 +21053,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 3,
-     "weeks": 18,
+     "weeks": 19,
      "metrics": {
       "sales": 14000
      },
      "totals": {
-      "sales": 100680
+      "sales": 137440
      }
     },
     {
