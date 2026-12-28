@@ -5979,8 +5979,9 @@
     },
     {
      "rank": 29,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
      "metrics": {
       "streams": 13240
      },
@@ -6200,24 +6201,24 @@
     },
     {
      "rank": 43,
-     "title": "Atmosphere",
-     "artist": "Bebe Rexha",
+     "title": "Befour",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
-      "streams": 9760
+      "streams": 9360
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 9760
+      "streams": 9360
      },
      "peak": 43,
      "weeks": 1
     },
     {
      "rank": 44,
-     "title": "Befour",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
+     "title": "Break Free",
+     "artist": "Ariana Grande & Zedd",
      "metrics": {
       "streams": 9360
      },
@@ -6231,21 +6232,6 @@
     },
     {
      "rank": 45,
-     "title": "Break Free",
-     "artist": "Ariana Grande & Zedd",
-     "metrics": {
-      "streams": 9360
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 9360
-     },
-     "peak": 45,
-     "weeks": 1
-    },
-    {
-     "rank": 46,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -6261,7 +6247,7 @@
      "weeks": 3
     },
     {
-     "rank": 47,
+     "rank": 46,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
      "metrics": {
@@ -6276,7 +6262,7 @@
      "weeks": 5
     },
     {
-     "rank": 48,
+     "rank": 47,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
      "metrics": {
@@ -6291,7 +6277,7 @@
      "weeks": 5
     },
     {
-     "rank": 49,
+     "rank": 48,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "album": "My Everything",
@@ -6303,11 +6289,11 @@
      "totals": {
       "streams": 8560
      },
-     "peak": 49,
+     "peak": 48,
      "weeks": 1
     },
     {
-     "rank": 50,
+     "rank": 49,
      "title": "Right There",
      "artist": "Ariana Grande & Big Sean",
      "metrics": {
@@ -6318,8 +6304,24 @@
      "totals": {
       "streams": 8200
      },
-     "peak": 50,
+     "peak": 49,
      "weeks": 1
+    },
+    {
+     "rank": 50,
+     "title": "Animal",
+     "artist": "Glee Cast",
+     "album": "Glee: The Music Presents the Warblers",
+     "metrics": {
+      "streams": 8200
+     },
+     "last_week": 44,
+     "movement": "↓",
+     "totals": {
+      "streams": 21080
+     },
+     "peak": 44,
+     "weeks": 3
     }
    ]
   },
@@ -6582,8 +6584,9 @@
     },
     {
      "rank": 17,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
      "metrics": {
       "streams": 20280
      },
@@ -6666,7 +6669,7 @@
      "metrics": {
       "streams": 17960
      },
-     "last_week": 44,
+     "last_week": 43,
      "movement": "↑",
      "totals": {
       "streams": 27320
@@ -6785,21 +6788,6 @@
     },
     {
      "rank": 30,
-     "title": "Atmosphere",
-     "artist": "Bebe Rexha",
-     "metrics": {
-      "streams": 14800
-     },
-     "last_week": 43,
-     "movement": "↑",
-     "totals": {
-      "streams": 24560
-     },
-     "peak": 30,
-     "weeks": 2
-    },
-    {
-     "rank": 31,
      "title": "Really Don't Care",
      "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
@@ -6814,7 +6802,7 @@
      "weeks": 4
     },
     {
-     "rank": 32,
+     "rank": 31,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "album": "Demi",
@@ -6830,7 +6818,7 @@
      "weeks": 4
     },
     {
-     "rank": 33,
+     "rank": 32,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -6838,15 +6826,15 @@
       "streams": 13640
      },
      "last_week": 33,
-     "movement": "0",
+     "movement": "↑",
      "totals": {
       "streams": 32000
      },
-     "peak": 33,
+     "peak": 32,
      "weeks": 3
     },
     {
-     "rank": 34,
+     "rank": 33,
      "title": "Hey Ma",
      "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
@@ -6857,26 +6845,26 @@
      "totals": {
       "streams": 13240
      },
-     "peak": 34,
+     "peak": 33,
      "weeks": 1
     },
     {
-     "rank": 35,
+     "rank": 34,
      "title": "Break Free",
      "artist": "Ariana Grande & Zedd",
      "metrics": {
       "streams": 12880
      },
-     "last_week": 45,
+     "last_week": 44,
      "movement": "↑",
      "totals": {
       "streams": 22240
      },
-     "peak": 35,
+     "peak": 34,
      "weeks": 2
     },
     {
-     "rank": 36,
+     "rank": 35,
      "title": "The Way",
      "artist": "Ariana Grande & Mac Miller",
      "metrics": {
@@ -6891,7 +6879,7 @@
      "weeks": 3
     },
     {
-     "rank": 37,
+     "rank": 36,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "album": "Yours Truly",
@@ -6903,11 +6891,11 @@
      "totals": {
       "streams": 30040
      },
-     "peak": 37,
+     "peak": 36,
      "weeks": 3
     },
     {
-     "rank": 38,
+     "rank": 37,
      "title": "BO$$",
      "artist": "Fifth Harmony",
      "album": "Reflection",
@@ -6919,13 +6907,29 @@
      "totals": {
       "streams": 28440
      },
-     "peak": 38,
+     "peak": 37,
      "weeks": 3
     },
     {
-     "rank": 39,
+     "rank": 38,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
+     "metrics": {
+      "streams": 11680
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 11680
+     },
+     "peak": 38,
+     "weeks": 1
+    },
+    {
+     "rank": 39,
+     "title": "She",
+     "artist": "ZAYN",
+     "album": "Mind of Mine",
      "metrics": {
       "streams": 11680
      },
@@ -6939,38 +6943,22 @@
     },
     {
      "rank": 40,
-     "title": "She",
-     "artist": "ZAYN",
-     "album": "Mind of Mine",
-     "metrics": {
-      "streams": 11680
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "streams": 11680
-     },
-     "peak": 40,
-     "weeks": 1
-    },
-    {
-     "rank": 41,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "album": "My Everything",
      "metrics": {
       "streams": 11680
      },
-     "last_week": 49,
+     "last_week": 48,
      "movement": "↑",
      "totals": {
       "streams": 20240
      },
-     "peak": 41,
+     "peak": 40,
      "weeks": 2
     },
     {
-     "rank": 42,
+     "rank": 41,
      "title": "Nêga",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -6986,7 +6974,7 @@
      "weeks": 5
     },
     {
-     "rank": 43,
+     "rank": 42,
      "title": "I Lied",
      "artist": "Fifth Harmony",
      "album": "7/27",
@@ -6998,11 +6986,11 @@
      "totals": {
       "streams": 11320
      },
-     "peak": 43,
+     "peak": 42,
      "weeks": 1
     },
     {
-     "rank": 44,
+     "rank": 43,
      "title": "Into You",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -7018,7 +7006,7 @@
      "weeks": 7
     },
     {
-     "rank": 45,
+     "rank": 44,
      "title": "Sim ou Não",
      "artist": "Anitta",
      "metrics": {
@@ -7029,11 +7017,11 @@
      "totals": {
       "streams": 10920
      },
-     "peak": 45,
+     "peak": 44,
      "weeks": 1
     },
     {
-     "rank": 46,
+     "rank": 45,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "album": "Dangerous Woman",
@@ -7049,7 +7037,7 @@
      "weeks": 9
     },
     {
-     "rank": 47,
+     "rank": 46,
      "title": "Drunk",
      "artist": "ZAYN",
      "album": "Mind of Mine",
@@ -7061,11 +7049,11 @@
      "totals": {
       "streams": 10520
      },
-     "peak": 47,
+     "peak": 46,
      "weeks": 1
     },
     {
-     "rank": 48,
+     "rank": 47,
      "title": "K.O.",
      "artist": "Pabllo Vittar",
      "album": "Vai Passar Mal",
@@ -7079,6 +7067,22 @@
      },
      "peak": 15,
      "weeks": 5
+    },
+    {
+     "rank": 48,
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
+     "metrics": {
+      "streams": 9760
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "streams": 9760
+     },
+     "peak": 48,
+     "weeks": 1
     },
     {
      "rank": 49,
@@ -7200,8 +7204,9 @@
     },
     {
      "rank": 6,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
      "metrics": {
       "streams": 32760
      },
@@ -7472,7 +7477,7 @@
      "metrics": {
       "streams": 20280
      },
-     "last_week": 34,
+     "last_week": 33,
      "movement": "↑",
      "totals": {
       "streams": 33520
@@ -7534,7 +7539,7 @@
      "metrics": {
       "streams": 17960
      },
-     "last_week": 43,
+     "last_week": 42,
      "movement": "↑",
      "totals": {
       "streams": 29280
@@ -7549,7 +7554,7 @@
      "metrics": {
       "streams": 17960
      },
-     "last_week": 39,
+     "last_week": 38,
      "movement": "↑",
      "totals": {
       "streams": 29640
@@ -7575,36 +7580,21 @@
     },
     {
      "rank": 30,
-     "title": "Atmosphere",
-     "artist": "Bebe Rexha",
-     "metrics": {
-      "streams": 17560
-     },
-     "last_week": 30,
-     "movement": "0",
-     "totals": {
-      "streams": 42120
-     },
-     "peak": 30,
-     "weeks": 3
-    },
-    {
-     "rank": 31,
      "title": "Sim ou Não",
      "artist": "Anitta",
      "metrics": {
       "streams": 16760
      },
-     "last_week": 45,
+     "last_week": 44,
      "movement": "↑",
      "totals": {
       "streams": 27680
      },
-     "peak": 31,
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 32,
+     "rank": 31,
      "title": "Problem",
      "artist": "Ariana Grande & Iggy Azalea",
      "metrics": {
@@ -7619,7 +7609,7 @@
      "weeks": 3
     },
     {
-     "rank": 33,
+     "rank": 32,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
@@ -7634,6 +7624,22 @@
      "weeks": 6
     },
     {
+     "rank": 33,
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
+     "metrics": {
+      "streams": 15200
+     },
+     "last_week": 48,
+     "movement": "↑",
+     "totals": {
+      "streams": 24960
+     },
+     "peak": 33,
+     "weeks": 2
+    },
+    {
      "rank": 34,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
@@ -7641,12 +7647,12 @@
      "metrics": {
       "streams": 14800
      },
-     "last_week": 33,
+     "last_week": 32,
      "movement": "↓",
      "totals": {
       "streams": 46800
      },
-     "peak": 33,
+     "peak": 32,
      "weeks": 4
     },
     {
@@ -7657,7 +7663,7 @@
      "metrics": {
       "streams": 14440
      },
-     "last_week": 40,
+     "last_week": 39,
      "movement": "↑",
      "totals": {
       "streams": 26120
@@ -7688,12 +7694,12 @@
      "metrics": {
       "streams": 14040
      },
-     "last_week": 35,
+     "last_week": 34,
      "movement": "↓",
      "totals": {
       "streams": 36280
      },
-     "peak": 35,
+     "peak": 34,
      "weeks": 3
     },
     {
@@ -7720,12 +7726,12 @@
      "metrics": {
       "streams": 13640
      },
-     "last_week": 37,
+     "last_week": 36,
      "movement": "↓",
      "totals": {
       "streams": 43680
      },
-     "peak": 37,
+     "peak": 36,
      "weeks": 4
     },
     {
@@ -7752,7 +7758,7 @@
      "metrics": {
       "streams": 13240
      },
-     "last_week": 47,
+     "last_week": 46,
      "movement": "↑",
      "totals": {
       "streams": 23760
@@ -7768,12 +7774,12 @@
      "metrics": {
       "streams": 13240
      },
-     "last_week": 38,
+     "last_week": 37,
      "movement": "↓",
      "totals": {
       "streams": 41680
      },
-     "peak": 38,
+     "peak": 37,
      "weeks": 4
     },
     {
@@ -7784,12 +7790,12 @@
      "metrics": {
       "streams": 12880
      },
-     "last_week": 41,
+     "last_week": 40,
      "movement": "↓",
      "totals": {
       "streams": 33120
      },
-     "peak": 41,
+     "peak": 40,
      "weeks": 3
     },
     {
@@ -7975,8 +7981,9 @@
     },
     {
      "rank": 5,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
      "metrics": {
       "streams": 44440
      },
@@ -8248,7 +8255,7 @@
      "metrics": {
       "streams": 19880
      },
-     "last_week": 33,
+     "last_week": 32,
      "movement": "↑",
      "totals": {
       "streams": 136440
@@ -8258,21 +8265,37 @@
     },
     {
      "rank": 23,
-     "title": "Sim ou Não",
-     "artist": "Anitta",
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
      "metrics": {
       "streams": 19880
      },
-     "last_week": 31,
+     "last_week": 33,
      "movement": "↑",
      "totals": {
-      "streams": 47560
+      "streams": 44840
      },
      "peak": 23,
      "weeks": 3
     },
     {
      "rank": 24,
+     "title": "Sim ou Não",
+     "artist": "Anitta",
+     "metrics": {
+      "streams": 19880
+     },
+     "last_week": 30,
+     "movement": "↑",
+     "totals": {
+      "streams": 47560
+     },
+     "peak": 24,
+     "weeks": 3
+    },
+    {
+     "rank": 25,
      "title": "Stigma",
      "artist": "BTS",
      "album": "YOU NEVER WALK ALONE",
@@ -8284,23 +8307,8 @@
      "totals": {
       "streams": 33560
      },
-     "peak": 24,
-     "weeks": 2
-    },
-    {
-     "rank": 25,
-     "title": "Atmosphere",
-     "artist": "Bebe Rexha",
-     "metrics": {
-      "streams": 19120
-     },
-     "last_week": 30,
-     "movement": "↑",
-     "totals": {
-      "streams": 61240
-     },
      "peak": 25,
-     "weeks": 4
+     "weeks": 2
     },
     {
      "rank": 26,
@@ -8357,7 +8365,7 @@
      "metrics": {
       "streams": 17560
      },
-     "last_week": 32,
+     "last_week": 31,
      "movement": "↑",
      "totals": {
       "streams": 60440
@@ -8818,8 +8826,9 @@
     },
     {
      "rank": 8,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
      "metrics": {
       "streams": 37440
      },
@@ -9091,12 +9100,12 @@
      "metrics": {
       "streams": 21440
      },
-     "last_week": 24,
-     "movement": "↓",
+     "last_week": 25,
+     "movement": "0",
      "totals": {
       "streams": 55000
      },
-     "peak": 24,
+     "peak": 25,
      "weeks": 3
     },
     {
@@ -9106,12 +9115,12 @@
      "metrics": {
       "streams": 21440
      },
-     "last_week": 23,
+     "last_week": 24,
      "movement": "↓",
      "totals": {
       "streams": 69000
      },
-     "peak": 23,
+     "peak": 24,
      "weeks": 4
     },
     {
@@ -9436,6 +9445,22 @@
     },
     {
      "rank": 47,
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
+     "metrics": {
+      "streams": 14800
+     },
+     "last_week": 23,
+     "movement": "↓",
+     "totals": {
+      "streams": 59640
+     },
+     "peak": 23,
+     "weeks": 4
+    },
+    {
+     "rank": 48,
      "title": "Gotta Be You",
      "artist": "One Direction",
      "album": "Up All Night",
@@ -9447,11 +9472,11 @@
      "totals": {
       "streams": 14440
      },
-     "peak": 47,
+     "peak": 48,
      "weeks": 1
     },
     {
-     "rank": 48,
+     "rank": 49,
      "title": "Hotter Than Hell",
      "artist": "Dua Lipa",
      "album": "Dua Lipa",
@@ -9463,11 +9488,11 @@
      "totals": {
       "streams": 14040
      },
-     "peak": 48,
+     "peak": 49,
      "weeks": 1
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "Brilha La Luna",
      "artist": "Rouge",
      "album": "C' est La Vie",
@@ -9480,22 +9505,6 @@
       "streams": 26920
      },
      "peak": 45,
-     "weeks": 2
-    },
-    {
-     "rank": 50,
-     "title": "Salute",
-     "artist": "Little Mix",
-     "album": "Salute",
-     "metrics": {
-      "streams": 14040
-     },
-     "last_week": 46,
-     "movement": "↓",
-     "totals": {
-      "streams": 26920
-     },
-     "peak": 46,
      "weeks": 2
     }
    ]
@@ -9649,8 +9658,9 @@
     },
     {
      "rank": 10,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
      "metrics": {
       "streams": 33520
      },
@@ -10228,7 +10238,7 @@
      "metrics": {
       "streams": 16360
      },
-     "last_week": 48,
+     "last_week": 49,
      "movement": "↑",
      "totals": {
       "streams": 30400
@@ -10244,8 +10254,8 @@
      "metrics": {
       "streams": 16000
      },
-     "last_week": 47,
-     "movement": "0",
+     "last_week": 48,
+     "movement": "↑",
      "totals": {
       "streams": 30440
      },
@@ -10623,8 +10633,9 @@
     },
     {
      "rank": 21,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
+     "album": "All Your Fault: Pt. 1",
      "metrics": {
       "streams": 22600
      },
@@ -11879,7 +11890,7 @@
      "totals": {
       "streams": 61240
      },
-     "peak": 33,
+     "peak": 32,
      "weeks": 5
     },
     {
@@ -12600,7 +12611,7 @@
      "totals": {
       "streams": 76840
      },
-     "peak": 33,
+     "peak": 32,
      "weeks": 6
     },
     {
@@ -13321,7 +13332,7 @@
      "totals": {
       "streams": 92840
      },
-     "peak": 33,
+     "peak": 32,
      "weeks": 7
     },
     {
@@ -14051,7 +14062,7 @@
      "totals": {
       "streams": 108840
      },
-     "peak": 33,
+     "peak": 32,
      "weeks": 8
     },
     {

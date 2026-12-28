@@ -5290,7 +5290,7 @@
     },
     {
      "rank": 4,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 6800
@@ -5382,23 +5382,23 @@
     },
     {
      "rank": 10,
-     "title": "Atmosphere",
-     "artist": "Bebe Rexha",
+     "title": "Befour",
+     "artist": "ZAYN",
      "metrics": {
-      "sales": 5000
+      "sales": 4800
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 5000
+      "sales": 4800
      },
      "peak": 10,
      "weeks": 1
     },
     {
      "rank": 11,
-     "title": "Befour",
-     "artist": "ZAYN",
+     "title": "Break Free",
+     "artist": "Ariana Grande & Zedd",
      "metrics": {
       "sales": 4800
      },
@@ -5412,21 +5412,6 @@
     },
     {
      "rank": 12,
-     "title": "Break Free",
-     "artist": "Ariana Grande & Zedd",
-     "metrics": {
-      "sales": 4800
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "sales": 4800
-     },
-     "peak": 12,
-     "weeks": 1
-    },
-    {
-     "rank": 13,
      "title": "All in My Head (Flex)",
      "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
@@ -5442,7 +5427,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 14,
+     "rank": 13,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "metrics": {
@@ -5453,11 +5438,11 @@
      "totals": {
       "sales": 4400
      },
-     "peak": 14,
+     "peak": 13,
      "weeks": 1
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "She",
      "artist": "ZAYN",
      "metrics": {
@@ -5468,11 +5453,11 @@
      "totals": {
       "sales": 4000
      },
-     "peak": 15,
+     "peak": 14,
      "weeks": 1
     },
     {
-     "rank": 16,
+     "rank": 15,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
@@ -5487,9 +5472,24 @@
      "weeks": 7
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "Drunk",
      "artist": "ZAYN",
+     "metrics": {
+      "sales": 3600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 3600
+     },
+     "peak": 16,
+     "weeks": 1
+    },
+    {
+     "rank": 17,
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
      "metrics": {
       "sales": 3600
      },
@@ -5759,6 +5759,21 @@
     },
     {
      "rank": 35,
+     "title": "Bad Bitch",
+     "artist": "Bebe Rexha & Ty Dolla $ign",
+     "metrics": {
+      "sales": 1600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 1600
+     },
+     "peak": 35,
+     "weeks": 1
+    },
+    {
+     "rank": 36,
      "title": "Company",
      "artist": "Justin Bieber",
      "metrics": {
@@ -5774,7 +5789,52 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 36,
+     "rank": 37,
+     "title": "F.F.F.",
+     "artist": "Bebe Rexha & G-Eazy",
+     "metrics": {
+      "sales": 1600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 1600
+     },
+     "peak": 37,
+     "weeks": 1
+    },
+    {
+     "rank": 38,
+     "title": "Gateway Drug",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 1600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 1600
+     },
+     "peak": 38,
+     "weeks": 1
+    },
+    {
+     "rank": 39,
+     "title": "Small Doses",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 1600
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 1600
+     },
+     "peak": 39,
+     "weeks": 1
+    },
+    {
+     "rank": 40,
      "title": "The Way",
      "artist": "Ariana Grande & Mac Miller",
      "metrics": {
@@ -5789,7 +5849,7 @@
      "weeks": 2
     },
     {
-     "rank": 37,
+     "rank": 41,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "metrics": {
@@ -5804,7 +5864,7 @@
      "weeks": 3
     },
     {
-     "rank": 38,
+     "rank": 42,
      "title": "Right There",
      "artist": "Ariana Grande & Big Sean",
      "metrics": {
@@ -5819,7 +5879,7 @@
      "weeks": 2
     },
     {
-     "rank": 39,
+     "rank": 43,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "metrics": {
@@ -5834,7 +5894,7 @@
      "weeks": 3
     },
     {
-     "rank": 40,
+     "rank": 44,
      "title": "K.O.",
      "artist": "Pabllo Vittar",
      "metrics": {
@@ -5849,7 +5909,7 @@
      "weeks": 4
     },
     {
-     "rank": 41,
+     "rank": 45,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "metrics": {
@@ -5864,7 +5924,7 @@
      "weeks": 3
     },
     {
-     "rank": 42,
+     "rank": 46,
      "title": "Nêga",
      "artist": "Pabllo Vittar",
      "metrics": {
@@ -5879,7 +5939,7 @@
      "weeks": 4
     },
     {
-     "rank": 43,
+     "rank": 47,
      "title": "Really Don't Care",
      "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
@@ -5894,7 +5954,7 @@
      "weeks": 3
     },
     {
-     "rank": 44,
+     "rank": 48,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
@@ -5909,7 +5969,7 @@
      "weeks": 5
     },
     {
-     "rank": 45,
+     "rank": 49,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "metrics": {
@@ -5924,7 +5984,7 @@
      "weeks": 3
     },
     {
-     "rank": 46,
+     "rank": 50,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "metrics": {
@@ -5936,51 +5996,6 @@
       "sales": 4800
      },
      "peak": 21,
-     "weeks": 3
-    },
-    {
-     "rank": 47,
-     "title": "Perfect",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "sales": 600
-     },
-     "last_week": 35,
-     "movement": "↓",
-     "totals": {
-      "sales": 13800
-     },
-     "peak": 4,
-     "weeks": 5
-    },
-    {
-     "rank": 48,
-     "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes & Adam Levine",
-     "metrics": {
-      "sales": 600
-     },
-     "last_week": 32,
-     "movement": "↓",
-     "totals": {
-      "sales": 8800
-     },
-     "peak": 9,
-     "weeks": 4
-    },
-    {
-     "rank": 49,
-     "title": "Teenage Dream",
-     "artist": "Glee Cast",
-     "metrics": {
-      "sales": 600
-     },
-     "last_week": 27,
-     "movement": "↓",
-     "totals": {
-      "sales": 7200
-     },
-     "peak": 13,
      "weeks": 3
     }
    ]
@@ -6207,12 +6222,12 @@
      "metrics": {
       "sales": 4400
      },
-     "last_week": 11,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 9200
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 2
     },
     {
@@ -6247,7 +6262,7 @@
     },
     {
      "rank": 18,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 3600
@@ -6328,7 +6343,7 @@
      "metrics": {
       "sales": 2800
      },
-     "last_week": 13,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 37400
@@ -6369,21 +6384,6 @@
     },
     {
      "rank": 26,
-     "title": "Atmosphere",
-     "artist": "Bebe Rexha",
-     "metrics": {
-      "sales": 2600
-     },
-     "last_week": 10,
-     "movement": "↓",
-     "totals": {
-      "sales": 7600
-     },
-     "peak": 10,
-     "weeks": 2
-    },
-    {
-     "rank": 27,
      "title": "Bad Things (with Camila Cabello)",
      "artist": "mgk & Camila Cabello",
      "metrics": {
@@ -6398,7 +6398,7 @@
      "weeks": 12
     },
     {
-     "rank": 28,
+     "rank": 27,
      "title": "Problem",
      "artist": "Ariana Grande & Iggy Azalea",
      "metrics": {
@@ -6413,7 +6413,7 @@
      "weeks": 2
     },
     {
-     "rank": 29,
+     "rank": 28,
      "title": "Love Yourself",
      "artist": "Justin Bieber",
      "metrics": {
@@ -6429,28 +6429,28 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 30,
+     "rank": 29,
      "title": "She",
      "artist": "ZAYN",
      "metrics": {
       "sales": 2000
      },
-     "last_week": 15,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "sales": 6000
      },
-     "peak": 15,
+     "peak": 14,
      "weeks": 2
     },
     {
-     "rank": 31,
+     "rank": 30,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "sales": 2000
      },
-     "last_week": 16,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "sales": 23600
@@ -6459,7 +6459,7 @@
      "weeks": 8
     },
     {
-     "rank": 32,
+     "rank": 31,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -6474,37 +6474,37 @@
      "weeks": 7
     },
     {
-     "rank": 33,
+     "rank": 32,
      "title": "Break Free",
      "artist": "Ariana Grande & Zedd",
      "metrics": {
       "sales": 1800
      },
-     "last_week": 12,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 6600
      },
-     "peak": 12,
+     "peak": 11,
      "weeks": 2
     },
     {
-     "rank": 34,
+     "rank": 33,
      "title": "Drunk",
      "artist": "ZAYN",
      "metrics": {
       "sales": 1800
      },
-     "last_week": 17,
+     "last_week": 16,
      "movement": "↓",
      "totals": {
       "sales": 5400
      },
-     "peak": 17,
+     "peak": 16,
      "weeks": 2
     },
     {
-     "rank": 35,
+     "rank": 34,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "metrics": {
@@ -6519,22 +6519,22 @@
      "weeks": 8
     },
     {
-     "rank": 36,
+     "rank": 35,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "metrics": {
       "sales": 1600
      },
-     "last_week": 14,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "sales": 6000
      },
-     "peak": 14,
+     "peak": 13,
      "weeks": 2
     },
     {
-     "rank": 37,
+     "rank": 36,
      "title": "Wrong",
      "artist": "ZAYN & Kehlani",
      "metrics": {
@@ -6549,7 +6549,7 @@
      "weeks": 2
     },
     {
-     "rank": 38,
+     "rank": 37,
      "title": "Brave Honest Beautiful",
      "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
@@ -6562,6 +6562,21 @@
      },
      "peak": 11,
      "weeks": 3
+    },
+    {
+     "rank": 38,
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 1400
+     },
+     "last_week": 17,
+     "movement": "↓",
+     "totals": {
+      "sales": 5000
+     },
+     "peak": 17,
+     "weeks": 2
     },
     {
      "rank": 39,
@@ -6690,7 +6705,7 @@
      "metrics": {
       "sales": 800
      },
-     "last_week": 35,
+     "last_week": 36,
      "movement": "↓",
      "totals": {
       "sales": 48200
@@ -6701,33 +6716,48 @@
     },
     {
      "rank": 48,
-     "title": "When I Grow Up",
-     "artist": "The Pussycat Dolls",
+     "title": "F.F.F.",
+     "artist": "Bebe Rexha & G-Eazy",
      "metrics": {
       "sales": 800
      },
      "last_week": 37,
      "movement": "↓",
      "totals": {
+      "sales": 2400
+     },
+     "peak": 37,
+     "weeks": 2
+    },
+    {
+     "rank": 49,
+     "title": "Small Doses",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 800
+     },
+     "last_week": 39,
+     "movement": "↓",
+     "totals": {
+      "sales": 2400
+     },
+     "peak": 39,
+     "weeks": 2
+    },
+    {
+     "rank": 50,
+     "title": "When I Grow Up",
+     "artist": "The Pussycat Dolls",
+     "metrics": {
+      "sales": 800
+     },
+     "last_week": 41,
+     "movement": "↓",
+     "totals": {
       "sales": 10200
      },
      "peak": 11,
      "weeks": 4
-    },
-    {
-     "rank": 49,
-     "title": "The Way",
-     "artist": "Ariana Grande & Mac Miller",
-     "metrics": {
-      "sales": 600
-     },
-     "last_week": 36,
-     "movement": "↓",
-     "totals": {
-      "sales": 6600
-     },
-     "peak": 13,
-     "weeks": 3
     }
    ]
   },
@@ -6828,7 +6858,7 @@
     },
     {
      "rank": 7,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 6400
@@ -7018,7 +7048,7 @@
      "totals": {
       "sales": 14200
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 3
     },
     {
@@ -7413,6 +7443,21 @@
     },
     {
      "rank": 46,
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 2800
+     },
+     "last_week": 38,
+     "movement": "↓",
+     "totals": {
+      "sales": 7800
+     },
+     "peak": 17,
+     "weeks": 3
+    },
+    {
+     "rank": 47,
      "title": "Me Faz Feliz",
      "artist": "Rouge",
      "metrics": {
@@ -7423,11 +7468,11 @@
      "totals": {
       "sales": 2800
      },
-     "peak": 46,
+     "peak": 47,
      "weeks": 1
     },
     {
-     "rank": 47,
+     "rank": 48,
      "title": "Towers",
      "artist": "Little Mix",
      "metrics": {
@@ -7438,11 +7483,11 @@
      "totals": {
       "sales": 2600
      },
-     "peak": 47,
+     "peak": 48,
      "weeks": 1
     },
     {
-     "rank": 48,
+     "rank": 49,
      "title": "Work from Home",
      "artist": "Fifth Harmony & Ty Dolla $ign",
      "metrics": {
@@ -7458,7 +7503,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "All in My Head (Flex)",
      "artist": "Fifth Harmony & Fetty Wap",
      "metrics": {
@@ -7472,21 +7517,6 @@
      "peak": 1,
      "weeks": 8,
      "weeks_at_1": 1
-    },
-    {
-     "rank": 50,
-     "title": "Dangerous Woman",
-     "artist": "Ariana Grande",
-     "metrics": {
-      "sales": 2200
-     },
-     "last_week": 9,
-     "movement": "↓",
-     "totals": {
-      "sales": 27200
-     },
-     "peak": 3,
-     "weeks": 8
     }
    ]
   },
@@ -7646,7 +7676,7 @@
     },
     {
      "rank": 11,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 6000
@@ -7777,7 +7807,7 @@
      "totals": {
       "sales": 19400
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 4
     },
     {
@@ -8202,6 +8232,21 @@
     },
     {
      "rank": 48,
+     "title": "I Got You",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 2400
+     },
+     "last_week": 46,
+     "movement": "↓",
+     "totals": {
+      "sales": 10200
+     },
+     "peak": 17,
+     "weeks": 4
+    },
+    {
+     "rank": 49,
      "title": "I Want",
      "artist": "One Direction",
      "metrics": {
@@ -8216,7 +8261,7 @@
      "weeks": 2
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "Miss Movin' On",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -8229,21 +8274,6 @@
      },
      "peak": 8,
      "weeks": 2
-    },
-    {
-     "rank": 50,
-     "title": "Beautiful Corruption",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "sales": 2200
-     },
-     "last_week": 44,
-     "movement": "↓",
-     "totals": {
-      "sales": 21200
-     },
-     "peak": 8,
-     "weeks": 6
     }
    ]
   },
@@ -8490,7 +8520,7 @@
      "totals": {
       "sales": 23400
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 5
     },
     {
@@ -8601,7 +8631,7 @@
     },
     {
      "rank": 24,
-     "title": "All Your Fault",
+     "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 3200
@@ -8876,7 +8906,7 @@
      "metrics": {
       "sales": 2200
      },
-     "last_week": 48,
+     "last_week": 49,
      "movement": "↑",
      "totals": {
       "sales": 8600
@@ -9668,10 +9698,10 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 17000
+      "sales": 16400
      },
      "peak": 4,
-     "weeks": 6
+     "weeks": 5
     },
     {
      "rank": 45,
@@ -9730,7 +9760,7 @@
      "totals": {
       "sales": 26200
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 6
     },
     {
@@ -9961,10 +9991,10 @@
      "last_week": 44,
      "movement": "↑",
      "totals": {
-      "sales": 22600
+      "sales": 22000
      },
      "peak": 4,
-     "weeks": 7
+     "weeks": 6
     },
     {
      "rank": 14,
@@ -10279,7 +10309,7 @@
      "totals": {
       "sales": 28800
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 7
     },
     {
@@ -10947,10 +10977,10 @@
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "sales": 25600
+      "sales": 25000
      },
      "peak": 4,
-     "weeks": 8
+     "weeks": 7
     },
     {
      "rank": 29,
@@ -11159,7 +11189,7 @@
      "totals": {
       "sales": 30200
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 8
     },
     {
@@ -11903,10 +11933,10 @@
      "last_week": 28,
      "movement": "↓",
      "totals": {
-      "sales": 27200
+      "sales": 26600
      },
      "peak": 4,
-     "weeks": 9
+     "weeks": 8
     },
     {
      "rank": 42,
@@ -11980,7 +12010,7 @@
      "totals": {
       "sales": 31000
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 9
     },
     {
@@ -12712,7 +12742,7 @@
      "totals": {
       "sales": 31800
      },
-     "peak": 11,
+     "peak": 10,
      "weeks": 10
     },
     {
@@ -12742,7 +12772,7 @@
      "totals": {
       "sales": 6200
      },
-     "peak": 17,
+     "peak": 16,
      "weeks": 3
     },
     {
@@ -13006,10 +13036,10 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 33600
+      "sales": 31400
      },
      "peak": 3,
-     "weeks": 9
+     "weeks": 8
     },
     {
      "rank": 14,
@@ -14129,10 +14159,10 @@
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "sales": 36000
+      "sales": 33800
      },
      "peak": 3,
-     "weeks": 10
+     "weeks": 9
     },
     {
      "rank": 38,
@@ -15027,10 +15057,10 @@
      "last_week": 37,
      "movement": "↓",
      "totals": {
-      "sales": 37000
+      "sales": 34800
      },
      "peak": 3,
-     "weeks": 11
+     "weeks": 10
     },
     {
      "rank": 47,
@@ -16274,7 +16304,7 @@
      "artist": "ZAYN",
      "movement": "RE",
      "last_week": null,
-     "peak": 11,
+     "peak": 10,
      "weeks": 11,
      "metrics": {
       "sales": 4000
@@ -16289,7 +16319,7 @@
      "artist": "ZAYN",
      "movement": "RE",
      "last_week": null,
-     "peak": 17,
+     "peak": 16,
      "weeks": 4,
      "metrics": {
       "sales": 4000
@@ -16319,7 +16349,7 @@
      "artist": "ZAYN",
      "movement": "RE",
      "last_week": null,
-     "peak": 15,
+     "peak": 14,
      "weeks": 3,
      "metrics": {
       "sales": 4000
@@ -17879,7 +17909,7 @@
      "artist": "ZAYN",
      "movement": "RE",
      "last_week": null,
-     "peak": 15,
+     "peak": 14,
      "weeks": 4,
      "metrics": {
       "sales": 1000
@@ -18612,12 +18642,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 4,
-     "weeks": 10,
+     "weeks": 9,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 29200
+      "sales": 28600
      }
     },
     {
@@ -19326,7 +19356,7 @@
      "artist": "ZAYN",
      "movement": "RE",
      "last_week": null,
-     "peak": 17,
+     "peak": 16,
      "weeks": 5,
      "metrics": {
       "sales": 2000
@@ -33119,12 +33149,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 4,
-     "weeks": 11,
+     "weeks": 10,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 31200
+      "sales": 30600
      }
     },
     {
@@ -33984,12 +34014,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 3,
-     "weeks": 12,
+     "weeks": 11,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 39000
+      "sales": 36800
      }
     },
     {
@@ -36637,12 +36667,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 3,
-     "weeks": 13,
+     "weeks": 12,
      "metrics": {
       "sales": 5000
      },
      "totals": {
-      "sales": 44000
+      "sales": 41800
      }
     },
     {
