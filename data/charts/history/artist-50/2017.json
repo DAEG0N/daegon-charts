@@ -13,14 +13,14 @@
      "artist": "Fifth Harmony",
      "metrics": {
       "songs_points": 55.0,
-      "albums_points": 28.8,
+      "albums_points": 28.2,
       "radio_points": 10.0
      },
-     "points": 93.8,
+     "points": 93.2,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 93.8
+      "points": 93.2
      },
      "peak": 1,
      "weeks": 1,
@@ -31,14 +31,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 50.5,
-      "albums_points": 28.9,
+      "albums_points": 28.2,
       "radio_points": 8.5
      },
-     "points": 87.9,
+     "points": 87.2,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 87.9
+      "points": 87.2
      },
      "peak": 2,
      "weeks": 1
@@ -99,14 +99,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 10.8,
-      "albums_points": 9.1,
+      "albums_points": 9.3,
       "radio_points": 3.8
      },
-     "points": 23.7,
+     "points": 23.8,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 23.7
+      "points": 23.8
      },
      "peak": 6,
      "weeks": 1
@@ -116,7 +116,7 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 10.0,
-      "albums_points": 5.1,
+      "albums_points": 5.2,
       "radio_points": 3.5
      },
      "points": 18.6,
@@ -223,14 +223,14 @@
      "artist": "Fifth Harmony",
      "metrics": {
       "songs_points": 55.0,
-      "albums_points": 31.2,
+      "albums_points": 30.4,
       "radio_points": 8.7
      },
-     "points": 95.0,
+     "points": 94.1,
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 188.8
+      "points": 187.3
      },
      "peak": 1,
      "weeks": 2,
@@ -248,7 +248,7 @@
      "last_week": 6,
      "movement": "▲",
      "totals": {
-      "points": 114.8
+      "points": 114.9
      },
      "peak": 2,
      "weeks": 2
@@ -258,14 +258,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 39.7,
-      "albums_points": 23.1,
+      "albums_points": 22.2,
       "radio_points": 5.7
      },
-     "points": 68.4,
+     "points": 67.5,
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 156.3
+      "points": 154.7
      },
      "peak": 2,
      "weeks": 2
@@ -275,14 +275,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 29.6,
-      "albums_points": 27.3,
+      "albums_points": 26.5,
       "radio_points": 5.0
      },
-     "points": 61.9,
+     "points": 61.1,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 143.3
+      "points": 142.5
      },
      "peak": 3,
      "weeks": 2
@@ -326,7 +326,7 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 9.4,
-      "albums_points": 4.0,
+      "albums_points": 3.9,
       "radio_points": 2.3
      },
      "points": 15.7,
@@ -343,7 +343,7 @@
      "artist": "Chiquititas",
      "metrics": {
       "songs_points": 6.2,
-      "albums_points": 4.5,
+      "albums_points": 4.6,
       "radio_points": 1.2
      },
      "points": 11.9,
@@ -363,11 +363,11 @@
       "albums_points": 2.8,
       "radio_points": 1.3
      },
-     "points": 9.7,
+     "points": 9.6,
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "points": 21.6
+      "points": 21.5
      },
      "peak": 9,
      "weeks": 2
@@ -440,7 +440,7 @@
      "last_week": 2,
      "movement": "▲",
      "totals": {
-      "points": 214.8
+      "points": 214.9
      },
      "peak": 1,
      "weeks": 3,
@@ -454,11 +454,11 @@
       "albums_points": 33.9,
       "radio_points": 5.9
      },
-     "points": 86.8,
+     "points": 86.9,
      "last_week": 3,
      "movement": "▲",
      "totals": {
-      "points": 243.1
+      "points": 241.6
      },
      "peak": 2,
      "weeks": 3
@@ -468,14 +468,14 @@
      "artist": "Fifth Harmony",
      "metrics": {
       "songs_points": 51.6,
-      "albums_points": 26.8,
+      "albums_points": 26.5,
       "radio_points": 7.6
      },
-     "points": 86.0,
+     "points": 85.7,
      "last_week": 1,
      "movement": "▼",
      "totals": {
-      "points": 274.8
+      "points": 273
      },
      "peak": 1,
      "weeks": 3,
@@ -486,14 +486,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 21.5,
-      "albums_points": 22.7,
+      "albums_points": 22.3,
       "radio_points": 3.0
      },
-     "points": 47.3,
+     "points": 46.8,
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "points": 190.6
+      "points": 189.3
      },
      "peak": 3,
      "weeks": 3
@@ -537,14 +537,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 9.1,
-      "albums_points": 4.7,
+      "albums_points": 4.2,
       "radio_points": 1.6
      },
-     "points": 15.4,
+     "points": 14.9,
      "last_week": 7,
      "movement": "0",
      "totals": {
-      "points": 49.7
+      "points": 49.2
      },
      "peak": 7,
      "weeks": 3
@@ -554,14 +554,14 @@
      "artist": "Chiquititas",
      "metrics": {
       "songs_points": 7.0,
-      "albums_points": 4.1,
+      "albums_points": 4.6,
       "radio_points": 1.2
      },
-     "points": 12.4,
+     "points": 12.8,
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "points": 24.3
+      "points": 24.7
      },
      "peak": 8,
      "weeks": 2
@@ -574,11 +574,11 @@
       "albums_points": 2.7,
       "radio_points": 0.9
      },
-     "points": 8.5,
+     "points": 8.4,
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "points": 30.1
+      "points": 29.9
      },
      "peak": 9,
      "weeks": 3
@@ -651,7 +651,7 @@
      "last_week": 3,
      "movement": "▲",
      "totals": {
-      "points": 374.8
+      "points": 373
      },
      "peak": 1,
      "weeks": 4,
@@ -662,14 +662,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 50.7,
-      "albums_points": 25.1,
+      "albums_points": 22.2,
       "radio_points": 10.0
      },
-     "points": 85.8,
+     "points": 83.0,
      "last_week": 1,
      "movement": "▼",
      "totals": {
-      "points": 300.6
+      "points": 297.9
      },
      "peak": 1,
      "weeks": 4,
@@ -680,14 +680,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 31.8,
-      "albums_points": 18.0,
+      "albums_points": 17.8,
       "radio_points": 5.8
      },
-     "points": 55.7,
+     "points": 55.4,
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 298.8
+      "points": 297
      },
      "peak": 2,
      "weeks": 4
@@ -697,14 +697,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 12.3,
-      "albums_points": 33.8,
+      "albums_points": 34.9,
       "radio_points": 1.7
      },
-     "points": 47.8,
+     "points": 48.9,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 47.8
+      "points": 48.9
      },
      "peak": 4,
      "weeks": 1
@@ -714,14 +714,14 @@
      "artist": "Melanie Martinez",
      "metrics": {
       "songs_points": 7.9,
-      "albums_points": 22.1,
+      "albums_points": 25.2,
       "radio_points": 1.1
      },
-     "points": 31.2,
+     "points": 34.3,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 31.2
+      "points": 34.3
      },
      "peak": 5,
      "weeks": 1
@@ -765,14 +765,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 13.1,
-      "albums_points": 13.3,
+      "albums_points": 12.9,
       "radio_points": 2.3
      },
-     "points": 28.7,
+     "points": 28.3,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 219.3
+      "points": 217.6
      },
      "peak": 3,
      "weeks": 4
@@ -785,11 +785,11 @@
       "albums_points": 7.4,
       "radio_points": 1.9
      },
-     "points": 20.1,
+     "points": 20.0,
      "last_week": 7,
      "movement": "▼",
      "totals": {
-      "points": 69.8
+      "points": 69.2
      },
      "peak": 7,
      "weeks": 4
@@ -802,11 +802,11 @@
       "albums_points": 2.5,
       "radio_points": 1.3
      },
-     "points": 10.6,
+     "points": 10.5,
      "last_week": 8,
      "movement": "▼",
      "totals": {
-      "points": 34.9
+      "points": 35.2
      },
      "peak": 8,
      "weeks": 3
@@ -816,14 +816,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 4.4,
-      "albums_points": 3.5,
+      "albums_points": 3.6,
       "radio_points": 0.6
      },
-     "points": 8.5,
+     "points": 8.6,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 8.5
+      "points": 8.6
      },
      "peak": 11,
      "weeks": 1
@@ -833,14 +833,14 @@
      "artist": "Demi Lovato",
      "metrics": {
       "songs_points": 4.7,
-      "albums_points": 2.0,
+      "albums_points": 1.9,
       "radio_points": 0.8
      },
-     "points": 7.5,
+     "points": 7.4,
      "last_week": 9,
      "movement": "▼",
      "totals": {
-      "points": 37.6
+      "points": 37.3
      },
      "peak": 9,
      "weeks": 4
@@ -964,7 +964,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 474.8
+      "points": 473
      },
      "peak": 1,
      "weeks": 5,
@@ -975,14 +975,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 44.0,
-      "albums_points": 21.1,
+      "albums_points": 18.6,
       "radio_points": 8.1
      },
-     "points": 73.3,
+     "points": 70.8,
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 373.9
+      "points": 368.7
      },
      "peak": 1,
      "weeks": 5,
@@ -993,14 +993,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 20.7,
-      "albums_points": 10.2,
+      "albums_points": 10.0,
       "radio_points": 3.7
      },
-     "points": 34.6,
+     "points": 34.4,
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "points": 333.4
+      "points": 331.4
      },
      "peak": 2,
      "weeks": 5
@@ -1017,7 +1017,7 @@
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "points": 76.6
+      "points": 77.7
      },
      "peak": 4,
      "weeks": 2
@@ -1061,14 +1061,14 @@
      "artist": "Melanie Martinez",
      "metrics": {
       "songs_points": 9.1,
-      "albums_points": 14.9,
+      "albums_points": 14.8,
       "radio_points": 1.4
      },
-     "points": 25.3,
+     "points": 25.2,
      "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 56.5
+      "points": 59.5
      },
      "peak": 5,
      "weeks": 2
@@ -1078,14 +1078,14 @@
      "artist": "Tini",
      "metrics": {
       "songs_points": 3.9,
-      "albums_points": 18.3,
+      "albums_points": 20.9,
       "radio_points": 0.5
      },
-     "points": 22.7,
+     "points": 25.2,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 22.7
+      "points": 25.2
      },
      "peak": 8,
      "weeks": 1
@@ -1095,14 +1095,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 10.8,
-      "albums_points": 8.6,
+      "albums_points": 8.5,
       "radio_points": 1.8
      },
      "points": 21.1,
      "last_week": 8,
      "movement": "▼",
      "totals": {
-      "points": 240.4
+      "points": 238.7
      },
      "peak": 3,
      "weeks": 5
@@ -1112,14 +1112,14 @@
      "artist": "5 Seconds of Summer",
      "metrics": {
       "songs_points": 7.1,
-      "albums_points": 6.2,
+      "albums_points": 6.4,
       "radio_points": 0.9
      },
-     "points": 14.2,
+     "points": 14.4,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 14.2
+      "points": 14.4
      },
      "peak": 10,
      "weeks": 1
@@ -1132,11 +1132,11 @@
       "albums_points": 3.7,
       "radio_points": 1.0
      },
-     "points": 9.9,
+     "points": 9.8,
      "last_week": 9,
      "movement": "▼",
      "totals": {
-      "points": 79.7
+      "points": 79
      },
      "peak": 7,
      "weeks": 5
@@ -1149,11 +1149,11 @@
       "albums_points": 1.5,
       "radio_points": 1.1
      },
-     "points": 9.7,
+     "points": 9.6,
      "last_week": 10,
      "movement": "▼",
      "totals": {
-      "points": 44.6
+      "points": 44.8
      },
      "peak": 8,
      "weeks": 4
@@ -1163,14 +1163,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 6.4,
-      "albums_points": 2.2,
+      "albums_points": 2.1,
       "radio_points": 1.0
      },
      "points": 9.5,
      "last_week": 11,
      "movement": "▼",
      "totals": {
-      "points": 18
+      "points": 18.1
      },
      "peak": 11,
      "weeks": 2
@@ -1277,7 +1277,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 574.8
+      "points": 573
      },
      "peak": 1,
      "weeks": 6,
@@ -1288,14 +1288,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 21.2,
-      "albums_points": 9.6,
+      "albums_points": 9.4,
       "radio_points": 5.5
      },
-     "points": 36.2,
+     "points": 36.0,
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 410.1
+      "points": 404.7
      },
      "peak": 1,
      "weeks": 6,
@@ -1306,14 +1306,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 20.9,
-      "albums_points": 8.3,
+      "albums_points": 8.1,
       "radio_points": 3.3
      },
-     "points": 32.5,
+     "points": 32.3,
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "points": 365.9
+      "points": 363.7
      },
      "peak": 2,
      "weeks": 6
@@ -1323,14 +1323,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 12.0,
-      "albums_points": 14.3,
+      "albums_points": 14.1,
       "radio_points": 1.7
      },
-     "points": 28.0,
+     "points": 27.8,
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "points": 104.6
+      "points": 105.5
      },
      "peak": 4,
      "weeks": 3
@@ -1340,14 +1340,14 @@
      "artist": "Melanie Martinez",
      "metrics": {
       "songs_points": 10.1,
-      "albums_points": 14.8,
+      "albums_points": 14.5,
       "radio_points": 1.4
      },
-     "points": 26.3,
+     "points": 26.0,
      "last_week": 7,
      "movement": "▲",
      "totals": {
-      "points": 82.8
+      "points": 85.5
      },
      "peak": 5,
      "weeks": 3
@@ -1391,14 +1391,14 @@
      "artist": "5 Seconds of Summer",
      "metrics": {
       "songs_points": 11.9,
-      "albums_points": 5.9,
+      "albums_points": 6.0,
       "radio_points": 1.7
      },
      "points": 19.6,
      "last_week": 10,
      "movement": "▲",
      "totals": {
-      "points": 33.8
+      "points": 34
      },
      "peak": 8,
      "weeks": 2
@@ -1408,14 +1408,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 10.7,
-      "albums_points": 5.3,
+      "albums_points": 5.2,
       "radio_points": 1.8
      },
-     "points": 17.8,
+     "points": 17.7,
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "points": 258.2
+      "points": 256.4
      },
      "peak": 3,
      "weeks": 6
@@ -1425,14 +1425,14 @@
      "artist": "Tini",
      "metrics": {
       "songs_points": 4.0,
-      "albums_points": 7.3,
+      "albums_points": 7.2,
       "radio_points": 0.6
      },
-     "points": 11.9,
+     "points": 11.8,
      "last_week": 8,
      "movement": "▼",
      "totals": {
-      "points": 34.6
+      "points": 37
      },
      "peak": 8,
      "weeks": 2
@@ -1442,14 +1442,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 7.1,
-      "albums_points": 2.1,
+      "albums_points": 1.8,
       "radio_points": 1.0
      },
-     "points": 10.1,
+     "points": 9.9,
      "last_week": 13,
      "movement": "▲",
      "totals": {
-      "points": 28.1
+      "points": 28
      },
      "peak": 11,
      "weeks": 3
@@ -1479,11 +1479,11 @@
       "albums_points": 2.5,
       "radio_points": 0.5
      },
-     "points": 6.6,
+     "points": 6.5,
      "last_week": 11,
      "movement": "▼",
      "totals": {
-      "points": 86.3
+      "points": 85.5
      },
      "peak": 7,
      "weeks": 6
@@ -1607,7 +1607,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 674.8
+      "points": 673
      },
      "peak": 1,
      "weeks": 7,
@@ -1618,14 +1618,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 12.2,
-      "albums_points": 20.1,
+      "albums_points": 20.7,
       "radio_points": 1.4
      },
-     "points": 33.8,
+     "points": 34.4,
      "last_week": 13,
      "movement": "▲",
      "totals": {
-      "points": 120.1
+      "points": 119.9
      },
      "peak": 2,
      "weeks": 7
@@ -1635,14 +1635,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 18.0,
-      "albums_points": 9.5,
+      "albums_points": 9.6,
       "radio_points": 5.1
      },
      "points": 32.7,
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 442.8
+      "points": 437.4
      },
      "peak": 1,
      "weeks": 7,
@@ -1653,14 +1653,14 @@
      "artist": "Demi Lovato",
      "metrics": {
       "songs_points": 6.7,
-      "albums_points": 17.4,
+      "albums_points": 18.2,
       "radio_points": 0.9
      },
-     "points": 25.0,
+     "points": 25.8,
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 62.6
+      "points": 63.1
      },
      "peak": 4,
      "weeks": 5
@@ -1670,14 +1670,14 @@
      "artist": "Melanie Martinez",
      "metrics": {
       "songs_points": 6.2,
-      "albums_points": 11.7,
+      "albums_points": 11.4,
       "radio_points": 0.8
      },
-     "points": 18.7,
+     "points": 18.5,
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "points": 101.5
+      "points": 104
      },
      "peak": 5,
      "weeks": 4
@@ -1690,11 +1690,11 @@
       "albums_points": 4.9,
       "radio_points": 1.5
      },
-     "points": 16.7,
+     "points": 16.6,
      "last_week": 8,
      "movement": "▲",
      "totals": {
-      "points": 50.5
+      "points": 50.6
      },
      "peak": 6,
      "weeks": 3
@@ -1738,14 +1738,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 3.7,
-      "albums_points": 10.0,
+      "albums_points": 9.7,
       "radio_points": 0.5
      },
-     "points": 14.3,
+     "points": 14.0,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 118.9
+      "points": 119.5
      },
      "peak": 4,
      "weeks": 4
@@ -1762,7 +1762,7 @@
      "last_week": 9,
      "movement": "▼",
      "totals": {
-      "points": 272.2
+      "points": 270.4
      },
      "peak": 3,
      "weeks": 7
@@ -1775,11 +1775,11 @@
       "albums_points": 3.1,
       "radio_points": 1.6
      },
-     "points": 12.2,
+     "points": 12.1,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 378.1
+      "points": 375.8
      },
      "peak": 2,
      "weeks": 7
@@ -1806,14 +1806,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 5.4,
-      "albums_points": 1.8,
+      "albums_points": 1.7,
       "radio_points": 0.7
      },
-     "points": 7.9,
+     "points": 7.8,
      "last_week": 11,
      "movement": "▼",
      "totals": {
-      "points": 36
+      "points": 35.8
      },
      "peak": 11,
      "weeks": 4
@@ -1823,14 +1823,14 @@
      "artist": "Tini",
      "metrics": {
       "songs_points": 1.6,
-      "albums_points": 5.9,
+      "albums_points": 5.7,
       "radio_points": 0.2
      },
-     "points": 7.6,
+     "points": 7.5,
      "last_week": 10,
      "movement": "▼",
      "totals": {
-      "points": 42.2
+      "points": 44.5
      },
      "peak": 8,
      "weeks": 3
@@ -1971,7 +1971,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 774.8
+      "points": 773
      },
      "peak": 1,
      "weeks": 8,
@@ -1982,14 +1982,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 12.3,
-      "albums_points": 18.1,
+      "albums_points": 18.4,
       "radio_points": 2.0
      },
-     "points": 32.4,
+     "points": 32.7,
      "last_week": 9,
      "movement": "▲",
      "totals": {
-      "points": 151.3
+      "points": 152.2
      },
      "peak": 2,
      "weeks": 5
@@ -2006,7 +2006,7 @@
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 146.6
+      "points": 146.4
      },
      "peak": 2,
      "weeks": 8
@@ -2016,14 +2016,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 11.9,
-      "albums_points": 5.6,
+      "albums_points": 5.1,
       "radio_points": 3.7
      },
-     "points": 21.3,
+     "points": 20.7,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 464.1
+      "points": 458.1
      },
      "peak": 1,
      "weeks": 8,
@@ -2031,47 +2031,47 @@
     },
     {
      "rank": 5,
+     "artist": "Little Mix",
+     "metrics": {
+      "songs_points": 8.6,
+      "albums_points": 5.7,
+      "radio_points": 2.0
+     },
+     "points": 16.2,
+     "last_week": 11,
+     "movement": "▲",
+     "totals": {
+      "points": 392
+     },
+     "peak": 2,
+     "weeks": 8
+    },
+    {
+     "rank": 6,
      "artist": "Demi Lovato",
      "metrics": {
       "songs_points": 5.4,
       "albums_points": 9.8,
       "radio_points": 0.9
      },
-     "points": 16.2,
+     "points": 16.1,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 78.8
+      "points": 79.2
      },
      "peak": 4,
      "weeks": 6
-    },
-    {
-     "rank": 6,
-     "artist": "Little Mix",
-     "metrics": {
-      "songs_points": 8.6,
-      "albums_points": 5.1,
-      "radio_points": 2.0
-     },
-     "points": 15.6,
-     "last_week": 11,
-     "movement": "▲",
-     "totals": {
-      "points": 393.7
-     },
-     "peak": 2,
-     "weeks": 8
     },
     {
      "rank": 7,
      "artist": "5 Seconds of Summer",
      "metrics": {
       "songs_points": 8.6,
-      "albums_points": 3.8,
+      "albums_points": 3.7,
       "radio_points": 1.2
      },
-     "points": 13.6,
+     "points": 13.5,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -2085,14 +2085,14 @@
      "artist": "Pabllo Vittar",
      "metrics": {
       "songs_points": 4.2,
-      "albums_points": 8.1,
+      "albums_points": 8.3,
       "radio_points": 0.4
      },
-     "points": 12.6,
+     "points": 12.9,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 12.6
+      "points": 12.9
      },
      "peak": 8,
      "weeks": 1
@@ -2126,7 +2126,7 @@
      "last_week": 10,
      "movement": "0",
      "totals": {
-      "points": 284.1
+      "points": 282.3
      },
      "peak": 3,
      "weeks": 8
@@ -2245,7 +2245,7 @@
      "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 103.8
+      "points": 106.3
      },
      "peak": 5,
      "weeks": 5
@@ -2347,7 +2347,7 @@
      "last_week": 13,
      "movement": "▼",
      "totals": {
-      "points": 36.7
+      "points": 36.5
      },
      "peak": 11,
      "weeks": 5
@@ -2505,7 +2505,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 874.8
+      "points": 873
      },
      "peak": 1,
      "weeks": 9,
@@ -2516,14 +2516,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 17.8,
-      "albums_points": 9.6,
+      "albums_points": 9.7,
       "radio_points": 4.4
      },
      "points": 31.8,
      "last_week": 4,
      "movement": "▲",
      "totals": {
-      "points": 495.9
+      "points": 489.9
      },
      "peak": 1,
      "weeks": 9,
@@ -2534,14 +2534,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 8.0,
-      "albums_points": 15.9,
+      "albums_points": 16.3,
       "radio_points": 1.1
      },
-     "points": 25.0,
+     "points": 25.5,
      "last_week": 10,
      "movement": "▲",
      "totals": {
-      "points": 309.1
+      "points": 307.8
      },
      "peak": 3,
      "weeks": 9
@@ -2551,14 +2551,14 @@
      "artist": "Demi Lovato",
      "metrics": {
       "songs_points": 6.7,
-      "albums_points": 16.1,
+      "albums_points": 16.3,
       "radio_points": 0.9
      },
-     "points": 23.8,
-     "last_week": 5,
+     "points": 24.0,
+     "last_week": 6,
      "movement": "▲",
      "totals": {
-      "points": 102.6
+      "points": 103.2
      },
      "peak": 4,
      "weeks": 7
@@ -2568,14 +2568,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 12.3,
-      "albums_points": 7.6,
+      "albums_points": 6.7,
       "radio_points": 1.7
      },
-     "points": 21.6,
+     "points": 20.8,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 168.2
+      "points": 167.2
      },
      "peak": 2,
      "weeks": 9
@@ -2589,10 +2589,10 @@
       "radio_points": 1.4
      },
      "points": 10.6,
-     "last_week": 6,
-     "movement": "0",
+     "last_week": 5,
+     "movement": "▼",
      "totals": {
-      "points": 404.3
+      "points": 402.6
      },
      "peak": 2,
      "weeks": 9
@@ -2660,7 +2660,7 @@
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 160.5
+      "points": 161.4
      },
      "peak": 2,
      "weeks": 6
@@ -2670,14 +2670,14 @@
      "artist": "Glee Cast",
      "metrics": {
       "songs_points": 1.3,
-      "albums_points": 6.7,
+      "albums_points": 7.7,
       "radio_points": 0.1
      },
-     "points": 8.2,
+     "points": 9.1,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 8.2
+      "points": 9.1
      },
      "peak": 11,
      "weeks": 1
@@ -2694,7 +2694,7 @@
      "last_week": 8,
      "movement": "▼",
      "totals": {
-      "points": 20.7
+      "points": 21
      },
      "peak": 8,
      "weeks": 2
@@ -2724,11 +2724,11 @@
       "albums_points": 1.7,
       "radio_points": 0.4
      },
-     "points": 5.6,
+     "points": 5.7,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 5.6
+      "points": 5.7
      },
      "peak": 14,
      "weeks": 1
@@ -2772,14 +2772,14 @@
      "artist": "5 Seconds of Summer",
      "metrics": {
       "songs_points": 1.1,
-      "albums_points": 1.3,
+      "albums_points": 1.2,
       "radio_points": 0.2
      },
-     "points": 2.6,
+     "points": 2.5,
      "last_week": 7,
      "movement": "▼",
      "totals": {
-      "points": 66.7
+      "points": 66.6
      },
      "peak": 6,
      "weeks": 5
@@ -2971,7 +2971,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 974.8
+      "points": 973
      },
      "peak": 1,
      "weeks": 10,
@@ -2982,14 +2982,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 16.2,
-      "albums_points": 5.1,
+      "albums_points": 5.0,
       "radio_points": 3.9
      },
-     "points": 25.2,
+     "points": 25.1,
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 521.1
+      "points": 515
      },
      "peak": 1,
      "weeks": 10,
@@ -3000,14 +3000,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 5.9,
-      "albums_points": 9.5,
+      "albums_points": 9.6,
       "radio_points": 1.0
      },
      "points": 16.4,
      "last_week": 10,
      "movement": "▲",
      "totals": {
-      "points": 176.9
+      "points": 177.8
      },
      "peak": 2,
      "weeks": 7
@@ -3017,14 +3017,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 9.9,
-      "albums_points": 4.1,
+      "albums_points": 4.0,
       "radio_points": 1.2
      },
-     "points": 15.2,
+     "points": 15.1,
      "last_week": 5,
      "movement": "▲",
      "totals": {
-      "points": 183.4
+      "points": 182.3
      },
      "peak": 2,
      "weeks": 10
@@ -3037,11 +3037,11 @@
       "albums_points": 6.4,
       "radio_points": 0.8
      },
-     "points": 13.0,
+     "points": 12.9,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 322.1
+      "points": 320.7
      },
      "peak": 3,
      "weeks": 10
@@ -3051,14 +3051,14 @@
      "artist": "Demi Lovato",
      "metrics": {
       "songs_points": 3.9,
-      "albums_points": 6.5,
+      "albums_points": 6.3,
       "radio_points": 0.5
      },
-     "points": 10.9,
+     "points": 10.7,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 113.5
+      "points": 113.9
      },
      "peak": 4,
      "weeks": 8
@@ -3119,14 +3119,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 5.9,
-      "albums_points": 1.3,
+      "albums_points": 1.2,
       "radio_points": 1.1
      },
      "points": 8.2,
      "last_week": 6,
      "movement": "▼",
      "totals": {
-      "points": 412.5
+      "points": 410.8
      },
      "peak": 2,
      "weeks": 10
@@ -3153,14 +3153,14 @@
      "artist": "Pabllo Vittar",
      "metrics": {
       "songs_points": 3.8,
-      "albums_points": 1.7,
+      "albums_points": 1.6,
       "radio_points": 0.5
      },
      "points": 6.0,
      "last_week": 12,
      "movement": "0",
      "totals": {
-      "points": 26.7
+      "points": 27
      },
      "peak": 8,
      "weeks": 3
@@ -3177,7 +3177,7 @@
      "last_week": 14,
      "movement": "▲",
      "totals": {
-      "points": 11.4
+      "points": 11.5
      },
      "peak": 13,
      "weeks": 2
@@ -3211,7 +3211,7 @@
      "last_week": 11,
      "movement": "▼",
      "totals": {
-      "points": 11.4
+      "points": 12.3
      },
      "peak": 11,
      "weeks": 2
@@ -3347,7 +3347,7 @@
      "last_week": 17,
      "movement": "▼",
      "totals": {
-      "points": 67.1
+      "points": 67
      },
      "peak": 6,
      "weeks": 6
@@ -3471,7 +3471,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 1074.8
+      "points": 1073
      },
      "peak": 1,
      "weeks": 11,
@@ -3482,14 +3482,14 @@
      "artist": "ZAYN",
      "metrics": {
       "songs_points": 19.6,
-      "albums_points": 19.8,
+      "albums_points": 20.6,
       "radio_points": 2.0
      },
-     "points": 41.5,
+     "points": 42.2,
      "last_week": 13,
      "movement": "▲",
      "totals": {
-      "points": 52.9
+      "points": 53.7
      },
      "peak": 2,
      "weeks": 3
@@ -3499,14 +3499,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 5.5,
-      "albums_points": 16.7,
+      "albums_points": 17.1,
       "radio_points": 0.7
      },
-     "points": 22.9,
+     "points": 23.4,
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "points": 199.8
+      "points": 201.2
      },
      "peak": 2,
      "weeks": 8
@@ -3516,14 +3516,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 9.9,
-      "albums_points": 7.5,
+      "albums_points": 7.2,
       "radio_points": 1.3
      },
-     "points": 18.8,
+     "points": 18.4,
      "last_week": 5,
      "movement": "▲",
      "totals": {
-      "points": 340.9
+      "points": 339.1
      },
      "peak": 3,
      "weeks": 11
@@ -3536,11 +3536,11 @@
       "albums_points": 3.5,
       "radio_points": 2.9
      },
-     "points": 17.5,
+     "points": 17.4,
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 538.6
+      "points": 532.4
      },
      "peak": 1,
      "weeks": 11,
@@ -3599,6 +3599,23 @@
     },
     {
      "rank": 9,
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "songs_points": 2.3,
+      "albums_points": 5.8,
+      "radio_points": 0.2
+     },
+     "points": 8.3,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "points": 8.3
+     },
+     "peak": 9,
+     "weeks": 1
+    },
+    {
+     "rank": 10,
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 5.7,
@@ -3607,43 +3624,26 @@
      },
      "points": 7.7,
      "last_week": 10,
-     "movement": "▲",
+     "movement": "0",
      "totals": {
-      "points": 420.2
+      "points": 418.5
      },
      "peak": 2,
      "weeks": 11
-    },
-    {
-     "rank": 10,
-     "artist": "Bebe Rexha",
-     "metrics": {
-      "songs_points": 2.3,
-      "albums_points": 5.0,
-      "radio_points": 0.2
-     },
-     "points": 7.5,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "points": 7.5
-     },
-     "peak": 10,
-     "weeks": 1
     },
     {
      "rank": 11,
      "artist": "Pabllo Vittar",
      "metrics": {
       "songs_points": 3.7,
-      "albums_points": 1.9,
+      "albums_points": 1.7,
       "radio_points": 0.4
      },
-     "points": 6.0,
+     "points": 5.8,
      "last_week": 12,
      "movement": "▲",
      "totals": {
-      "points": 32.7
+      "points": 32.8
      },
      "peak": 8,
      "weeks": 4
@@ -3670,14 +3670,14 @@
      "artist": "Demi Lovato",
      "metrics": {
       "songs_points": 2.1,
-      "albums_points": 3.0,
+      "albums_points": 2.9,
       "radio_points": 0.2
      },
-     "points": 5.3,
+     "points": 5.2,
      "last_week": 6,
      "movement": "▼",
      "totals": {
-      "points": 118.8
+      "points": 119.1
      },
      "peak": 4,
      "weeks": 9
@@ -3707,11 +3707,11 @@
       "albums_points": 1.2,
       "radio_points": 0.3
      },
-     "points": 3.0,
+     "points": 2.9,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 186.4
+      "points": 185.2
      },
      "peak": 2,
      "weeks": 11
@@ -3728,7 +3728,7 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 106.3
+      "points": 108.8
      },
      "peak": 5,
      "weeks": 6
@@ -3741,11 +3741,11 @@
       "albums_points": 1.5,
       "radio_points": 0.1
      },
-     "points": 2.2,
+     "points": 2.1,
      "last_week": 15,
      "movement": "▼",
      "totals": {
-      "points": 13.6
+      "points": 14.4
      },
      "peak": 11,
      "weeks": 3
@@ -4056,7 +4056,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 1174.8
+      "points": 1173
      },
      "peak": 1,
      "weeks": 12,
@@ -4067,14 +4067,14 @@
      "artist": "ZAYN",
      "metrics": {
       "songs_points": 35.5,
-      "albums_points": 30.7,
+      "albums_points": 31.3,
       "radio_points": 3.8
      },
-     "points": 70.0,
+     "points": 70.5,
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 122.9
+      "points": 124.2
      },
      "peak": 2,
      "weeks": 4
@@ -4091,7 +4091,7 @@
      "last_week": 4,
      "movement": "▲",
      "totals": {
-      "points": 376.4
+      "points": 374.6
      },
      "peak": 3,
      "weeks": 12
@@ -4101,14 +4101,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 8.0,
-      "albums_points": 17.6,
+      "albums_points": 17.8,
       "radio_points": 1.2
      },
-     "points": 26.8,
+     "points": 27.0,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 226.6
+      "points": 228.2
      },
      "peak": 2,
      "weeks": 9
@@ -4118,14 +4118,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 8.0,
-      "albums_points": 2.6,
+      "albums_points": 2.5,
       "radio_points": 2.0
      },
-     "points": 12.6,
+     "points": 12.5,
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "points": 551.2
+      "points": 544.9
      },
      "peak": 1,
      "weeks": 12,
@@ -4174,10 +4174,10 @@
       "radio_points": 0.3
      },
      "points": 7.0,
-     "last_week": 10,
+     "last_week": 9,
      "movement": "▲",
      "totals": {
-      "points": 14.5
+      "points": 15.3
      },
      "peak": 8,
      "weeks": 2
@@ -4221,14 +4221,14 @@
      "artist": "Demi Lovato",
      "metrics": {
       "songs_points": 0.5,
-      "albums_points": 2.9,
+      "albums_points": 2.8,
       "radio_points": 0.0
      },
      "points": 3.4,
      "last_week": 13,
      "movement": "▲",
      "totals": {
-      "points": 122.2
+      "points": 122.5
      },
      "peak": 4,
      "weeks": 10
@@ -4255,14 +4255,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 1.8,
-      "albums_points": 0.8,
+      "albums_points": 0.7,
       "radio_points": 0.4
      },
      "points": 3.0,
-     "last_week": 9,
+     "last_week": 10,
      "movement": "▼",
      "totals": {
-      "points": 423.2
+      "points": 421.5
      },
      "peak": 2,
      "weeks": 12
@@ -4279,7 +4279,7 @@
      "last_week": 16,
      "movement": "▲",
      "totals": {
-      "points": 108.8
+      "points": 111.3
      },
      "peak": 5,
      "weeks": 7
@@ -4306,14 +4306,14 @@
      "artist": "Rouge",
      "metrics": {
       "songs_points": 1.2,
-      "albums_points": 0.6,
+      "albums_points": 0.8,
       "radio_points": 0.1
      },
-     "points": 2.0,
+     "points": 2.1,
      "last_week": 19,
      "movement": "▲",
      "totals": {
-      "points": 10.3
+      "points": 10.4
      },
      "peak": 16,
      "weeks": 6
@@ -4442,14 +4442,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 0.0,
-      "albums_points": 0.7,
+      "albums_points": 0.6,
       "radio_points": 0.0
      },
-     "points": 0.7,
+     "points": 0.6,
      "last_week": 15,
      "movement": "▼",
      "totals": {
-      "points": 187.1
+      "points": 185.8
      },
      "peak": 2,
      "weeks": 12
@@ -4466,7 +4466,7 @@
      "last_week": 11,
      "movement": "▼",
      "totals": {
-      "points": 33.2
+      "points": 33.3
      },
      "peak": 8,
      "weeks": 5
@@ -4624,7 +4624,7 @@
      "last_week": 2,
      "movement": "▲",
      "totals": {
-      "points": 220
+      "points": 221.3
      },
      "peak": 1,
      "weeks": 5,
@@ -4635,14 +4635,14 @@
      "artist": "Fifth Harmony",
      "metrics": {
       "songs_points": 44.0,
-      "albums_points": 33.9,
+      "albums_points": 31.8,
       "radio_points": 10.0
      },
-     "points": 87.8,
+     "points": 85.7,
      "last_week": 1,
      "movement": "▼",
      "totals": {
-      "points": 1262.6
+      "points": 1258.7
      },
      "peak": 1,
      "weeks": 13,
@@ -4653,14 +4653,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 15.1,
-      "albums_points": 3.5,
+      "albums_points": 3.4,
       "radio_points": 2.5
      },
-     "points": 21.1,
+     "points": 21.0,
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "points": 397.5
+      "points": 395.6
      },
      "peak": 3,
      "weeks": 13
@@ -4670,14 +4670,14 @@
      "artist": "Bebe Rexha",
      "metrics": {
       "songs_points": 9.0,
-      "albums_points": 5.4,
+      "albums_points": 4.9,
       "radio_points": 1.1
      },
-     "points": 15.5,
+     "points": 15.0,
      "last_week": 8,
      "movement": "▲",
      "totals": {
-      "points": 30
+      "points": 30.3
      },
      "peak": 4,
      "weeks": 3
@@ -4687,14 +4687,14 @@
      "artist": "Rouge",
      "metrics": {
       "songs_points": 6.2,
-      "albums_points": 6.4,
+      "albums_points": 6.5,
       "radio_points": 0.7
      },
-     "points": 13.2,
+     "points": 13.4,
      "last_week": 16,
      "movement": "▲",
      "totals": {
-      "points": 23.5
+      "points": 23.8
      },
      "peak": 5,
      "weeks": 7
@@ -4704,14 +4704,14 @@
      "artist": "BTS",
      "metrics": {
       "songs_points": 2.5,
-      "albums_points": 8.7,
+      "albums_points": 9.9,
       "radio_points": 0.2
      },
-     "points": 11.4,
+     "points": 12.6,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 11.4
+      "points": 12.6
      },
      "peak": 6,
      "weeks": 1
@@ -4721,14 +4721,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 1.7,
-      "albums_points": 7.6,
+      "albums_points": 8.7,
       "radio_points": 0.2
      },
-     "points": 9.5,
+     "points": 10.5,
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 46.2
+      "points": 47
      },
      "peak": 7,
      "weeks": 6
@@ -4738,14 +4738,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 2.9,
-      "albums_points": 5.5,
+      "albums_points": 5.3,
       "radio_points": 0.5
      },
-     "points": 8.9,
+     "points": 8.7,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 235.5
+      "points": 236.9
      },
      "peak": 2,
      "weeks": 10
@@ -4755,14 +4755,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 0.9,
-      "albums_points": 5.1,
+      "albums_points": 5.7,
       "radio_points": 0.1
      },
-     "points": 6.1,
+     "points": 6.8,
      "last_week": 13,
      "movement": "▲",
      "totals": {
-      "points": 429.3
+      "points": 428.3
      },
      "peak": 2,
      "weeks": 13
@@ -4806,14 +4806,14 @@
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "songs_points": 0.8,
-      "albums_points": 3.6,
+      "albums_points": 3.8,
       "radio_points": 0.1
      },
-     "points": 4.6,
+     "points": 4.7,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 4.6
+      "points": 4.7
      },
      "peak": 12,
      "weeks": 1
@@ -4881,7 +4881,7 @@
      "last_week": 24,
      "movement": "▲",
      "totals": {
-      "points": 190.1
+      "points": 188.8
      },
      "peak": 2,
      "weeks": 13
@@ -4898,7 +4898,7 @@
      "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 554
+      "points": 547.7
      },
      "peak": 1,
      "weeks": 13,
@@ -4984,7 +4984,7 @@
      "last_week": 14,
      "movement": "▼",
      "totals": {
-      "points": 110.8
+      "points": 113.3
      },
      "peak": 5,
      "weeks": 8
@@ -5086,7 +5086,7 @@
      "last_week": 11,
      "movement": "▼",
      "totals": {
-      "points": 122.5
+      "points": 122.8
      },
      "peak": 4,
      "weeks": 11
@@ -5203,14 +5203,14 @@
      "artist": "ZAYN",
      "metrics": {
       "songs_points": 55.0,
-      "albums_points": 33.1,
+      "albums_points": 32.1,
       "radio_points": 10.0
      },
-     "points": 98.1,
+     "points": 97.1,
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 318.1
+      "points": 318.4
      },
      "peak": 1,
      "weeks": 6,
@@ -5228,7 +5228,7 @@
      "last_week": 7,
      "movement": "▲",
      "totals": {
-      "points": 91.4
+      "points": 92.2
      },
      "peak": 2,
      "weeks": 7
@@ -5238,14 +5238,14 @@
      "artist": "Fifth Harmony",
      "metrics": {
       "songs_points": 19.5,
-      "albums_points": 14.1,
+      "albums_points": 13.4,
       "radio_points": 7.3
      },
-     "points": 40.9,
+     "points": 40.2,
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 1303.5
+      "points": 1298.9
      },
      "peak": 1,
      "weeks": 14,
@@ -5256,14 +5256,14 @@
      "artist": "Bebe Rexha",
      "metrics": {
       "songs_points": 7.9,
-      "albums_points": 4.0,
+      "albums_points": 3.9,
       "radio_points": 1.3
      },
-     "points": 13.2,
+     "points": 13.1,
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "points": 43.2
+      "points": 43.4
      },
      "peak": 4,
      "weeks": 4
@@ -5276,11 +5276,11 @@
       "albums_points": 1.4,
       "radio_points": 2.2
      },
-     "points": 12.9,
+     "points": 12.8,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 410.4
+      "points": 408.4
      },
      "peak": 3,
      "weeks": 14
@@ -5293,11 +5293,11 @@
       "albums_points": 2.0,
       "radio_points": 0.6
      },
-     "points": 6.3,
+     "points": 6.2,
      "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 29.8
+      "points": 30
      },
      "peak": 5,
      "weeks": 8
@@ -5338,27 +5338,10 @@
     },
     {
      "rank": 9,
-     "artist": "BTS",
-     "metrics": {
-      "songs_points": 1.4,
-      "albums_points": 2.3,
-      "radio_points": 0.2
-     },
-     "points": 3.9,
-     "last_week": 6,
-     "movement": "▼",
-     "totals": {
-      "points": 15.3
-     },
-     "peak": 6,
-     "weeks": 2
-    },
-    {
-     "rank": 10,
      "artist": "Banda Calypso",
      "metrics": {
       "songs_points": 0.3,
-      "albums_points": 3.4,
+      "albums_points": 3.5,
       "radio_points": 0.0
      },
      "points": 3.8,
@@ -5367,8 +5350,25 @@
      "totals": {
       "points": 3.8
      },
-     "peak": 10,
+     "peak": 9,
      "weeks": 1
+    },
+    {
+     "rank": 10,
+     "artist": "BTS",
+     "metrics": {
+      "songs_points": 1.4,
+      "albums_points": 2.2,
+      "radio_points": 0.2
+     },
+     "points": 3.8,
+     "last_week": 6,
+     "movement": "▼",
+     "totals": {
+      "points": 16.4
+     },
+     "peak": 6,
+     "weeks": 2
     },
     {
      "rank": 11,
@@ -5399,7 +5399,7 @@
      "last_week": 16,
      "movement": "▲",
      "totals": {
-      "points": 192.2
+      "points": 190.9
      },
      "peak": 2,
      "weeks": 14
@@ -5440,23 +5440,6 @@
     },
     {
      "rank": 15,
-     "artist": "Little Mix",
-     "metrics": {
-      "songs_points": 0.3,
-      "albums_points": 1.3,
-      "radio_points": 0.1
-     },
-     "points": 1.7,
-     "last_week": 9,
-     "movement": "▼",
-     "totals": {
-      "points": 431
-     },
-     "peak": 2,
-     "weeks": 14
-    },
-    {
-     "rank": 16,
      "artist": "Ty Dolla $ign",
      "metrics": {
       "songs_points": 1.1,
@@ -5473,6 +5456,23 @@
      "weeks": 10
     },
     {
+     "rank": 16,
+     "artist": "Little Mix",
+     "metrics": {
+      "songs_points": 0.3,
+      "albums_points": 1.3,
+      "radio_points": 0.1
+     },
+     "points": 1.6,
+     "last_week": 9,
+     "movement": "▼",
+     "totals": {
+      "points": 429.9
+     },
+     "peak": 2,
+     "weeks": 14
+    },
+    {
      "rank": 17,
      "artist": "Melanie Martinez",
      "metrics": {
@@ -5484,30 +5484,13 @@
      "last_week": 22,
      "movement": "▲",
      "totals": {
-      "points": 112.3
+      "points": 114.8
      },
      "peak": 5,
      "weeks": 9
     },
     {
      "rank": 18,
-     "artist": "Selena Gomez & the Scene",
-     "metrics": {
-      "songs_points": 0.4,
-      "albums_points": 1.1,
-      "radio_points": 0.1
-     },
-     "points": 1.5,
-     "last_week": 12,
-     "movement": "▼",
-     "totals": {
-      "points": 6.1
-     },
-     "peak": 12,
-     "weeks": 2
-    },
-    {
-     "rank": 19,
      "artist": "Shawn Mendes",
      "metrics": {
       "songs_points": 1.3,
@@ -5524,21 +5507,38 @@
      "weeks": 7
     },
     {
-     "rank": 20,
+     "rank": 19,
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 0.3,
-      "albums_points": 1.0,
+      "albums_points": 0.9,
       "radio_points": 0.1
      },
      "points": 1.4,
      "last_week": 8,
      "movement": "▼",
      "totals": {
-      "points": 236.9
+      "points": 238.3
      },
      "peak": 2,
      "weeks": 11
+    },
+    {
+     "rank": 20,
+     "artist": "Selena Gomez & the Scene",
+     "metrics": {
+      "songs_points": 0.4,
+      "albums_points": 1.0,
+      "radio_points": 0.1
+     },
+     "points": 1.4,
+     "last_week": 12,
+     "movement": "▼",
+     "totals": {
+      "points": 6.1
+     },
+     "peak": 12,
+     "weeks": 2
     },
     {
      "rank": 21,
@@ -5596,14 +5596,14 @@
      "artist": "Justin Bieber",
      "metrics": {
       "songs_points": 0.1,
-      "albums_points": 0.2,
+      "albums_points": 0.1,
       "radio_points": 0.1
      },
      "points": 0.3,
      "last_week": 17,
      "movement": "▼",
      "totals": {
-      "points": 554.3
+      "points": 548
      },
      "peak": 1,
      "weeks": 14,
@@ -5638,7 +5638,7 @@
      "last_week": 28,
      "movement": "▲",
      "totals": {
-      "points": 122.7
+      "points": 123
      },
      "peak": 4,
      "weeks": 12
@@ -5745,7 +5745,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 418.1
+      "points": 418.4
      },
      "peak": 1,
      "weeks": 7,
@@ -5756,14 +5756,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 11.0,
-      "albums_points": 32.5,
+      "albums_points": 32.7,
       "radio_points": 1.8
      },
-     "points": 45.3,
+     "points": 45.5,
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 136.7
+      "points": 137.7
      },
      "peak": 2,
      "weeks": 8
@@ -5780,7 +5780,7 @@
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "points": 1346.2
+      "points": 1341.6
      },
      "peak": 1,
      "weeks": 15,
@@ -5791,37 +5791,20 @@
      "artist": "Melanie Martinez",
      "metrics": {
       "songs_points": 2.3,
-      "albums_points": 4.7,
+      "albums_points": 4.8,
       "radio_points": 0.5
      },
-     "points": 7.5,
+     "points": 7.6,
      "last_week": 17,
      "movement": "▲",
      "totals": {
-      "points": 119.8
+      "points": 122.4
      },
      "peak": 4,
      "weeks": 10
     },
     {
      "rank": 5,
-     "artist": "Bebe Rexha",
-     "metrics": {
-      "songs_points": 3.8,
-      "albums_points": 2.2,
-      "radio_points": 0.8
-     },
-     "points": 6.8,
-     "last_week": 4,
-     "movement": "▼",
-     "totals": {
-      "points": 50
-     },
-     "peak": 4,
-     "weeks": 5
-    },
-    {
-     "rank": 6,
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 4.4,
@@ -5830,12 +5813,29 @@
      },
      "points": 6.8,
      "last_week": 5,
-     "movement": "▼",
+     "movement": "0",
      "totals": {
-      "points": 417.2
+      "points": 415.2
      },
      "peak": 3,
      "weeks": 15
+    },
+    {
+     "rank": 6,
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "songs_points": 3.8,
+      "albums_points": 2.2,
+      "radio_points": 0.8
+     },
+     "points": 6.7,
+     "last_week": 4,
+     "movement": "▼",
+     "totals": {
+      "points": 50.1
+     },
+     "peak": 4,
+     "weeks": 5
     },
     {
      "rank": 7,
@@ -5876,14 +5876,14 @@
      "artist": "Rouge",
      "metrics": {
       "songs_points": 1.7,
-      "albums_points": 1.2,
+      "albums_points": 1.1,
       "radio_points": 0.4
      },
      "points": 3.2,
      "last_week": 6,
      "movement": "▼",
      "totals": {
-      "points": 33
+      "points": 33.2
      },
      "peak": 5,
      "weeks": 9
@@ -5913,11 +5913,11 @@
       "albums_points": 1.4,
       "radio_points": 0.1
      },
-     "points": 2.3,
-     "last_week": 9,
+     "points": 2.2,
+     "last_week": 10,
      "movement": "▼",
      "totals": {
-      "points": 17.6
+      "points": 18.6
      },
      "peak": 6,
      "weeks": 3
@@ -5948,12 +5948,12 @@
       "radio_points": 0.0
      },
      "points": 1.8,
-     "last_week": 10,
+     "last_week": 9,
      "movement": "▼",
      "totals": {
       "points": 5.6
      },
-     "peak": 10,
+     "peak": 9,
      "weeks": 2
     },
     {
@@ -5965,10 +5965,10 @@
       "radio_points": 0.1
      },
      "points": 1.8,
-     "last_week": 15,
+     "last_week": 16,
      "movement": "▲",
      "totals": {
-      "points": 432.8
+      "points": 431.7
      },
      "peak": 2,
      "weeks": 15
@@ -6019,7 +6019,7 @@
      "last_week": 12,
      "movement": "▼",
      "totals": {
-      "points": 193.5
+      "points": 192.2
      },
      "peak": 2,
      "weeks": 15
@@ -6033,7 +6033,7 @@
       "radio_points": 0.4
      },
      "points": 1.3,
-     "last_week": 16,
+     "last_week": 15,
      "movement": "▼",
      "totals": {
       "points": 77
@@ -6043,23 +6043,6 @@
     },
     {
      "rank": 19,
-     "artist": "Selena Gomez & the Scene",
-     "metrics": {
-      "songs_points": 0.2,
-      "albums_points": 0.8,
-      "radio_points": 0.0
-     },
-     "points": 1.1,
-     "last_week": 18,
-     "movement": "▼",
-     "totals": {
-      "points": 7.2
-     },
-     "peak": 12,
-     "weeks": 3
-    },
-    {
-     "rank": 20,
      "artist": "Shawn Mendes",
      "metrics": {
       "songs_points": 0.9,
@@ -6067,13 +6050,30 @@
       "radio_points": 0.1
      },
      "points": 1.1,
-     "last_week": 19,
+     "last_week": 18,
      "movement": "▼",
      "totals": {
       "points": 19.2
      },
      "peak": 14,
      "weeks": 8
+    },
+    {
+     "rank": 20,
+     "artist": "Selena Gomez & the Scene",
+     "metrics": {
+      "songs_points": 0.2,
+      "albums_points": 0.8,
+      "radio_points": 0.0
+     },
+     "points": 1.0,
+     "last_week": 20,
+     "movement": "0",
+     "totals": {
+      "points": 7.1
+     },
+     "peak": 12,
+     "weeks": 3
     },
     {
      "rank": 21,
@@ -6084,10 +6084,10 @@
       "radio_points": 0.1
      },
      "points": 0.9,
-     "last_week": 20,
+     "last_week": 19,
      "movement": "▼",
      "totals": {
-      "points": 237.8
+      "points": 239.2
      },
      "peak": 2,
      "weeks": 12
@@ -6172,7 +6172,7 @@
      "last_week": 26,
      "movement": "0",
      "totals": {
-      "points": 122.9
+      "points": 123.2
      },
      "peak": 4,
      "weeks": 13
@@ -6223,7 +6223,7 @@
      "last_week": 24,
      "movement": "▼",
      "totals": {
-      "points": 554.3
+      "points": 548
      },
      "peak": 1,
      "weeks": 15,
@@ -6314,7 +6314,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 518.1
+      "points": 518.4
      },
      "peak": 1,
      "weeks": 8,
@@ -6325,14 +6325,14 @@
      "artist": "Fifth Harmony",
      "metrics": {
       "songs_points": 18.7,
-      "albums_points": 18.2,
+      "albums_points": 18.4,
       "radio_points": 5.3
      },
-     "points": 42.2,
+     "points": 42.4,
      "last_week": 3,
      "movement": "▲",
      "totals": {
-      "points": 1388.4
+      "points": 1384
      },
      "peak": 1,
      "weeks": 16,
@@ -6343,14 +6343,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 12.1,
-      "albums_points": 23.1,
+      "albums_points": 22.8,
       "radio_points": 1.7
      },
-     "points": 36.9,
+     "points": 36.7,
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 173.6
+      "points": 174.4
      },
      "peak": 2,
      "weeks": 9
@@ -6360,14 +6360,14 @@
      "artist": "Manu Gavassi",
      "metrics": {
       "songs_points": 2.4,
-      "albums_points": 9.7,
+      "albums_points": 10.2,
       "radio_points": 0.3
      },
-     "points": 12.4,
+     "points": 12.8,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 12.4
+      "points": 12.8
      },
      "peak": 4,
      "weeks": 1
@@ -6377,14 +6377,14 @@
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "songs_points": 3.8,
-      "albums_points": 8.0,
+      "albums_points": 8.2,
       "radio_points": 0.4
      },
-     "points": 12.3,
-     "last_week": 19,
+     "points": 12.5,
+     "last_week": 20,
      "movement": "▲",
      "totals": {
-      "points": 19.5
+      "points": 19.6
      },
      "peak": 5,
      "weeks": 4
@@ -6394,14 +6394,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 3.9,
-      "albums_points": 7.6,
+      "albums_points": 7.9,
       "radio_points": 0.7
      },
-     "points": 12.1,
+     "points": 12.4,
      "last_week": 17,
      "movement": "▲",
      "totals": {
-      "points": 205.6
+      "points": 204.6
      },
      "peak": 2,
      "weeks": 16
@@ -6415,16 +6415,33 @@
       "radio_points": 0.7
      },
      "points": 5.5,
-     "last_week": 6,
+     "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 422.7
+      "points": 420.7
      },
      "peak": 3,
      "weeks": 16
     },
     {
      "rank": 8,
+     "artist": "Michael Jackson",
+     "metrics": {
+      "songs_points": 0.7,
+      "albums_points": 3.9,
+      "radio_points": 0.1
+     },
+     "points": 4.7,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "points": 4.7
+     },
+     "peak": 8,
+     "weeks": 1
+    },
+    {
+     "rank": 9,
      "artist": "Dua Lipa",
      "metrics": {
       "songs_points": 3.8,
@@ -6441,35 +6458,18 @@
      "weeks": 5
     },
     {
-     "rank": 9,
-     "artist": "Michael Jackson",
-     "metrics": {
-      "songs_points": 0.7,
-      "albums_points": 3.8,
-      "radio_points": 0.1
-     },
-     "points": 4.5,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "points": 4.5
-     },
-     "peak": 9,
-     "weeks": 1
-    },
-    {
      "rank": 10,
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 0.5,
-      "albums_points": 3.7,
+      "albums_points": 3.9,
       "radio_points": 0.1
      },
-     "points": 4.3,
+     "points": 4.4,
      "last_week": 14,
      "movement": "▲",
      "totals": {
-      "points": 437.1
+      "points": 436.1
      },
      "peak": 2,
      "weeks": 16
@@ -6482,11 +6482,11 @@
       "albums_points": 2.4,
       "radio_points": 0.3
      },
-     "points": 4.3,
+     "points": 4.4,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 124.1
+      "points": 126.8
      },
      "peak": 4,
      "weeks": 11
@@ -6500,10 +6500,10 @@
       "radio_points": 0.5
      },
      "points": 3.8,
-     "last_week": 5,
+     "last_week": 6,
      "movement": "▼",
      "totals": {
-      "points": 53.8
+      "points": 53.9
      },
      "peak": 4,
      "weeks": 6
@@ -6605,7 +6605,7 @@
      "last_week": 9,
      "movement": "▼",
      "totals": {
-      "points": 34.2
+      "points": 34.4
      },
      "peak": 5,
      "weeks": 10
@@ -6629,23 +6629,6 @@
     },
     {
      "rank": 20,
-     "artist": "Banda Calypso",
-     "metrics": {
-      "songs_points": 0.1,
-      "albums_points": 0.6,
-      "radio_points": 0.0
-     },
-     "points": 0.8,
-     "last_week": 13,
-     "movement": "▼",
-     "totals": {
-      "points": 6.4
-     },
-     "peak": 10,
-     "weeks": 3
-    },
-    {
-     "rank": 21,
      "artist": "BTS",
      "metrics": {
       "songs_points": 0.0,
@@ -6656,13 +6639,13 @@
      "last_week": 11,
      "movement": "▼",
      "totals": {
-      "points": 18.4
+      "points": 19.4
      },
      "peak": 6,
      "weeks": 4
     },
     {
-     "rank": 22,
+     "rank": 21,
      "artist": "Ty Dolla $ign",
      "metrics": {
       "songs_points": 0.6,
@@ -6677,6 +6660,23 @@
      },
      "peak": 6,
      "weeks": 12
+    },
+    {
+     "rank": 22,
+     "artist": "Banda Calypso",
+     "metrics": {
+      "songs_points": 0.1,
+      "albums_points": 0.6,
+      "radio_points": 0.0
+     },
+     "points": 0.7,
+     "last_week": 13,
+     "movement": "▼",
+     "totals": {
+      "points": 6.3
+     },
+     "peak": 9,
+     "weeks": 3
     },
     {
      "rank": 23,
@@ -6741,7 +6741,7 @@
      "last_week": 21,
      "movement": "▼",
      "totals": {
-      "points": 237.8
+      "points": 239.2
      },
      "peak": 2,
      "weeks": 13
@@ -6806,7 +6806,7 @@
       "radio_points": 0.0
      },
      "points": 0.0,
-     "last_week": 20,
+     "last_week": 19,
      "movement": "▼",
      "totals": {
       "points": 19.2
@@ -6831,7 +6831,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 618.1
+      "points": 618.4
      },
      "peak": 1,
      "weeks": 9,
@@ -6842,14 +6842,14 @@
      "artist": "Fifth Harmony",
      "metrics": {
       "songs_points": 19.1,
-      "albums_points": 17.7,
+      "albums_points": 17.9,
       "radio_points": 4.8
      },
-     "points": 41.7,
+     "points": 41.9,
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 1430.1
+      "points": 1425.9
      },
      "peak": 1,
      "weeks": 17,
@@ -6860,14 +6860,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 10.7,
-      "albums_points": 25.0,
+      "albums_points": 23.0,
       "radio_points": 1.3
      },
-     "points": 37.0,
+     "points": 35.0,
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "points": 210.6
+      "points": 209.4
      },
      "peak": 2,
      "weeks": 10
@@ -6877,14 +6877,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 4.3,
-      "albums_points": 5.2,
+      "albums_points": 5.3,
       "radio_points": 0.8
      },
-     "points": 10.3,
+     "points": 10.4,
      "last_week": 6,
      "movement": "▲",
      "totals": {
-      "points": 215.9
+      "points": 215
      },
      "peak": 2,
      "weeks": 17
@@ -6897,11 +6897,11 @@
       "albums_points": 1.0,
       "radio_points": 1.0
      },
-     "points": 9.9,
+     "points": 10.0,
      "last_week": 7,
      "movement": "▲",
      "totals": {
-      "points": 432.6
+      "points": 430.7
      },
      "peak": 3,
      "weeks": 17
@@ -6911,14 +6911,14 @@
      "artist": "Manu Gavassi",
      "metrics": {
       "songs_points": 2.6,
-      "albums_points": 5.9,
+      "albums_points": 6.5,
       "radio_points": 0.3
      },
-     "points": 8.8,
+     "points": 9.5,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 21.2
+      "points": 22.3
      },
      "peak": 4,
      "weeks": 2
@@ -6928,14 +6928,14 @@
      "artist": "Calcinha Preta",
      "metrics": {
       "songs_points": 0.3,
-      "albums_points": 8.3,
+      "albums_points": 8.7,
       "radio_points": 0.0
      },
-     "points": 8.7,
+     "points": 9.1,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 8.7
+      "points": 9.1
      },
      "peak": 7,
      "weeks": 1
@@ -6945,14 +6945,14 @@
      "artist": "Malta",
      "metrics": {
       "songs_points": 0.7,
-      "albums_points": 4.1,
+      "albums_points": 5.3,
       "radio_points": 0.1
      },
-     "points": 4.9,
+     "points": 6.0,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 4.9
+      "points": 6
      },
      "peak": 8,
      "weeks": 1
@@ -6969,7 +6969,7 @@
      "last_week": 11,
      "movement": "▲",
      "totals": {
-      "points": 128.7
+      "points": 131.4
      },
      "peak": 4,
      "weeks": 12
@@ -7016,11 +7016,11 @@
       "albums_points": 2.4,
       "radio_points": 0.2
      },
-     "points": 3.9,
+     "points": 4.0,
      "last_week": 10,
      "movement": "▼",
      "totals": {
-      "points": 441
+      "points": 440.1
      },
      "peak": 2,
      "weeks": 17
@@ -7034,7 +7034,7 @@
       "radio_points": 0.6
      },
      "points": 3.8,
-     "last_week": 8,
+     "last_week": 9,
      "movement": "▼",
      "totals": {
       "points": 27.3
@@ -7054,13 +7054,30 @@
      "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 23.3
+      "points": 23.4
      },
      "peak": 5,
      "weeks": 5
     },
     {
      "rank": 15,
+     "artist": "RBD",
+     "metrics": {
+      "songs_points": 0.5,
+      "albums_points": 3.0,
+      "radio_points": 0.0
+     },
+     "points": 3.5,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "points": 3.5
+     },
+     "peak": 15,
+     "weeks": 1
+    },
+    {
+     "rank": 16,
      "artist": "Fetty Wap",
      "metrics": {
       "songs_points": 2.8,
@@ -7075,23 +7092,6 @@
      },
      "peak": 10,
      "weeks": 12
-    },
-    {
-     "rank": 16,
-     "artist": "RBD",
-     "metrics": {
-      "songs_points": 0.5,
-      "albums_points": 2.8,
-      "radio_points": 0.0
-     },
-     "points": 3.3,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "points": 3.3
-     },
-     "peak": 16,
-     "weeks": 1
     },
     {
      "rank": 17,
@@ -7115,16 +7115,16 @@
      "artist": "Michael Jackson",
      "metrics": {
       "songs_points": 0.8,
-      "albums_points": 1.8,
+      "albums_points": 1.9,
       "radio_points": 0.1
      },
      "points": 2.8,
-     "last_week": 9,
+     "last_week": 8,
      "movement": "▼",
      "totals": {
-      "points": 7.3
+      "points": 7.5
      },
-     "peak": 9,
+     "peak": 8,
      "weeks": 2
     },
     {
@@ -7156,7 +7156,7 @@
      "last_week": 12,
      "movement": "▼",
      "totals": {
-      "points": 55.4
+      "points": 55.5
      },
      "peak": 4,
      "weeks": 7
@@ -7207,7 +7207,7 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 67.9
+      "points": 67.8
      },
      "peak": 6,
      "weeks": 7
@@ -7238,7 +7238,7 @@
       "radio_points": 0.2
      },
      "points": 0.5,
-     "last_week": 22,
+     "last_week": 21,
      "movement": "▼",
      "totals": {
       "points": 78.3
@@ -7290,14 +7290,14 @@
      "artist": "ZAYN",
      "metrics": {
       "songs_points": 55.0,
-      "albums_points": 28.0,
+      "albums_points": 27.4,
       "radio_points": 10.0
      },
-     "points": 93.0,
+     "points": 92.4,
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 711.1
+      "points": 710.8
      },
      "peak": 1,
      "weeks": 10,
@@ -7315,7 +7315,7 @@
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 1511.8
+      "points": 1507.6
      },
      "peak": 1,
      "weeks": 18,
@@ -7329,11 +7329,11 @@
       "albums_points": 0.6,
       "radio_points": 1.2
      },
-     "points": 11.5,
+     "points": 11.6,
      "last_week": 5,
      "movement": "▲",
      "totals": {
-      "points": 444.1
+      "points": 442.3
      },
      "peak": 3,
      "weeks": 18
@@ -7343,10 +7343,10 @@
      "artist": "5 Seconds of Summer",
      "metrics": {
       "songs_points": 3.4,
-      "albums_points": 7.1,
+      "albums_points": 7.2,
       "radio_points": 0.3
      },
-     "points": 10.8,
+     "points": 10.9,
      "last_week": 23,
      "movement": "▲",
      "totals": {
@@ -7360,14 +7360,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 3.4,
-      "albums_points": 5.0,
+      "albums_points": 4.9,
       "radio_points": 0.6
      },
-     "points": 9.0,
+     "points": 8.9,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 224.9
+      "points": 223.9
      },
      "peak": 2,
      "weeks": 18
@@ -7377,14 +7377,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 2.8,
-      "albums_points": 4.8,
+      "albums_points": 4.5,
       "radio_points": 0.4
      },
-     "points": 8.0,
+     "points": 7.7,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 218.6
+      "points": 217.1
      },
      "peak": 2,
      "weeks": 11
@@ -7394,14 +7394,14 @@
      "artist": "Manu Gavassi",
      "metrics": {
       "songs_points": 2.3,
-      "albums_points": 5.1,
+      "albums_points": 4.9,
       "radio_points": 0.3
      },
-     "points": 7.6,
+     "points": 7.5,
      "last_week": 6,
      "movement": "▼",
      "totals": {
-      "points": 28.8
+      "points": 29.8
      },
      "peak": 4,
      "weeks": 3
@@ -7411,14 +7411,14 @@
      "artist": "Melanie Martinez",
      "metrics": {
       "songs_points": 1.6,
-      "albums_points": 3.6,
+      "albums_points": 3.4,
       "radio_points": 0.2
      },
-     "points": 5.4,
+     "points": 5.3,
      "last_week": 9,
      "movement": "▲",
      "totals": {
-      "points": 134.1
+      "points": 136.7
      },
      "peak": 4,
      "weeks": 13
@@ -7428,14 +7428,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 2.2,
-      "albums_points": 2.7,
+      "albums_points": 2.6,
       "radio_points": 0.2
      },
-     "points": 5.1,
+     "points": 5.0,
      "last_week": 12,
      "movement": "▲",
      "totals": {
-      "points": 446.1
+      "points": 445.1
      },
      "peak": 2,
      "weeks": 18
@@ -7483,7 +7483,7 @@
       "radio_points": 0.6
      },
      "points": 4.1,
-     "last_week": 15,
+     "last_week": 16,
      "movement": "▲",
      "totals": {
       "points": 58.1
@@ -7493,23 +7493,6 @@
     },
     {
      "rank": 13,
-     "artist": "Calcinha Preta",
-     "metrics": {
-      "songs_points": 0.3,
-      "albums_points": 3.0,
-      "radio_points": 0.0
-     },
-     "points": 3.4,
-     "last_week": 7,
-     "movement": "▼",
-     "totals": {
-      "points": 12.1
-     },
-     "peak": 7,
-     "weeks": 2
-    },
-    {
-     "rank": 14,
      "artist": "Ty Dolla $ign",
      "metrics": {
       "songs_points": 2.8,
@@ -7526,18 +7509,35 @@
      "weeks": 14
     },
     {
+     "rank": 14,
+     "artist": "Calcinha Preta",
+     "metrics": {
+      "songs_points": 0.3,
+      "albums_points": 3.0,
+      "radio_points": 0.0
+     },
+     "points": 3.3,
+     "last_week": 7,
+     "movement": "▼",
+     "totals": {
+      "points": 12.4
+     },
+     "peak": 7,
+     "weeks": 2
+    },
+    {
      "rank": 15,
      "artist": "Malta",
      "metrics": {
       "songs_points": 0.6,
-      "albums_points": 2.6,
+      "albums_points": 2.5,
       "radio_points": 0.1
      },
-     "points": 3.3,
+     "points": 3.2,
      "last_week": 8,
      "movement": "▼",
      "totals": {
-      "points": 8.2
+      "points": 9.2
      },
      "peak": 8,
      "weeks": 2
@@ -7547,16 +7547,16 @@
      "artist": "Michael Jackson",
      "metrics": {
       "songs_points": 0.8,
-      "albums_points": 2.0,
+      "albums_points": 1.9,
       "radio_points": 0.1
      },
-     "points": 2.9,
+     "points": 2.8,
      "last_week": 18,
      "movement": "▲",
      "totals": {
-      "points": 10.2
+      "points": 10.3
      },
-     "peak": 9,
+     "peak": 8,
      "weeks": 3
     },
     {
@@ -7581,10 +7581,10 @@
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "songs_points": 0.9,
-      "albums_points": 1.5,
+      "albums_points": 1.4,
       "radio_points": 0.1
      },
-     "points": 2.5,
+     "points": 2.4,
      "last_week": 14,
      "movement": "▼",
      "totals": {
@@ -7615,16 +7615,16 @@
      "artist": "RBD",
      "metrics": {
       "songs_points": 0.4,
-      "albums_points": 1.3,
+      "albums_points": 1.4,
       "radio_points": 0.0
      },
-     "points": 1.7,
-     "last_week": 16,
+     "points": 1.8,
+     "last_week": 15,
      "movement": "▼",
      "totals": {
-      "points": 5
+      "points": 5.3
      },
-     "peak": 16,
+     "peak": 15,
      "weeks": 2
     },
     {
@@ -7763,7 +7763,7 @@
      "last_week": 2,
      "movement": "▲",
      "totals": {
-      "points": 1611.2
+      "points": 1607
      },
      "peak": 1,
      "weeks": 19,
@@ -7774,14 +7774,14 @@
      "artist": "ZAYN",
      "metrics": {
       "songs_points": 53.7,
-      "albums_points": 23.9,
+      "albums_points": 20.1,
       "radio_points": 10.0
      },
-     "points": 87.5,
+     "points": 83.8,
      "last_week": 1,
      "movement": "▼",
      "totals": {
-      "points": 798.6
+      "points": 794.6
      },
      "peak": 1,
      "weeks": 11,
@@ -7792,14 +7792,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 12.8,
-      "albums_points": 11.6,
+      "albums_points": 11.3,
       "radio_points": 1.2
      },
-     "points": 25.5,
+     "points": 25.2,
      "last_week": 5,
      "movement": "▲",
      "totals": {
-      "points": 250.4
+      "points": 249.1
      },
      "peak": 2,
      "weeks": 19
@@ -7812,11 +7812,11 @@
       "albums_points": 0.6,
       "radio_points": 1.9
      },
-     "points": 22.1,
+     "points": 22.0,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 466.2
+      "points": 464.3
      },
      "peak": 3,
      "weeks": 19
@@ -7826,14 +7826,14 @@
      "artist": "Harry Styles",
      "metrics": {
       "songs_points": 5.2,
-      "albums_points": 8.8,
+      "albums_points": 8.6,
       "radio_points": 0.4
      },
-     "points": 14.3,
+     "points": 14.1,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 14.3
+      "points": 14.1
      },
      "peak": 5,
      "weeks": 1
@@ -7843,14 +7843,14 @@
      "artist": "5 Seconds of Summer",
      "metrics": {
       "songs_points": 5.6,
-      "albums_points": 4.4,
+      "albums_points": 4.6,
       "radio_points": 0.5
      },
-     "points": 10.5,
+     "points": 10.7,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 89.2
+      "points": 89.4
      },
      "peak": 4,
      "weeks": 9
@@ -7894,14 +7894,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 2.3,
-      "albums_points": 4.0,
+      "albums_points": 3.8,
       "radio_points": 0.2
      },
-     "points": 6.5,
+     "points": 6.3,
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "points": 452.6
+      "points": 451.4
      },
      "peak": 2,
      "weeks": 19
@@ -7915,7 +7915,7 @@
       "radio_points": 0.9
      },
      "points": 5.8,
-     "last_week": 14,
+     "last_week": 13,
      "movement": "▲",
      "totals": {
       "points": 87.5
@@ -7925,23 +7925,6 @@
     },
     {
      "rank": 11,
-     "artist": "Manu Gavassi",
-     "metrics": {
-      "songs_points": 0.0,
-      "albums_points": 4.9,
-      "radio_points": 0.0
-     },
-     "points": 4.9,
-     "last_week": 7,
-     "movement": "▼",
-     "totals": {
-      "points": 33.7
-     },
-     "peak": 4,
-     "weeks": 4
-    },
-    {
-     "rank": 12,
      "artist": "Fetty Wap",
      "metrics": {
       "songs_points": 3.6,
@@ -7950,7 +7933,7 @@
      },
      "points": 4.3,
      "last_week": 12,
-     "movement": "0",
+     "movement": "▲",
      "totals": {
       "points": 62.4
      },
@@ -7958,16 +7941,33 @@
      "weeks": 14
     },
     {
+     "rank": 12,
+     "artist": "Manu Gavassi",
+     "metrics": {
+      "songs_points": 0.0,
+      "albums_points": 3.7,
+      "radio_points": 0.0
+     },
+     "points": 3.7,
+     "last_week": 7,
+     "movement": "▼",
+     "totals": {
+      "points": 33.5
+     },
+     "peak": 4,
+     "weeks": 4
+    },
+    {
      "rank": 13,
      "artist": "Calcinha Preta",
      "metrics": {
       "songs_points": 0.8,
-      "albums_points": 2.8,
+      "albums_points": 2.6,
       "radio_points": 0.1
      },
-     "points": 3.7,
-     "last_week": 13,
-     "movement": "0",
+     "points": 3.4,
+     "last_week": 14,
+     "movement": "▲",
      "totals": {
       "points": 15.8
      },
@@ -7979,14 +7979,14 @@
      "artist": "Malta",
      "metrics": {
       "songs_points": 1.1,
-      "albums_points": 2.1,
+      "albums_points": 2.0,
       "radio_points": 0.1
      },
-     "points": 3.3,
+     "points": 3.1,
      "last_week": 15,
      "movement": "▲",
      "totals": {
-      "points": 11.5
+      "points": 12.3
      },
      "peak": 8,
      "weeks": 3
@@ -8013,14 +8013,14 @@
      "artist": "One Direction",
      "metrics": {
       "songs_points": 1.0,
-      "albums_points": 0.9,
+      "albums_points": 0.8,
       "radio_points": 0.2
      },
-     "points": 2.1,
+     "points": 2.0,
      "last_week": 6,
      "movement": "▼",
      "totals": {
-      "points": 220.7
+      "points": 219.1
      },
      "peak": 2,
      "weeks": 12
@@ -8030,37 +8030,20 @@
      "artist": "RBD",
      "metrics": {
       "songs_points": 0.7,
-      "albums_points": 1.3,
+      "albums_points": 1.2,
       "radio_points": 0.1
      },
-     "points": 2.1,
+     "points": 2.0,
      "last_week": 20,
      "movement": "▲",
      "totals": {
-      "points": 7.1
+      "points": 7.3
      },
-     "peak": 16,
+     "peak": 15,
      "weeks": 3
     },
     {
      "rank": 18,
-     "artist": "Michael Jackson",
-     "metrics": {
-      "songs_points": 0.0,
-      "albums_points": 1.9,
-      "radio_points": 0.0
-     },
-     "points": 1.9,
-     "last_week": 16,
-     "movement": "▼",
-     "totals": {
-      "points": 12.1
-     },
-     "peak": 9,
-     "weeks": 4
-    },
-    {
-     "rank": 19,
      "artist": "Kid Ink",
      "metrics": {
       "songs_points": 1.5,
@@ -8075,6 +8058,23 @@
      },
      "peak": 10,
      "weeks": 14
+    },
+    {
+     "rank": 19,
+     "artist": "Michael Jackson",
+     "metrics": {
+      "songs_points": 0.0,
+      "albums_points": 1.7,
+      "radio_points": 0.0
+     },
+     "points": 1.7,
+     "last_week": 16,
+     "movement": "▼",
+     "totals": {
+      "points": 12
+     },
+     "peak": 8,
+     "weeks": 4
     },
     {
      "rank": 20,
@@ -8105,7 +8105,7 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 45.6
+      "points": 45.8
      },
      "peak": 8,
      "weeks": 5
@@ -8129,23 +8129,6 @@
     },
     {
      "rank": 23,
-     "artist": "Melanie Martinez",
-     "metrics": {
-      "songs_points": 0.0,
-      "albums_points": 0.9,
-      "radio_points": 0.0
-     },
-     "points": 0.9,
-     "last_week": 8,
-     "movement": "▼",
-     "totals": {
-      "points": 135
-     },
-     "peak": 4,
-     "weeks": 14
-    },
-    {
-     "rank": 24,
      "artist": "Zedd",
      "metrics": {
       "songs_points": 0.8,
@@ -8158,8 +8141,25 @@
      "totals": {
       "points": 1.5
      },
-     "peak": 24,
+     "peak": 23,
      "weeks": 4
+    },
+    {
+     "rank": 24,
+     "artist": "Melanie Martinez",
+     "metrics": {
+      "songs_points": 0.0,
+      "albums_points": 0.8,
+      "radio_points": 0.0
+     },
+     "points": 0.8,
+     "last_week": 8,
+     "movement": "▼",
+     "totals": {
+      "points": 137.5
+     },
+     "peak": 4,
+     "weeks": 14
     },
     {
      "rank": 25,
@@ -8190,7 +8190,7 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 14.3
+      "points": 15.1
      },
      "peak": 11,
      "weeks": 4
@@ -8263,7 +8263,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 1709.3
+      "points": 1705.1
      },
      "peak": 1,
      "weeks": 20,
@@ -8274,14 +8274,14 @@
      "artist": "ZAYN",
      "metrics": {
       "songs_points": 55.0,
-      "albums_points": 29.8,
+      "albums_points": 30.2,
       "radio_points": 10.0
      },
-     "points": 94.8,
+     "points": 95.2,
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 893.4
+      "points": 889.8
      },
      "peak": 1,
      "weeks": 12,
@@ -8292,14 +8292,14 @@
      "artist": "Harry Styles",
      "metrics": {
       "songs_points": 7.1,
-      "albums_points": 7.5,
+      "albums_points": 7.6,
       "radio_points": 0.6
      },
-     "points": 15.2,
+     "points": 15.3,
      "last_week": 5,
      "movement": "▲",
      "totals": {
-      "points": 29.5
+      "points": 29.4
      },
      "peak": 3,
      "weeks": 2
@@ -8309,14 +8309,14 @@
      "artist": "Charlie Puth",
      "metrics": {
       "songs_points": 12.4,
-      "albums_points": 1.0,
+      "albums_points": 0.9,
       "radio_points": 1.5
      },
-     "points": 14.9,
+     "points": 14.8,
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "points": 481.1
+      "points": 479.1
      },
      "peak": 3,
      "weeks": 20
@@ -8329,11 +8329,11 @@
       "albums_points": 6.3,
       "radio_points": 0.6
      },
-     "points": 13.7,
+     "points": 13.6,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 264.1
+      "points": 262.7
      },
      "peak": 2,
      "weeks": 20
@@ -8343,14 +8343,14 @@
      "artist": "5 Seconds of Summer",
      "metrics": {
       "songs_points": 6.8,
-      "albums_points": 5.3,
+      "albums_points": 5.2,
       "radio_points": 0.6
      },
-     "points": 12.7,
+     "points": 12.6,
      "last_week": 6,
      "movement": "0",
      "totals": {
-      "points": 101.9
+      "points": 102
      },
      "peak": 4,
      "weeks": 10
@@ -8401,7 +8401,7 @@
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "points": 458.3
+      "points": 457.1
      },
      "peak": 2,
      "weeks": 20
@@ -8411,14 +8411,14 @@
      "artist": "Malta",
      "metrics": {
       "songs_points": 0.0,
-      "albums_points": 3.2,
+      "albums_points": 3.1,
       "radio_points": 0.0
      },
-     "points": 3.2,
+     "points": 3.1,
      "last_week": 14,
      "movement": "▲",
      "totals": {
-      "points": 14.7
+      "points": 15.4
      },
      "peak": 8,
      "weeks": 4
@@ -8432,8 +8432,8 @@
       "radio_points": 0.5
      },
      "points": 3.0,
-     "last_week": 12,
-     "movement": "▲",
+     "last_week": 11,
+     "movement": "0",
      "totals": {
       "points": 65.4
      },
@@ -8483,7 +8483,7 @@
       "radio_points": 0.3
      },
      "points": 2.1,
-     "last_week": 19,
+     "last_week": 18,
      "movement": "▲",
      "totals": {
       "points": 24.3
@@ -8537,7 +8537,7 @@
      "last_week": 21,
      "movement": "▲",
      "totals": {
-      "points": 47.1
+      "points": 47.3
      },
      "peak": 8,
      "weeks": 6
@@ -8571,7 +8571,7 @@
      "last_week": 26,
      "movement": "▲",
      "totals": {
-      "points": 15.3
+      "points": 16.1
      },
      "peak": 11,
      "weeks": 5
@@ -8585,7 +8585,7 @@
       "radio_points": 0.1
      },
      "points": 1.0,
-     "last_week": 24,
+     "last_week": 23,
      "movement": "▲",
      "totals": {
       "points": 2.5
@@ -8605,7 +8605,7 @@
      "last_week": 16,
      "movement": "▼",
      "totals": {
-      "points": 221.6
+      "points": 220
      },
      "peak": 2,
      "weeks": 13
@@ -8729,7 +8729,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 1809.3
+      "points": 1805.1
      },
      "peak": 1,
      "weeks": 21,
@@ -8747,7 +8747,7 @@
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 961.7
+      "points": 958.1
      },
      "peak": 1,
      "weeks": 13,
@@ -8758,10 +8758,10 @@
      "artist": "Harry Styles",
      "metrics": {
       "songs_points": 16.8,
-      "albums_points": 10.9,
+      "albums_points": 11.0,
       "radio_points": 1.6
      },
-     "points": 29.2,
+     "points": 29.3,
      "last_week": 3,
      "movement": "0",
      "totals": {
@@ -8789,6 +8789,23 @@
     },
     {
      "rank": 5,
+     "artist": "Halsey",
+     "metrics": {
+      "songs_points": 1.8,
+      "albums_points": 5.8,
+      "radio_points": 0.1
+     },
+     "points": 7.7,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "points": 7.7
+     },
+     "peak": 5,
+     "weeks": 1
+    },
+    {
+     "rank": 6,
      "artist": "Ty Dolla $ign",
      "metrics": {
       "songs_points": 6.5,
@@ -8801,39 +8818,22 @@
      "totals": {
       "points": 101
      },
-     "peak": 5,
-     "weeks": 17
-    },
-    {
-     "rank": 6,
-     "artist": "Halsey",
-     "metrics": {
-      "songs_points": 1.8,
-      "albums_points": 5.5,
-      "radio_points": 0.1
-     },
-     "points": 7.5,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "points": 7.5
-     },
      "peak": 6,
-     "weeks": 1
+     "weeks": 17
     },
     {
      "rank": 7,
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 1.9,
-      "albums_points": 5.0,
+      "albums_points": 5.2,
       "radio_points": 0.3
      },
-     "points": 7.1,
+     "points": 7.3,
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 244.9
+      "points": 246.5
      },
      "peak": 2,
      "weeks": 14
@@ -8843,14 +8843,14 @@
      "artist": "Selena Gomez",
      "metrics": {
       "songs_points": 4.5,
-      "albums_points": 1.9,
+      "albums_points": 1.8,
       "radio_points": 0.5
      },
      "points": 6.8,
      "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 270.9
+      "points": 269.5
      },
      "peak": 2,
      "weeks": 21
@@ -8860,14 +8860,14 @@
      "artist": "Little Mix",
      "metrics": {
       "songs_points": 1.4,
-      "albums_points": 3.5,
+      "albums_points": 3.6,
       "radio_points": 0.1
      },
      "points": 5.1,
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "points": 463.4
+      "points": 462.2
      },
      "peak": 2,
      "weeks": 21
@@ -8901,7 +8901,7 @@
      "last_week": 6,
      "movement": "▼",
      "totals": {
-      "points": 105.8
+      "points": 105.9
      },
      "peak": 4,
      "weeks": 11
@@ -8935,7 +8935,7 @@
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 484.2
+      "points": 482.2
      },
      "peak": 3,
      "weeks": 21
@@ -9003,7 +9003,7 @@
      "last_week": 17,
      "movement": "0",
      "totals": {
-      "points": 48.4
+      "points": 48.6
      },
      "peak": 8,
      "weeks": 7
@@ -9088,7 +9088,7 @@
      "last_week": 19,
      "movement": "▼",
      "totals": {
-      "points": 16
+      "points": 16.8
      },
      "peak": 11,
      "weeks": 6
@@ -9241,7 +9241,7 @@
      "last_week": 21,
      "movement": "▼",
      "totals": {
-      "points": 221.7
+      "points": 220.1
      },
      "peak": 2,
      "weeks": 14
@@ -9297,7 +9297,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 1909.3
+      "points": 1905.1
      },
      "peak": 1,
      "weeks": 22,
@@ -9308,14 +9308,14 @@
      "artist": "ZAYN",
      "metrics": {
       "songs_points": 32.2,
-      "albums_points": 18.1,
+      "albums_points": 18.0,
       "radio_points": 7.6
      },
-     "points": 57.8,
+     "points": 57.7,
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 1019.5
+      "points": 1015.8
      },
      "peak": 1,
      "weeks": 14,
@@ -9326,14 +9326,14 @@
      "artist": "Harry Styles",
      "metrics": {
       "songs_points": 25.3,
-      "albums_points": 10.5,
+      "albums_points": 10.4,
       "radio_points": 2.4
      },
-     "points": 38.2,
+     "points": 38.1,
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "points": 96.9
+      "points": 96.8
      },
      "peak": 3,
      "weeks": 4
@@ -9360,14 +9360,14 @@
      "artist": "Dua Lipa",
      "metrics": {
       "songs_points": 6.8,
-      "albums_points": 11.9,
+      "albums_points": 12.4,
       "radio_points": 0.9
      },
-     "points": 19.5,
+     "points": 20.0,
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 48.1
+      "points": 48.6
      },
      "peak": 5,
      "weeks": 10
@@ -9377,16 +9377,16 @@
      "artist": "Halsey",
      "metrics": {
       "songs_points": 6.7,
-      "albums_points": 11.1,
+      "albums_points": 11.7,
       "radio_points": 0.6
      },
-     "points": 18.4,
-     "last_week": 6,
-     "movement": "0",
+     "points": 19.1,
+     "last_week": 5,
+     "movement": "▼",
      "totals": {
-      "points": 25.9
+      "points": 26.8
      },
-     "peak": 6,
+     "peak": 5,
      "weeks": 2
     },
     {
@@ -9401,7 +9401,7 @@
      "last_week": 8,
      "movement": "▲",
      "totals": {
-      "points": 283.2
+      "points": 281.8
      },
      "peak": 2,
      "weeks": 22
@@ -9415,12 +9415,12 @@
       "radio_points": 1.2
      },
      "points": 7.3,
-     "last_week": 5,
+     "last_week": 6,
      "movement": "▼",
      "totals": {
       "points": 108.3
      },
-     "peak": 5,
+     "peak": 6,
      "weeks": 18
     },
     {
@@ -9435,7 +9435,7 @@
      "last_week": 7,
      "movement": "▼",
      "totals": {
-      "points": 250.8
+      "points": 252.4
      },
      "peak": 2,
      "weeks": 15
@@ -9503,7 +9503,7 @@
      "last_week": 9,
      "movement": "▼",
      "totals": {
-      "points": 467.6
+      "points": 466.4
      },
      "peak": 2,
      "weeks": 22
@@ -9588,7 +9588,7 @@
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "points": 35.5
+      "points": 35.6
      },
      "peak": 8,
      "weeks": 6
@@ -9639,7 +9639,7 @@
      "last_week": 17,
      "movement": "▼",
      "totals": {
-      "points": 49.6
+      "points": 49.8
      },
      "peak": 8,
      "weeks": 8
@@ -9707,7 +9707,7 @@
      "last_week": 13,
      "movement": "▼",
      "totals": {
-      "points": 485.2
+      "points": 483.2
      },
      "peak": 3,
      "weeks": 22
@@ -9741,7 +9741,7 @@
      "last_week": 22,
      "movement": "▼",
      "totals": {
-      "points": 16.7
+      "points": 17.5
      },
      "peak": 11,
      "weeks": 7
@@ -9809,7 +9809,7 @@
      "last_week": 11,
      "movement": "▼",
      "totals": {
-      "points": 106
+      "points": 106.1
      },
      "peak": 4,
      "weeks": 12
@@ -9916,7 +9916,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 2009.3
+      "points": 2005.1
      },
      "peak": 1,
      "weeks": 23,
@@ -9934,7 +9934,7 @@
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "points": 1086.4
+      "points": 1082.7
      },
      "peak": 1,
      "weeks": 15,
@@ -9962,14 +9962,14 @@
      "artist": "Halsey",
      "metrics": {
       "songs_points": 14.3,
-      "albums_points": 16.8,
+      "albums_points": 16.9,
       "radio_points": 1.3
      },
-     "points": 32.4,
+     "points": 32.6,
      "last_week": 6,
      "movement": "▲",
      "totals": {
-      "points": 58.3
+      "points": 59.4
      },
      "peak": 4,
      "weeks": 3
@@ -9979,14 +9979,14 @@
      "artist": "Harry Styles",
      "metrics": {
       "songs_points": 15.2,
-      "albums_points": 7.0,
+      "albums_points": 6.9,
       "radio_points": 1.9
      },
-     "points": 24.1,
+     "points": 24.0,
      "last_week": 3,
      "movement": "▼",
      "totals": {
-      "points": 121
+      "points": 120.8
      },
      "peak": 3,
      "weeks": 5
@@ -9996,14 +9996,14 @@
      "artist": "Dua Lipa",
      "metrics": {
       "songs_points": 10.4,
-      "albums_points": 11.6,
+      "albums_points": 11.7,
       "radio_points": 1.4
      },
-     "points": 23.3,
+     "points": 23.5,
      "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 71.4
+      "points": 72.1
      },
      "peak": 5,
      "weeks": 11
@@ -10020,7 +10020,7 @@
      "last_week": 7,
      "movement": "0",
      "totals": {
-      "points": 301.5
+      "points": 300.1
      },
      "peak": 2,
      "weeks": 23
@@ -10030,14 +10030,14 @@
      "artist": "Katy Perry",
      "metrics": {
       "songs_points": 2.5,
-      "albums_points": 7.8,
+      "albums_points": 8.1,
       "radio_points": 0.2
      },
-     "points": 10.5,
+     "points": 10.9,
      "last_week": 29,
      "movement": "▲",
      "totals": {
-      "points": 12.3
+      "points": 12.7
      },
      "peak": 8,
      "weeks": 4
@@ -10090,7 +10090,7 @@
      "totals": {
       "points": 114.4
      },
-     "peak": 5,
+     "peak": 6,
      "weeks": 19
     },
     {
@@ -10098,14 +10098,14 @@
      "artist": "Ariana Grande",
      "metrics": {
       "songs_points": 2.1,
-      "albums_points": 3.6,
+      "albums_points": 3.5,
       "radio_points": 0.3
      },
-     "points": 6.0,
+     "points": 5.9,
      "last_week": 9,
      "movement": "▼",
      "totals": {
-      "points": 256.8
+      "points": 258.3
      },
      "peak": 2,
      "weeks": 16
@@ -10173,7 +10173,7 @@
      "last_week": 18,
      "movement": "▲",
      "totals": {
-      "points": 39.2
+      "points": 39.3
      },
      "peak": 8,
      "weeks": 7
@@ -10190,7 +10190,7 @@
      "last_week": 13,
      "movement": "▼",
      "totals": {
-      "points": 471.2
+      "points": 470
      },
      "peak": 2,
      "weeks": 23
@@ -10360,7 +10360,7 @@
      "last_week": 25,
      "movement": "▼",
      "totals": {
-      "points": 485.5
+      "points": 483.5
      },
      "peak": 3,
      "weeks": 23
@@ -10433,7 +10433,7 @@
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "points": 2109.3
+      "points": 2105.1
      },
      "peak": 1,
      "weeks": 24,
@@ -10468,7 +10468,7 @@
      "last_week": 2,
      "movement": "▼",
      "totals": {
-      "points": 1138.6
+      "points": 1134.9
      },
      "peak": 1,
      "weeks": 16,
@@ -10486,7 +10486,7 @@
      "last_week": 6,
      "movement": "▲",
      "totals": {
-      "points": 106.7
+      "points": 107.4
      },
      "peak": 4,
      "weeks": 12
@@ -10496,14 +10496,14 @@
      "artist": "Halsey",
      "metrics": {
       "songs_points": 19.0,
-      "albums_points": 11.2,
+      "albums_points": 11.1,
       "radio_points": 2.0
      },
-     "points": 32.2,
+     "points": 32.1,
      "last_week": 4,
      "movement": "▼",
      "totals": {
-      "points": 90.5
+      "points": 91.5
      },
      "peak": 4,
      "weeks": 4
@@ -10520,7 +10520,7 @@
      "last_week": 7,
      "movement": "▲",
      "totals": {
-      "points": 319.8
+      "points": 318.4
      },
      "peak": 2,
      "weeks": 24
@@ -10530,14 +10530,14 @@
      "artist": "Harry Styles",
      "metrics": {
       "songs_points": 9.4,
-      "albums_points": 4.6,
+      "albums_points": 4.5,
       "radio_points": 1.4
      },
-     "points": 15.4,
+     "points": 15.3,
      "last_week": 5,
      "movement": "▼",
      "totals": {
-      "points": 136.4
+      "points": 136.1
      },
      "peak": 3,
      "weeks": 6
@@ -10564,14 +10564,14 @@
      "artist": "Lorde",
      "metrics": {
       "songs_points": 1.9,
-      "albums_points": 7.0,
+      "albums_points": 7.3,
       "radio_points": 0.2
      },
-     "points": 9.1,
+     "points": 9.4,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 9.1
+      "points": 9.4
      },
      "peak": 9,
      "weeks": 1
@@ -10632,14 +10632,14 @@
      "artist": "Legião Urbana",
      "metrics": {
       "songs_points": 1.4,
-      "albums_points": 5.1,
+      "albums_points": 5.3,
       "radio_points": 0.1
      },
-     "points": 6.6,
+     "points": 6.8,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 6.6
+      "points": 6.8
      },
      "peak": 13,
      "weeks": 1
@@ -10656,7 +10656,7 @@
      "last_week": 17,
      "movement": "▲",
      "totals": {
-      "points": 476.6
+      "points": 475.4
      },
      "peak": 2,
      "weeks": 24
@@ -10675,7 +10675,7 @@
      "totals": {
       "points": 119.6
      },
-     "peak": 5,
+     "peak": 6,
      "weeks": 20
     },
     {
@@ -10690,7 +10690,7 @@
      "last_week": 8,
      "movement": "▼",
      "totals": {
-      "points": 17.3
+      "points": 17.7
      },
      "peak": 8,
      "weeks": 5
@@ -10707,30 +10707,13 @@
      "last_week": 16,
      "movement": "▼",
      "totals": {
-      "points": 43.5
+      "points": 43.6
      },
      "peak": 8,
      "weeks": 8
     },
     {
      "rank": 18,
-     "artist": "Ariana Grande",
-     "metrics": {
-      "songs_points": 1.5,
-      "albums_points": 2.3,
-      "radio_points": 0.2
-     },
-     "points": 4.0,
-     "last_week": 12,
-     "movement": "▼",
-     "totals": {
-      "points": 260.8
-     },
-     "peak": 2,
-     "weeks": 17
-    },
-    {
-     "rank": 19,
      "artist": "Shawn Mendes",
      "metrics": {
       "songs_points": 3.5,
@@ -10745,6 +10728,23 @@
      },
      "peak": 14,
      "weeks": 13
+    },
+    {
+     "rank": 19,
+     "artist": "Ariana Grande",
+     "metrics": {
+      "songs_points": 1.5,
+      "albums_points": 2.3,
+      "radio_points": 0.2
+     },
+     "points": 3.9,
+     "last_week": 12,
+     "movement": "▼",
+     "totals": {
+      "points": 262.2
+     },
+     "peak": 2,
+     "weeks": 17
     },
     {
      "rank": 20,
@@ -10945,7 +10945,7 @@
      "last_week": 27,
      "movement": "▼",
      "totals": {
-      "points": 485.6
+      "points": 483.6
      },
      "peak": 3,
      "weeks": 24
@@ -10986,7 +10986,7 @@
      },
      "points": 99.6,
      "totals": {
-      "points": 206.3
+      "points": 207
      },
      "weeks_at_1": 1
     },
@@ -11004,7 +11004,7 @@
      },
      "points": 71.6,
      "totals": {
-      "points": 2180.9
+      "points": 2176.7
      },
      "weeks_at_1": 17
     },
@@ -11022,7 +11022,7 @@
      },
      "points": 63.7,
      "totals": {
-      "points": 1202.3
+      "points": 1198.6
      },
      "weeks_at_1": 6
     },
@@ -11040,7 +11040,7 @@
      },
      "points": 21.4,
      "totals": {
-      "points": 498
+      "points": 496.8
      }
     },
     {
@@ -11074,7 +11074,7 @@
      },
      "points": 16.3,
      "totals": {
-      "points": 59.8
+      "points": 59.9
      }
     },
     {
@@ -11091,7 +11091,7 @@
      },
      "points": 12.7,
      "totals": {
-      "points": 103.2
+      "points": 104.2
      }
     },
     {
@@ -11227,7 +11227,7 @@
      },
      "points": 2.2,
      "totals": {
-      "points": 322
+      "points": 320.6
      }
     },
     {
@@ -11312,7 +11312,7 @@
      },
      "points": 1.9,
      "totals": {
-      "points": 11
+      "points": 11.3
      }
     },
     {
@@ -11329,7 +11329,7 @@
      },
      "points": 1.9,
      "totals": {
-      "points": 223.6
+      "points": 222
      }
     },
     {
@@ -11414,7 +11414,7 @@
      },
      "points": 1.0,
      "totals": {
-      "points": 19.4
+      "points": 20.4
      }
     },
     {
@@ -11482,7 +11482,7 @@
      },
      "points": 0.6,
      "totals": {
-      "points": 17.3
+      "points": 18.1
      }
     },
     {
@@ -11584,7 +11584,7 @@
      },
      "points": 0.3,
      "totals": {
-      "points": 17.6
+      "points": 18
      }
     },
     {
@@ -11759,7 +11759,7 @@
      },
      "points": 93.1,
      "totals": {
-      "points": 196.3
+      "points": 197.3
      },
      "weeks_at_1": 1
     },
@@ -11777,7 +11777,7 @@
      },
      "points": 83.9,
      "totals": {
-      "points": 290.2
+      "points": 290.9
      },
      "weeks_at_1": 1
     },
@@ -11795,7 +11795,7 @@
      },
      "points": 62.9,
      "totals": {
-      "points": 2243.8
+      "points": 2239.6
      },
      "weeks_at_1": 17
     },
@@ -11813,7 +11813,7 @@
      },
      "points": 55.3,
      "totals": {
-      "points": 1257.6
+      "points": 1253.9
      },
      "weeks_at_1": 6
     },
@@ -11848,7 +11848,7 @@
      },
      "points": 28.2,
      "totals": {
-      "points": 88
+      "points": 88.1
      }
     },
     {
@@ -11882,7 +11882,7 @@
      },
      "points": 14.9,
      "totals": {
-      "points": 512.9
+      "points": 511.7
      }
     },
     {
@@ -11916,7 +11916,7 @@
      },
      "points": 10.9,
      "totals": {
-      "points": 28.5
+      "points": 28.9
      }
     },
     {
@@ -11984,7 +11984,7 @@
      },
      "points": 6.0,
      "totals": {
-      "points": 229.6
+      "points": 228
      }
     },
     {
@@ -12052,7 +12052,7 @@
      },
      "points": 4.1,
      "totals": {
-      "points": 21.4
+      "points": 22.2
      }
     },
     {
@@ -12137,7 +12137,7 @@
      },
      "points": 2.6,
      "totals": {
-      "points": 324.6
+      "points": 323.2
      }
     },
     {
@@ -12154,7 +12154,7 @@
      },
      "points": 2.5,
      "totals": {
-      "points": 263.3
+      "points": 264.7
      }
     },
     {
@@ -12358,7 +12358,7 @@
      },
      "points": 1.0,
      "totals": {
-      "points": 56.4
+      "points": 56.5
      }
     },
     {
@@ -12618,7 +12618,7 @@
      },
      "points": 99.1,
      "totals": {
-      "points": 389.3
+      "points": 390
      },
      "weeks_at_1": 2
     },
@@ -12636,7 +12636,7 @@
      },
      "points": 97.8,
      "totals": {
-      "points": 2341.6
+      "points": 2337.4
      },
      "weeks_at_1": 17
     },
@@ -12654,7 +12654,7 @@
      },
      "points": 70.9,
      "totals": {
-      "points": 1328.5
+      "points": 1324.8
      },
      "weeks_at_1": 6
     },
@@ -12672,7 +12672,7 @@
      },
      "points": 64.4,
      "totals": {
-      "points": 260.7
+      "points": 261.7
      },
      "weeks_at_1": 1
     },
@@ -12690,7 +12690,7 @@
      },
      "points": 53.4,
      "totals": {
-      "points": 81.9
+      "points": 82.3
      }
     },
     {
@@ -12741,7 +12741,7 @@
      },
      "points": 18.4,
      "totals": {
-      "points": 106.4
+      "points": 106.5
      }
     },
     {
@@ -12792,7 +12792,7 @@
      },
      "points": 14.2,
      "totals": {
-      "points": 527.1
+      "points": 525.9
      }
     },
     {
@@ -12928,7 +12928,7 @@
      },
      "points": 4.7,
      "totals": {
-      "points": 329.3
+      "points": 327.9
      }
     },
     {
@@ -12945,7 +12945,7 @@
      },
      "points": 4.0,
      "totals": {
-      "points": 140.4
+      "points": 140.1
      }
     },
     {
@@ -13030,7 +13030,7 @@
      },
      "points": 3.0,
      "totals": {
-      "points": 266.3
+      "points": 267.7
      }
     },
     {
@@ -13064,7 +13064,7 @@
      },
      "points": 2.7,
      "totals": {
-      "points": 488.3
+      "points": 486.3
      }
     },
     {
@@ -13081,7 +13081,7 @@
      },
      "points": 2.7,
      "totals": {
-      "points": 24.1
+      "points": 24.9
      }
     },
     {
@@ -13166,7 +13166,7 @@
      },
      "points": 1.9,
      "totals": {
-      "points": 231.5
+      "points": 229.9
      }
     },
     {
@@ -13404,7 +13404,7 @@
      },
      "points": 0.7,
      "totals": {
-      "points": 123.6
+      "points": 123.9
      }
     },
     {
@@ -13455,7 +13455,7 @@
      },
      "points": 0.7,
      "totals": {
-      "points": 34.9
+      "points": 35.1
      }
     }
    ]
@@ -13477,7 +13477,7 @@
      },
      "points": 99.3,
      "totals": {
-      "points": 488.6
+      "points": 489.3
      },
      "weeks_at_1": 3
     },
@@ -13495,7 +13495,7 @@
      },
      "points": 61.1,
      "totals": {
-      "points": 321.8
+      "points": 322.8
      },
      "weeks_at_1": 1
     },
@@ -13513,7 +13513,7 @@
      },
      "points": 60.3,
      "totals": {
-      "points": 2401.9
+      "points": 2397.7
      },
      "weeks_at_1": 17
     },
@@ -13531,7 +13531,7 @@
      },
      "points": 58.4,
      "totals": {
-      "points": 1386.9
+      "points": 1383.2
      },
      "weeks_at_1": 6
     },
@@ -13583,7 +13583,7 @@
      },
      "points": 32.4,
      "totals": {
-      "points": 114.3
+      "points": 114.7
      }
     },
     {
@@ -13617,7 +13617,7 @@
      },
      "points": 17.6,
      "totals": {
-      "points": 544.7
+      "points": 543.5
      }
     },
     {
@@ -13634,7 +13634,7 @@
      },
      "points": 15.5,
      "totals": {
-      "points": 139.1
+      "points": 139.4
      }
     },
     {
@@ -13651,7 +13651,7 @@
      },
      "points": 15.3,
      "totals": {
-      "points": 121.7
+      "points": 121.8
      }
     },
     {
@@ -13668,7 +13668,7 @@
      },
      "points": 10.3,
      "totals": {
-      "points": 52.5
+      "points": 54.8
      }
     },
     {
@@ -13719,7 +13719,7 @@
      },
      "points": 8.4,
      "totals": {
-      "points": 337.7
+      "points": 336.3
      }
     },
     {
@@ -13770,7 +13770,7 @@
      },
      "points": 6.7,
      "totals": {
-      "points": 273
+      "points": 274.4
      }
     },
     {
@@ -13906,7 +13906,7 @@
      },
      "points": 2.5,
      "totals": {
-      "points": 137.5
+      "points": 140
      }
     },
     {
@@ -14076,7 +14076,7 @@
      },
      "points": 1.5,
      "totals": {
-      "points": 25.6
+      "points": 26.4
      }
     },
     {
@@ -14195,7 +14195,7 @@
      },
      "points": 0.8,
      "totals": {
-      "points": 11.8
+      "points": 12.1
      }
     },
     {
@@ -14229,7 +14229,7 @@
      },
      "points": 0.8,
      "totals": {
-      "points": 232.3
+      "points": 230.7
      }
     },
     {
@@ -14336,7 +14336,7 @@
      },
      "points": 99.7,
      "totals": {
-      "points": 588.3
+      "points": 589
      },
      "weeks_at_1": 4
     },
@@ -14354,7 +14354,7 @@
      },
      "points": 77.4,
      "totals": {
-      "points": 399.2
+      "points": 400.2
      },
      "weeks_at_1": 1
     },
@@ -14372,7 +14372,7 @@
      },
      "points": 61.9,
      "totals": {
-      "points": 176.2
+      "points": 176.6
      }
     },
     {
@@ -14389,7 +14389,7 @@
      },
      "points": 44.6,
      "totals": {
-      "points": 2446.5
+      "points": 2442.3
      },
      "weeks_at_1": 17
     },
@@ -14441,7 +14441,7 @@
      },
      "points": 23.1,
      "totals": {
-      "points": 1410
+      "points": 1406.3
      },
      "weeks_at_1": 6
     },
@@ -14476,7 +14476,7 @@
      },
      "points": 17.8,
      "totals": {
-      "points": 562.5
+      "points": 561.3
      }
     },
     {
@@ -14493,7 +14493,7 @@
      },
      "points": 15.9,
      "totals": {
-      "points": 41.5
+      "points": 42.3
      }
     },
     {
@@ -14510,7 +14510,7 @@
      },
      "points": 15.8,
      "totals": {
-      "points": 156.2
+      "points": 155.9
      }
     },
     {
@@ -14527,7 +14527,7 @@
      },
      "points": 13.9,
      "totals": {
-      "points": 153
+      "points": 153.3
      }
     },
     {
@@ -14561,7 +14561,7 @@
      },
      "points": 12.5,
      "totals": {
-      "points": 134.2
+      "points": 134.3
      }
     },
     {
@@ -14663,7 +14663,7 @@
      },
      "points": 6.8,
      "totals": {
-      "points": 495.1
+      "points": 493.1
      }
     },
     {
@@ -14731,7 +14731,7 @@
      },
      "points": 4.8,
      "totals": {
-      "points": 342.5
+      "points": 341.1
      }
     },
     {
@@ -14833,7 +14833,7 @@
      },
      "points": 3.1,
      "totals": {
-      "points": 140.6
+      "points": 143.1
      }
     },
     {
@@ -14850,7 +14850,7 @@
      },
      "points": 3.0,
      "totals": {
-      "points": 276
+      "points": 277.4
      }
     },
     {
@@ -14884,7 +14884,7 @@
      },
      "points": 2.3,
      "totals": {
-      "points": 54.8
+      "points": 57.1
      }
     },
     {
@@ -15195,7 +15195,7 @@
      },
      "points": 99.7,
      "totals": {
-      "points": 688
+      "points": 688.7
      },
      "weeks_at_1": 5
     },
@@ -15213,7 +15213,7 @@
      },
      "points": 91.5,
      "totals": {
-      "points": 490.7
+      "points": 491.7
      },
      "weeks_at_1": 1
     },
@@ -15231,7 +15231,7 @@
      },
      "points": 56.1,
      "totals": {
-      "points": 232.3
+      "points": 232.7
      }
     },
     {
@@ -15248,7 +15248,7 @@
      },
      "points": 55.5,
      "totals": {
-      "points": 2502
+      "points": 2497.8
      },
      "weeks_at_1": 17
     },
@@ -15300,7 +15300,7 @@
      },
      "points": 19.2,
      "totals": {
-      "points": 172.2
+      "points": 172.5
      }
     },
     {
@@ -15317,7 +15317,7 @@
      },
      "points": 19.1,
      "totals": {
-      "points": 1429.1
+      "points": 1425.4
      },
      "weeks_at_1": 6
     },
@@ -15352,7 +15352,7 @@
      },
      "points": 14.9,
      "totals": {
-      "points": 577.4
+      "points": 576.2
      }
     },
     {
@@ -15369,7 +15369,7 @@
      },
      "points": 14.8,
      "totals": {
-      "points": 149
+      "points": 149.1
      }
     },
     {
@@ -15420,7 +15420,7 @@
      },
      "points": 10.1,
      "totals": {
-      "points": 505.2
+      "points": 503.2
      }
     },
     {
@@ -15454,7 +15454,7 @@
      },
      "points": 8.6,
      "totals": {
-      "points": 240.9
+      "points": 239.3
      }
     },
     {
@@ -15471,7 +15471,7 @@
      },
      "points": 8.0,
      "totals": {
-      "points": 164.2
+      "points": 163.9
      }
     },
     {
@@ -15658,7 +15658,7 @@
      },
      "points": 4.3,
      "totals": {
-      "points": 280.3
+      "points": 281.7
      }
     },
     {
@@ -15675,7 +15675,7 @@
      },
      "points": 4.2,
      "totals": {
-      "points": 346.7
+      "points": 345.3
      }
     },
     {
@@ -15692,7 +15692,7 @@
      },
      "points": 4.2,
      "totals": {
-      "points": 45.7
+      "points": 46.5
      }
     },
     {
@@ -15777,7 +15777,7 @@
      },
      "points": 2.4,
      "totals": {
-      "points": 57.2
+      "points": 59.5
      }
     },
     {
@@ -15819,7 +15819,7 @@
      "artist": "Michael Jackson",
      "movement": "RE",
      "last_week": null,
-     "peak": 9,
+     "peak": 8,
      "weeks": 5,
      "metrics": {
       "songs_points": 0.0,
@@ -15828,7 +15828,7 @@
      },
      "points": 2.2,
      "totals": {
-      "points": 14.3
+      "points": 14.2
      }
     },
     {
@@ -15930,7 +15930,7 @@
      },
      "points": 1.5,
      "totals": {
-      "points": 142.1
+      "points": 144.6
      }
     },
     {
@@ -16054,7 +16054,7 @@
      },
      "points": 100.0,
      "totals": {
-      "points": 788
+      "points": 788.7
      },
      "weeks_at_1": 6
     },
@@ -16072,7 +16072,7 @@
      },
      "points": 50.8,
      "totals": {
-      "points": 541.5
+      "points": 542.5
      },
      "weeks_at_1": 1
     },
@@ -16090,7 +16090,7 @@
      },
      "points": 50.6,
      "totals": {
-      "points": 2552.6
+      "points": 2548.4
      },
      "weeks_at_1": 17
     },
@@ -16125,7 +16125,7 @@
      },
      "points": 38.6,
      "totals": {
-      "points": 270.9
+      "points": 271.3
      }
     },
     {
@@ -16159,7 +16159,7 @@
      },
      "points": 19.8,
      "totals": {
-      "points": 1448.9
+      "points": 1445.2
      },
      "weeks_at_1": 6
     },
@@ -16177,7 +16177,7 @@
      },
      "points": 16.5,
      "totals": {
-      "points": 188.7
+      "points": 189
      }
     },
     {
@@ -16194,7 +16194,7 @@
      },
      "points": 15.8,
      "totals": {
-      "points": 164.8
+      "points": 164.9
      }
     },
     {
@@ -16228,7 +16228,7 @@
      },
      "points": 13.3,
      "totals": {
-      "points": 254.2
+      "points": 252.6
      }
     },
     {
@@ -16296,7 +16296,7 @@
      },
      "points": 9.0,
      "totals": {
-      "points": 586.4
+      "points": 585.2
      }
     },
     {
@@ -16313,7 +16313,7 @@
      },
      "points": 8.8,
      "totals": {
-      "points": 173
+      "points": 172.7
      }
     },
     {
@@ -16457,7 +16457,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "RE",
      "last_week": null,
-     "peak": 5,
+     "peak": 6,
      "weeks": 21,
      "metrics": {
       "songs_points": 3.2,
@@ -16483,7 +16483,7 @@
      },
      "points": 3.1,
      "totals": {
-      "points": 508.3
+      "points": 506.3
      }
     },
     {
@@ -16636,7 +16636,7 @@
      },
      "points": 2.2,
      "totals": {
-      "points": 47.9
+      "points": 48.7
      }
     },
     {
@@ -16653,7 +16653,7 @@
      },
      "points": 2.2,
      "totals": {
-      "points": 59.4
+      "points": 61.7
      }
     },
     {
@@ -16687,7 +16687,7 @@
      },
      "points": 2.1,
      "totals": {
-      "points": 348.8
+      "points": 347.4
      }
     },
     {
@@ -16721,7 +16721,7 @@
      },
      "points": 2.0,
      "totals": {
-      "points": 282.3
+      "points": 283.7
      }
     },
     {
@@ -16857,7 +16857,7 @@
      },
      "points": 1.3,
      "totals": {
-      "points": 143.4
+      "points": 145.9
      }
     },
     {
@@ -16948,7 +16948,7 @@
      },
      "points": 57.9,
      "totals": {
-      "points": 845.9
+      "points": 846.6
      },
      "weeks_at_1": 6
     },
@@ -16966,7 +16966,7 @@
      },
      "points": 40.4,
      "totals": {
-      "points": 2593
+      "points": 2588.8
      },
      "weeks_at_1": 17
     },
@@ -16984,7 +16984,7 @@
      },
      "points": 32.4,
      "totals": {
-      "points": 573.9
+      "points": 574.9
      },
      "weeks_at_1": 1
     },
@@ -17002,7 +17002,7 @@
      },
      "points": 22.0,
      "totals": {
-      "points": 292.9
+      "points": 293.3
      }
     },
     {
@@ -17019,7 +17019,7 @@
      },
      "points": 21.0,
      "totals": {
-      "points": 1469.9
+      "points": 1466.2
      },
      "weeks_at_1": 6
     },
@@ -17037,7 +17037,7 @@
      },
      "points": 13.0,
      "totals": {
-      "points": 177.8
+      "points": 177.9
      }
     },
     {
@@ -17122,7 +17122,7 @@
      },
      "points": 8.4,
      "totals": {
-      "points": 197.1
+      "points": 197.4
      }
     },
     {
@@ -17139,7 +17139,7 @@
      },
      "points": 7.5,
      "totals": {
-      "points": 515.8
+      "points": 513.8
      }
     },
     {
@@ -17173,7 +17173,7 @@
      },
      "points": 5.9,
      "totals": {
-      "points": 260.1
+      "points": 258.5
      }
     },
     {
@@ -17207,7 +17207,7 @@
      },
      "points": 5.1,
      "totals": {
-      "points": 178.1
+      "points": 177.8
      }
     },
     {
@@ -17241,7 +17241,7 @@
      },
      "points": 4.7,
      "totals": {
-      "points": 591.1
+      "points": 589.9
      }
     },
     {
@@ -17394,7 +17394,7 @@
      },
      "points": 3.2,
      "totals": {
-      "points": 15
+      "points": 15.3
      }
     },
     {
@@ -17445,7 +17445,7 @@
      },
      "points": 3.1,
      "totals": {
-      "points": 351.9
+      "points": 350.5
      }
     },
     {
@@ -17462,7 +17462,7 @@
      },
      "points": 2.9,
      "totals": {
-      "points": 37.8
+      "points": 38
      }
     },
     {
@@ -17470,7 +17470,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▼",
      "last_week": 25,
-     "peak": 5,
+     "peak": 6,
      "weeks": 22,
      "metrics": {
       "songs_points": 2.6,
@@ -17547,7 +17547,7 @@
      },
      "points": 1.9,
      "totals": {
-      "points": 49.8
+      "points": 50.6
      }
     },
     {
@@ -17598,7 +17598,7 @@
      },
      "points": 1.5,
      "totals": {
-      "points": 144.9
+      "points": 147.4
      }
     },
     {
@@ -17632,7 +17632,7 @@
      },
      "points": 1.3,
      "totals": {
-      "points": 283.6
+      "points": 285
      }
     },
     {
@@ -17808,7 +17808,7 @@
      },
      "points": 64.7,
      "totals": {
-      "points": 910.6
+      "points": 911.3
      },
      "weeks_at_1": 6
     },
@@ -17826,7 +17826,7 @@
      },
      "points": 56.1,
      "totals": {
-      "points": 2649.1
+      "points": 2644.9
      },
      "weeks_at_1": 17
     },
@@ -17844,7 +17844,7 @@
      },
      "points": 41.1,
      "totals": {
-      "points": 615
+      "points": 616
      },
      "weeks_at_1": 1
     },
@@ -17879,7 +17879,7 @@
      },
      "points": 30.0,
      "totals": {
-      "points": 322.9
+      "points": 323.3
      }
     },
     {
@@ -17947,7 +17947,7 @@
      },
      "points": 20.3,
      "totals": {
-      "points": 1490.2
+      "points": 1486.5
      },
      "weeks_at_1": 6
     },
@@ -17965,7 +17965,7 @@
      },
      "points": 18.6,
      "totals": {
-      "points": 278.7
+      "points": 277.1
      }
     },
     {
@@ -17982,7 +17982,7 @@
      },
      "points": 16.8,
      "totals": {
-      "points": 194.6
+      "points": 194.7
      }
     },
     {
@@ -18016,7 +18016,7 @@
      },
      "points": 11.2,
      "totals": {
-      "points": 208.3
+      "points": 208.6
      }
     },
     {
@@ -18237,7 +18237,7 @@
      },
      "points": 4.1,
      "totals": {
-      "points": 287.7
+      "points": 289.1
      }
     },
     {
@@ -18245,7 +18245,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▲",
      "last_week": 34,
-     "peak": 5,
+     "peak": 6,
      "weeks": 23,
      "metrics": {
       "songs_points": 4.1,
@@ -18271,7 +18271,7 @@
      },
      "points": 3.9,
      "totals": {
-      "points": 519.7
+      "points": 517.7
      }
     },
     {
@@ -18322,7 +18322,7 @@
      },
      "points": 3.6,
      "totals": {
-      "points": 181.7
+      "points": 181.4
      }
     },
     {
@@ -18373,7 +18373,7 @@
      },
      "points": 3.4,
      "totals": {
-      "points": 594.5
+      "points": 593.3
      }
     },
     {
@@ -18492,7 +18492,7 @@
      },
      "points": 2.5,
      "totals": {
-      "points": 147.4
+      "points": 149.9
      }
     },
     {
@@ -18668,7 +18668,7 @@
      },
      "points": 40.8,
      "totals": {
-      "points": 951.4
+      "points": 952.1
      },
      "weeks_at_1": 6
     },
@@ -18686,7 +18686,7 @@
      },
      "points": 39.0,
      "totals": {
-      "points": 2688.1
+      "points": 2683.9
      },
      "weeks_at_1": 17
     },
@@ -18704,7 +18704,7 @@
      },
      "points": 27.1,
      "totals": {
-      "points": 76.9
+      "points": 77.7
      }
     },
     {
@@ -18721,7 +18721,7 @@
      },
      "points": 25.2,
      "totals": {
-      "points": 640.2
+      "points": 641.2
      },
      "weeks_at_1": 1
     },
@@ -18756,7 +18756,7 @@
      },
      "points": 22.9,
      "totals": {
-      "points": 617.4
+      "points": 616.2
      }
     },
     {
@@ -18773,7 +18773,7 @@
      },
      "points": 18.2,
      "totals": {
-      "points": 341.1
+      "points": 341.5
      }
     },
     {
@@ -18807,7 +18807,7 @@
      },
      "points": 14.6,
      "totals": {
-      "points": 1504.8
+      "points": 1501.1
      },
      "weeks_at_1": 6
     },
@@ -18876,7 +18876,7 @@
      },
      "points": 12.5,
      "totals": {
-      "points": 207.1
+      "points": 207.2
      }
     },
     {
@@ -18910,7 +18910,7 @@
      },
      "points": 7.7,
      "totals": {
-      "points": 216
+      "points": 216.3
      }
     },
     {
@@ -18944,7 +18944,7 @@
      },
      "points": 6.7,
      "totals": {
-      "points": 285.4
+      "points": 283.8
      }
     },
     {
@@ -19029,7 +19029,7 @@
      },
      "points": 4.9,
      "totals": {
-      "points": 559.2
+      "points": 552.9
      },
      "weeks_at_1": 1
     },
@@ -19064,7 +19064,7 @@
      },
      "points": 4.0,
      "totals": {
-      "points": 523.7
+      "points": 521.7
      }
     },
     {
@@ -19115,7 +19115,7 @@
      },
      "points": 3.9,
      "totals": {
-      "points": 185.6
+      "points": 185.3
      }
     },
     {
@@ -19217,7 +19217,7 @@
      },
      "points": 2.6,
      "totals": {
-      "points": 290.3
+      "points": 291.7
      }
     },
     {
@@ -19327,7 +19327,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▼",
      "last_week": 29,
-     "peak": 5,
+     "peak": 6,
      "weeks": 24,
      "metrics": {
       "songs_points": 1.7,
@@ -19494,7 +19494,7 @@
      },
      "points": 93.6,
      "totals": {
-      "points": 2781.7
+      "points": 2777.5
      },
      "weeks_at_1": 18
     },
@@ -19547,7 +19547,7 @@
      },
      "points": 28.3,
      "totals": {
-      "points": 668.5
+      "points": 669.5
      },
      "weeks_at_1": 1
     },
@@ -19565,7 +19565,7 @@
      },
      "points": 22.8,
      "totals": {
-      "points": 640.2
+      "points": 639
      }
     },
     {
@@ -19582,7 +19582,7 @@
      },
      "points": 20.5,
      "totals": {
-      "points": 971.9
+      "points": 972.6
      },
      "weeks_at_1": 6
     },
@@ -19651,7 +19651,7 @@
      },
      "points": 10.3,
      "totals": {
-      "points": 351.4
+      "points": 351.8
      }
     },
     {
@@ -19685,7 +19685,7 @@
      },
      "points": 10.0,
      "totals": {
-      "points": 1514.8
+      "points": 1511.1
      },
      "weeks_at_1": 6
     },
@@ -19754,7 +19754,7 @@
      },
      "points": 7.3,
      "totals": {
-      "points": 223.3
+      "points": 223.6
      }
     },
     {
@@ -19771,7 +19771,7 @@
      },
      "points": 7.2,
      "totals": {
-      "points": 214.3
+      "points": 214.4
      }
     },
     {
@@ -19788,7 +19788,7 @@
      },
      "points": 5.1,
      "totals": {
-      "points": 38.8
+      "points": 38.6
      }
     },
     {
@@ -19941,7 +19941,7 @@
      },
      "points": 2.7,
      "totals": {
-      "points": 79.6
+      "points": 80.4
      }
     },
     {
@@ -19992,7 +19992,7 @@
      },
      "points": 2.2,
      "totals": {
-      "points": 525.9
+      "points": 523.9
      }
     },
     {
@@ -20009,7 +20009,7 @@
      },
      "points": 2.1,
      "totals": {
-      "points": 287.5
+      "points": 285.9
      }
     },
     {
@@ -20111,7 +20111,7 @@
      },
      "points": 1.6,
      "totals": {
-      "points": 187.2
+      "points": 186.9
      }
     },
     {
@@ -20162,7 +20162,7 @@
      },
      "points": 1.3,
      "totals": {
-      "points": 353.2
+      "points": 351.8
      }
     },
     {
@@ -20196,7 +20196,7 @@
      },
      "points": 1.1,
      "totals": {
-      "points": 291.4
+      "points": 292.8
      }
     },
     {
@@ -20264,7 +20264,7 @@
      },
      "points": 1.0,
      "totals": {
-      "points": 38.8
+      "points": 39
      }
     },
     {
@@ -20332,7 +20332,7 @@
      },
      "points": 0.8,
      "totals": {
-      "points": 148.2
+      "points": 150.7
      }
     }
    ]
@@ -20354,7 +20354,7 @@
      },
      "points": 93.4,
      "totals": {
-      "points": 2875.1
+      "points": 2870.9
      },
      "weeks_at_1": 19
     },
@@ -20424,7 +20424,7 @@
      },
      "points": 26.5,
      "totals": {
-      "points": 998.4
+      "points": 999.1
      },
      "weeks_at_1": 6
     },
@@ -20442,7 +20442,7 @@
      },
      "points": 22.2,
      "totals": {
-      "points": 662.4
+      "points": 661.2
      }
     },
     {
@@ -20476,7 +20476,7 @@
      },
      "points": 18.8,
      "totals": {
-      "points": 687.3
+      "points": 688.3
      },
      "weeks_at_1": 1
     },
@@ -20494,7 +20494,7 @@
      },
      "points": 18.0,
      "totals": {
-      "points": 25.1
+      "points": 25.3
      }
     },
     {
@@ -20562,7 +20562,7 @@
      },
      "points": 11.1,
      "totals": {
-      "points": 225.4
+      "points": 225.5
      }
     },
     {
@@ -20579,7 +20579,7 @@
      },
      "points": 9.4,
      "totals": {
-      "points": 360.8
+      "points": 361.2
      }
     },
     {
@@ -20630,7 +20630,7 @@
      },
      "points": 8.2,
      "totals": {
-      "points": 231.5
+      "points": 231.8
      }
     },
     {
@@ -20647,7 +20647,7 @@
      },
      "points": 7.9,
      "totals": {
-      "points": 1522.7
+      "points": 1519
      },
      "weeks_at_1": 6
     },
@@ -20801,7 +20801,7 @@
      },
      "points": 7.0,
      "totals": {
-      "points": 298.4
+      "points": 299.8
      }
     },
     {
@@ -20954,7 +20954,7 @@
      },
      "points": 3.6,
      "totals": {
-      "points": 42.4
+      "points": 42.6
      }
     },
     {
@@ -20971,7 +20971,7 @@
      },
      "points": 3.3,
      "totals": {
-      "points": 82.9
+      "points": 83.7
      }
     },
     {
@@ -20996,7 +20996,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "RE",
      "last_week": null,
-     "peak": 5,
+     "peak": 6,
      "weeks": 25,
      "metrics": {
       "songs_points": 2.6,
@@ -21090,7 +21090,7 @@
      },
      "points": 2.2,
      "totals": {
-      "points": 289.7
+      "points": 288.1
      }
     },
     {
@@ -21158,7 +21158,7 @@
      },
      "points": 1.7,
      "totals": {
-      "points": 188.9
+      "points": 188.6
      }
     },
     {
@@ -21214,7 +21214,7 @@
      },
      "points": 66.8,
      "totals": {
-      "points": 2941.9
+      "points": 2937.7
      },
      "weeks_at_1": 20
     },
@@ -21318,7 +21318,7 @@
      },
      "points": 20.5,
      "totals": {
-      "points": 1018.9
+      "points": 1019.6
      },
      "weeks_at_1": 6
     },
@@ -21336,7 +21336,7 @@
      },
      "points": 20.3,
      "totals": {
-      "points": 45.4
+      "points": 45.6
      }
     },
     {
@@ -21353,7 +21353,7 @@
      },
      "points": 19.8,
      "totals": {
-      "points": 682.2
+      "points": 681
      }
     },
     {
@@ -21370,7 +21370,7 @@
      },
      "points": 16.8,
      "totals": {
-      "points": 99.7
+      "points": 100.5
      }
     },
     {
@@ -21404,7 +21404,7 @@
      },
      "points": 15.4,
      "totals": {
-      "points": 702.7
+      "points": 703.7
      },
      "weeks_at_1": 1
     },
@@ -21456,7 +21456,7 @@
      },
      "points": 10.7,
      "totals": {
-      "points": 1533.4
+      "points": 1529.7
      },
      "weeks_at_1": 6
     },
@@ -21593,7 +21593,7 @@
      },
      "points": 7.1,
      "totals": {
-      "points": 49.5
+      "points": 49.7
      }
     },
     {
@@ -21627,7 +21627,7 @@
      },
      "points": 6.6,
      "totals": {
-      "points": 232
+      "points": 232.1
      }
     },
     {
@@ -21644,7 +21644,7 @@
      },
      "points": 6.6,
      "totals": {
-      "points": 367.4
+      "points": 367.8
      }
     },
     {
@@ -21661,7 +21661,7 @@
      },
      "points": 5.9,
      "totals": {
-      "points": 359.1
+      "points": 357.7
      }
     },
     {
@@ -21695,7 +21695,7 @@
      },
      "points": 4.8,
      "totals": {
-      "points": 236.3
+      "points": 236.6
      }
     },
     {
@@ -21890,7 +21890,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▼",
      "last_week": 39,
-     "peak": 5,
+     "peak": 6,
      "weeks": 26,
      "metrics": {
       "songs_points": 1.5,
@@ -21916,7 +21916,7 @@
      },
      "points": 1.7,
      "totals": {
-      "points": 300.1
+      "points": 301.5
      }
     },
     {
@@ -21984,7 +21984,7 @@
      },
      "points": 1.5,
      "totals": {
-      "points": 190.4
+      "points": 190.1
      }
     },
     {
@@ -22001,7 +22001,7 @@
      },
      "points": 1.4,
      "totals": {
-      "points": 40.2
+      "points": 40
      }
     },
     {
@@ -22109,7 +22109,7 @@
      },
      "points": 39.7,
      "totals": {
-      "points": 2981.6
+      "points": 2977.4
      },
      "weeks_at_1": 20
     },
@@ -22178,7 +22178,7 @@
      },
      "points": 14.7,
      "totals": {
-      "points": 1033.6
+      "points": 1034.3
      },
      "weeks_at_1": 6
     },
@@ -22196,7 +22196,7 @@
      },
      "points": 11.4,
      "totals": {
-      "points": 714.1
+      "points": 715.1
      },
      "weeks_at_1": 1
     },
@@ -22214,7 +22214,7 @@
      },
      "points": 9.0,
      "totals": {
-      "points": 691.2
+      "points": 690
      }
     },
     {
@@ -22248,7 +22248,7 @@
      },
      "points": 6.8,
      "totals": {
-      "points": 52.2
+      "points": 52.4
      }
     },
     {
@@ -22265,7 +22265,7 @@
      },
      "points": 5.6,
      "totals": {
-      "points": 1539
+      "points": 1535.3
      },
      "weeks_at_1": 6
     },
@@ -22300,7 +22300,7 @@
      },
      "points": 5.2,
      "totals": {
-      "points": 372.6
+      "points": 373
      }
     },
     {
@@ -22351,7 +22351,7 @@
      },
      "points": 4.3,
      "totals": {
-      "points": 236.3
+      "points": 236.4
      }
     },
     {
@@ -22368,7 +22368,7 @@
      },
      "points": 3.9,
      "totals": {
-      "points": 240.2
+      "points": 240.5
      }
     },
     {
@@ -22487,7 +22487,7 @@
      },
      "points": 3.4,
      "totals": {
-      "points": 303.5
+      "points": 304.9
      }
     },
     {
@@ -22648,7 +22648,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▲",
      "last_week": 41,
-     "peak": 5,
+     "peak": 6,
      "weeks": 27,
      "metrics": {
       "songs_points": 1.3,
@@ -22759,7 +22759,7 @@
      },
      "points": 1.4,
      "totals": {
-      "points": 20.8
+      "points": 21.8
      }
     },
     {
@@ -22776,7 +22776,7 @@
      },
      "points": 1.4,
      "totals": {
-      "points": 50.9
+      "points": 51.1
      }
     },
     {
@@ -22827,7 +22827,7 @@
      },
      "points": 1.3,
      "totals": {
-      "points": 101
+      "points": 101.8
      }
     },
     {
@@ -22969,7 +22969,7 @@
      },
      "points": 45.7,
      "totals": {
-      "points": 3027.3
+      "points": 3023.1
      },
      "weeks_at_1": 20
     },
@@ -23055,7 +23055,7 @@
      },
      "points": 20.3,
      "totals": {
-      "points": 1053.9
+      "points": 1054.6
      },
      "weeks_at_1": 6
     },
@@ -23073,7 +23073,7 @@
      },
      "points": 13.3,
      "totals": {
-      "points": 727.4
+      "points": 728.4
      },
      "weeks_at_1": 1
     },
@@ -23108,7 +23108,7 @@
      },
      "points": 11.5,
      "totals": {
-      "points": 63.7
+      "points": 63.9
      }
     },
     {
@@ -23125,7 +23125,7 @@
      },
      "points": 8.9,
      "totals": {
-      "points": 700.1
+      "points": 698.9
      }
     },
     {
@@ -23142,7 +23142,7 @@
      },
      "points": 7.9,
      "totals": {
-      "points": 1546.9
+      "points": 1543.2
      },
      "weeks_at_1": 6
     },
@@ -23160,7 +23160,7 @@
      },
      "points": 7.9,
      "totals": {
-      "points": 248.1
+      "points": 248.4
      }
     },
     {
@@ -23177,7 +23177,7 @@
      },
      "points": 7.0,
      "totals": {
-      "points": 379.6
+      "points": 380
      }
     },
     {
@@ -23228,7 +23228,7 @@
      },
      "points": 5.9,
      "totals": {
-      "points": 242.2
+      "points": 242.3
      }
     },
     {
@@ -23415,7 +23415,7 @@
      },
      "points": 4.0,
      "totals": {
-      "points": 105
+      "points": 105.8
      }
     },
     {
@@ -23423,7 +23423,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▲",
      "last_week": 35,
-     "peak": 5,
+     "peak": 6,
      "weeks": 28,
      "metrics": {
       "songs_points": 2.7,
@@ -23568,7 +23568,7 @@
      },
      "points": 2.4,
      "totals": {
-      "points": 53.3
+      "points": 53.5
      }
     },
     {
@@ -23602,7 +23602,7 @@
      },
      "points": 2.2,
      "totals": {
-      "points": 361.3
+      "points": 359.9
      }
     },
     {
@@ -23619,7 +23619,7 @@
      },
      "points": 2.1,
      "totals": {
-      "points": 305.6
+      "points": 307
      }
     },
     {
@@ -23829,7 +23829,7 @@
      },
      "points": 36.0,
      "totals": {
-      "points": 3063.3
+      "points": 3059.1
      },
      "weeks_at_1": 20
     },
@@ -23864,7 +23864,7 @@
      },
      "points": 23.8,
      "totals": {
-      "points": 271.9
+      "points": 272.2
      }
     },
     {
@@ -23881,7 +23881,7 @@
      },
      "points": 19.1,
      "totals": {
-      "points": 1073
+      "points": 1073.7
      },
      "weeks_at_1": 6
     },
@@ -23967,7 +23967,7 @@
      },
      "points": 8.7,
      "totals": {
-      "points": 736.1
+      "points": 737.1
      },
      "weeks_at_1": 1
     },
@@ -23985,7 +23985,7 @@
      },
      "points": 8.3,
      "totals": {
-      "points": 708.4
+      "points": 707.2
      }
     },
     {
@@ -24019,7 +24019,7 @@
      },
      "points": 5.2,
      "totals": {
-      "points": 1552.1
+      "points": 1548.4
      },
      "weeks_at_1": 6
     },
@@ -24037,7 +24037,7 @@
      },
      "points": 4.8,
      "totals": {
-      "points": 384.4
+      "points": 384.8
      }
     },
     {
@@ -24122,7 +24122,7 @@
      },
      "points": 3.1,
      "totals": {
-      "points": 66.8
+      "points": 67
      }
     },
     {
@@ -24156,7 +24156,7 @@
      },
      "points": 2.8,
      "totals": {
-      "points": 245
+      "points": 245.1
      }
     },
     {
@@ -24173,7 +24173,7 @@
      },
      "points": 2.5,
      "totals": {
-      "points": 363.8
+      "points": 362.4
      }
     },
     {
@@ -24309,7 +24309,7 @@
      },
      "points": 2.0,
      "totals": {
-      "points": 107
+      "points": 107.8
      }
     },
     {
@@ -24377,7 +24377,7 @@
      },
      "points": 1.6,
      "totals": {
-      "points": 22.4
+      "points": 23.4
      }
     },
     {
@@ -24385,7 +24385,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▼",
      "last_week": 30,
-     "peak": 5,
+     "peak": 6,
      "weeks": 29,
      "metrics": {
       "songs_points": 1.1,
@@ -24581,7 +24581,7 @@
      },
      "points": 0.9,
      "totals": {
-      "points": 54.2
+      "points": 54.4
      }
     },
     {
@@ -24615,7 +24615,7 @@
      },
      "points": 0.7,
      "totals": {
-      "points": 306.3
+      "points": 307.7
      }
     },
     {
@@ -24689,7 +24689,7 @@
      },
      "points": 31.4,
      "totals": {
-      "points": 3094.7
+      "points": 3090.5
      },
      "weeks_at_1": 20
     },
@@ -24724,7 +24724,7 @@
      },
      "points": 18.3,
      "totals": {
-      "points": 1091.3
+      "points": 1092
      },
      "weeks_at_1": 6
     },
@@ -24810,7 +24810,7 @@
      },
      "points": 10.0,
      "totals": {
-      "points": 746.1
+      "points": 747.1
      },
      "weeks_at_1": 1
     },
@@ -24845,7 +24845,7 @@
      },
      "points": 8.9,
      "totals": {
-      "points": 717.3
+      "points": 716.1
      }
     },
     {
@@ -24879,7 +24879,7 @@
      },
      "points": 8.2,
      "totals": {
-      "points": 280.1
+      "points": 280.4
      }
     },
     {
@@ -24896,7 +24896,7 @@
      },
      "points": 6.5,
      "totals": {
-      "points": 21.5
+      "points": 21.8
      }
     },
     {
@@ -24913,7 +24913,7 @@
      },
      "points": 6.3,
      "totals": {
-      "points": 1558.4
+      "points": 1554.7
      },
      "weeks_at_1": 6
     },
@@ -24931,7 +24931,7 @@
      },
      "points": 5.1,
      "totals": {
-      "points": 250.1
+      "points": 250.2
      }
     },
     {
@@ -24948,7 +24948,7 @@
      },
      "points": 5.0,
      "totals": {
-      "points": 389.4
+      "points": 389.8
      }
     },
     {
@@ -25033,7 +25033,7 @@
      },
      "points": 3.5,
      "totals": {
-      "points": 367.3
+      "points": 365.9
      }
     },
     {
@@ -25118,7 +25118,7 @@
      },
      "points": 2.5,
      "totals": {
-      "points": 528.4
+      "points": 526.4
      }
     },
     {
@@ -25228,7 +25228,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▲",
      "last_week": 36,
-     "peak": 5,
+     "peak": 6,
      "weeks": 30,
      "metrics": {
       "songs_points": 1.2,
@@ -25475,7 +25475,7 @@
      },
      "points": 1.1,
      "totals": {
-      "points": 67.9
+      "points": 68.1
      }
     },
     {
@@ -25532,7 +25532,7 @@
      },
      "points": 71.7,
      "totals": {
-      "points": 3166.4
+      "points": 3162.2
      },
      "weeks_at_1": 20
     },
@@ -25550,7 +25550,7 @@
      },
      "points": 56.8,
      "totals": {
-      "points": 346.5
+      "points": 344.9
      }
     },
     {
@@ -25601,7 +25601,7 @@
      },
      "points": 29.0,
      "totals": {
-      "points": 746.3
+      "points": 745.1
      }
     },
     {
@@ -25652,7 +25652,7 @@
      },
      "points": 24.3,
      "totals": {
-      "points": 1115.6
+      "points": 1116.3
      },
      "weeks_at_1": 6
     },
@@ -25687,7 +25687,7 @@
      },
      "points": 20.5,
      "totals": {
-      "points": 74.7
+      "points": 74.9
      }
     },
     {
@@ -25755,7 +25755,7 @@
      },
      "points": 11.9,
      "totals": {
-      "points": 292
+      "points": 292.3
      }
     },
     {
@@ -25772,7 +25772,7 @@
      },
      "points": 11.3,
      "totals": {
-      "points": 757.4
+      "points": 758.4
      },
      "weeks_at_1": 1
     },
@@ -25807,7 +25807,7 @@
      },
      "points": 9.9,
      "totals": {
-      "points": 399.3
+      "points": 399.7
      }
     },
     {
@@ -25858,7 +25858,7 @@
      },
      "points": 8.7,
      "totals": {
-      "points": 1567.1
+      "points": 1563.4
      },
      "weeks_at_1": 6
     },
@@ -25978,7 +25978,7 @@
      },
      "points": 4.2,
      "totals": {
-      "points": 254.3
+      "points": 254.4
      }
     },
     {
@@ -25995,7 +25995,7 @@
      },
      "points": 3.7,
      "totals": {
-      "points": 25.2
+      "points": 25.5
      }
     },
     {
@@ -26088,7 +26088,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "0",
      "last_week": 35,
-     "peak": 5,
+     "peak": 6,
      "weeks": 31,
      "metrics": {
       "songs_points": 1.9,
@@ -26131,7 +26131,7 @@
      },
      "points": 1.7,
      "totals": {
-      "points": 369
+      "points": 367.6
      }
     },
     {
@@ -26284,7 +26284,7 @@
      },
      "points": 1.6,
      "totals": {
-      "points": 69.5
+      "points": 69.7
      }
     },
     {
@@ -26318,7 +26318,7 @@
      },
      "points": 1.4,
      "totals": {
-      "points": 529.8
+      "points": 527.8
      }
     },
     {
@@ -26409,7 +26409,7 @@
      },
      "points": 68.5,
      "totals": {
-      "points": 143.2
+      "points": 143.4
      }
     },
     {
@@ -26426,7 +26426,7 @@
      },
      "points": 53.2,
      "totals": {
-      "points": 3219.6
+      "points": 3215.4
      },
      "weeks_at_1": 20
     },
@@ -26461,7 +26461,7 @@
      },
      "points": 49.0,
      "totals": {
-      "points": 341
+      "points": 341.3
      }
     },
     {
@@ -26495,7 +26495,7 @@
      },
      "points": 32.2,
      "totals": {
-      "points": 1147.8
+      "points": 1148.5
      },
      "weeks_at_1": 6
     },
@@ -26513,7 +26513,7 @@
      },
      "points": 30.8,
      "totals": {
-      "points": 777.1
+      "points": 775.9
      }
     },
     {
@@ -26530,7 +26530,7 @@
      },
      "points": 24.4,
      "totals": {
-      "points": 370.9
+      "points": 369.3
      }
     },
     {
@@ -26547,7 +26547,7 @@
      },
      "points": 22.0,
      "totals": {
-      "points": 421.3
+      "points": 421.7
      }
     },
     {
@@ -26581,7 +26581,7 @@
      },
      "points": 18.1,
      "totals": {
-      "points": 775.5
+      "points": 776.5
      },
      "weeks_at_1": 1
     },
@@ -26735,7 +26735,7 @@
      },
      "points": 9.5,
      "totals": {
-      "points": 1576.6
+      "points": 1572.9
      },
      "weeks_at_1": 6
     },
@@ -26744,7 +26744,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▲",
      "last_week": 35,
-     "peak": 5,
+     "peak": 6,
      "weeks": 32,
      "metrics": {
       "songs_points": 7.7,
@@ -26821,7 +26821,7 @@
      },
      "points": 7.3,
      "totals": {
-      "points": 114.3
+      "points": 115.1
      }
     },
     {
@@ -26940,7 +26940,7 @@
      },
      "points": 4.0,
      "totals": {
-      "points": 258.3
+      "points": 258.4
      }
     },
     {
@@ -26974,7 +26974,7 @@
      },
      "points": 3.5,
      "totals": {
-      "points": 28.7
+      "points": 29
      }
     },
     {
@@ -27093,7 +27093,7 @@
      },
      "points": 2.3,
      "totals": {
-      "points": 51.9
+      "points": 52.1
      }
     },
     {
@@ -27269,7 +27269,7 @@
      },
      "points": 48.7,
      "totals": {
-      "points": 825.8
+      "points": 824.6
      }
     },
     {
@@ -27303,7 +27303,7 @@
      },
      "points": 31.9,
      "totals": {
-      "points": 3251.5
+      "points": 3247.3
      },
      "weeks_at_1": 20
     },
@@ -27321,7 +27321,7 @@
      },
      "points": 28.1,
      "totals": {
-      "points": 1175.9
+      "points": 1176.6
      },
      "weeks_at_1": 6
     },
@@ -27356,7 +27356,7 @@
      },
      "points": 19.2,
      "totals": {
-      "points": 162.4
+      "points": 162.6
      }
     },
     {
@@ -27373,7 +27373,7 @@
      },
      "points": 18.8,
      "totals": {
-      "points": 387.8
+      "points": 386.4
      }
     },
     {
@@ -27424,7 +27424,7 @@
      },
      "points": 15.4,
      "totals": {
-      "points": 386.3
+      "points": 384.7
      }
     },
     {
@@ -27458,7 +27458,7 @@
      },
      "points": 14.9,
      "totals": {
-      "points": 355.9
+      "points": 356.2
      }
     },
     {
@@ -27543,7 +27543,7 @@
      },
      "points": 11.6,
      "totals": {
-      "points": 787.1
+      "points": 788.1
      },
      "weeks_at_1": 1
     },
@@ -27561,7 +27561,7 @@
      },
      "points": 9.4,
      "totals": {
-      "points": 430.7
+      "points": 431.1
      }
     },
     {
@@ -27595,7 +27595,7 @@
      },
      "points": 7.9,
      "totals": {
-      "points": 122.2
+      "points": 123
      }
     },
     {
@@ -27646,7 +27646,7 @@
      },
      "points": 6.1,
      "totals": {
-      "points": 1582.7
+      "points": 1579
      },
      "weeks_at_1": 6
     },
@@ -27732,7 +27732,7 @@
      },
      "points": 4.3,
      "totals": {
-      "points": 262.6
+      "points": 262.7
      }
     },
     {
@@ -27808,7 +27808,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▼",
      "last_week": 23,
-     "peak": 5,
+     "peak": 6,
      "weeks": 33,
      "metrics": {
       "songs_points": 2.6,
@@ -27885,7 +27885,7 @@
      },
      "points": 2.6,
      "totals": {
-      "points": 31.3
+      "points": 31.6
      }
     },
     {
@@ -28147,7 +28147,7 @@
      },
      "points": 58.8,
      "totals": {
-      "points": 3310.3
+      "points": 3306.1
      },
      "weeks_at_1": 20
     },
@@ -28165,7 +28165,7 @@
      },
      "points": 49.7,
      "totals": {
-      "points": 875.5
+      "points": 874.3
      }
     },
     {
@@ -28216,7 +28216,7 @@
      },
      "points": 37.8,
      "totals": {
-      "points": 200.2
+      "points": 200.4
      }
     },
     {
@@ -28233,7 +28233,7 @@
      },
      "points": 36.1,
      "totals": {
-      "points": 1212
+      "points": 1212.7
      },
      "weeks_at_1": 6
     },
@@ -28268,7 +28268,7 @@
      },
      "points": 31.5,
      "totals": {
-      "points": 417.8
+      "points": 416.2
      }
     },
     {
@@ -28285,7 +28285,7 @@
      },
      "points": 27.0,
      "totals": {
-      "points": 382.9
+      "points": 383.2
      }
     },
     {
@@ -28387,7 +28387,7 @@
      },
      "points": 18.6,
      "totals": {
-      "points": 406.4
+      "points": 405
      }
     },
     {
@@ -28404,7 +28404,7 @@
      },
      "points": 17.6,
      "totals": {
-      "points": 139.8
+      "points": 140.6
      }
     },
     {
@@ -28421,7 +28421,7 @@
      },
      "points": 16.7,
      "totals": {
-      "points": 447.4
+      "points": 447.8
      }
     },
     {
@@ -28472,7 +28472,7 @@
      },
      "points": 14.2,
      "totals": {
-      "points": 801.3
+      "points": 802.3
      },
      "weeks_at_1": 1
     },
@@ -28524,7 +28524,7 @@
      },
      "points": 10.6,
      "totals": {
-      "points": 1593.3
+      "points": 1589.6
      },
      "weeks_at_1": 6
     },
@@ -28601,7 +28601,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "▲",
      "last_week": 35,
-     "peak": 5,
+     "peak": 6,
      "weeks": 34,
      "metrics": {
       "songs_points": 5.7,
@@ -28933,7 +28933,7 @@
      },
      "points": 2.1,
      "totals": {
-      "points": 264.7
+      "points": 264.8
      }
     }
    ]
@@ -29026,7 +29026,7 @@
      },
      "points": 60.3,
      "totals": {
-      "points": 3370.6
+      "points": 3366.4
      },
      "weeks_at_1": 20
     },
@@ -29078,7 +29078,7 @@
      },
      "points": 38.3,
      "totals": {
-      "points": 444.7
+      "points": 443.3
      }
     },
     {
@@ -29095,7 +29095,7 @@
      },
      "points": 35.4,
      "totals": {
-      "points": 482.8
+      "points": 483.2
      }
     },
     {
@@ -29129,7 +29129,7 @@
      },
      "points": 27.6,
      "totals": {
-      "points": 410.5
+      "points": 410.8
      }
     },
     {
@@ -29146,7 +29146,7 @@
      },
      "points": 24.4,
      "totals": {
-      "points": 899.9
+      "points": 898.7
      }
     },
     {
@@ -29163,7 +29163,7 @@
      },
      "points": 24.0,
      "totals": {
-      "points": 1236
+      "points": 1236.7
      },
      "weeks_at_1": 6
     },
@@ -29300,7 +29300,7 @@
      },
      "points": 11.7,
      "totals": {
-      "points": 211.9
+      "points": 212.1
      }
     },
     {
@@ -29317,7 +29317,7 @@
      },
      "points": 11.4,
      "totals": {
-      "points": 812.7
+      "points": 813.7
      },
      "weeks_at_1": 1
     },
@@ -29335,7 +29335,7 @@
      },
      "points": 10.9,
      "totals": {
-      "points": 42.2
+      "points": 42.5
      }
     },
     {
@@ -29386,7 +29386,7 @@
      },
      "points": 6.8,
      "totals": {
-      "points": 29.2
+      "points": 30.2
      }
     },
     {
@@ -29462,7 +29462,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "0",
      "last_week": 31,
-     "peak": 5,
+     "peak": 6,
      "weeks": 35,
      "metrics": {
       "songs_points": 3.8,
@@ -29488,7 +29488,7 @@
      },
      "points": 4.1,
      "totals": {
-      "points": 310.4
+      "points": 311.8
      }
     },
     {
@@ -29556,7 +29556,7 @@
      },
      "points": 3.8,
      "totals": {
-      "points": 421.6
+      "points": 420
      }
     },
     {
@@ -29675,7 +29675,7 @@
      },
      "points": 2.8,
      "totals": {
-      "points": 1596.1
+      "points": 1592.4
      },
      "weeks_at_1": 6
     },
@@ -29888,7 +29888,7 @@
      },
      "points": 40.2,
      "totals": {
-      "points": 484.9
+      "points": 483.5
      }
     },
     {
@@ -29905,7 +29905,7 @@
      },
      "points": 38.1,
      "totals": {
-      "points": 520.9
+      "points": 521.3
      }
     },
     {
@@ -29939,7 +29939,7 @@
      },
      "points": 28.2,
      "totals": {
-      "points": 3398.8
+      "points": 3394.6
      },
      "weeks_at_1": 20
     },
@@ -29974,7 +29974,7 @@
      },
      "points": 22.3,
      "totals": {
-      "points": 432.8
+      "points": 433.1
      }
     },
     {
@@ -29991,7 +29991,7 @@
      },
      "points": 20.1,
      "totals": {
-      "points": 1256.1
+      "points": 1256.8
      },
      "weeks_at_1": 6
     },
@@ -30043,7 +30043,7 @@
      },
      "points": 16.2,
      "totals": {
-      "points": 437.8
+      "points": 436.2
      }
     },
     {
@@ -30060,7 +30060,7 @@
      },
      "points": 16.1,
      "totals": {
-      "points": 916
+      "points": 914.8
      }
     },
     {
@@ -30162,7 +30162,7 @@
      },
      "points": 7.8,
      "totals": {
-      "points": 820.5
+      "points": 821.5
      },
      "weeks_at_1": 1
     },
@@ -30384,7 +30384,7 @@
      },
      "points": 3.4,
      "totals": {
-      "points": 313.8
+      "points": 315.2
      }
     },
     {
@@ -30452,7 +30452,7 @@
      },
      "points": 3.0,
      "totals": {
-      "points": 45.2
+      "points": 45.5
      }
     },
     {
@@ -30520,7 +30520,7 @@
      },
      "points": 2.5,
      "totals": {
-      "points": 142.3
+      "points": 143.1
      }
     },
     {
@@ -30537,7 +30537,7 @@
      },
      "points": 2.5,
      "totals": {
-      "points": 1598.6
+      "points": 1594.9
      },
      "weeks_at_1": 6
     },
@@ -30555,7 +30555,7 @@
      },
      "points": 2.4,
      "totals": {
-      "points": 214.3
+      "points": 214.5
      }
     },
     {
@@ -30733,7 +30733,7 @@
      },
      "points": 26.6,
      "totals": {
-      "points": 459.4
+      "points": 459.7
      }
     },
     {
@@ -30818,7 +30818,7 @@
      },
      "points": 17.3,
      "totals": {
-      "points": 3416.1
+      "points": 3411.9
      },
      "weeks_at_1": 20
     },
@@ -30836,7 +30836,7 @@
      },
      "points": 13.9,
      "totals": {
-      "points": 1270
+      "points": 1270.7
      },
      "weeks_at_1": 6
     },
@@ -30854,7 +30854,7 @@
      },
      "points": 9.7,
      "totals": {
-      "points": 494.6
+      "points": 493.2
      }
     },
     {
@@ -30888,7 +30888,7 @@
      },
      "points": 9.2,
      "totals": {
-      "points": 530.1
+      "points": 530.5
      }
     },
     {
@@ -30939,7 +30939,7 @@
      },
      "points": 7.0,
      "totals": {
-      "points": 47.2
+      "points": 47
      }
     },
     {
@@ -30956,7 +30956,7 @@
      },
      "points": 6.4,
      "totals": {
-      "points": 320.2
+      "points": 321.6
      }
     },
     {
@@ -31024,7 +31024,7 @@
      },
      "points": 5.1,
      "totals": {
-      "points": 921.1
+      "points": 919.9
      }
     },
     {
@@ -31058,7 +31058,7 @@
      },
      "points": 4.0,
      "totals": {
-      "points": 441.8
+      "points": 440.2
      }
     },
     {
@@ -31075,7 +31075,7 @@
      },
      "points": 3.3,
      "totals": {
-      "points": 533.1
+      "points": 531.1
      }
     },
     {
@@ -31228,7 +31228,7 @@
      },
      "points": 2.3,
      "totals": {
-      "points": 822.8
+      "points": 823.8
      },
      "weeks_at_1": 1
     },
@@ -31416,7 +31416,7 @@
      },
      "points": 1.3,
      "totals": {
-      "points": 30.5
+      "points": 31.5
      }
     },
     {
@@ -31628,7 +31628,7 @@
      },
      "points": 17.3,
      "totals": {
-      "points": 476.7
+      "points": 477
      }
     },
     {
@@ -31645,7 +31645,7 @@
      },
      "points": 16.6,
      "totals": {
-      "points": 511.2
+      "points": 509.8
      }
     },
     {
@@ -31662,7 +31662,7 @@
      },
      "points": 16.4,
      "totals": {
-      "points": 230.7
+      "points": 230.9
      }
     },
     {
@@ -31696,7 +31696,7 @@
      },
      "points": 12.9,
      "totals": {
-      "points": 3429
+      "points": 3424.8
      },
      "weeks_at_1": 20
     },
@@ -31714,7 +31714,7 @@
      },
      "points": 10.0,
      "totals": {
-      "points": 540.1
+      "points": 540.5
      }
     },
     {
@@ -31731,7 +31731,7 @@
      },
      "points": 9.6,
      "totals": {
-      "points": 1279.6
+      "points": 1280.3
      },
      "weeks_at_1": 6
     },
@@ -31834,7 +31834,7 @@
      },
      "points": 4.9,
      "totals": {
-      "points": 827.7
+      "points": 828.7
      },
      "weeks_at_1": 1
     },
@@ -31869,7 +31869,7 @@
      },
      "points": 4.2,
      "totals": {
-      "points": 925.3
+      "points": 924.1
      }
     },
     {
@@ -31920,7 +31920,7 @@
      },
      "points": 3.9,
      "totals": {
-      "points": 51.1
+      "points": 50.9
      }
     },
     {
@@ -31937,7 +31937,7 @@
      },
      "points": 3.7,
      "totals": {
-      "points": 445.5
+      "points": 443.9
      }
     },
     {
@@ -32005,7 +32005,7 @@
      },
      "points": 2.5,
      "totals": {
-      "points": 322.7
+      "points": 324.1
      }
     },
     {
@@ -32030,7 +32030,7 @@
      "artist": "Ty Dolla $ign",
      "movement": "RE",
      "last_week": null,
-     "peak": 5,
+     "peak": 6,
      "weeks": 36,
      "metrics": {
       "songs_points": 0.9,
@@ -32073,7 +32073,7 @@
      },
      "points": 2.3,
      "totals": {
-      "points": 47.5
+      "points": 47.8
      }
     },
     {
@@ -32489,7 +32489,7 @@
      },
      "points": 24.2,
      "totals": {
-      "points": 346.9
+      "points": 348.3
      }
     },
     {
@@ -32506,7 +32506,7 @@
      },
      "points": 23.3,
      "totals": {
-      "points": 563.4
+      "points": 563.8
      }
     },
     {
@@ -32523,7 +32523,7 @@
      },
      "points": 22.4,
      "totals": {
-      "points": 73.5
+      "points": 73.3
      }
     },
     {
@@ -32540,7 +32540,7 @@
      },
      "points": 20.3,
      "totals": {
-      "points": 3449.3
+      "points": 3445.1
      },
      "weeks_at_1": 20
     },
@@ -32575,7 +32575,7 @@
      },
      "points": 16.6,
      "totals": {
-      "points": 493.3
+      "points": 493.6
      }
     },
     {
@@ -32592,7 +32592,7 @@
      },
      "points": 14.0,
      "totals": {
-      "points": 1293.6
+      "points": 1294.3
      },
      "weeks_at_1": 6
     },
@@ -32610,7 +32610,7 @@
      },
      "points": 9.1,
      "totals": {
-      "points": 934.4
+      "points": 933.2
      }
     },
     {
@@ -32627,7 +32627,7 @@
      },
      "points": 8.8,
      "totals": {
-      "points": 520
+      "points": 518.6
      }
     },
     {
@@ -32644,7 +32644,7 @@
      },
      "points": 8.3,
      "totals": {
-      "points": 239
+      "points": 239.2
      }
     },
     {
@@ -32712,7 +32712,7 @@
      },
      "points": 5.4,
      "totals": {
-      "points": 450.9
+      "points": 449.3
      }
     },
     {
@@ -32814,7 +32814,7 @@
      },
      "points": 3.6,
      "totals": {
-      "points": 831.3
+      "points": 832.3
      },
      "weeks_at_1": 1
     },
@@ -32934,7 +32934,7 @@
      },
      "points": 2.7,
      "totals": {
-      "points": 145
+      "points": 145.8
      }
     },
     {
@@ -33121,7 +33121,7 @@
      },
      "points": 1.3,
      "totals": {
-      "points": 534.4
+      "points": 532.4
      }
     },
     {
@@ -33155,7 +33155,7 @@
      },
      "points": 1.2,
      "totals": {
-      "points": 1599.8
+      "points": 1596.1
      },
      "weeks_at_1": 6
     },
@@ -33190,7 +33190,7 @@
      },
      "points": 1.1,
      "totals": {
-      "points": 265.8
+      "points": 265.9
      }
     },
     {
@@ -33402,7 +33402,7 @@
      },
      "points": 11.7,
      "totals": {
-      "points": 505
+      "points": 505.3
      }
     },
     {
@@ -33436,7 +33436,7 @@
      },
      "points": 9.5,
      "totals": {
-      "points": 1303.1
+      "points": 1303.8
      },
      "weeks_at_1": 6
     },
@@ -33454,7 +33454,7 @@
      },
      "points": 8.7,
      "totals": {
-      "points": 3458
+      "points": 3453.8
      },
      "weeks_at_1": 20
     },
@@ -33472,7 +33472,7 @@
      },
      "points": 8.1,
      "totals": {
-      "points": 81.6
+      "points": 81.4
      }
     },
     {
@@ -33506,7 +33506,7 @@
      },
      "points": 6.6,
      "totals": {
-      "points": 526.6
+      "points": 525.2
      }
     },
     {
@@ -33540,7 +33540,7 @@
      },
      "points": 6.3,
      "totals": {
-      "points": 353.2
+      "points": 354.6
      }
     },
     {
@@ -33574,7 +33574,7 @@
      },
      "points": 6.1,
      "totals": {
-      "points": 569.5
+      "points": 569.9
      }
     },
     {
@@ -33659,7 +33659,7 @@
      },
      "points": 4.0,
      "totals": {
-      "points": 1603.8
+      "points": 1600.1
      },
      "weeks_at_1": 6
     },
@@ -33677,7 +33677,7 @@
      },
      "points": 3.8,
      "totals": {
-      "points": 242.8
+      "points": 243
      }
     },
     {
@@ -33711,7 +33711,7 @@
      },
      "points": 3.5,
      "totals": {
-      "points": 454.4
+      "points": 452.8
      }
     },
     {
@@ -33745,7 +33745,7 @@
      },
      "points": 3.4,
      "totals": {
-      "points": 937.8
+      "points": 936.6
      }
     },
     {
@@ -33779,7 +33779,7 @@
      },
      "points": 2.8,
      "totals": {
-      "points": 147.8
+      "points": 148.6
      }
     },
     {
@@ -34085,7 +34085,7 @@
      },
      "points": 1.0,
      "totals": {
-      "points": 832.3
+      "points": 833.3
      },
      "weeks_at_1": 1
     },
@@ -34177,7 +34177,7 @@
      },
      "points": 24.7,
      "totals": {
-      "points": 377.9
+      "points": 379.3
      }
     },
     {
@@ -34281,7 +34281,7 @@
      },
      "points": 12.1,
      "totals": {
-      "points": 1315.2
+      "points": 1315.9
      },
      "weeks_at_1": 6
     },
@@ -34299,7 +34299,7 @@
      },
      "points": 11.8,
      "totals": {
-      "points": 93.4
+      "points": 93.2
      }
     },
     {
@@ -34316,7 +34316,7 @@
      },
      "points": 10.8,
      "totals": {
-      "points": 580.3
+      "points": 580.7
      }
     },
     {
@@ -34350,7 +34350,7 @@
      },
      "points": 9.2,
      "totals": {
-      "points": 3467.2
+      "points": 3463
      },
      "weeks_at_1": 20
     },
@@ -34385,7 +34385,7 @@
      },
      "points": 7.3,
      "totals": {
-      "points": 533.9
+      "points": 532.5
      }
     },
     {
@@ -34436,7 +34436,7 @@
      },
      "points": 6.4,
      "totals": {
-      "points": 511.4
+      "points": 511.7
      }
     },
     {
@@ -34470,7 +34470,7 @@
      },
      "points": 5.2,
      "totals": {
-      "points": 271
+      "points": 271.1
      }
     },
     {
@@ -34487,7 +34487,7 @@
      },
      "points": 4.8,
      "totals": {
-      "points": 247.6
+      "points": 247.8
      }
     },
     {
@@ -34555,7 +34555,7 @@
      },
      "points": 3.2,
      "totals": {
-      "points": 151
+      "points": 151.8
      }
     },
     {
@@ -34623,7 +34623,7 @@
      },
      "points": 2.6,
      "totals": {
-      "points": 457
+      "points": 455.4
      }
     },
     {
@@ -34827,7 +34827,7 @@
      },
      "points": 1.9,
      "totals": {
-      "points": 939.7
+      "points": 938.5
      }
     },
     {
@@ -34878,7 +34878,7 @@
      },
      "points": 1.6,
      "totals": {
-      "points": 560.8
+      "points": 554.5
      },
      "weeks_at_1": 1
     },

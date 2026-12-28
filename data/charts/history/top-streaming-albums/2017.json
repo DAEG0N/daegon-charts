@@ -12,12 +12,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 57200
+      "streams": 110000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 57200
+      "streams": 110000
      },
      "peak": 1,
      "weeks": 1,
@@ -28,12 +28,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 53560
+      "streams": 103000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 53560
+      "streams": 103000
      },
      "peak": 2,
      "weeks": 1
@@ -43,12 +43,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 48360
+      "streams": 93000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 48360
+      "streams": 93000
      },
      "peak": 3,
      "weeks": 1
@@ -58,12 +58,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 19000
+      "streams": 36500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 19000
+      "streams": 36500
      },
      "peak": 4,
      "weeks": 1
@@ -73,12 +73,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 13000
+      "streams": 25000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 13000
+      "streams": 25000
      },
      "peak": 5,
      "weeks": 1
@@ -88,12 +88,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 8840
+      "streams": 17000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 8840
+      "streams": 17000
      },
      "peak": 6,
      "weeks": 1
@@ -103,12 +103,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 7040
+      "streams": 13500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 7040
+      "streams": 13500
      },
      "peak": 7,
      "weeks": 1
@@ -118,12 +118,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 6000
+      "streams": 11500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 6000
+      "streams": 11500
      },
      "peak": 8,
      "weeks": 1
@@ -138,12 +138,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 57200
+      "streams": 110000
      },
      "last_week": 3,
      "movement": "↑",
      "totals": {
-      "streams": 105560
+      "streams": 203000
      },
      "peak": 1,
      "weeks": 2,
@@ -154,12 +154,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 55640
+      "streams": 107000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "streams": 112840
+      "streams": 217000
      },
      "peak": 1,
      "weeks": 2,
@@ -170,12 +170,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 50200
+      "streams": 96500
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "streams": 103760
+      "streams": 199500
      },
      "peak": 2,
      "weeks": 2
@@ -185,12 +185,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 42640
+      "streams": 82000
      },
      "last_week": 5,
      "movement": "↑",
      "totals": {
-      "streams": 55640
+      "streams": 107000
      },
      "peak": 4,
      "weeks": 2
@@ -200,12 +200,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 18720
+      "streams": 36000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "streams": 37720
+      "streams": 72500
      },
      "peak": 4,
      "weeks": 2
@@ -215,12 +215,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 16880
+      "streams": 32500
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 22880
+      "streams": 44000
      },
      "peak": 6,
      "weeks": 2
@@ -230,12 +230,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 13520
+      "streams": 26000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 22360
+      "streams": 43000
      },
      "peak": 6,
      "weeks": 2
@@ -245,12 +245,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 10680
+      "streams": 20500
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 17720
+      "streams": 34000
      },
      "peak": 7,
      "weeks": 2
@@ -260,12 +260,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 8080
+      "streams": 15500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 8080
+      "streams": 15500
      },
      "peak": 9,
      "weeks": 1
@@ -280,12 +280,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 60080
+      "streams": 115500
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 115720
+      "streams": 222500
      },
      "peak": 1,
      "weeks": 3,
@@ -296,12 +296,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 58760
+      "streams": 113000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "streams": 164320
+      "streams": 316000
      },
      "peak": 1,
      "weeks": 3,
@@ -312,12 +312,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 54880
+      "streams": 105500
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 158640
+      "streams": 305000
      },
      "peak": 2,
      "weeks": 3
@@ -327,12 +327,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 48880
+      "streams": 94000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "streams": 161720
+      "streams": 311000
      },
      "peak": 1,
      "weeks": 3,
@@ -343,12 +343,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 23640
+      "streams": 45500
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "streams": 46520
+      "streams": 89500
      },
      "peak": 5,
      "weeks": 3
@@ -358,12 +358,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 16400
+      "streams": 31500
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 54120
+      "streams": 104000
      },
      "peak": 4,
      "weeks": 3
@@ -373,12 +373,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 15840
+      "streams": 30500
      },
      "last_week": 7,
      "movement": "0",
      "totals": {
-      "streams": 38200
+      "streams": 73500
      },
      "peak": 6,
      "weeks": 3
@@ -388,12 +388,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 12480
+      "streams": 24000
      },
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "streams": 30200
+      "streams": 58000
      },
      "peak": 7,
      "weeks": 3
@@ -403,12 +403,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 12240
+      "streams": 23500
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "streams": 20320
+      "streams": 39000
      },
      "peak": 9,
      "weeks": 2
@@ -423,12 +423,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 70480
+      "streams": 135500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 186200
+      "streams": 358000
      },
      "peak": 1,
      "weeks": 4,
@@ -439,12 +439,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 56160
+      "streams": 108000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 220480
+      "streams": 424000
      },
      "peak": 1,
      "weeks": 4,
@@ -455,12 +455,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 54880
+      "streams": 105500
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 216600
+      "streams": 416500
      },
      "peak": 1,
      "weeks": 4,
@@ -471,12 +471,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 50960
+      "streams": 98000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 209600
+      "streams": 403000
      },
      "peak": 2,
      "weeks": 4
@@ -486,12 +486,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 35360
+      "streams": 68000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 35360
+      "streams": 68000
      },
      "peak": 5,
      "weeks": 1
@@ -501,12 +501,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 31200
+      "streams": 60000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 31200
+      "streams": 60000
      },
      "peak": 6,
      "weeks": 1
@@ -516,12 +516,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 27040
+      "streams": 52000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 73560
+      "streams": 141500
      },
      "peak": 5,
      "weeks": 4
@@ -531,12 +531,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 24200
+      "streams": 46500
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 62400
+      "streams": 120000
      },
      "peak": 6,
      "weeks": 4
@@ -546,12 +546,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 14320
+      "streams": 27500
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "streams": 34640
+      "streams": 66500
      },
      "peak": 9,
      "weeks": 3
@@ -561,12 +561,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 13520
+      "streams": 26000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "streams": 43720
+      "streams": 84000
      },
      "peak": 7,
      "weeks": 4
@@ -576,12 +576,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 12760
+      "streams": 24500
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 66880
+      "streams": 128500
      },
      "peak": 4,
      "weeks": 4
@@ -591,12 +591,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 8080
+      "streams": 15500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 8080
+      "streams": 15500
      },
      "peak": 12,
      "weeks": 1
@@ -611,12 +611,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 65000
+      "streams": 125000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 251200
+      "streams": 483000
      },
      "peak": 1,
      "weeks": 5,
@@ -627,12 +627,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 63960
+      "streams": 123000
      },
      "last_week": 3,
      "movement": "↑",
      "totals": {
-      "streams": 280560
+      "streams": 539500
      },
      "peak": 1,
      "weeks": 5,
@@ -643,12 +643,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 46560
+      "streams": 89500
      },
      "last_week": 5,
      "movement": "↑",
      "totals": {
-      "streams": 81920
+      "streams": 157500
      },
      "peak": 3,
      "weeks": 2
@@ -658,12 +658,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 44200
+      "streams": 85000
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "streams": 75400
+      "streams": 145000
      },
      "peak": 4,
      "weeks": 2
@@ -673,12 +673,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 44200
+      "streams": 85000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "streams": 253800
+      "streams": 488000
      },
      "peak": 2,
      "weeks": 5
@@ -688,12 +688,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 35360
+      "streams": 68000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "streams": 255840
+      "streams": 492000
      },
      "peak": 1,
      "weeks": 5,
@@ -704,12 +704,12 @@
      "title": "TINI (Martina Stoessel)",
      "artist": "Tini",
      "metrics": {
-      "streams": 27040
+      "streams": 52000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 27040
+      "streams": 52000
      },
      "peak": 7,
      "weeks": 1
@@ -719,12 +719,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 22880
+      "streams": 44000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 96440
+      "streams": 185500
      },
      "peak": 5,
      "weeks": 5
@@ -734,12 +734,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 19760
+      "streams": 38000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "streams": 82160
+      "streams": 158000
      },
      "peak": 6,
      "weeks": 5
@@ -749,12 +749,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 15360
+      "streams": 29500
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 50000
+      "streams": 96000
      },
      "peak": 9,
      "weeks": 4
@@ -764,12 +764,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 15080
+      "streams": 29000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 15080
+      "streams": 29000
      },
      "peak": 11,
      "weeks": 1
@@ -779,12 +779,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 12240
+      "streams": 23500
      },
      "last_week": 12,
      "movement": "0",
      "totals": {
-      "streams": 20320
+      "streams": 39000
      },
      "peak": 12,
      "weeks": 2
@@ -794,12 +794,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 7040
+      "streams": 13500
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 50760
+      "streams": 97500
      },
      "peak": 7,
      "weeks": 5
@@ -809,12 +809,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 6760
+      "streams": 13000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 6760
+      "streams": 13000
      },
      "peak": 14,
      "weeks": 1
@@ -824,12 +824,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 6760
+      "streams": 13000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 73640
+      "streams": 141500
      },
      "peak": 4,
      "weeks": 5
@@ -844,12 +844,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 81120
+      "streams": 156000
      },
      "last_week": 2,
      "movement": "↑",
      "totals": {
-      "streams": 361680
+      "streams": 695500
      },
      "peak": 1,
      "weeks": 6,
@@ -860,12 +860,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 50960
+      "streams": 98000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 126360
+      "streams": 243000
      },
      "peak": 2,
      "weeks": 3
@@ -875,12 +875,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 50960
+      "streams": 98000
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 132880
+      "streams": 255500
      },
      "peak": 3,
      "weeks": 3
@@ -890,12 +890,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 40560
+      "streams": 78000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "streams": 291760
+      "streams": 561000
      },
      "peak": 1,
      "weeks": 6,
@@ -906,12 +906,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 40320
+      "streams": 77500
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "streams": 294120
+      "streams": 565500
      },
      "peak": 2,
      "weeks": 6
@@ -921,12 +921,12 @@
      "title": "TINI (Martina Stoessel)",
      "artist": "Tini",
      "metrics": {
-      "streams": 34080
+      "streams": 65500
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "streams": 61120
+      "streams": 117500
      },
      "peak": 6,
      "weeks": 2
@@ -936,12 +936,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 28360
+      "streams": 54500
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 284200
+      "streams": 546500
      },
      "peak": 1,
      "weeks": 6,
@@ -952,12 +952,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 24720
+      "streams": 47500
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "streams": 39800
+      "streams": 76500
      },
      "peak": 8,
      "weeks": 2
@@ -967,12 +967,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 17440
+      "streams": 33500
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "streams": 99600
+      "streams": 191500
      },
      "peak": 6,
      "weeks": 6
@@ -982,12 +982,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 14840
+      "streams": 28500
      },
      "last_week": 12,
      "movement": "↑",
      "totals": {
-      "streams": 35160
+      "streams": 67500
      },
      "peak": 10,
      "weeks": 3
@@ -997,12 +997,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 13000
+      "streams": 25000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "streams": 109440
+      "streams": 210500
      },
      "peak": 5,
      "weeks": 6
@@ -1012,12 +1012,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 11160
+      "streams": 21500
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 17920
+      "streams": 34500
      },
      "peak": 12,
      "weeks": 2
@@ -1027,12 +1027,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 7800
+      "streams": 15000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 57800
+      "streams": 111000
      },
      "peak": 9,
      "weeks": 5
@@ -1047,12 +1047,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 95920
+      "streams": 184500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 457600
+      "streams": 880000
      },
      "peak": 1,
      "weeks": 7,
@@ -1063,12 +1063,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 54600
+      "streams": 105000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 180960
+      "streams": 348000
      },
      "peak": 2,
      "weeks": 4
@@ -1078,12 +1078,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 52000
+      "streams": 100000
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 184880
+      "streams": 355500
      },
      "peak": 3,
      "weeks": 4
@@ -1093,12 +1093,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 40560
+      "streams": 78000
      },
      "last_week": 9,
      "movement": "↑",
      "totals": {
-      "streams": 140160
+      "streams": 269500
      },
      "peak": 4,
      "weeks": 7
@@ -1108,12 +1108,12 @@
      "title": "TINI (Martina Stoessel)",
      "artist": "Tini",
      "metrics": {
-      "streams": 36680
+      "streams": 70500
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "streams": 97800
+      "streams": 188000
      },
      "peak": 5,
      "weeks": 3
@@ -1123,12 +1123,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 34600
+      "streams": 66500
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "streams": 326360
+      "streams": 627500
      },
      "peak": 1,
      "weeks": 7,
@@ -1139,12 +1139,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 30680
+      "streams": 59000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "streams": 81440
+      "streams": 156500
      },
      "peak": 7,
      "weeks": 6
@@ -1154,12 +1154,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 29640
+      "streams": 57000
      },
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "streams": 69440
+      "streams": 133500
      },
      "peak": 8,
      "weeks": 3
@@ -1169,12 +1169,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 25240
+      "streams": 48500
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 309440
+      "streams": 595000
      },
      "peak": 1,
      "weeks": 7,
@@ -1185,12 +1185,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 24960
+      "streams": 48000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 319080
+      "streams": 613500
      },
      "peak": 2,
      "weeks": 7
@@ -1200,12 +1200,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 16120
+      "streams": 31000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 51280
+      "streams": 98500
      },
      "peak": 10,
      "weeks": 4
@@ -1215,12 +1215,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 13520
+      "streams": 26000
      },
      "last_week": 12,
      "movement": "0",
      "totals": {
-      "streams": 31440
+      "streams": 60500
      },
      "peak": 12,
      "weeks": 3
@@ -1235,12 +1235,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 108440
+      "streams": 208500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 566040
+      "streams": 1088500
      },
      "peak": 1,
      "weeks": 8,
@@ -1251,12 +1251,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 47320
+      "streams": 91000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 187480
+      "streams": 360500
      },
      "peak": 2,
      "weeks": 8
@@ -1266,12 +1266,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 43160
+      "streams": 83000
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 228040
+      "streams": 438500
      },
      "peak": 3,
      "weeks": 5
@@ -1281,12 +1281,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 42120
+      "streams": 81000
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "streams": 123560
+      "streams": 237500
      },
      "peak": 4,
      "weeks": 7
@@ -1296,12 +1296,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 32240
+      "streams": 62000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 101680
+      "streams": 195500
      },
      "peak": 5,
      "weeks": 4
@@ -1311,12 +1311,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 31720
+      "streams": 61000
      },
      "last_week": 6,
      "movement": "0",
      "totals": {
-      "streams": 358080
+      "streams": 688500
      },
      "peak": 1,
      "weeks": 8,
@@ -1327,12 +1327,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 24960
+      "streams": 48000
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 344040
+      "streams": 661500
      },
      "peak": 2,
      "weeks": 8
@@ -1342,12 +1342,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 24960
+      "streams": 48000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "streams": 205920
+      "streams": 396000
      },
      "peak": 2,
      "weeks": 5
@@ -1357,12 +1357,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 23640
+      "streams": 45500
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "streams": 333080
+      "streams": 640500
      },
      "peak": 1,
      "weeks": 8,
@@ -1373,12 +1373,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "streams": 21040
+      "streams": 40500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 21040
+      "streams": 40500
      },
      "peak": 10,
      "weeks": 1
@@ -1388,12 +1388,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 14840
+      "streams": 28500
      },
      "last_week": 12,
      "movement": "↑",
      "totals": {
-      "streams": 46280
+      "streams": 89000
      },
      "peak": 11,
      "weeks": 4
@@ -1403,12 +1403,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 8840
+      "streams": 17000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 60120
+      "streams": 115500
      },
      "peak": 10,
      "weeks": 5
@@ -1423,12 +1423,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 125080
+      "streams": 240500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 691120
+      "streams": 1329000
      },
      "peak": 1,
      "weeks": 9,
@@ -1439,12 +1439,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 50440
+      "streams": 97000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 237920
+      "streams": 457500
      },
      "peak": 2,
      "weeks": 9
@@ -1454,12 +1454,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 46800
+      "streams": 90000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 170360
+      "streams": 327500
      },
      "peak": 3,
      "weeks": 8
@@ -1469,12 +1469,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 41880
+      "streams": 80500
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "streams": 399960
+      "streams": 769000
      },
      "peak": 1,
      "weeks": 9,
@@ -1485,12 +1485,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 40320
+      "streams": 77500
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 268360
+      "streams": 516000
      },
      "peak": 3,
      "weeks": 6
@@ -1500,12 +1500,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 33560
+      "streams": 64500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 33560
+      "streams": 64500
      },
      "peak": 6,
      "weeks": 1
@@ -1515,12 +1515,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "streams": 28880
+      "streams": 55500
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 49920
+      "streams": 96000
      },
      "peak": 7,
      "weeks": 2
@@ -1530,12 +1530,12 @@
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 26520
+      "streams": 51000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 26520
+      "streams": 51000
      },
      "peak": 8,
      "weeks": 1
@@ -1545,12 +1545,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 24960
+      "streams": 48000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 369000
+      "streams": 709500
      },
      "peak": 2,
      "weeks": 9
@@ -1560,12 +1560,12 @@
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
-      "streams": 22640
+      "streams": 43500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 22640
+      "streams": 43500
      },
      "peak": 10,
      "weeks": 1
@@ -1575,12 +1575,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 18720
+      "streams": 36000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 120400
+      "streams": 231500
      },
      "peak": 5,
      "weeks": 5
@@ -1590,12 +1590,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 15360
+      "streams": 29500
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 348440
+      "streams": 670000
      },
      "peak": 1,
      "weeks": 9,
@@ -1606,12 +1606,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 9360
+      "streams": 18000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 9360
+      "streams": 18000
      },
      "peak": 13,
      "weeks": 1
@@ -1621,12 +1621,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 8840
+      "streams": 17000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 55120
+      "streams": 106000
      },
      "peak": 11,
      "weeks": 5
@@ -1636,12 +1636,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 5200
+      "streams": 10000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 65320
+      "streams": 125500
      },
      "peak": 10,
      "weeks": 6
@@ -1656,12 +1656,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 140680
+      "streams": 270500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 831800
+      "streams": 1599500
      },
      "peak": 1,
      "weeks": 10,
@@ -1672,12 +1672,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 52000
+      "streams": 100000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 289920
+      "streams": 557500
      },
      "peak": 2,
      "weeks": 10
@@ -1687,12 +1687,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 48880
+      "streams": 94000
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 219240
+      "streams": 421500
      },
      "peak": 3,
      "weeks": 9
@@ -1702,12 +1702,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 48600
+      "streams": 93500
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "streams": 82160
+      "streams": 158000
      },
      "peak": 4,
      "weeks": 2
@@ -1717,12 +1717,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 47080
+      "streams": 90500
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "streams": 447040
+      "streams": 859500
      },
      "peak": 1,
      "weeks": 10,
@@ -1733,12 +1733,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 39280
+      "streams": 75500
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 307640
+      "streams": 591500
      },
      "peak": 3,
      "weeks": 7
@@ -1748,12 +1748,12 @@
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 36920
+      "streams": 71000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 63440
+      "streams": 122000
      },
      "peak": 7,
      "weeks": 2
@@ -1763,12 +1763,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 34320
+      "streams": 66000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "streams": 143760
+      "streams": 276500
      },
      "peak": 5,
      "weeks": 7
@@ -1778,12 +1778,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "streams": 32760
+      "streams": 63000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 82680
+      "streams": 159000
      },
      "peak": 7,
      "weeks": 3
@@ -1793,12 +1793,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 30160
+      "streams": 58000
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 85280
+      "streams": 164000
      },
      "peak": 10,
      "weeks": 6
@@ -1808,12 +1808,12 @@
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
-      "streams": 29400
+      "streams": 56500
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 52040
+      "streams": 100000
      },
      "peak": 10,
      "weeks": 2
@@ -1823,12 +1823,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 25240
+      "streams": 48500
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 394240
+      "streams": 758000
      },
      "peak": 2,
      "weeks": 10
@@ -1838,12 +1838,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 15360
+      "streams": 29500
      },
      "last_week": 13,
      "movement": "0",
      "totals": {
-      "streams": 24720
+      "streams": 47500
      },
      "peak": 13,
      "weeks": 2
@@ -1853,12 +1853,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 10160
+      "streams": 19500
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 130560
+      "streams": 251000
      },
      "peak": 5,
      "weeks": 6
@@ -1868,12 +1868,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 9120
+      "streams": 17500
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 357560
+      "streams": 687500
      },
      "peak": 1,
      "weeks": 10,
@@ -1889,12 +1889,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 145360
+      "streams": 279500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 977160
+      "streams": 1879000
      },
      "peak": 1,
      "weeks": 11,
@@ -1905,12 +1905,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 67880
+      "streams": 130500
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "streams": 92600
+      "streams": 178000
      },
      "peak": 2,
      "weeks": 3
@@ -1920,12 +1920,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 54080
+      "streams": 104000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 136240
+      "streams": 262000
      },
      "peak": 3,
      "weeks": 3
@@ -1935,12 +1935,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 53040
+      "streams": 102000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 196800
+      "streams": 378500
      },
      "peak": 4,
      "weeks": 8
@@ -1950,12 +1950,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 41600
+      "streams": 80000
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "streams": 488640
+      "streams": 939500
      },
      "peak": 1,
      "weeks": 11,
@@ -1966,12 +1966,12 @@
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 41080
+      "streams": 79000
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "streams": 104520
+      "streams": 201000
      },
      "peak": 6,
      "weeks": 3
@@ -1981,12 +1981,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 39280
+      "streams": 75500
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 346920
+      "streams": 667000
      },
      "peak": 3,
      "weeks": 8
@@ -1996,12 +1996,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 37680
+      "streams": 72500
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 122960
+      "streams": 236500
      },
      "peak": 8,
      "weeks": 7
@@ -2011,12 +2011,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "streams": 34840
+      "streams": 67000
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "streams": 117520
+      "streams": 226000
      },
      "peak": 7,
      "weeks": 4
@@ -2026,12 +2026,12 @@
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 33280
+      "streams": 64000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 33280
+      "streams": 64000
      },
      "peak": 10,
      "weeks": 1
@@ -2041,12 +2041,12 @@
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
-      "streams": 32000
+      "streams": 61500
      },
      "last_week": 11,
      "movement": "0",
      "totals": {
-      "streams": 84040
+      "streams": 161500
      },
      "peak": 10,
      "weeks": 3
@@ -2056,12 +2056,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 28880
+      "streams": 55500
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "streams": 318800
+      "streams": 613000
      },
      "peak": 2,
      "weeks": 11
@@ -2071,12 +2071,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 25240
+      "streams": 48500
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 419480
+      "streams": 806500
      },
      "peak": 2,
      "weeks": 11
@@ -2086,12 +2086,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "streams": 21840
+      "streams": 42000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 21840
+      "streams": 42000
      },
      "peak": 14,
      "weeks": 1
@@ -2101,12 +2101,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 20280
+      "streams": 39000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 239520
+      "streams": 460500
      },
      "peak": 3,
      "weeks": 10
@@ -2116,12 +2116,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 16640
+      "streams": 32000
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "streams": 374200
+      "streams": 719500
      },
      "peak": 1,
      "weeks": 11,
@@ -2132,12 +2132,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 9360
+      "streams": 18000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "streams": 215280
+      "streams": 414000
      },
      "peak": 2,
      "weeks": 6
@@ -2147,12 +2147,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "streams": 7280
+      "streams": 14000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 7280
+      "streams": 14000
      },
      "peak": 18,
      "weeks": 1
@@ -2167,12 +2167,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 147440
+      "streams": 283500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 1124600
+      "streams": 2162500
      },
      "peak": 1,
      "weeks": 12,
@@ -2183,12 +2183,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 121160
+      "streams": 233000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 213760
+      "streams": 411000
      },
      "peak": 2,
      "weeks": 4
@@ -2198,12 +2198,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 67600
+      "streams": 130000
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 203840
+      "streams": 392000
      },
      "peak": 3,
      "weeks": 4
@@ -2213,12 +2213,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 62680
+      "streams": 120500
      },
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "streams": 259480
+      "streams": 499000
      },
      "peak": 4,
      "weeks": 9
@@ -2228,12 +2228,12 @@
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 43960
+      "streams": 84500
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 77240
+      "streams": 148500
      },
      "peak": 5,
      "weeks": 2
@@ -2243,12 +2243,12 @@
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
-      "streams": 42640
+      "streams": 82000
      },
      "last_week": 6,
      "movement": "0",
      "totals": {
-      "streams": 147160
+      "streams": 283000
      },
      "peak": 6,
      "weeks": 4
@@ -2258,12 +2258,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 41080
+      "streams": 79000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 164040
+      "streams": 315500
      },
      "peak": 7,
      "weeks": 8
@@ -2273,12 +2273,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 37680
+      "streams": 72500
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 384600
+      "streams": 739500
      },
      "peak": 3,
      "weeks": 9
@@ -2288,12 +2288,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 37680
+      "streams": 72500
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 526320
+      "streams": 1012000
      },
      "peak": 1,
      "weeks": 12,
@@ -2304,12 +2304,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "streams": 32000
+      "streams": 61500
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 53840
+      "streams": 103500
      },
      "peak": 10,
      "weeks": 2
@@ -2319,12 +2319,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 21320
+      "streams": 41000
      },
      "last_week": 16,
      "movement": "↑",
      "totals": {
-      "streams": 395520
+      "streams": 760500
      },
      "peak": 1,
      "weeks": 12,
@@ -2335,12 +2335,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 15600
+      "streams": 30000
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "streams": 435080
+      "streams": 836500
      },
      "peak": 2,
      "weeks": 12
@@ -2350,12 +2350,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 15360
+      "streams": 29500
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 334160
+      "streams": 642500
      },
      "peak": 2,
      "weeks": 12
@@ -2365,12 +2365,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "streams": 14840
+      "streams": 28500
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 132360
+      "streams": 254500
      },
      "peak": 7,
      "weeks": 5
@@ -2380,12 +2380,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 11960
+      "streams": 23000
      },
      "last_week": 17,
      "movement": "↑",
      "totals": {
-      "streams": 227240
+      "streams": 437000
      },
      "peak": 2,
      "weeks": 7
@@ -2395,12 +2395,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "streams": 11160
+      "streams": 21500
      },
      "last_week": 18,
      "movement": "↑",
      "totals": {
-      "streams": 18440
+      "streams": 35500
      },
      "peak": 16,
      "weeks": 2
@@ -2415,12 +2415,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 177080
+      "streams": 340500
      },
      "last_week": 2,
      "movement": "↑",
      "totals": {
-      "streams": 390840
+      "streams": 751500
      },
      "peak": 1,
      "weeks": 5,
@@ -2431,12 +2431,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 135480
+      "streams": 260500
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "streams": 1260080
+      "streams": 2423000
      },
      "peak": 1,
      "weeks": 13,
@@ -2447,12 +2447,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 75680
+      "streams": 145500
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 335160
+      "streams": 644500
      },
      "peak": 3,
      "weeks": 10
@@ -2462,12 +2462,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "streams": 50200
+      "streams": 96500
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 104040
+      "streams": 200000
      },
      "peak": 4,
      "weeks": 3
@@ -2477,12 +2477,12 @@
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 47840
+      "streams": 92000
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "streams": 125080
+      "streams": 240500
      },
      "peak": 5,
      "weeks": 3
@@ -2492,12 +2492,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 42120
+      "streams": 81000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 245960
+      "streams": 473000
      },
      "peak": 3,
      "weeks": 5
@@ -2507,12 +2507,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 42120
+      "streams": 81000
      },
      "last_week": 7,
      "movement": "0",
      "totals": {
-      "streams": 206160
+      "streams": 396500
      },
      "peak": 7,
      "weeks": 9
@@ -2522,12 +2522,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "streams": 38760
+      "streams": 74500
      },
      "last_week": 16,
      "movement": "↑",
      "totals": {
-      "streams": 57200
+      "streams": 110000
      },
      "peak": 8,
      "weeks": 3
@@ -2537,12 +2537,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 37200
+      "streams": 71500
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "streams": 421800
+      "streams": 811000
      },
      "peak": 3,
      "weeks": 10
@@ -2552,12 +2552,12 @@
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
-      "streams": 35360
+      "streams": 68000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 35360
+      "streams": 68000
      },
      "peak": 10,
      "weeks": 1
@@ -2567,12 +2567,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "streams": 34320
+      "streams": 66000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 34320
+      "streams": 66000
      },
      "peak": 11,
      "weeks": 1
@@ -2582,12 +2582,12 @@
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 29400
+      "streams": 56500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 29400
+      "streams": 56500
      },
      "peak": 12,
      "weeks": 1
@@ -2597,12 +2597,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 27040
+      "streams": 52000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 27040
+      "streams": 52000
      },
      "peak": 13,
      "weeks": 1
@@ -2612,12 +2612,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 27040
+      "streams": 52000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 27040
+      "streams": 52000
      },
      "peak": 14,
      "weeks": 1
@@ -2627,12 +2627,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 25240
+      "streams": 48500
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 420760
+      "streams": 809000
      },
      "peak": 1,
      "weeks": 13,
@@ -2643,12 +2643,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 22080
+      "streams": 42500
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 548400
+      "streams": 1054500
      },
      "peak": 1,
      "weeks": 13,
@@ -2659,12 +2659,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 15600
+      "streams": 30000
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "streams": 349760
+      "streams": 672500
      },
      "peak": 2,
      "weeks": 13
@@ -2674,12 +2674,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 14040
+      "streams": 27000
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "streams": 241280
+      "streams": 464000
      },
      "peak": 2,
      "weeks": 8
@@ -2689,12 +2689,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 9640
+      "streams": 18500
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 444720
+      "streams": 855000
      },
      "peak": 2,
      "weeks": 13
@@ -2709,12 +2709,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 249360
+      "streams": 479500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 640200
+      "streams": 1231000
      },
      "peak": 1,
      "weeks": 6,
@@ -2725,12 +2725,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 109480
+      "streams": 210500
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 1369560
+      "streams": 2633500
      },
      "peak": 1,
      "weeks": 14,
@@ -2741,12 +2741,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "streams": 66320
+      "streams": 127500
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 170360
+      "streams": 327500
      },
      "peak": 3,
      "weeks": 4
@@ -2756,12 +2756,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "streams": 59800
+      "streams": 115000
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "streams": 94120
+      "streams": 181000
      },
      "peak": 4,
      "weeks": 2
@@ -2771,12 +2771,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 48600
+      "streams": 93500
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 383760
+      "streams": 738000
      },
      "peak": 3,
      "weeks": 11
@@ -2786,12 +2786,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "streams": 48360
+      "streams": 93000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 105560
+      "streams": 203000
      },
      "peak": 6,
      "weeks": 4
@@ -2801,12 +2801,12 @@
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 48360
+      "streams": 93000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 173440
+      "streams": 333500
      },
      "peak": 5,
      "weeks": 4
@@ -2816,12 +2816,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 47840
+      "streams": 92000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 47840
+      "streams": 92000
      },
      "peak": 8,
      "weeks": 1
@@ -2831,12 +2831,12 @@
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
-      "streams": 46800
+      "streams": 90000
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 82160
+      "streams": 158000
      },
      "peak": 9,
      "weeks": 2
@@ -2846,12 +2846,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "streams": 44720
+      "streams": 86000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 44720
+      "streams": 86000
      },
      "peak": 10,
      "weeks": 1
@@ -2861,12 +2861,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 44200
+      "streams": 85000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "streams": 109520
+      "streams": 210500
      },
      "peak": 10,
      "weeks": 7
@@ -2876,12 +2876,12 @@
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
-      "streams": 42120
+      "streams": 81000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 42120
+      "streams": 81000
      },
      "peak": 12,
      "weeks": 1
@@ -2891,12 +2891,12 @@
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 39280
+      "streams": 75500
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 68680
+      "streams": 132000
      },
      "peak": 12,
      "weeks": 2
@@ -2906,12 +2906,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 38760
+      "streams": 74500
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "streams": 65800
+      "streams": 126500
      },
      "peak": 13,
      "weeks": 2
@@ -2921,12 +2921,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 37200
+      "streams": 71500
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 459000
+      "streams": 882500
      },
      "peak": 3,
      "weeks": 11
@@ -2936,12 +2936,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 35360
+      "streams": 68000
      },
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "streams": 62400
+      "streams": 120000
      },
      "peak": 14,
      "weeks": 2
@@ -2951,12 +2951,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 33280
+      "streams": 64000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 279240
+      "streams": 537000
      },
      "peak": 3,
      "weeks": 6
@@ -2966,12 +2966,12 @@
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
-      "streams": 32480
+      "streams": 62500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 32480
+      "streams": 62500
      },
      "peak": 18,
      "weeks": 1
@@ -2981,12 +2981,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 28880
+      "streams": 55500
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "streams": 449640
+      "streams": 864500
      },
      "peak": 1,
      "weeks": 14,
@@ -2997,12 +2997,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 17440
+      "streams": 33500
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 223600
+      "streams": 430000
      },
      "peak": 7,
      "weeks": 10
@@ -3012,12 +3012,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 15840
+      "streams": 30500
      },
      "last_week": 17,
      "movement": "↓",
      "totals": {
-      "streams": 365600
+      "streams": 703000
      },
      "peak": 2,
      "weeks": 14
@@ -3027,12 +3027,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 15080
+      "streams": 29000
      },
      "last_week": 18,
      "movement": "↓",
      "totals": {
-      "streams": 256360
+      "streams": 493000
      },
      "peak": 2,
      "weeks": 9
@@ -3042,12 +3042,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 12760
+      "streams": 24500
      },
      "last_week": 16,
      "movement": "↓",
      "totals": {
-      "streams": 561160
+      "streams": 1079000
      },
      "peak": 1,
      "weeks": 14,
@@ -3058,12 +3058,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 6000
+      "streams": 11500
      },
      "last_week": 19,
      "movement": "↓",
      "totals": {
-      "streams": 450720
+      "streams": 866500
      },
      "peak": 2,
      "weeks": 14
@@ -3078,12 +3078,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 280800
+      "streams": 540000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 921000
+      "streams": 1771000
      },
      "peak": 1,
      "weeks": 7,
@@ -3094,12 +3094,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 113880
+      "streams": 219000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 1483440
+      "streams": 2852500
      },
      "peak": 1,
      "weeks": 15,
@@ -3110,12 +3110,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "streams": 88400
+      "streams": 170000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 182520
+      "streams": 351000
      },
      "peak": 3,
      "weeks": 3
@@ -3125,12 +3125,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 74360
+      "streams": 143000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 122200
+      "streams": 235000
      },
      "peak": 4,
      "weeks": 2
@@ -3140,12 +3140,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "streams": 71520
+      "streams": 137500
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 116240
+      "streams": 223500
      },
      "peak": 5,
      "weeks": 2
@@ -3155,12 +3155,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 67880
+      "streams": 130500
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "streams": 177400
+      "streams": 341000
      },
      "peak": 6,
      "weeks": 8
@@ -3170,12 +3170,12 @@
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
-      "streams": 62680
+      "streams": 120500
      },
      "last_week": 12,
      "movement": "↑",
      "totals": {
-      "streams": 104800
+      "streams": 201500
      },
      "peak": 7,
      "weeks": 2
@@ -3185,12 +3185,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "streams": 52520
+      "streams": 101000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 222880
+      "streams": 428500
      },
      "peak": 3,
      "weeks": 5
@@ -3200,12 +3200,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 51240
+      "streams": 98500
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 435000
+      "streams": 836500
      },
      "peak": 3,
      "weeks": 12
@@ -3215,12 +3215,12 @@
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
-      "streams": 50960
+      "streams": 98000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 133120
+      "streams": 256000
      },
      "peak": 9,
      "weeks": 3
@@ -3230,12 +3230,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 47600
+      "streams": 91500
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 113400
+      "streams": 218000
      },
      "peak": 11,
      "weeks": 3
@@ -3245,12 +3245,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "streams": 45240
+      "streams": 87000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 150800
+      "streams": 290000
      },
      "peak": 6,
      "weeks": 5
@@ -3260,12 +3260,12 @@
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 42880
+      "streams": 82500
      },
      "last_week": 13,
      "movement": "0",
      "totals": {
-      "streams": 111560
+      "streams": 214500
      },
      "peak": 12,
      "weeks": 3
@@ -3275,12 +3275,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 42400
+      "streams": 81500
      },
      "last_week": 22,
      "movement": "↑",
      "totals": {
-      "streams": 298760
+      "streams": 574500
      },
      "peak": 2,
      "weeks": 10
@@ -3290,12 +3290,12 @@
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
-      "streams": 42120
+      "streams": 81000
      },
      "last_week": 18,
      "movement": "↑",
      "totals": {
-      "streams": 74600
+      "streams": 143500
      },
      "peak": 15,
      "weeks": 2
@@ -3305,12 +3305,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 38480
+      "streams": 74000
      },
      "last_week": 16,
      "movement": "0",
      "totals": {
-      "streams": 100880
+      "streams": 194000
      },
      "peak": 14,
      "weeks": 3
@@ -3320,12 +3320,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 37200
+      "streams": 71500
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "streams": 496200
+      "streams": 954000
      },
      "peak": 3,
      "weeks": 12
@@ -3335,12 +3335,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 31200
+      "streams": 60000
      },
      "last_week": 17,
      "movement": "↓",
      "totals": {
-      "streams": 310440
+      "streams": 597000
      },
      "peak": 3,
      "weeks": 7
@@ -3350,12 +3350,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 25480
+      "streams": 49000
      },
      "last_week": 19,
      "movement": "0",
      "totals": {
-      "streams": 475120
+      "streams": 913500
      },
      "peak": 1,
      "weeks": 15,
@@ -3366,12 +3366,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 15600
+      "streams": 30000
      },
      "last_week": 21,
      "movement": "↑",
      "totals": {
-      "streams": 381200
+      "streams": 733000
      },
      "peak": 2,
      "weeks": 15
@@ -3381,12 +3381,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 13000
+      "streams": 25000
      },
      "last_week": 24,
      "movement": "↑",
      "totals": {
-      "streams": 463720
+      "streams": 891500
      },
      "peak": 2,
      "weeks": 15
@@ -3396,12 +3396,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 9120
+      "streams": 17500
      },
      "last_week": 20,
      "movement": "↓",
      "totals": {
-      "streams": 232720
+      "streams": 447500
      },
      "peak": 7,
      "weeks": 11
@@ -3411,12 +3411,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 7560
+      "streams": 14500
      },
      "last_week": 23,
      "movement": "0",
      "totals": {
-      "streams": 568720
+      "streams": 1093500
      },
      "peak": 1,
      "weeks": 15,
@@ -3427,12 +3427,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 4680
+      "streams": 9000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "streams": 78320
+      "streams": 150500
      },
      "peak": 4,
      "weeks": 6
@@ -3447,12 +3447,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 286520
+      "streams": 551000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 1207520
+      "streams": 2322000
      },
      "peak": 1,
      "weeks": 8,
@@ -3463,12 +3463,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 118560
+      "streams": 228000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 1602000
+      "streams": 3080500
      },
      "peak": 1,
      "weeks": 16,
@@ -3479,12 +3479,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "streams": 103480
+      "streams": 199000
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 286000
+      "streams": 550000
      },
      "peak": 3,
      "weeks": 4
@@ -3494,12 +3494,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 84000
+      "streams": 161500
      },
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "streams": 206200
+      "streams": 396500
      },
      "peak": 4,
      "weeks": 3
@@ -3509,12 +3509,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "streams": 81920
+      "streams": 157500
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "streams": 198160
+      "streams": 381000
      },
      "peak": 5,
      "weeks": 3
@@ -3524,12 +3524,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 75400
+      "streams": 145000
      },
      "last_week": 6,
      "movement": "0",
      "totals": {
-      "streams": 252800
+      "streams": 486000
      },
      "peak": 6,
      "weeks": 9
@@ -3539,12 +3539,12 @@
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
-      "streams": 68120
+      "streams": 131000
      },
      "last_week": 7,
      "movement": "0",
      "totals": {
-      "streams": 172920
+      "streams": 332500
      },
      "peak": 7,
      "weeks": 3
@@ -3554,12 +3554,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 61360
+      "streams": 118000
      },
      "last_week": 16,
      "movement": "↑",
      "totals": {
-      "streams": 162240
+      "streams": 312000
      },
      "peak": 8,
      "weeks": 4
@@ -3569,12 +3569,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 53840
+      "streams": 103500
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 352600
+      "streams": 678000
      },
      "peak": 2,
      "weeks": 11
@@ -3584,12 +3584,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 52800
+      "streams": 101500
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 487800
+      "streams": 938000
      },
      "peak": 3,
      "weeks": 13
@@ -3599,12 +3599,12 @@
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
-      "streams": 52000
+      "streams": 100000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 185120
+      "streams": 356000
      },
      "peak": 9,
      "weeks": 4
@@ -3614,12 +3614,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 51240
+      "streams": 98500
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 164640
+      "streams": 316500
      },
      "peak": 11,
      "weeks": 4
@@ -3629,12 +3629,12 @@
      "title": "Manu",
      "artist": "Manu Gavassi",
      "metrics": {
-      "streams": 47840
+      "streams": 92000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 47840
+      "streams": 92000
      },
      "peak": 13,
      "weeks": 1
@@ -3644,12 +3644,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 47320
+      "streams": 91000
      },
      "last_week": 20,
      "movement": "↑",
      "totals": {
-      "streams": 428520
+      "streams": 824000
      },
      "peak": 2,
      "weeks": 16
@@ -3659,12 +3659,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "streams": 46000
+      "streams": 88500
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "streams": 268880
+      "streams": 517000
      },
      "peak": 3,
      "weeks": 6
@@ -3674,12 +3674,12 @@
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
-      "streams": 45760
+      "streams": 88000
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "streams": 120360
+      "streams": 231500
      },
      "peak": 15,
      "weeks": 3
@@ -3689,12 +3689,12 @@
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 43400
+      "streams": 83500
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "streams": 154960
+      "streams": 298000
      },
      "peak": 12,
      "weeks": 4
@@ -3704,12 +3704,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "streams": 42400
+      "streams": 81500
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 193200
+      "streams": 371500
      },
      "peak": 6,
      "weeks": 6
@@ -3719,12 +3719,12 @@
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
-      "streams": 33800
+      "streams": 65000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 33800
+      "streams": 65000
      },
      "peak": 19,
      "weeks": 1
@@ -3734,12 +3734,12 @@
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 33280
+      "streams": 64000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 33280
+      "streams": 64000
      },
      "peak": 20,
      "weeks": 1
@@ -3749,12 +3749,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 23400
+      "streams": 45000
      },
      "last_week": 19,
      "movement": "↓",
      "totals": {
-      "streams": 498520
+      "streams": 958500
      },
      "peak": 1,
      "weeks": 16,
@@ -3765,12 +3765,12 @@
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 22880
+      "streams": 44000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 22880
+      "streams": 44000
      },
      "peak": 22,
      "weeks": 1
@@ -3780,12 +3780,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 22360
+      "streams": 43000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 22360
+      "streams": 43000
      },
      "peak": 23,
      "weeks": 1
@@ -3795,12 +3795,12 @@
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 21320
+      "streams": 41000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 21320
+      "streams": 41000
      },
      "peak": 24,
      "weeks": 1
@@ -3810,12 +3810,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 19520
+      "streams": 37500
      },
      "last_week": 18,
      "movement": "↓",
      "totals": {
-      "streams": 329960
+      "streams": 634500
      },
      "peak": 3,
      "weeks": 8
@@ -3825,12 +3825,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 16880
+      "streams": 32500
      },
      "last_week": 21,
      "movement": "↓",
      "totals": {
-      "streams": 480600
+      "streams": 924000
      },
      "peak": 2,
      "weeks": 16
@@ -3840,12 +3840,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 7800
+      "streams": 15000
      },
      "last_week": 24,
      "movement": "↓",
      "totals": {
-      "streams": 86120
+      "streams": 165500
      },
      "peak": 4,
      "weeks": 7
@@ -3855,12 +3855,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 5480
+      "streams": 10500
      },
      "last_week": 22,
      "movement": "↓",
      "totals": {
-      "streams": 238200
+      "streams": 458000
      },
      "peak": 7,
      "weeks": 12
@@ -3870,12 +3870,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "streams": 4440
+      "streams": 8500
      },
      "last_week": 23,
      "movement": "↓",
      "totals": {
-      "streams": 573160
+      "streams": 1102000
      },
      "peak": 1,
      "weeks": 16,
@@ -3891,12 +3891,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 265200
+      "streams": 510000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 1472720
+      "streams": 2832000
      },
      "peak": 1,
      "weeks": 9,
@@ -3907,12 +3907,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 120360
+      "streams": 231500
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 1722360
+      "streams": 3312000
      },
      "peak": 1,
      "weeks": 17,
@@ -3923,12 +3923,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 89440
+      "streams": 172000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 295640
+      "streams": 568500
      },
      "peak": 3,
      "weeks": 4
@@ -3938,12 +3938,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "streams": 87120
+      "streams": 167500
      },
      "last_week": 5,
      "movement": "↑",
      "totals": {
-      "streams": 285280
+      "streams": 548500
      },
      "peak": 4,
      "weeks": 4
@@ -3953,12 +3953,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 78280
+      "streams": 150500
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "streams": 331080
+      "streams": 636500
      },
      "peak": 5,
      "weeks": 10
@@ -3968,12 +3968,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "streams": 77720
+      "streams": 149500
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 363720
+      "streams": 699500
      },
      "peak": 3,
      "weeks": 5
@@ -3983,12 +3983,12 @@
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
-      "streams": 69680
+      "streams": 134000
      },
      "last_week": 7,
      "movement": "0",
      "totals": {
-      "streams": 242600
+      "streams": 466500
      },
      "peak": 7,
      "weeks": 4
@@ -3998,12 +3998,12 @@
      "title": "Manu",
      "artist": "Manu Gavassi",
      "metrics": {
-      "streams": 64720
+      "streams": 124500
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "streams": 112560
+      "streams": 216500
      },
      "peak": 8,
      "weeks": 2
@@ -4013,12 +4013,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 59520
+      "streams": 114500
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "streams": 412120
+      "streams": 792500
      },
      "peak": 2,
      "weeks": 12
@@ -4028,12 +4028,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 58480
+      "streams": 112500
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 487000
+      "streams": 936500
      },
      "peak": 2,
      "weeks": 17
@@ -4043,12 +4043,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 46280
+      "streams": 89000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 534080
+      "streams": 1027000
      },
      "peak": 3,
      "weeks": 14
@@ -4058,12 +4058,12 @@
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
-      "streams": 46280
+      "streams": 89000
      },
      "last_week": 16,
      "movement": "↑",
      "totals": {
-      "streams": 166640
+      "streams": 320500
      },
      "peak": 12,
      "weeks": 4
@@ -4073,12 +4073,12 @@
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
-      "streams": 45520
+      "streams": 87500
      },
      "last_week": 19,
      "movement": "↑",
      "totals": {
-      "streams": 79320
+      "streams": 152500
      },
      "peak": 13,
      "weeks": 2
@@ -4088,12 +4088,12 @@
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 44200
+      "streams": 85000
      },
      "last_week": 20,
      "movement": "↑",
      "totals": {
-      "streams": 77480
+      "streams": 149000
      },
      "peak": 14,
      "weeks": 2
@@ -4103,12 +4103,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 40040
+      "streams": 77000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "streams": 202280
+      "streams": 389000
      },
      "peak": 8,
      "weeks": 5
@@ -4118,12 +4118,12 @@
      "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
-      "streams": 35880
+      "streams": 69000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 35880
+      "streams": 69000
      },
      "peak": 16,
      "weeks": 1
@@ -4133,12 +4133,12 @@
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
-      "streams": 32240
+      "streams": 62000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 32240
+      "streams": 62000
      },
      "peak": 17,
      "weeks": 1
@@ -4148,12 +4148,12 @@
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 29640
+      "streams": 57000
      },
      "last_week": 22,
      "movement": "↑",
      "totals": {
-      "streams": 52520
+      "streams": 101000
      },
      "peak": 18,
      "weeks": 2
@@ -4163,12 +4163,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 29120
+      "streams": 56000
      },
      "last_week": 23,
      "movement": "↑",
      "totals": {
-      "streams": 51480
+      "streams": 99000
      },
      "peak": 19,
      "weeks": 2
@@ -4178,12 +4178,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 28880
+      "streams": 55500
      },
      "last_week": 21,
      "movement": "↑",
      "totals": {
-      "streams": 527400
+      "streams": 1014000
      },
      "peak": 1,
      "weeks": 17,
@@ -4194,12 +4194,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "streams": 28880
+      "streams": 55500
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "streams": 297760
+      "streams": 572500
      },
      "peak": 3,
      "weeks": 7
@@ -4209,12 +4209,12 @@
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 28080
+      "streams": 54000
      },
      "last_week": 24,
      "movement": "↑",
      "totals": {
-      "streams": 49400
+      "streams": 95000
      },
      "peak": 22,
      "weeks": 2
@@ -4224,12 +4224,12 @@
      "title": "Nuestro Amor",
      "artist": "RBD",
      "metrics": {
-      "streams": 27280
+      "streams": 52500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 27280
+      "streams": 52500
      },
      "peak": 23,
      "weeks": 1
@@ -4239,12 +4239,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 27040
+      "streams": 52000
      },
      "last_week": 26,
      "movement": "↑",
      "totals": {
-      "streams": 507640
+      "streams": 976000
      },
      "peak": 2,
      "weeks": 17
@@ -4254,12 +4254,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 26000
+      "streams": 50000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 190640
+      "streams": 366500
      },
      "peak": 11,
      "weeks": 5
@@ -4269,12 +4269,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "streams": 15360
+      "streams": 29500
      },
      "last_week": 18,
      "movement": "↓",
      "totals": {
-      "streams": 208560
+      "streams": 401000
      },
      "peak": 6,
      "weeks": 7
@@ -4284,12 +4284,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 12480
+      "streams": 24000
      },
      "last_week": 25,
      "movement": "↓",
      "totals": {
-      "streams": 342440
+      "streams": 658500
      },
      "peak": 3,
      "weeks": 9
@@ -4299,12 +4299,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 8320
+      "streams": 16000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 8320
+      "streams": 16000
      },
      "peak": 28,
      "weeks": 1
@@ -4319,12 +4319,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 228560
+      "streams": 439500
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 1701280
+      "streams": 3271500
      },
      "peak": 1,
      "weeks": 10,
@@ -4335,12 +4335,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 154960
+      "streams": 298000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 1877320
+      "streams": 3610000
      },
      "peak": 1,
      "weeks": 18,
@@ -4351,12 +4351,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 89440
+      "streams": 172000
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "streams": 623520
+      "streams": 1199000
      },
      "peak": 3,
      "weeks": 15
@@ -4366,12 +4366,12 @@
      "title": "Manu",
      "artist": "Manu Gavassi",
      "metrics": {
-      "streams": 71000
+      "streams": 136500
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 183560
+      "streams": 353000
      },
      "peak": 4,
      "weeks": 3
@@ -4381,12 +4381,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 63960
+      "streams": 123000
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 550960
+      "streams": 1059500
      },
      "peak": 2,
      "weeks": 18
@@ -4396,12 +4396,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 62680
+      "streams": 120500
      },
      "last_week": 9,
      "movement": "↑",
      "totals": {
-      "streams": 474800
+      "streams": 913000
      },
      "peak": 2,
      "weeks": 13
@@ -4411,12 +4411,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "streams": 54600
+      "streams": 105000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 418320
+      "streams": 804500
      },
      "peak": 3,
      "weeks": 6
@@ -4426,12 +4426,12 @@
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
-      "streams": 49920
+      "streams": 96000
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "streams": 129240
+      "streams": 248500
      },
      "peak": 8,
      "weeks": 3
@@ -4441,12 +4441,12 @@
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 48360
+      "streams": 93000
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 125840
+      "streams": 242000
      },
      "peak": 9,
      "weeks": 3
@@ -4456,12 +4456,12 @@
      "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
-      "streams": 46560
+      "streams": 89500
      },
      "last_week": 16,
      "movement": "↑",
      "totals": {
-      "streams": 82440
+      "streams": 158500
      },
      "peak": 10,
      "weeks": 2
@@ -4471,12 +4471,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "streams": 45240
+      "streams": 87000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "streams": 330520
+      "streams": 635500
      },
      "peak": 4,
      "weeks": 5
@@ -4486,12 +4486,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 45000
+      "streams": 86500
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 340640
+      "streams": 655000
      },
      "peak": 3,
      "weeks": 5
@@ -4501,12 +4501,12 @@
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
-      "streams": 42880
+      "streams": 82500
      },
      "last_week": 17,
      "movement": "↑",
      "totals": {
-      "streams": 75120
+      "streams": 144500
      },
      "peak": 13,
      "weeks": 2
@@ -4516,12 +4516,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 42640
+      "streams": 82000
      },
      "last_week": 28,
      "movement": "↑",
      "totals": {
-      "streams": 50960
+      "streams": 98000
      },
      "peak": 14,
      "weeks": 2
@@ -4531,12 +4531,12 @@
      "title": "Nuestro Amor",
      "artist": "RBD",
      "metrics": {
-      "streams": 35600
+      "streams": 68500
      },
      "last_week": 23,
      "movement": "↑",
      "totals": {
-      "streams": 62880
+      "streams": 121000
      },
      "peak": 15,
      "weeks": 2
@@ -4546,12 +4546,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 34840
+      "streams": 67000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 365920
+      "streams": 703500
      },
      "peak": 5,
      "weeks": 11
@@ -4561,12 +4561,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 34080
+      "streams": 65500
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "streams": 236360
+      "streams": 454500
      },
      "peak": 8,
      "weeks": 6
@@ -4576,12 +4576,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 33280
+      "streams": 64000
      },
      "last_week": 24,
      "movement": "↑",
      "totals": {
-      "streams": 540920
+      "streams": 1040000
      },
      "peak": 2,
      "weeks": 18
@@ -4591,12 +4591,12 @@
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 32000
+      "streams": 61500
      },
      "last_week": 18,
      "movement": "↓",
      "totals": {
-      "streams": 84520
+      "streams": 162500
      },
      "peak": 18,
      "weeks": 3
@@ -4606,12 +4606,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 31480
+      "streams": 60500
      },
      "last_week": 19,
      "movement": "↓",
      "totals": {
-      "streams": 82960
+      "streams": 159500
      },
      "peak": 19,
      "weeks": 3
@@ -4621,12 +4621,12 @@
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 30400
+      "streams": 58500
      },
      "last_week": 22,
      "movement": "↑",
      "totals": {
-      "streams": 79800
+      "streams": 153500
      },
      "peak": 21,
      "weeks": 3
@@ -4636,12 +4636,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 29400
+      "streams": 56500
      },
      "last_week": 20,
      "movement": "↓",
      "totals": {
-      "streams": 556800
+      "streams": 1070500
      },
      "peak": 1,
      "weeks": 18,
@@ -4652,12 +4652,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 23640
+      "streams": 45500
      },
      "last_week": 25,
      "movement": "↑",
      "totals": {
-      "streams": 214280
+      "streams": 412000
      },
      "peak": 11,
      "weeks": 6
@@ -4667,12 +4667,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "streams": 13240
+      "streams": 25500
      },
      "last_week": 21,
      "movement": "↓",
      "totals": {
-      "streams": 311000
+      "streams": 598000
      },
      "peak": 3,
      "weeks": 8
@@ -4687,12 +4687,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 172120
+      "streams": 331000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 1873400
+      "streams": 3602500
      },
      "peak": 1,
      "weeks": 11,
@@ -4703,12 +4703,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 158360
+      "streams": 304500
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 2035680
+      "streams": 3914500
      },
      "peak": 1,
      "weeks": 19,
@@ -4719,12 +4719,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 95920
+      "streams": 184500
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 719440
+      "streams": 1383500
      },
      "peak": 3,
      "weeks": 16
@@ -4734,12 +4734,12 @@
      "title": "Manu",
      "artist": "Manu Gavassi",
      "metrics": {
-      "streams": 72520
+      "streams": 139500
      },
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "streams": 256080
+      "streams": 492500
      },
      "peak": 4,
      "weeks": 4
@@ -4749,12 +4749,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 66560
+      "streams": 128000
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "streams": 617520
+      "streams": 1187500
      },
      "peak": 2,
      "weeks": 19
@@ -4764,12 +4764,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 57720
+      "streams": 111000
      },
      "last_week": 20,
      "movement": "↑",
      "totals": {
-      "streams": 140680
+      "streams": 270500
      },
      "peak": 6,
      "weeks": 4
@@ -4779,12 +4779,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 54320
+      "streams": 104500
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 105280
+      "streams": 202500
      },
      "peak": 7,
      "weeks": 3
@@ -4794,12 +4794,12 @@
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
-      "streams": 50960
+      "streams": 98000
      },
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "streams": 180200
+      "streams": 346500
      },
      "peak": 8,
      "weeks": 4
@@ -4809,12 +4809,12 @@
      "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
-      "streams": 50440
+      "streams": 97000
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "streams": 132880
+      "streams": 255500
      },
      "peak": 9,
      "weeks": 3
@@ -4824,12 +4824,12 @@
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 49400
+      "streams": 95000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "streams": 175240
+      "streams": 337000
      },
      "peak": 9,
      "weeks": 4
@@ -4839,12 +4839,12 @@
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
-      "streams": 46800
+      "streams": 90000
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "streams": 121920
+      "streams": 234500
      },
      "peak": 11,
      "weeks": 3
@@ -4854,12 +4854,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "streams": 39520
+      "streams": 76000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 39520
+      "streams": 76000
      },
      "peak": 12,
      "weeks": 1
@@ -4869,12 +4869,12 @@
      "title": "Nuestro Amor",
      "artist": "RBD",
      "metrics": {
-      "streams": 38760
+      "streams": 74500
      },
      "last_week": 15,
      "movement": "↑",
      "totals": {
-      "streams": 101640
+      "streams": 195500
      },
      "peak": 13,
      "weeks": 3
@@ -4884,12 +4884,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 34600
+      "streams": 66500
      },
      "last_week": 18,
      "movement": "↑",
      "totals": {
-      "streams": 575520
+      "streams": 1106500
      },
      "peak": 2,
      "weeks": 19
@@ -4899,12 +4899,12 @@
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 32480
+      "streams": 62500
      },
      "last_week": 19,
      "movement": "↑",
      "totals": {
-      "streams": 117000
+      "streams": 225000
      },
      "peak": 15,
      "weeks": 4
@@ -4914,12 +4914,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 31480
+      "streams": 60500
      },
      "last_week": 17,
      "movement": "↑",
      "totals": {
-      "streams": 267840
+      "streams": 515000
      },
      "peak": 8,
      "weeks": 7
@@ -4929,12 +4929,12 @@
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "streams": 30960
+      "streams": 59500
      },
      "last_week": 21,
      "movement": "↑",
      "totals": {
-      "streams": 110760
+      "streams": 213000
      },
      "peak": 17,
      "weeks": 4
@@ -4944,12 +4944,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "streams": 29640
+      "streams": 57000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 504440
+      "streams": 970000
      },
      "peak": 2,
      "weeks": 14
@@ -4959,12 +4959,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "streams": 26520
+      "streams": 51000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 444840
+      "streams": 855500
      },
      "peak": 3,
      "weeks": 7
@@ -4974,12 +4974,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 23920
+      "streams": 46000
      },
      "last_week": 22,
      "movement": "↑",
      "totals": {
-      "streams": 580720
+      "streams": 1116500
      },
      "peak": 1,
      "weeks": 19,
@@ -4990,12 +4990,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 20280
+      "streams": 39000
      },
      "last_week": 23,
      "movement": "↑",
      "totals": {
-      "streams": 234560
+      "streams": 451000
      },
      "peak": 11,
      "weeks": 7
@@ -5005,12 +5005,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 20280
+      "streams": 39000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "streams": 360920
+      "streams": 694000
      },
      "peak": 3,
      "weeks": 6
@@ -5020,12 +5020,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "streams": 20040
+      "streams": 38500
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 350560
+      "streams": 674000
      },
      "peak": 4,
      "weeks": 6
@@ -5035,12 +5035,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "streams": 11680
+      "streams": 22500
      },
      "last_week": 16,
      "movement": "↓",
      "totals": {
-      "streams": 377600
+      "streams": 726000
      },
      "peak": 5,
      "weeks": 12
@@ -5050,12 +5050,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 7280
+      "streams": 14000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "streams": 65080
+      "streams": 125000
      },
      "peak": 9,
      "weeks": 6
@@ -5070,12 +5070,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 164320
+      "streams": 316000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 2037720
+      "streams": 3918500
      },
      "peak": 1,
      "weeks": 12,
@@ -5086,12 +5086,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 148480
+      "streams": 285500
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 2184160
+      "streams": 4200000
      },
      "peak": 1,
      "weeks": 20,
@@ -5102,12 +5102,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 100080
+      "streams": 192500
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 819520
+      "streams": 1576000
      },
      "peak": 3,
      "weeks": 17
@@ -5117,12 +5117,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 59280
+      "streams": 114000
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "streams": 164560
+      "streams": 316500
      },
      "peak": 4,
      "weeks": 4
@@ -5132,12 +5132,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "streams": 56680
+      "streams": 109000
      },
      "last_week": 12,
      "movement": "↑",
      "totals": {
-      "streams": 96200
+      "streams": 185000
      },
      "peak": 5,
      "weeks": 2
@@ -5147,12 +5147,12 @@
      "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
-      "streams": 50960
+      "streams": 98000
      },
      "last_week": 9,
      "movement": "↑",
      "totals": {
-      "streams": 183840
+      "streams": 353500
      },
      "peak": 6,
      "weeks": 4
@@ -5162,12 +5162,12 @@
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
-      "streams": 47840
+      "streams": 92000
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "streams": 169760
+      "streams": 326500
      },
      "peak": 7,
      "weeks": 4
@@ -5177,12 +5177,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 43960
+      "streams": 84500
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 184640
+      "streams": 355000
      },
      "peak": 6,
      "weeks": 5
@@ -5192,12 +5192,12 @@
      "title": "Nuestro Amor",
      "artist": "RBD",
      "metrics": {
-      "streams": 39280
+      "streams": 75500
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "streams": 140920
+      "streams": 271000
      },
      "peak": 9,
      "weeks": 4
@@ -5207,12 +5207,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 35880
+      "streams": 69000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 653400
+      "streams": 1256500
      },
      "peak": 2,
      "weeks": 20
@@ -5222,12 +5222,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 34320
+      "streams": 66000
      },
      "last_week": 14,
      "movement": "↑",
      "totals": {
-      "streams": 609840
+      "streams": 1172500
      },
      "peak": 2,
      "weeks": 20
@@ -5237,12 +5237,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 20280
+      "streams": 39000
      },
      "last_week": 21,
      "movement": "↑",
      "totals": {
-      "streams": 254840
+      "streams": 490000
      },
      "peak": 11,
      "weeks": 8
@@ -5252,12 +5252,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 20040
+      "streams": 38500
      },
      "last_week": 20,
      "movement": "↑",
      "totals": {
-      "streams": 600760
+      "streams": 1155000
      },
      "peak": 1,
      "weeks": 20,
@@ -5268,12 +5268,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 11680
+      "streams": 22500
      },
      "last_week": 22,
      "movement": "↑",
      "totals": {
-      "streams": 372600
+      "streams": 716500
      },
      "peak": 3,
      "weeks": 7
@@ -5283,12 +5283,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 11160
+      "streams": 21500
      },
      "last_week": 25,
      "movement": "↑",
      "totals": {
-      "streams": 76240
+      "streams": 146500
      },
      "peak": 9,
      "weeks": 7
@@ -5303,12 +5303,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 180440
+      "streams": 347000
      },
      "last_week": 2,
      "movement": "↑",
      "totals": {
-      "streams": 2364600
+      "streams": 4547000
      },
      "peak": 1,
      "weeks": 21,
@@ -5319,12 +5319,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 169280
+      "streams": 325500
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "streams": 2207000
+      "streams": 4244000
      },
      "peak": 1,
      "weeks": 13,
@@ -5335,12 +5335,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 101680
+      "streams": 195500
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "streams": 921200
+      "streams": 1771500
      },
      "peak": 3,
      "weeks": 18
@@ -5350,12 +5350,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "streams": 89440
+      "streams": 172000
      },
      "last_week": 5,
      "movement": "↑",
      "totals": {
-      "streams": 185640
+      "streams": 357000
      },
      "peak": 4,
      "weeks": 3
@@ -5365,12 +5365,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 52280
+      "streams": 100500
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "streams": 216840
+      "streams": 417000
      },
      "peak": 4,
      "weeks": 5
@@ -5380,12 +5380,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 40560
+      "streams": 78000
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "streams": 650400
+      "streams": 1250500
      },
      "peak": 2,
      "weeks": 21
@@ -5395,12 +5395,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 40320
+      "streams": 77500
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 224960
+      "streams": 432500
      },
      "peak": 6,
      "weeks": 6
@@ -5410,12 +5410,12 @@
      "title": "BADLANDS",
      "artist": "Halsey",
      "metrics": {
-      "streams": 33000
+      "streams": 63500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 33000
+      "streams": 63500
      },
      "peak": 8,
      "weeks": 1
@@ -5425,12 +5425,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 32760
+      "streams": 63000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "streams": 528960
+      "streams": 1017000
      },
      "peak": 3,
      "weeks": 13
@@ -5440,12 +5440,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 21320
+      "streams": 41000
      },
      "last_week": 12,
      "movement": "↑",
      "totals": {
-      "streams": 276160
+      "streams": 531000
      },
      "peak": 10,
      "weeks": 9
@@ -5455,12 +5455,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 17440
+      "streams": 33500
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 670840
+      "streams": 1290000
      },
      "peak": 2,
      "weeks": 21
@@ -5470,12 +5470,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 13240
+      "streams": 25500
      },
      "last_week": 15,
      "movement": "↑",
      "totals": {
-      "streams": 89480
+      "streams": 172000
      },
      "peak": 9,
      "weeks": 8
@@ -5485,12 +5485,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 10160
+      "streams": 19500
      },
      "last_week": 13,
      "movement": "0",
      "totals": {
-      "streams": 610920
+      "streams": 1174500
      },
      "peak": 1,
      "weeks": 21,
@@ -5501,12 +5501,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 7040
+      "streams": 13500
      },
      "last_week": 14,
      "movement": "0",
      "totals": {
-      "streams": 379640
+      "streams": 730000
      },
      "peak": 3,
      "weeks": 8
@@ -5521,12 +5521,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 198640
+      "streams": 382000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 2563240
+      "streams": 4929000
      },
      "peak": 1,
      "weeks": 22,
@@ -5537,12 +5537,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 156520
+      "streams": 301000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 2363520
+      "streams": 4545000
      },
      "peak": 1,
      "weeks": 14,
@@ -5553,12 +5553,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "streams": 110240
+      "streams": 212000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 295880
+      "streams": 569000
      },
      "peak": 3,
      "weeks": 4
@@ -5568,12 +5568,12 @@
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
-      "streams": 55920
+      "streams": 107500
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 55920
+      "streams": 107500
      },
      "peak": 4,
      "weeks": 1
@@ -5583,12 +5583,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 55640
+      "streams": 107000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 976840
+      "streams": 1878500
      },
      "peak": 3,
      "weeks": 19
@@ -5598,12 +5598,12 @@
      "title": "hopeless fountain kingdom",
      "artist": "Halsey",
      "metrics": {
-      "streams": 51480
+      "streams": 99000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 51480
+      "streams": 99000
      },
      "peak": 6,
      "weeks": 1
@@ -5613,12 +5613,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 44200
+      "streams": 85000
      },
      "last_week": 9,
      "movement": "↑",
      "totals": {
-      "streams": 573160
+      "streams": 1102000
      },
      "peak": 3,
      "weeks": 14
@@ -5628,12 +5628,12 @@
      "title": "BADLANDS",
      "artist": "Halsey",
      "metrics": {
-      "streams": 43680
+      "streams": 84000
      },
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "streams": 76680
+      "streams": 147500
      },
      "peak": 8,
      "weeks": 2
@@ -5643,12 +5643,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 42880
+      "streams": 82500
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "streams": 693280
+      "streams": 1333000
      },
      "peak": 2,
      "weeks": 22
@@ -5658,12 +5658,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "streams": 38480
+      "streams": 74000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 263440
+      "streams": 506500
      },
      "peak": 6,
      "weeks": 7
@@ -5673,12 +5673,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 18720
+      "streams": 36000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 235560
+      "streams": 453000
      },
      "peak": 4,
      "weeks": 6
@@ -5688,12 +5688,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 14320
+      "streams": 27500
      },
      "last_week": 12,
      "movement": "0",
      "totals": {
-      "streams": 103800
+      "streams": 199500
      },
      "peak": 9,
      "weeks": 9
@@ -5703,12 +5703,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 13520
+      "streams": 26000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 289680
+      "streams": 557000
      },
      "peak": 10,
      "weeks": 10
@@ -5718,12 +5718,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "streams": 5720
+      "streams": 11000
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "streams": 616640
+      "streams": 1185500
      },
      "peak": 1,
      "weeks": 22,
@@ -5734,12 +5734,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "streams": 4160
+      "streams": 8000
      },
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "streams": 383800
+      "streams": 738000
      },
      "peak": 3,
      "weeks": 9
@@ -5754,12 +5754,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 211120
+      "streams": 406000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 2774360
+      "streams": 5335000
      },
      "peak": 1,
      "weeks": 23,
@@ -5770,12 +5770,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 166160
+      "streams": 319500
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 2529680
+      "streams": 4864500
      },
      "peak": 1,
      "weeks": 15,
@@ -5786,12 +5786,12 @@
      "title": "hopeless fountain kingdom",
      "artist": "Halsey",
      "metrics": {
-      "streams": 86080
+      "streams": 165500
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "streams": 137560
+      "streams": 264500
      },
      "peak": 3,
      "weeks": 2
@@ -5801,12 +5801,12 @@
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
-      "streams": 84760
+      "streams": 163000
      },
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "streams": 140680
+      "streams": 270500
      },
      "peak": 4,
      "weeks": 2
@@ -5816,12 +5816,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "streams": 81920
+      "streams": 157500
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 377800
+      "streams": 726500
      },
      "peak": 3,
      "weeks": 5
@@ -5831,12 +5831,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 49160
+      "streams": 94500
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "streams": 622320
+      "streams": 1196500
      },
      "peak": 3,
      "weeks": 15
@@ -5846,12 +5846,12 @@
      "title": "BADLANDS",
      "artist": "Halsey",
      "metrics": {
-      "streams": 47600
+      "streams": 91500
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 124280
+      "streams": 239000
      },
      "peak": 7,
      "weeks": 3
@@ -5861,12 +5861,12 @@
      "title": "Witness",
      "artist": "Katy Perry",
      "metrics": {
-      "streams": 36920
+      "streams": 71000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 36920
+      "streams": 71000
      },
      "peak": 8,
      "weeks": 1
@@ -5876,12 +5876,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 36680
+      "streams": 70500
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "streams": 729960
+      "streams": 1403500
      },
      "peak": 2,
      "weeks": 23
@@ -5891,12 +5891,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 30160
+      "streams": 58000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "streams": 1007000
+      "streams": 1936500
      },
      "peak": 3,
      "weeks": 20
@@ -5906,12 +5906,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 8840
+      "streams": 17000
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "streams": 298520
+      "streams": 574000
      },
      "peak": 10,
      "weeks": 11
@@ -5921,12 +5921,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "streams": 7560
+      "streams": 14500
      },
      "last_week": 12,
      "movement": "0",
      "totals": {
-      "streams": 111360
+      "streams": 214000
      },
      "peak": 9,
      "weeks": 10
@@ -5936,12 +5936,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "streams": 7560
+      "streams": 14500
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 243120
+      "streams": 467500
      },
      "peak": 4,
      "weeks": 7
@@ -5956,12 +5956,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 234520
+      "streams": 451000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "streams": 3008880
+      "streams": 5786000
      },
      "peak": 1,
      "weeks": 24,
@@ -5972,12 +5972,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "streams": 148480
+      "streams": 285500
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "streams": 2678160
+      "streams": 5150000
      },
      "peak": 1,
      "weeks": 16,
@@ -5988,12 +5988,12 @@
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
-      "streams": 110480
+      "streams": 212500
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "streams": 251160
+      "streams": 483000
      },
      "peak": 3,
      "weeks": 3
@@ -6003,12 +6003,12 @@
      "title": "hopeless fountain kingdom",
      "artist": "Halsey",
      "metrics": {
-      "streams": 106600
+      "streams": 205000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "streams": 244160
+      "streams": 469500
      },
      "peak": 3,
      "weeks": 3
@@ -6018,12 +6018,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "streams": 69920
+      "streams": 134500
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "streams": 447720
+      "streams": 861000
      },
      "peak": 3,
      "weeks": 6
@@ -6033,12 +6033,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "streams": 50960
+      "streams": 98000
      },
      "last_week": 6,
      "movement": "0",
      "totals": {
-      "streams": 673280
+      "streams": 1294500
      },
      "peak": 3,
      "weeks": 16
@@ -6048,12 +6048,12 @@
      "title": "Witness",
      "artist": "Katy Perry",
      "metrics": {
-      "streams": 49160
+      "streams": 94500
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "streams": 86080
+      "streams": 165500
      },
      "peak": 7,
      "weeks": 2
@@ -6063,12 +6063,12 @@
      "title": "BADLANDS",
      "artist": "Halsey",
      "metrics": {
-      "streams": 48080
+      "streams": 92500
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "streams": 172360
+      "streams": 331500
      },
      "peak": 7,
      "weeks": 4
@@ -6078,12 +6078,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "streams": 42880
+      "streams": 82500
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "streams": 772840
+      "streams": 1486000
      },
      "peak": 2,
      "weeks": 24
@@ -6093,12 +6093,12 @@
      "title": "Melodrama",
      "artist": "Lorde",
      "metrics": {
-      "streams": 35880
+      "streams": 69000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 35880
+      "streams": 69000
      },
      "peak": 10,
      "weeks": 1
@@ -6108,12 +6108,12 @@
      "title": "Que País É Este",
      "artist": "Legião Urbana",
      "metrics": {
-      "streams": 28600
+      "streams": 55000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "streams": 28600
+      "streams": 55000
      },
      "peak": 11,
      "weeks": 1
@@ -6123,12 +6123,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 15360
+      "streams": 29500
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "streams": 1022360
+      "streams": 1966000
      },
      "peak": 3,
      "weeks": 21
@@ -6138,12 +6138,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "streams": 5720
+      "streams": 11000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "streams": 304240
+      "streams": 585000
      },
      "peak": 10,
      "weeks": 12
@@ -6166,7 +6166,7 @@
       "streams": 119000
      },
      "totals": {
-      "streams": 370160
+      "streams": 602000
      }
     },
     {
@@ -6181,7 +6181,7 @@
       "streams": 77000
      },
      "totals": {
-      "streams": 2755160
+      "streams": 5227000
      },
      "weeks_at_1": 8
     },
@@ -6197,7 +6197,7 @@
       "streams": 76000
      },
      "totals": {
-      "streams": 3084880
+      "streams": 5862000
      },
      "weeks_at_1": 12
     },
@@ -6213,7 +6213,7 @@
       "streams": 16000
      },
      "totals": {
-      "streams": 148360
+      "streams": 270500
      }
     },
     {
@@ -6228,7 +6228,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 256160
+      "streams": 481500
      }
     },
     {
@@ -6243,7 +6243,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 780840
+      "streams": 1494000
      }
     },
     {
@@ -6258,7 +6258,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 162960
+      "streams": 306000
      }
     },
     {
@@ -6288,7 +6288,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 180240
+      "streams": 342000
      }
     },
     {
@@ -6303,7 +6303,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 91120
+      "streams": 170500
      }
     },
     {
@@ -6378,7 +6378,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 37880
+      "streams": 71000
      }
     },
     {
@@ -6618,7 +6618,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 378600
+      "streams": 727000
      }
     },
     {
@@ -6633,7 +6633,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 445840
+      "streams": 856500
      }
     },
     {
@@ -6648,7 +6648,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 186120
+      "streams": 357000
      }
     },
     {
@@ -6684,7 +6684,7 @@
       "streams": 120000
      },
      "totals": {
-      "streams": 490160
+      "streams": 722000
      }
     },
     {
@@ -6699,7 +6699,7 @@
       "streams": 78000
      },
      "totals": {
-      "streams": 3162880
+      "streams": 5940000
      },
      "weeks_at_1": 12
     },
@@ -6715,7 +6715,7 @@
       "streams": 78000
      },
      "totals": {
-      "streams": 2833160
+      "streams": 5305000
      },
      "weeks_at_1": 8
     },
@@ -6731,7 +6731,7 @@
       "streams": 32000
      },
      "totals": {
-      "streams": 288160
+      "streams": 513500
      }
     },
     {
@@ -6746,7 +6746,7 @@
       "streams": 31000
      },
      "totals": {
-      "streams": 203360
+      "streams": 362500
      }
     },
     {
@@ -6761,7 +6761,7 @@
       "streams": 24000
      },
      "totals": {
-      "streams": 172360
+      "streams": 294500
      }
     },
     {
@@ -6776,7 +6776,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 123760
+      "streams": 226000
      }
     },
     {
@@ -6791,7 +6791,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 791840
+      "streams": 1505000
      }
     },
     {
@@ -6806,7 +6806,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 128000
+      "streams": 236000
      }
     },
     {
@@ -6821,7 +6821,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 170960
+      "streams": 314000
      }
     },
     {
@@ -6851,7 +6851,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 98120
+      "streams": 177500
      }
     },
     {
@@ -6866,7 +6866,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 186240
+      "streams": 348000
      }
     },
     {
@@ -6881,7 +6881,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 92080
+      "streams": 171500
      }
     },
     {
@@ -7016,7 +7016,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 448840
+      "streams": 859500
      }
     },
     {
@@ -7046,7 +7046,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 675280
+      "streams": 1296500
      }
     },
     {
@@ -7076,7 +7076,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 380600
+      "streams": 729000
      }
     },
     {
@@ -7091,7 +7091,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 39880
+      "streams": 73000
      }
     },
     {
@@ -7121,7 +7121,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 1024360
+      "streams": 1968000
      }
     },
     {
@@ -7271,7 +7271,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 305240
+      "streams": 586000
      }
     },
     {
@@ -7421,7 +7421,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 239200
+      "streams": 459000
      }
     }
    ]
@@ -7442,7 +7442,7 @@
       "streams": 128000
      },
      "totals": {
-      "streams": 618160
+      "streams": 850000
      }
     },
     {
@@ -7457,7 +7457,7 @@
       "streams": 87000
      },
      "totals": {
-      "streams": 2920160
+      "streams": 5392000
      },
      "weeks_at_1": 8
     },
@@ -7473,7 +7473,7 @@
       "streams": 85000
      },
      "totals": {
-      "streams": 3247880
+      "streams": 6025000
      },
      "weeks_at_1": 12
     },
@@ -7489,7 +7489,7 @@
       "streams": 41000
      },
      "totals": {
-      "streams": 329160
+      "streams": 554500
      }
     },
     {
@@ -7504,7 +7504,7 @@
       "streams": 36000
      },
      "totals": {
-      "streams": 128080
+      "streams": 207500
      }
     },
     {
@@ -7519,7 +7519,7 @@
       "streams": 35000
      },
      "totals": {
-      "streams": 238360
+      "streams": 397500
      }
     },
     {
@@ -7534,7 +7534,7 @@
       "streams": 24000
      },
      "totals": {
-      "streams": 196360
+      "streams": 318500
      }
     },
     {
@@ -7549,7 +7549,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 137760
+      "streams": 240000
      }
     },
     {
@@ -7579,7 +7579,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 141000
+      "streams": 249000
      }
     },
     {
@@ -7594,7 +7594,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 802840
+      "streams": 1516000
      }
     },
     {
@@ -7609,7 +7609,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 178960
+      "streams": 322000
      }
     },
     {
@@ -7654,7 +7654,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 105120
+      "streams": 184500
      }
     },
     {
@@ -7684,7 +7684,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 192240
+      "streams": 354000
      }
     },
     {
@@ -7819,7 +7819,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 1027360
+      "streams": 1971000
      }
     },
     {
@@ -7834,7 +7834,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 451840
+      "streams": 862500
      }
     },
     {
@@ -7879,7 +7879,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 677280
+      "streams": 1298500
      }
     },
     {
@@ -7909,7 +7909,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 449720
+      "streams": 863000
      }
     },
     {
@@ -7924,7 +7924,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 382600
+      "streams": 731000
      }
     },
     {
@@ -7939,7 +7939,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 41880
+      "streams": 75000
      }
     },
     {
@@ -7984,7 +7984,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 241200
+      "streams": 461000
      }
     },
     {
@@ -8104,7 +8104,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 306240
+      "streams": 587000
      }
     },
     {
@@ -8149,7 +8149,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 209560
+      "streams": 402000
      }
     },
     {
@@ -8179,7 +8179,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 240520
+      "streams": 461500
      }
     }
    ]
@@ -8200,7 +8200,7 @@
       "streams": 150000
      },
      "totals": {
-      "streams": 768160
+      "streams": 1000000
      }
     },
     {
@@ -8215,7 +8215,7 @@
       "streams": 100000
      },
      "totals": {
-      "streams": 3347880
+      "streams": 6125000
      },
      "weeks_at_1": 12
     },
@@ -8231,7 +8231,7 @@
       "streams": 99000
      },
      "totals": {
-      "streams": 3019160
+      "streams": 5491000
      },
      "weeks_at_1": 8
     },
@@ -8247,7 +8247,7 @@
       "streams": 58000
      },
      "totals": {
-      "streams": 387160
+      "streams": 612500
      }
     },
     {
@@ -8262,7 +8262,7 @@
       "streams": 45000
      },
      "totals": {
-      "streams": 283360
+      "streams": 442500
      }
     },
     {
@@ -8277,7 +8277,7 @@
       "streams": 45000
      },
      "totals": {
-      "streams": 173080
+      "streams": 252500
      }
     },
     {
@@ -8292,7 +8292,7 @@
       "streams": 25000
      },
      "totals": {
-      "streams": 162760
+      "streams": 265000
      }
     },
     {
@@ -8307,7 +8307,7 @@
       "streams": 25000
      },
      "totals": {
-      "streams": 221360
+      "streams": 343500
      }
     },
     {
@@ -8337,7 +8337,7 @@
       "streams": 18000
      },
      "totals": {
-      "streams": 820840
+      "streams": 1534000
      }
     },
     {
@@ -8352,7 +8352,7 @@
       "streams": 18000
      },
      "totals": {
-      "streams": 159000
+      "streams": 267000
      }
     },
     {
@@ -8397,7 +8397,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 687280
+      "streams": 1308500
      }
     },
     {
@@ -8427,7 +8427,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 186960
+      "streams": 330000
      }
     },
     {
@@ -8487,7 +8487,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 112120
+      "streams": 191500
      }
     },
     {
@@ -8502,7 +8502,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 198240
+      "streams": 360000
      }
     },
     {
@@ -8532,7 +8532,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 103800
+      "streams": 194000
      }
     },
     {
@@ -8547,7 +8547,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 509440
+      "streams": 975000
      }
     },
     {
@@ -8577,7 +8577,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 675840
+      "streams": 1295000
      }
     },
     {
@@ -8667,7 +8667,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 452720
+      "streams": 866000
      }
     },
     {
@@ -8682,7 +8682,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 44880
+      "streams": 78000
      }
     },
     {
@@ -8697,7 +8697,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 1030360
+      "streams": 1974000
      }
     },
     {
@@ -8742,7 +8742,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 454840
+      "streams": 865500
      }
     },
     {
@@ -8877,7 +8877,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 269840
+      "streams": 517000
      }
     },
     {
@@ -8892,7 +8892,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 384600
+      "streams": 733000
      }
     },
     {
@@ -8922,7 +8922,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 243200
+      "streams": 463000
      }
     },
     {
@@ -8958,7 +8958,7 @@
       "streams": 72000
      },
      "totals": {
-      "streams": 840160
+      "streams": 1072000
      }
     },
     {
@@ -8973,7 +8973,7 @@
       "streams": 57000
      },
      "totals": {
-      "streams": 230080
+      "streams": 309500
      }
     },
     {
@@ -8988,7 +8988,7 @@
       "streams": 54000
      },
      "totals": {
-      "streams": 441160
+      "streams": 666500
      }
     },
     {
@@ -9003,7 +9003,7 @@
       "streams": 41000
      },
      "totals": {
-      "streams": 324360
+      "streams": 483500
      }
     },
     {
@@ -9018,7 +9018,7 @@
       "streams": 29000
      },
      "totals": {
-      "streams": 3376880
+      "streams": 6154000
      },
      "weeks_at_1": 12
     },
@@ -9049,7 +9049,7 @@
       "streams": 26000
      },
      "totals": {
-      "streams": 3045160
+      "streams": 5517000
      },
      "weeks_at_1": 8
     },
@@ -9065,7 +9065,7 @@
       "streams": 16000
      },
      "totals": {
-      "streams": 178760
+      "streams": 281000
      }
     },
     {
@@ -9080,7 +9080,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 835840
+      "streams": 1549000
      }
     },
     {
@@ -9095,7 +9095,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 466720
+      "streams": 880000
      }
     },
     {
@@ -9140,7 +9140,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 232360
+      "streams": 354500
      }
     },
     {
@@ -9170,7 +9170,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 697280
+      "streams": 1318500
      }
     },
     {
@@ -9200,7 +9200,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 113800
+      "streams": 204000
      }
     },
     {
@@ -9215,7 +9215,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 169000
+      "streams": 277000
      }
     },
     {
@@ -9260,7 +9260,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 682840
+      "streams": 1302000
      }
     },
     {
@@ -9290,7 +9290,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 515440
+      "streams": 981000
      }
     },
     {
@@ -9380,7 +9380,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 272840
+      "streams": 520000
      }
     },
     {
@@ -9395,7 +9395,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 619640
+      "streams": 1188500
      },
      "weeks_at_1": 1
     },
@@ -9516,7 +9516,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 242520
+      "streams": 463500
      }
     },
     {
@@ -9531,7 +9531,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 456840
+      "streams": 867500
      }
     },
     {
@@ -9546,7 +9546,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 245200
+      "streams": 465000
      }
     },
     {
@@ -9636,7 +9636,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 307240
+      "streams": 588000
      }
     },
     {
@@ -9651,7 +9651,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 210560
+      "streams": 403000
      }
     },
     {
@@ -9717,7 +9717,7 @@
       "streams": 91000
      },
      "totals": {
-      "streams": 931160
+      "streams": 1163000
      }
     },
     {
@@ -9732,7 +9732,7 @@
       "streams": 58000
      },
      "totals": {
-      "streams": 288080
+      "streams": 367500
      }
     },
     {
@@ -9747,7 +9747,7 @@
       "streams": 54000
      },
      "totals": {
-      "streams": 495160
+      "streams": 720500
      }
     },
     {
@@ -9762,7 +9762,7 @@
       "streams": 32000
      },
      "totals": {
-      "streams": 3408880
+      "streams": 6186000
      },
      "weeks_at_1": 12
     },
@@ -9793,7 +9793,7 @@
       "streams": 26000
      },
      "totals": {
-      "streams": 3071160
+      "streams": 5543000
      },
      "weeks_at_1": 8
     },
@@ -9809,7 +9809,7 @@
       "streams": 25000
      },
      "totals": {
-      "streams": 349360
+      "streams": 508500
      }
     },
     {
@@ -9824,7 +9824,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 852840
+      "streams": 1566000
      }
     },
     {
@@ -9839,7 +9839,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 481720
+      "streams": 895000
      }
     },
     {
@@ -9854,7 +9854,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 192760
+      "streams": 295000
      }
     },
     {
@@ -9944,7 +9944,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 123800
+      "streams": 214000
      }
     },
     {
@@ -9959,7 +9959,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 706280
+      "streams": 1327500
      }
     },
     {
@@ -9974,7 +9974,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 1039360
+      "streams": 1983000
      }
     },
     {
@@ -9989,7 +9989,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 240360
+      "streams": 362500
      }
     },
     {
@@ -10019,7 +10019,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 689840
+      "streams": 1309000
      }
     },
     {
@@ -10034,7 +10034,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 176000
+      "streams": 284000
      }
     },
     {
@@ -10049,7 +10049,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 521440
+      "streams": 987000
      }
     },
     {
@@ -10079,7 +10079,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 625640
+      "streams": 1194500
      },
      "weeks_at_1": 1
     },
@@ -10125,7 +10125,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 389600
+      "streams": 738000
      }
     },
     {
@@ -10230,7 +10230,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 310240
+      "streams": 591000
      }
     },
     {
@@ -10245,7 +10245,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 245520
+      "streams": 466500
      }
     },
     {
@@ -10260,7 +10260,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 275840
+      "streams": 523000
      }
     },
     {
@@ -10410,7 +10410,7 @@
       "streams": 1000
      },
      "totals": {
-      "streams": 181200
+      "streams": 347500
      }
     },
     {
@@ -10476,7 +10476,7 @@
       "streams": 104000
      },
      "totals": {
-      "streams": 1035160
+      "streams": 1267000
      }
     },
     {
@@ -10491,7 +10491,7 @@
       "streams": 43000
      },
      "totals": {
-      "streams": 538160
+      "streams": 763500
      }
     },
     {
@@ -10506,7 +10506,7 @@
       "streams": 33000
      },
      "totals": {
-      "streams": 321080
+      "streams": 400500
      }
     },
     {
@@ -10536,7 +10536,7 @@
       "streams": 27000
      },
      "totals": {
-      "streams": 376360
+      "streams": 535500
      }
     },
     {
@@ -10551,7 +10551,7 @@
       "streams": 26000
      },
      "totals": {
-      "streams": 3434880
+      "streams": 6212000
      },
      "weeks_at_1": 12
     },
@@ -10567,7 +10567,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 3093160
+      "streams": 5565000
      },
      "weeks_at_1": 8
     },
@@ -10583,7 +10583,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 869840
+      "streams": 1583000
      }
     },
     {
@@ -10598,7 +10598,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 205760
+      "streams": 308000
      }
     },
     {
@@ -10613,7 +10613,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 494720
+      "streams": 908000
      }
     },
     {
@@ -10643,7 +10643,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 252360
+      "streams": 374500
      }
     },
     {
@@ -10688,7 +10688,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 1049360
+      "streams": 1993000
      }
     },
     {
@@ -10703,7 +10703,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 133800
+      "streams": 224000
      }
     },
     {
@@ -10718,7 +10718,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 715280
+      "streams": 1336500
      }
     },
     {
@@ -10823,7 +10823,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 527440
+      "streams": 993000
      }
     },
     {
@@ -10853,7 +10853,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 395600
+      "streams": 744000
      }
     },
     {
@@ -10868,7 +10868,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 631640
+      "streams": 1200500
      },
      "weeks_at_1": 1
     },
@@ -10884,7 +10884,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 695840
+      "streams": 1315000
      }
     },
     {
@@ -10899,7 +10899,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 356560
+      "streams": 680000
      }
     },
     {
@@ -10959,7 +10959,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 181000
+      "streams": 289000
      }
     },
     {
@@ -11004,7 +11004,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 314240
+      "streams": 595000
      }
     },
     {
@@ -11019,7 +11019,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 249520
+      "streams": 470500
      }
     },
     {
@@ -11034,7 +11034,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 279840
+      "streams": 527000
      }
     },
     {
@@ -11235,7 +11235,7 @@
       "streams": 97000
      },
      "totals": {
-      "streams": 1132160
+      "streams": 1364000
      }
     },
     {
@@ -11265,7 +11265,7 @@
       "streams": 37000
      },
      "totals": {
-      "streams": 3471880
+      "streams": 6249000
      },
      "weeks_at_1": 12
     },
@@ -11281,7 +11281,7 @@
       "streams": 36000
      },
      "totals": {
-      "streams": 574160
+      "streams": 799500
      }
     },
     {
@@ -11296,7 +11296,7 @@
       "streams": 24000
      },
      "totals": {
-      "streams": 345080
+      "streams": 424500
      }
     },
     {
@@ -11326,7 +11326,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 3113160
+      "streams": 5585000
      },
      "weeks_at_1": 8
     },
@@ -11342,7 +11342,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 395360
+      "streams": 554500
      }
     },
     {
@@ -11357,7 +11357,7 @@
       "streams": 16000
      },
      "totals": {
-      "streams": 1065360
+      "streams": 2009000
      }
     },
     {
@@ -11372,7 +11372,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 267360
+      "streams": 389500
      }
     },
     {
@@ -11387,7 +11387,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 508720
+      "streams": 922000
      }
     },
     {
@@ -11477,7 +11477,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 879840
+      "streams": 1593000
      }
     },
     {
@@ -11507,7 +11507,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 405600
+      "streams": 754000
      }
     },
     {
@@ -11537,7 +11537,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 640640
+      "streams": 1209500
      },
      "weeks_at_1": 1
     },
@@ -11658,7 +11658,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 189840
+      "streams": 359500
      }
     },
     {
@@ -11703,7 +11703,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 362560
+      "streams": 686000
      }
     },
     {
@@ -11808,7 +11808,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 318240
+      "streams": 599000
      }
     },
     {
@@ -11823,7 +11823,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 253520
+      "streams": 474500
      }
     },
     {
@@ -11838,7 +11838,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 116120
+      "streams": 195500
      }
     },
     {
@@ -11913,7 +11913,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 345440
+      "streams": 661500
      }
     },
     {
@@ -11943,7 +11943,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 47880
+      "streams": 81000
      }
     },
     {
@@ -11994,7 +11994,7 @@
       "streams": 60000
      },
      "totals": {
-      "streams": 1192160
+      "streams": 1424000
      }
     },
     {
@@ -12024,7 +12024,7 @@
       "streams": 35000
      },
      "totals": {
-      "streams": 3506880
+      "streams": 6284000
      },
      "weeks_at_1": 12
     },
@@ -12040,7 +12040,7 @@
       "streams": 23000
      },
      "totals": {
-      "streams": 597160
+      "streams": 822500
      }
     },
     {
@@ -12070,7 +12070,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 414360
+      "streams": 573500
      }
     },
     {
@@ -12085,7 +12085,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 3132160
+      "streams": 5604000
      },
      "weeks_at_1": 8
     },
@@ -12116,7 +12116,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 282360
+      "streams": 404500
      }
     },
     {
@@ -12131,7 +12131,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 256600
+      "streams": 480500
      }
     },
     {
@@ -12146,7 +12146,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 359080
+      "streams": 438500
      }
     },
     {
@@ -12176,7 +12176,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 1078360
+      "streams": 2022000
      }
     },
     {
@@ -12236,7 +12236,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 415600
+      "streams": 764000
      }
     },
     {
@@ -12341,7 +12341,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 195840
+      "streams": 365500
      }
     },
     {
@@ -12356,7 +12356,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 324240
+      "streams": 605000
      }
     },
     {
@@ -12386,7 +12386,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 646640
+      "streams": 1215500
      },
      "weeks_at_1": 1
     },
@@ -12402,7 +12402,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 368560
+      "streams": 692000
      }
     },
     {
@@ -12522,7 +12522,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 120120
+      "streams": 199500
      }
     },
     {
@@ -12537,7 +12537,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 883840
+      "streams": 1597000
      }
     },
     {
@@ -12642,7 +12642,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 256520
+      "streams": 477500
      }
     },
     {
@@ -12657,7 +12657,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 348440
+      "streams": 664500
      }
     },
     {
@@ -12672,7 +12672,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 511720
+      "streams": 925000
      }
     },
     {
@@ -12702,7 +12702,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 50880
+      "streams": 84000
      }
     },
     {
@@ -12732,7 +12732,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 176440
+      "streams": 336500
      }
     }
    ]
@@ -12769,7 +12769,7 @@
       "streams": 40000
      },
      "totals": {
-      "streams": 1232160
+      "streams": 1464000
      }
     },
     {
@@ -12784,7 +12784,7 @@
       "streams": 33000
      },
      "totals": {
-      "streams": 3539880
+      "streams": 6317000
      },
      "weeks_at_1": 12
     },
@@ -12815,7 +12815,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 3151160
+      "streams": 5623000
      },
      "weeks_at_1": 8
     },
@@ -12846,7 +12846,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 270600
+      "streams": 494500
      }
     },
     {
@@ -12876,7 +12876,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 611160
+      "streams": 836500
      }
     },
     {
@@ -12921,7 +12921,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 294360
+      "streams": 416500
      }
     },
     {
@@ -12936,7 +12936,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 894840
+      "streams": 1608000
      }
     },
     {
@@ -13026,7 +13026,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 1087360
+      "streams": 2031000
      }
     },
     {
@@ -13056,7 +13056,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 422360
+      "streams": 581500
      }
     },
     {
@@ -13086,7 +13086,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 367080
+      "streams": 446500
      }
     },
     {
@@ -13146,7 +13146,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 201840
+      "streams": 371500
      }
     },
     {
@@ -13161,7 +13161,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 330240
+      "streams": 611000
      }
     },
     {
@@ -13176,7 +13176,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 204240
+      "streams": 366000
      }
     },
     {
@@ -13221,7 +13221,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 374560
+      "streams": 698000
      }
     },
     {
@@ -13311,7 +13311,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 420600
+      "streams": 769000
      }
     },
     {
@@ -13371,7 +13371,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 124120
+      "streams": 203500
      }
     },
     {
@@ -13401,7 +13401,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 650640
+      "streams": 1219500
      },
      "weeks_at_1": 1
     },
@@ -13462,7 +13462,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 351440
+      "streams": 667500
      }
     },
     {
@@ -13492,7 +13492,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 514720
+      "streams": 928000
      }
     }
    ]
@@ -13559,7 +13559,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 3559880
+      "streams": 6337000
      },
      "weeks_at_1": 12
     },
@@ -13576,7 +13576,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 1251160
+      "streams": 1483000
      }
     },
     {
@@ -13621,7 +13621,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 3165160
+      "streams": 5637000
      },
      "weeks_at_1": 8
     },
@@ -13637,7 +13637,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 435360
+      "streams": 594500
      }
     },
     {
@@ -13652,7 +13652,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 283600
+      "streams": 507500
      }
     },
     {
@@ -13682,7 +13682,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 623160
+      "streams": 848500
      }
     },
     {
@@ -13712,7 +13712,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 905840
+      "streams": 1619000
      }
     },
     {
@@ -13832,7 +13832,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 1095360
+      "streams": 2039000
      }
     },
     {
@@ -13847,7 +13847,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 302360
+      "streams": 424500
      }
     },
     {
@@ -13877,7 +13877,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 210240
+      "streams": 372000
      }
     },
     {
@@ -13952,7 +13952,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 335240
+      "streams": 616000
      }
     },
     {
@@ -14027,7 +14027,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 128120
+      "streams": 207500
      }
     },
     {
@@ -14057,7 +14057,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 424600
+      "streams": 773000
      }
     },
     {
@@ -14072,7 +14072,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 654640
+      "streams": 1223500
      },
      "weeks_at_1": 1
     },
@@ -14133,7 +14133,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 354440
+      "streams": 670500
      }
     },
     {
@@ -14163,7 +14163,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 53880
+      "streams": 87000
      }
     },
     {
@@ -14178,7 +14178,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 179440
+      "streams": 339500
      }
     },
     {
@@ -14238,7 +14238,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 576160
+      "streams": 1105000
      },
      "weeks_at_1": 3
     },
@@ -14306,7 +14306,7 @@
       "streams": 31000
      },
      "totals": {
-      "streams": 936840
+      "streams": 1650000
      }
     },
     {
@@ -14321,7 +14321,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 3581880
+      "streams": 6359000
      },
      "weeks_at_1": 12
     },
@@ -14353,7 +14353,7 @@
       "streams": 16000
      },
      "totals": {
-      "streams": 1267160
+      "streams": 1499000
      }
     },
     {
@@ -14368,7 +14368,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 637160
+      "streams": 862500
      }
     },
     {
@@ -14383,7 +14383,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 296600
+      "streams": 520500
      }
     },
     {
@@ -14413,7 +14413,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 447360
+      "streams": 606500
      }
     },
     {
@@ -14518,7 +14518,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 310360
+      "streams": 432500
      }
     },
     {
@@ -14533,7 +14533,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 722280
+      "streams": 1343500
      }
     },
     {
@@ -14548,7 +14548,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 217240
+      "streams": 379000
      }
     },
     {
@@ -14608,7 +14608,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 3171160
+      "streams": 5643000
      },
      "weeks_at_1": 8
     },
@@ -14654,7 +14654,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 340240
+      "streams": 621000
      }
     },
     {
@@ -14669,7 +14669,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 261080
+      "streams": 497500
      }
     },
     {
@@ -14699,7 +14699,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 1100360
+      "streams": 2044000
      }
     },
     {
@@ -14849,7 +14849,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 213560
+      "streams": 406000
      }
     },
     {
@@ -14969,7 +14969,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 579160
+      "streams": 1108000
      },
      "weeks_at_1": 3
     },
@@ -15067,7 +15067,7 @@
       "streams": 31000
      },
      "totals": {
-      "streams": 967840
+      "streams": 1681000
      }
     },
     {
@@ -15097,7 +15097,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 3603880
+      "streams": 6381000
      },
      "weeks_at_1": 12
     },
@@ -15144,7 +15144,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 1282160
+      "streams": 1514000
      }
     },
     {
@@ -15189,7 +15189,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 458360
+      "streams": 617500
      }
     },
     {
@@ -15204,7 +15204,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 648160
+      "streams": 873500
      }
     },
     {
@@ -15249,7 +15249,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 224240
+      "streams": 386000
      }
     },
     {
@@ -15279,7 +15279,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 728280
+      "streams": 1349500
      }
     },
     {
@@ -15354,7 +15354,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 316360
+      "streams": 438500
      }
     },
     {
@@ -15369,7 +15369,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 218560
+      "streams": 411000
      }
     },
     {
@@ -15399,7 +15399,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 266080
+      "streams": 502500
      }
     },
     {
@@ -15429,7 +15429,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 3176160
+      "streams": 5648000
      },
      "weeks_at_1": 8
     },
@@ -15505,7 +15505,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 699840
+      "streams": 1319000
      }
     },
     {
@@ -15565,7 +15565,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 343240
+      "streams": 624000
      }
     },
     {
@@ -15625,7 +15625,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 582160
+      "streams": 1111000
      },
      "weeks_at_1": 3
     },
@@ -15671,7 +15671,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 1102360
+      "streams": 2046000
      }
     },
     {
@@ -15686,7 +15686,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 188960
+      "streams": 332000
      }
     },
     {
@@ -15843,7 +15843,7 @@
       "streams": 23000
      },
      "totals": {
-      "streams": 3626880
+      "streams": 6404000
      },
      "weeks_at_1": 12
     },
@@ -15904,7 +15904,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 987840
+      "streams": 1701000
      }
     },
     {
@@ -15920,7 +15920,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 1296160
+      "streams": 1528000
      }
     },
     {
@@ -15950,7 +15950,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 470360
+      "streams": 629500
      }
     },
     {
@@ -16010,7 +16010,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 737280
+      "streams": 1358500
      }
     },
     {
@@ -16100,7 +16100,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 654160
+      "streams": 879500
      }
     },
     {
@@ -16130,7 +16130,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 223560
+      "streams": 416000
      }
     },
     {
@@ -16190,7 +16190,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 271080
+      "streams": 507500
      }
     },
     {
@@ -16280,7 +16280,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 703840
+      "streams": 1323000
      }
     },
     {
@@ -16310,7 +16310,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 320360
+      "streams": 442500
      }
     },
     {
@@ -16340,7 +16340,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 3180160
+      "streams": 5652000
      },
      "weeks_at_1": 8
     },
@@ -16476,7 +16476,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 1104360
+      "streams": 2048000
      }
     },
     {
@@ -16572,7 +16572,7 @@
       "streams": 28000
      },
      "totals": {
-      "streams": 3654880
+      "streams": 6432000
      },
      "weeks_at_1": 12
     },
@@ -16681,7 +16681,7 @@
       "streams": 16000
      },
      "totals": {
-      "streams": 1312160
+      "streams": 1544000
      }
     },
     {
@@ -16771,7 +16771,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 746280
+      "streams": 1367500
      }
     },
     {
@@ -16846,7 +16846,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 993840
+      "streams": 1707000
      }
     },
     {
@@ -16861,7 +16861,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 475360
+      "streams": 634500
      }
     },
     {
@@ -16876,7 +16876,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 228560
+      "streams": 421000
      }
     },
     {
@@ -16951,7 +16951,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 1109360
+      "streams": 2053000
      }
     },
     {
@@ -16966,7 +16966,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 708840
+      "streams": 1328000
      }
     },
     {
@@ -17086,7 +17086,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 324360
+      "streams": 446500
      }
     },
     {
@@ -17116,7 +17116,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 3184160
+      "streams": 5656000
      },
      "weeks_at_1": 8
     },
@@ -17252,7 +17252,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 656160
+      "streams": 881500
      }
     },
     {
@@ -17297,7 +17297,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 369080
+      "streams": 448500
      }
     }
    ]
@@ -17379,7 +17379,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 3673880
+      "streams": 6451000
      },
      "weeks_at_1": 12
     },
@@ -17411,7 +17411,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 1329160
+      "streams": 1561000
      }
     },
     {
@@ -17652,7 +17652,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 713840
+      "streams": 1333000
      }
     },
     {
@@ -17667,7 +17667,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 479360
+      "streams": 638500
      }
     },
     {
@@ -17697,7 +17697,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 750280
+      "streams": 1371500
      }
     },
     {
@@ -17727,7 +17727,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 660160
+      "streams": 885500
      }
     },
     {
@@ -17772,7 +17772,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 1112360
+      "streams": 2056000
      }
     },
     {
@@ -17787,7 +17787,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 372080
+      "streams": 451500
      }
     },
     {
@@ -17877,7 +17877,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 230560
+      "streams": 423000
      }
     },
     {
@@ -17922,7 +17922,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 995840
+      "streams": 1709000
      }
     },
     {
@@ -17997,7 +17997,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 3186160
+      "streams": 5658000
      },
      "weeks_at_1": 8
     },
@@ -18141,7 +18141,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 1349160
+      "streams": 1581000
      }
     },
     {
@@ -18156,7 +18156,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 3690880
+      "streams": 6468000
      },
      "weeks_at_1": 12
     },
@@ -18233,7 +18233,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 1008840
+      "streams": 1722000
      }
     },
     {
@@ -18368,7 +18368,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 61880
+      "streams": 95000
      }
     },
     {
@@ -18398,7 +18398,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 485360
+      "streams": 644500
      }
     },
     {
@@ -18413,7 +18413,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 719840
+      "streams": 1339000
      }
     },
     {
@@ -18443,7 +18443,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 665160
+      "streams": 890500
      }
     },
     {
@@ -18503,7 +18503,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 754280
+      "streams": 1375500
      }
     },
     {
@@ -18518,7 +18518,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 1116360
+      "streams": 2060000
      }
     },
     {
@@ -18548,7 +18548,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 3190160
+      "streams": 5662000
      },
      "weeks_at_1": 8
     },
@@ -18594,7 +18594,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 375080
+      "streams": 454500
      }
     },
     {
@@ -18654,7 +18654,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 207760
+      "streams": 310000
      }
     },
     {
@@ -18886,7 +18886,7 @@
       "streams": 23000
      },
      "totals": {
-      "streams": 3713880
+      "streams": 6491000
      },
      "weeks_at_1": 12
     },
@@ -18918,7 +18918,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 1027840
+      "streams": 1741000
      }
     },
     {
@@ -18934,7 +18934,7 @@
       "streams": 18000
      },
      "totals": {
-      "streams": 1367160
+      "streams": 1599000
      }
     },
     {
@@ -18979,7 +18979,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 438600
+      "streams": 787000
      }
     },
     {
@@ -19084,7 +19084,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 70880
+      "streams": 104000
      }
     },
     {
@@ -19114,7 +19114,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 391800
+      "streams": 746000
      }
     },
     {
@@ -19174,7 +19174,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 725840
+      "streams": 1345000
      }
     },
     {
@@ -19234,7 +19234,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 670160
+      "streams": 895500
      }
     },
     {
@@ -19264,7 +19264,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 461840
+      "streams": 872500
      }
     },
     {
@@ -19279,7 +19279,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 3195160
+      "streams": 5667000
      },
      "weeks_at_1": 8
     },
@@ -19310,7 +19310,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 300600
+      "streams": 524500
      }
     },
     {
@@ -19325,7 +19325,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 1120360
+      "streams": 2064000
      }
     },
     {
@@ -19340,7 +19340,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 192960
+      "streams": 336000
      }
     },
     {
@@ -19370,7 +19370,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 328360
+      "streams": 450500
      }
     },
     {
@@ -19385,7 +19385,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 488360
+      "streams": 647500
      }
     },
     {
@@ -19460,7 +19460,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 209760
+      "streams": 312000
      }
     },
     {
@@ -19520,7 +19520,7 @@
       "streams": 2000
      },
      "totals": {
-      "streams": 232560
+      "streams": 425000
      }
     },
     {
@@ -19632,7 +19632,7 @@
       "streams": 28000
      },
      "totals": {
-      "streams": 3741880
+      "streams": 6519000
      },
      "weeks_at_1": 12
     },
@@ -19695,7 +19695,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 1389160
+      "streams": 1621000
      }
     },
     {
@@ -19725,7 +19725,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 1047840
+      "streams": 1761000
      }
     },
     {
@@ -19740,7 +19740,7 @@
       "streams": 18000
      },
      "totals": {
-      "streams": 456600
+      "streams": 805000
      }
     },
     {
@@ -19891,7 +19891,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 202960
+      "streams": 346000
      }
     },
     {
@@ -19921,7 +19921,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 79880
+      "streams": 113000
      }
     },
     {
@@ -19951,7 +19951,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 399800
+      "streams": 754000
      }
     },
     {
@@ -19996,7 +19996,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 306600
+      "streams": 530500
      }
     },
     {
@@ -20011,7 +20011,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 676160
+      "streams": 901500
      }
     },
     {
@@ -20071,7 +20071,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 3201160
+      "streams": 5673000
      },
      "weeks_at_1": 8
     },
@@ -20132,7 +20132,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 730840
+      "streams": 1350000
      }
     },
     {
@@ -20162,7 +20162,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 466840
+      "streams": 877500
      }
     },
     {
@@ -20192,7 +20192,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 332360
+      "streams": 454500
      }
     },
     {
@@ -20237,7 +20237,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 491360
+      "streams": 650500
      }
     },
     {
@@ -20267,7 +20267,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 235560
+      "streams": 428000
      }
     },
     {
@@ -20282,7 +20282,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 114360
+      "streams": 217000
      }
     },
     {
@@ -20297,7 +20297,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 131120
+      "streams": 210500
      }
     },
     {
@@ -20312,7 +20312,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 1123360
+      "streams": 2067000
      }
     },
     {
@@ -20409,7 +20409,7 @@
       "streams": 23000
      },
      "totals": {
-      "streams": 3764880
+      "streams": 6542000
      },
      "weeks_at_1": 12
     },
@@ -20425,7 +20425,7 @@
       "streams": 23000
      },
      "totals": {
-      "streams": 1070840
+      "streams": 1784000
      }
     },
     {
@@ -20441,7 +20441,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 1411160
+      "streams": 1643000
      }
     },
     {
@@ -20456,7 +20456,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 153120
+      "streams": 232500
      }
     },
     {
@@ -20502,7 +20502,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 476600
+      "streams": 825000
      }
     },
     {
@@ -20578,7 +20578,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 269520
+      "streams": 490500
      }
     },
     {
@@ -20638,7 +20638,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 213960
+      "streams": 357000
      }
     },
     {
@@ -20713,7 +20713,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 88880
+      "streams": 122000
      }
     },
     {
@@ -20758,7 +20758,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 407800
+      "streams": 762000
      }
     },
     {
@@ -20818,7 +20818,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 340360
+      "streams": 462500
      }
     },
     {
@@ -20863,7 +20863,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 312600
+      "streams": 536500
      }
     },
     {
@@ -20908,7 +20908,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 3207160
+      "streams": 5679000
      },
      "weeks_at_1": 8
     },
@@ -20999,7 +20999,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 471840
+      "streams": 882500
      }
     },
     {
@@ -21014,7 +21014,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 680160
+      "streams": 905500
      }
     },
     {
@@ -21074,7 +21074,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 494360
+      "streams": 653500
      }
     },
     {
@@ -21104,7 +21104,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 238560
+      "streams": 431000
      }
     }
    ]
@@ -21140,7 +21140,7 @@
       "streams": 27000
      },
      "totals": {
-      "streams": 3791880
+      "streams": 6569000
      },
      "weeks_at_1": 12
     },
@@ -21171,7 +21171,7 @@
       "streams": 24000
      },
      "totals": {
-      "streams": 177120
+      "streams": 256500
      }
     },
     {
@@ -21202,7 +21202,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 496600
+      "streams": 845000
      }
     },
     {
@@ -21218,7 +21218,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 1430160
+      "streams": 1662000
      }
     },
     {
@@ -21233,7 +21233,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 1087840
+      "streams": 1801000
      }
     },
     {
@@ -21339,7 +21339,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 282520
+      "streams": 503500
      }
     },
     {
@@ -21415,7 +21415,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 224960
+      "streams": 368000
      }
     },
     {
@@ -21490,7 +21490,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 415800
+      "streams": 770000
      }
     },
     {
@@ -21580,7 +21580,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 318600
+      "streams": 542500
      }
     },
     {
@@ -21610,7 +21610,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 686160
+      "streams": 911500
      }
     },
     {
@@ -21685,7 +21685,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 476840
+      "streams": 887500
      }
     },
     {
@@ -21775,7 +21775,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 1127360
+      "streams": 2071000
      }
     },
     {
@@ -21790,7 +21790,7 @@
       "streams": 4000
      },
      "totals": {
-      "streams": 344360
+      "streams": 466500
      }
     },
     {
@@ -21820,7 +21820,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 241560
+      "streams": 434000
      }
     },
     {
@@ -21835,7 +21835,7 @@
       "streams": 3000
      },
      "totals": {
-      "streams": 117360
+      "streams": 220000
      }
     },
     {
@@ -21963,7 +21963,7 @@
       "streams": 24000
      },
      "totals": {
-      "streams": 201120
+      "streams": 280500
      }
     },
     {
@@ -21978,7 +21978,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 304520
+      "streams": 525500
      }
     },
     {
@@ -21994,7 +21994,7 @@
       "streams": 21000
      },
      "totals": {
-      "streams": 1451160
+      "streams": 1683000
      }
     },
     {
@@ -22130,7 +22130,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 3804880
+      "streams": 6582000
      },
      "weeks_at_1": 12
     },
@@ -22221,7 +22221,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 1098840
+      "streams": 1812000
      }
     },
     {
@@ -22236,7 +22236,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 386080
+      "streams": 465500
      }
     },
     {
@@ -22296,7 +22296,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 188440
+      "streams": 348500
      }
     },
     {
@@ -22326,7 +22326,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 694160
+      "streams": 919500
      }
     },
     {
@@ -22341,7 +22341,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 96880
+      "streams": 130000
      }
     },
     {
@@ -22446,7 +22446,7 @@
       "streams": 7000
      },
      "totals": {
-      "streams": 231960
+      "streams": 375000
      }
     },
     {
@@ -22506,7 +22506,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 251200
+      "streams": 471000
      }
     },
     {
@@ -22566,7 +22566,7 @@
       "streams": 5000
      },
      "totals": {
-      "streams": 735840
+      "streams": 1355000
      }
     },
     {
@@ -22709,7 +22709,7 @@
       "streams": 26000
      },
      "totals": {
-      "streams": 412080
+      "streams": 491500
      }
     },
     {
@@ -22754,7 +22754,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 221120
+      "streams": 300500
      }
     },
     {
@@ -22770,7 +22770,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 1468160
+      "streams": 1700000
      }
     },
     {
@@ -22846,7 +22846,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 749840
+      "streams": 1369000
      }
     },
     {
@@ -22921,7 +22921,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 3816880
+      "streams": 6594000
      },
      "weeks_at_1": 12
     },
@@ -23027,7 +23027,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 313520
+      "streams": 534500
      }
     },
     {
@@ -23042,7 +23042,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 1107840
+      "streams": 1821000
      }
     },
     {
@@ -23057,7 +23057,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 505600
+      "streams": 854000
      }
     },
     {
@@ -23072,7 +23072,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 197440
+      "streams": 357500
      }
     },
     {
@@ -23102,7 +23102,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 104880
+      "streams": 138000
      }
     },
     {
@@ -23132,7 +23132,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 189000
+      "streams": 297000
      }
     },
     {
@@ -23222,7 +23222,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 700160
+      "streams": 925500
      }
     },
     {
@@ -23484,7 +23484,7 @@
       "streams": 26000
      },
      "totals": {
-      "streams": 438080
+      "streams": 517500
      }
     },
     {
@@ -23544,7 +23544,7 @@
       "streams": 21000
      },
      "totals": {
-      "streams": 770840
+      "streams": 1390000
      }
     },
     {
@@ -23606,7 +23606,7 @@
       "streams": 18000
      },
      "totals": {
-      "streams": 1486160
+      "streams": 1718000
      }
     },
     {
@@ -23651,7 +23651,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 3833880
+      "streams": 6611000
      },
      "weeks_at_1": 12
     },
@@ -23682,7 +23682,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 669640
+      "streams": 1238500
      },
      "weeks_at_1": 1
     },
@@ -23758,7 +23758,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 210440
+      "streams": 370500
      }
     },
     {
@@ -23789,7 +23789,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 324520
+      "streams": 545500
      }
     },
     {
@@ -23849,7 +23849,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 281080
+      "streams": 517500
      }
     },
     {
@@ -23894,7 +23894,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 514600
+      "streams": 863000
      }
     },
     {
@@ -23969,7 +23969,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 762280
+      "streams": 1383500
      }
     },
     {
@@ -23984,7 +23984,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 1115840
+      "streams": 1829000
      }
     },
     {
@@ -23999,7 +23999,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 112880
+      "streams": 146000
      }
     },
     {
@@ -24044,7 +24044,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 197000
+      "streams": 305000
      }
     },
     {
@@ -24104,7 +24104,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 153160
+      "streams": 289000
      }
     },
     {
@@ -24149,7 +24149,7 @@
       "streams": 6000
      },
      "totals": {
-      "streams": 192120
+      "streams": 363000
      }
     }
    ]
@@ -24276,7 +24276,7 @@
       "streams": 31000
      },
      "totals": {
-      "streams": 801840
+      "streams": 1421000
      }
     },
     {
@@ -24291,7 +24291,7 @@
       "streams": 26000
      },
      "totals": {
-      "streams": 464080
+      "streams": 543500
      }
     },
     {
@@ -24337,7 +24337,7 @@
       "streams": 21000
      },
      "totals": {
-      "streams": 302080
+      "streams": 538500
      }
     },
     {
@@ -24428,7 +24428,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 1503160
+      "streams": 1735000
      }
     },
     {
@@ -24504,7 +24504,7 @@
       "streams": 15000
      },
      "totals": {
-      "streams": 715160
+      "streams": 940500
      }
     },
     {
@@ -24534,7 +24534,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 3847880
+      "streams": 6625000
      },
      "weeks_at_1": 12
     },
@@ -24550,7 +24550,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 683640
+      "streams": 1252500
      },
      "weeks_at_1": 1
     },
@@ -24581,7 +24581,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 254560
+      "streams": 447000
      }
     },
     {
@@ -24596,7 +24596,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 223440
+      "streams": 383500
      }
     },
     {
@@ -24642,7 +24642,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 335520
+      "streams": 556500
      }
     },
     {
@@ -24672,7 +24672,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 122880
+      "streams": 156000
      }
     },
     {
@@ -24732,7 +24732,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 771280
+      "streams": 1392500
      }
     },
     {
@@ -24762,7 +24762,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 288840
+      "streams": 536000
      }
     },
     {
@@ -24777,7 +24777,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 523600
+      "streams": 872000
      }
     },
     {
@@ -24867,7 +24867,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 1123840
+      "streams": 1837000
      }
     },
     {
@@ -24912,7 +24912,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 205000
+      "streams": 313000
      }
     }
    ]
@@ -25023,7 +25023,7 @@
       "streams": 30000
      },
      "totals": {
-      "streams": 494080
+      "streams": 573500
      }
     },
     {
@@ -25038,7 +25038,7 @@
       "streams": 26000
      },
      "totals": {
-      "streams": 827840
+      "streams": 1447000
      }
     },
     {
@@ -25053,7 +25053,7 @@
       "streams": 25000
      },
      "totals": {
-      "streams": 327080
+      "streams": 563500
      }
     },
     {
@@ -25069,7 +25069,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 1525160
+      "streams": 1757000
      }
     },
     {
@@ -25099,7 +25099,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 3866880
+      "streams": 6644000
      },
      "weeks_at_1": 12
     },
@@ -25238,7 +25238,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 1137840
+      "streams": 1851000
      }
     },
     {
@@ -25253,7 +25253,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 729160
+      "streams": 954500
      }
     },
     {
@@ -25268,7 +25268,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 697640
+      "streams": 1266500
      },
      "weeks_at_1": 1
     },
@@ -25314,7 +25314,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 267560
+      "streams": 460000
      }
     },
     {
@@ -25374,7 +25374,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 534600
+      "streams": 883000
      }
     },
     {
@@ -25495,7 +25495,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 780280
+      "streams": 1401500
      }
     },
     {
@@ -25510,7 +25510,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 297840
+      "streams": 545000
      }
     },
     {
@@ -25540,7 +25540,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 1136360
+      "streams": 2080000
      }
     },
     {
@@ -25585,7 +25585,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 229120
+      "streams": 308500
      }
     },
     {
@@ -25660,7 +25660,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 259200
+      "streams": 479000
      }
     },
     {
@@ -25726,7 +25726,7 @@
       "streams": 56000
      },
      "totals": {
-      "streams": 383080
+      "streams": 619500
      }
     },
     {
@@ -25832,7 +25832,7 @@
       "streams": 33000
      },
      "totals": {
-      "streams": 1558160
+      "streams": 1790000
      }
     },
     {
@@ -25892,7 +25892,7 @@
       "streams": 22000
      },
      "totals": {
-      "streams": 3888880
+      "streams": 6666000
      },
      "weeks_at_1": 12
     },
@@ -25969,7 +25969,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 3226160
+      "streams": 5698000
      },
      "weeks_at_1": 8
     },
@@ -26047,7 +26047,7 @@
       "streams": 16000
      },
      "totals": {
-      "streams": 510080
+      "streams": 589500
      }
     },
     {
@@ -26092,7 +26092,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 1151840
+      "streams": 1865000
      }
     },
     {
@@ -26122,7 +26122,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 711640
+      "streams": 1280500
      },
      "weeks_at_1": 1
     },
@@ -26153,7 +26153,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 280560
+      "streams": 473000
      }
     },
     {
@@ -26168,7 +26168,7 @@
       "streams": 13000
      },
      "totals": {
-      "streams": 742160
+      "streams": 967500
      }
     },
     {
@@ -26183,7 +26183,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 839840
+      "streams": 1459000
      }
     },
     {
@@ -26228,7 +26228,7 @@
       "streams": 11000
      },
      "totals": {
-      "streams": 791280
+      "streams": 1412500
      }
     },
     {
@@ -26273,7 +26273,7 @@
       "streams": 10000
      },
      "totals": {
-      "streams": 1146360
+      "streams": 2090000
      }
     },
     {
@@ -26348,7 +26348,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 306840
+      "streams": 554000
      }
     },
     {
@@ -26438,7 +26438,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 237120
+      "streams": 316500
      }
     }
    ]
@@ -26519,7 +26519,7 @@
       "streams": 45000
      },
      "totals": {
-      "streams": 428080
+      "streams": 664500
      }
     },
     {
@@ -26610,7 +26610,7 @@
       "streams": 30000
      },
      "totals": {
-      "streams": 1588160
+      "streams": 1820000
      }
     },
     {
@@ -26670,7 +26670,7 @@
       "streams": 20000
      },
      "totals": {
-      "streams": 811280
+      "streams": 1432500
      }
     },
     {
@@ -26701,7 +26701,7 @@
       "streams": 19000
      },
      "totals": {
-      "streams": 3245160
+      "streams": 5717000
      },
      "weeks_at_1": 8
     },
@@ -26717,7 +26717,7 @@
       "streams": 18000
      },
      "totals": {
-      "streams": 362360
+      "streams": 484500
      }
     },
     {
@@ -26732,7 +26732,7 @@
       "streams": 17000
      },
      "totals": {
-      "streams": 527080
+      "streams": 606500
      }
     },
     {
@@ -26778,7 +26778,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 3902880
+      "streams": 6680000
      },
      "weeks_at_1": 12
     },
@@ -26794,7 +26794,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 294560
+      "streams": 487000
      }
     },
     {
@@ -26809,7 +26809,7 @@
       "streams": 14000
      },
      "totals": {
-      "streams": 756160
+      "streams": 981500
      }
     },
     {
@@ -26885,7 +26885,7 @@
       "streams": 12000
      },
      "totals": {
-      "streams": 851840
+      "streams": 1471000
      }
     },
     {
@@ -27020,7 +27020,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 246120
+      "streams": 325500
      }
     },
     {
@@ -27050,7 +27050,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 315840
+      "streams": 563000
      }
     },
     {
@@ -27080,7 +27080,7 @@
       "streams": 9000
      },
      "totals": {
-      "streams": 268200
+      "streams": 488000
      }
     },
     {
@@ -27095,7 +27095,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 1159840
+      "streams": 1873000
      }
     },
     {
@@ -27140,7 +27140,7 @@
       "streams": 8000
      },
      "totals": {
-      "streams": 382560
+      "streams": 706000
      }
     },
     {

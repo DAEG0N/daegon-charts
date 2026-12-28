@@ -12,12 +12,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 53800
+      "sales": 117000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 53800
+      "sales": 117000
      },
      "peak": 1,
      "weeks": 1,
@@ -28,12 +28,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 26680
+      "sales": 58000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 26680
+      "sales": 58000
      },
      "peak": 2,
      "weeks": 1
@@ -43,12 +43,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 24360
+      "sales": 53000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 24360
+      "sales": 53000
      },
      "peak": 3,
      "weeks": 1
@@ -58,12 +58,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 23000
+      "sales": 50000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 23000
+      "sales": 50000
      },
      "peak": 4,
      "weeks": 1
@@ -73,12 +73,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 15640
+      "sales": 34000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 15640
+      "sales": 34000
      },
      "peak": 5,
      "weeks": 1
@@ -88,12 +88,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 12400
+      "sales": 27000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 12400
+      "sales": 27000
      },
      "peak": 6,
      "weeks": 1
@@ -103,12 +103,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 11480
+      "sales": 25000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 11480
+      "sales": 25000
      },
      "peak": 7,
      "weeks": 1
@@ -118,12 +118,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 10560
+      "sales": 23000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 10560
+      "sales": 23000
      },
      "peak": 8,
      "weeks": 1
@@ -138,12 +138,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 52440
+      "sales": 114000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "sales": 75440
+      "sales": 164000
      },
      "peak": 1,
      "weeks": 2,
@@ -154,12 +154,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 24840
+      "sales": 54000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 78640
+      "sales": 171000
      },
      "peak": 1,
      "weeks": 2,
@@ -170,12 +170,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 19320
+      "sales": 42000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "sales": 29880
+      "sales": 65000
      },
      "peak": 3,
      "weeks": 2
@@ -185,12 +185,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 18400
+      "sales": 40000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 45080
+      "sales": 98000
      },
      "peak": 2,
      "weeks": 2
@@ -200,12 +200,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "sales": 14240
+      "sales": 31000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 14240
+      "sales": 31000
      },
      "peak": 5,
      "weeks": 1
@@ -215,12 +215,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 14240
+      "sales": 31000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 38600
+      "sales": 84000
      },
      "peak": 3,
      "weeks": 2
@@ -230,12 +230,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 8280
+      "sales": 18000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 23920
+      "sales": 52000
      },
      "peak": 5,
      "weeks": 2
@@ -245,12 +245,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 6440
+      "sales": 14000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 18840
+      "sales": 41000
      },
      "peak": 6,
      "weeks": 2
@@ -260,12 +260,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 5960
+      "sales": 13000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 17440
+      "sales": 38000
      },
      "peak": 7,
      "weeks": 2
@@ -280,12 +280,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 31720
+      "sales": 69000
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "sales": 70320
+      "sales": 153000
      },
      "peak": 1,
      "weeks": 3,
@@ -296,12 +296,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 30800
+      "sales": 67000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 106240
+      "sales": 231000
      },
      "peak": 1,
      "weeks": 3,
@@ -312,12 +312,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 13320
+      "sales": 29000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 91960
+      "sales": 200000
      },
      "peak": 1,
      "weeks": 3,
@@ -328,12 +328,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 12880
+      "sales": 28000
      },
      "last_week": 4,
      "movement": "0",
      "totals": {
-      "sales": 57960
+      "sales": 126000
      },
      "peak": 2,
      "weeks": 3
@@ -343,12 +343,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 11960
+      "sales": 26000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 41840
+      "sales": 91000
      },
      "peak": 3,
      "weeks": 3
@@ -358,12 +358,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 21600
+      "sales": 47000
      },
      "peak": 5,
      "weeks": 2
@@ -373,12 +373,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 7,
      "movement": "0",
      "totals": {
-      "sales": 28040
+      "sales": 61000
      },
      "peak": 5,
      "weeks": 3
@@ -388,12 +388,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 3200
+      "sales": 7000
      },
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "sales": 22040
+      "sales": 48000
      },
      "peak": 6,
      "weeks": 3
@@ -403,12 +403,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 3200
+      "sales": 7000
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "sales": 20640
+      "sales": 45000
      },
      "peak": 7,
      "weeks": 3
@@ -423,12 +423,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 62560
+      "sales": 136000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 62560
+      "sales": 136000
      },
      "peak": 1,
      "weeks": 1,
@@ -439,12 +439,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 55200
+      "sales": 120000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 55200
+      "sales": 120000
      },
      "peak": 2,
      "weeks": 1
@@ -454,12 +454,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 39080
+      "sales": 85000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "sales": 97040
+      "sales": 211000
      },
      "peak": 2,
      "weeks": 4
@@ -469,12 +469,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 19760
+      "sales": 43000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 90080
+      "sales": 196000
      },
      "peak": 1,
      "weeks": 4,
@@ -485,12 +485,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 18400
+      "sales": 40000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 124640
+      "sales": 271000
      },
      "peak": 1,
      "weeks": 4,
@@ -501,12 +501,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 14720
+      "sales": 32000
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "sales": 42760
+      "sales": 93000
      },
      "peak": 5,
      "weeks": 4
@@ -516,12 +516,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "sales": 14240
+      "sales": 31000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 14240
+      "sales": 31000
      },
      "peak": 7,
      "weeks": 1
@@ -531,12 +531,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 99320
+      "sales": 216000
      },
      "peak": 1,
      "weeks": 4,
@@ -547,12 +547,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 5960
+      "sales": 13000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 47800
+      "sales": 104000
      },
      "peak": 3,
      "weeks": 4
@@ -562,12 +562,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "sales": 3680
+      "sales": 8000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 25280
+      "sales": 55000
      },
      "peak": 5,
      "weeks": 3
@@ -577,12 +577,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 23880
+      "sales": 52000
      },
      "peak": 6,
      "weeks": 4
@@ -592,12 +592,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 22480
+      "sales": 49000
      },
      "peak": 7,
      "weeks": 4
@@ -612,12 +612,12 @@
      "title": "TINI (Martina Stoessel)",
      "artist": "Tini",
      "metrics": {
-      "sales": 47840
+      "sales": 104000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 47840
+      "sales": 104000
      },
      "peak": 1,
      "weeks": 1,
@@ -628,12 +628,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 42760
+      "sales": 93000
      },
      "last_week": 3,
      "movement": "↑",
      "totals": {
-      "sales": 139800
+      "sales": 304000
      },
      "peak": 2,
      "weeks": 5
@@ -643,12 +643,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 26680
+      "sales": 58000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 26680
+      "sales": 58000
      },
      "peak": 3,
      "weeks": 1
@@ -658,12 +658,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 23000
+      "sales": 50000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 78200
+      "sales": 170000
      },
      "peak": 2,
      "weeks": 2
@@ -673,12 +673,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 19760
+      "sales": 43000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 82320
+      "sales": 179000
      },
      "peak": 1,
      "weeks": 2,
@@ -689,12 +689,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 17000
+      "sales": 37000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "sales": 116320
+      "sales": 253000
      },
      "peak": 1,
      "weeks": 5,
@@ -705,12 +705,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 13320
+      "sales": 29000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 137960
+      "sales": 300000
      },
      "peak": 1,
      "weeks": 5,
@@ -721,12 +721,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 12400
+      "sales": 27000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 102480
+      "sales": 223000
      },
      "peak": 1,
      "weeks": 5,
@@ -737,12 +737,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 11960
+      "sales": 26000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 11960
+      "sales": 26000
      },
      "peak": 9,
      "weeks": 1
@@ -752,12 +752,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 7800
+      "sales": 17000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 50560
+      "sales": 110000
      },
      "peak": 5,
      "weeks": 5
@@ -767,12 +767,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 21600
+      "sales": 47000
      },
      "peak": 7,
      "weeks": 2
@@ -782,12 +782,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 3200
+      "sales": 7000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 51000
+      "sales": 111000
      },
      "peak": 3,
      "weeks": 5
@@ -797,12 +797,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 27120
+      "sales": 59000
      },
      "peak": 5,
      "weeks": 4
@@ -817,12 +817,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 48760
+      "sales": 106000
      },
      "last_week": 2,
      "movement": "↑",
      "totals": {
-      "sales": 188560
+      "sales": 410000
      },
      "peak": 1,
      "weeks": 6,
@@ -833,12 +833,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 17000
+      "sales": 37000
      },
      "last_week": 3,
      "movement": "↑",
      "totals": {
-      "sales": 43680
+      "sales": 95000
      },
      "peak": 2,
      "weeks": 2
@@ -848,12 +848,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 12400
+      "sales": 27000
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "sales": 128720
+      "sales": 280000
      },
      "peak": 1,
      "weeks": 6,
@@ -864,12 +864,12 @@
      "title": "TINI (Martina Stoessel)",
      "artist": "Tini",
      "metrics": {
-      "sales": 12400
+      "sales": 27000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 60240
+      "sales": 131000
      },
      "peak": 1,
      "weeks": 2,
@@ -880,12 +880,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 11960
+      "sales": 26000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 90160
+      "sales": 196000
      },
      "peak": 2,
      "weeks": 3
@@ -895,12 +895,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 9200
+      "sales": 20000
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "sales": 147160
+      "sales": 320000
      },
      "peak": 1,
      "weeks": 6,
@@ -911,12 +911,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 7800
+      "sales": 17000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 90120
+      "sales": 196000
      },
      "peak": 1,
      "weeks": 3,
@@ -927,12 +927,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 7800
+      "sales": 17000
      },
      "last_week": 9,
      "movement": "↑",
      "totals": {
-      "sales": 19760
+      "sales": 43000
      },
      "peak": 8,
      "weeks": 2
@@ -942,12 +942,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 109840
+      "sales": 239000
      },
      "peak": 1,
      "weeks": 6,
@@ -958,12 +958,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "sales": 4600
+      "sales": 10000
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "sales": 26200
+      "sales": 57000
      },
      "peak": 7,
      "weeks": 3
@@ -973,12 +973,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 54680
+      "sales": 119000
      },
      "peak": 5,
      "weeks": 6
@@ -988,12 +988,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 12,
      "movement": "0",
      "totals": {
-      "sales": 52840
+      "sales": 115000
      },
      "peak": 3,
      "weeks": 6
@@ -1008,12 +1008,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 51520
+      "sales": 112000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 75400
+      "sales": 164000
      },
      "peak": 1,
      "weeks": 5,
@@ -1024,12 +1024,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 45080
+      "sales": 98000
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "sales": 99760
+      "sales": 217000
      },
      "peak": 2,
      "weeks": 7
@@ -1039,12 +1039,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 39080
+      "sales": 85000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 227640
+      "sales": 495000
      },
      "peak": 1,
      "weeks": 7,
@@ -1055,12 +1055,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 20240
+      "sales": 44000
      },
      "last_week": 6,
      "movement": "↑",
      "totals": {
-      "sales": 167400
+      "sales": 364000
      },
      "peak": 1,
      "weeks": 7,
@@ -1071,12 +1071,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 8720
+      "sales": 19000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 52400
+      "sales": 114000
      },
      "peak": 2,
      "weeks": 3
@@ -1086,12 +1086,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 7800
+      "sales": 17000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 136520
+      "sales": 297000
      },
      "peak": 1,
      "weeks": 7,
@@ -1102,12 +1102,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 6440
+      "sales": 14000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 96600
+      "sales": 210000
      },
      "peak": 2,
      "weeks": 4
@@ -1117,12 +1117,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 4600
+      "sales": 10000
      },
      "last_week": 9,
      "movement": "↑",
      "totals": {
-      "sales": 114440
+      "sales": 249000
      },
      "peak": 1,
      "weeks": 7,
@@ -1133,12 +1133,12 @@
      "title": "TINI (Martina Stoessel)",
      "artist": "Tini",
      "metrics": {
-      "sales": 4600
+      "sales": 10000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 64840
+      "sales": 141000
      },
      "peak": 1,
      "weeks": 3,
@@ -1149,12 +1149,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 23880
+      "sales": 52000
      },
      "peak": 8,
      "weeks": 3
@@ -1164,12 +1164,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "sales": 2320
+      "sales": 5000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 28520
+      "sales": 62000
      },
      "peak": 7,
      "weeks": 4
@@ -1179,12 +1179,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 91960
+      "sales": 200000
      },
      "peak": 1,
      "weeks": 4,
@@ -1200,12 +1200,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 61160
+      "sales": 133000
      },
      "last_week": 3,
      "movement": "↑",
      "totals": {
-      "sales": 288800
+      "sales": 628000
      },
      "peak": 1,
      "weeks": 8,
@@ -1216,12 +1216,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 46920
+      "sales": 102000
      },
      "last_week": 12,
      "movement": "↑",
      "totals": {
-      "sales": 138880
+      "sales": 302000
      },
      "peak": 1,
      "weeks": 5,
@@ -1232,12 +1232,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "sales": 37240
+      "sales": 81000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 37240
+      "sales": 81000
      },
      "peak": 3,
      "weeks": 1
@@ -1247,12 +1247,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 26680
+      "sales": 58000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 126440
+      "sales": 275000
      },
      "peak": 2,
      "weeks": 8
@@ -1262,12 +1262,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 22080
+      "sales": 48000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 97480
+      "sales": 212000
      },
      "peak": 1,
      "weeks": 6,
@@ -1278,12 +1278,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 19760
+      "sales": 43000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "sales": 134200
+      "sales": 292000
      },
      "peak": 1,
      "weeks": 8,
@@ -1294,12 +1294,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 13320
+      "sales": 29000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 180720
+      "sales": 393000
      },
      "peak": 1,
      "weeks": 8,
@@ -1310,12 +1310,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 4600
+      "sales": 10000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 57000
+      "sales": 124000
      },
      "peak": 2,
      "weeks": 4
@@ -1325,12 +1325,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 4600
+      "sales": 10000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 141120
+      "sales": 307000
      },
      "peak": 1,
      "weeks": 8,
@@ -1341,12 +1341,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 99360
+      "sales": 216000
      },
      "peak": 2,
      "weeks": 5
@@ -1356,12 +1356,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 2320
+      "sales": 5000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 26200
+      "sales": 57000
      },
      "peak": 8,
      "weeks": 4
@@ -1376,12 +1376,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 72200
+      "sales": 157000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 361000
+      "sales": 785000
      },
      "peak": 1,
      "weeks": 9,
@@ -1392,12 +1392,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 59320
+      "sales": 129000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 59320
+      "sales": 129000
      },
      "peak": 2,
      "weeks": 1
@@ -1407,12 +1407,12 @@
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 46920
+      "sales": 102000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 46920
+      "sales": 102000
      },
      "peak": 3,
      "weeks": 1
@@ -1422,12 +1422,12 @@
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
-      "sales": 40000
+      "sales": 87000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 40000
+      "sales": 87000
      },
      "peak": 4,
      "weeks": 1
@@ -1437,12 +1437,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 31280
+      "sales": 68000
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "sales": 212000
+      "sales": 461000
      },
      "peak": 1,
      "weeks": 9,
@@ -1453,12 +1453,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 16560
+      "sales": 36000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 16560
+      "sales": 36000
      },
      "peak": 6,
      "weeks": 1
@@ -1468,12 +1468,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 14720
+      "sales": 32000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 153600
+      "sales": 334000
      },
      "peak": 1,
      "weeks": 6,
@@ -1484,12 +1484,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "sales": 13800
+      "sales": 30000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 51040
+      "sales": 111000
      },
      "peak": 3,
      "weeks": 2
@@ -1499,12 +1499,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 13320
+      "sales": 29000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 139760
+      "sales": 304000
      },
      "peak": 2,
      "weeks": 9
@@ -1514,12 +1514,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 12400
+      "sales": 27000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 146600
+      "sales": 319000
      },
      "peak": 1,
      "weeks": 9,
@@ -1530,12 +1530,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 9200
+      "sales": 20000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 106680
+      "sales": 232000
      },
      "peak": 1,
      "weeks": 7,
@@ -1546,12 +1546,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 59760
+      "sales": 130000
      },
      "peak": 2,
      "weeks": 5
@@ -1561,12 +1561,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 2320
+      "sales": 5000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 143440
+      "sales": 312000
      },
      "peak": 1,
      "weeks": 9,
@@ -1582,12 +1582,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 76360
+      "sales": 166000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 437360
+      "sales": 951000
      },
      "peak": 1,
      "weeks": 10,
@@ -1598,12 +1598,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 60720
+      "sales": 132000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 113560
+      "sales": 247000
      },
      "peak": 2,
      "weeks": 7
@@ -1613,12 +1613,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 45520
+      "sales": 99000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 71720
+      "sales": 156000
      },
      "peak": 3,
      "weeks": 5
@@ -1628,12 +1628,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 26680
+      "sales": 58000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 86000
+      "sales": 187000
      },
      "peak": 2,
      "weeks": 2
@@ -1643,12 +1643,12 @@
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 18400
+      "sales": 40000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 65320
+      "sales": 142000
      },
      "peak": 3,
      "weeks": 2
@@ -1658,12 +1658,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 18400
+      "sales": 40000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 230400
+      "sales": 501000
      },
      "peak": 1,
      "weeks": 10,
@@ -1674,12 +1674,12 @@
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
-      "sales": 11960
+      "sales": 26000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 51960
+      "sales": 113000
      },
      "peak": 4,
      "weeks": 2
@@ -1689,12 +1689,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 10560
+      "sales": 23000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 27120
+      "sales": 59000
      },
      "peak": 6,
      "weeks": 2
@@ -1704,12 +1704,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 7800
+      "sales": 17000
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "sales": 154400
+      "sales": 336000
      },
      "peak": 1,
      "weeks": 10,
@@ -1720,12 +1720,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 6880
+      "sales": 15000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 146640
+      "sales": 319000
      },
      "peak": 2,
      "weeks": 10
@@ -1735,12 +1735,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "sales": 6880
+      "sales": 15000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 57920
+      "sales": 126000
      },
      "peak": 3,
      "weeks": 3
@@ -1750,12 +1750,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 5960
+      "sales": 13000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 159560
+      "sales": 347000
      },
      "peak": 1,
      "weeks": 7,
@@ -1766,12 +1766,12 @@
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 3680
+      "sales": 8000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "sales": 110360
+      "sales": 240000
      },
      "peak": 1,
      "weeks": 8,
@@ -1782,12 +1782,12 @@
      "title": "5 Seconds of Summer",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 61600
+      "sales": 134000
      },
      "peak": 2,
      "weeks": 6
@@ -1802,12 +1802,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 92920
+      "sales": 202000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "sales": 120040
+      "sales": 261000
      },
      "peak": 1,
      "weeks": 3,
@@ -1818,12 +1818,12 @@
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 58880
+      "sales": 128000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 58880
+      "sales": 128000
      },
      "peak": 2,
      "weeks": 1
@@ -1833,12 +1833,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 47360
+      "sales": 103000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 484720
+      "sales": 1054000
      },
      "peak": 1,
      "weeks": 11,
@@ -1849,12 +1849,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "sales": 38640
+      "sales": 84000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 38640
+      "sales": 84000
      },
      "peak": 4,
      "weeks": 1
@@ -1864,12 +1864,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 33120
+      "sales": 72000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 146680
+      "sales": 319000
      },
      "peak": 2,
      "weeks": 8
@@ -1879,12 +1879,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 21160
+      "sales": 46000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 164600
+      "sales": 358000
      },
      "peak": 1,
      "weeks": 10,
@@ -1895,12 +1895,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 17480
+      "sales": 38000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 89200
+      "sales": 194000
      },
      "peak": 3,
      "weeks": 6
@@ -1910,12 +1910,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 13800
+      "sales": 30000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 113160
+      "sales": 246000
      },
      "peak": 2,
      "weeks": 6
@@ -1925,12 +1925,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "sales": 12880
+      "sales": 28000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 12880
+      "sales": 28000
      },
      "peak": 9,
      "weeks": 1
@@ -1940,12 +1940,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 10560
+      "sales": 23000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 240960
+      "sales": 524000
      },
      "peak": 1,
      "weeks": 11,
@@ -1956,12 +1956,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 9640
+      "sales": 21000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 95640
+      "sales": 208000
      },
      "peak": 2,
      "weeks": 3
@@ -1971,12 +1971,12 @@
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 72680
+      "sales": 158000
      },
      "peak": 3,
      "weeks": 3
@@ -1986,12 +1986,12 @@
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
-      "sales": 4600
+      "sales": 10000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 56560
+      "sales": 123000
      },
      "peak": 4,
      "weeks": 3
@@ -2001,12 +2001,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 4600
+      "sales": 10000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 159000
+      "sales": 346000
      },
      "peak": 1,
      "weeks": 11,
@@ -2017,12 +2017,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 150760
+      "sales": 328000
      },
      "peak": 2,
      "weeks": 11
@@ -2032,12 +2032,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "sales": 3680
+      "sales": 8000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "sales": 61600
+      "sales": 134000
      },
      "peak": 3,
      "weeks": 4
@@ -2047,12 +2047,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 161400
+      "sales": 351000
      },
      "peak": 1,
      "weeks": 8,
@@ -2068,12 +2068,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 94280
+      "sales": 205000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 214320
+      "sales": 466000
      },
      "peak": 1,
      "weeks": 4,
@@ -2084,12 +2084,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 64840
+      "sales": 141000
      },
      "last_week": 3,
      "movement": "↑",
      "totals": {
-      "sales": 549560
+      "sales": 1195000
      },
      "peak": 1,
      "weeks": 12,
@@ -2100,12 +2100,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 44160
+      "sales": 96000
      },
      "last_week": 17,
      "movement": "↑",
      "totals": {
-      "sales": 205560
+      "sales": 447000
      },
      "peak": 1,
      "weeks": 9,
@@ -2116,12 +2116,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 23920
+      "sales": 52000
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "sales": 119560
+      "sales": 260000
      },
      "peak": 2,
      "weeks": 4
@@ -2131,12 +2131,12 @@
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 18840
+      "sales": 41000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 77720
+      "sales": 169000
      },
      "peak": 2,
      "weeks": 2
@@ -2146,12 +2146,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "sales": 17920
+      "sales": 39000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 56560
+      "sales": 123000
      },
      "peak": 4,
      "weeks": 2
@@ -2161,12 +2161,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 17000
+      "sales": 37000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 163680
+      "sales": 356000
      },
      "peak": 2,
      "weeks": 9
@@ -2176,12 +2176,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 12880
+      "sales": 28000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 177480
+      "sales": 386000
      },
      "peak": 1,
      "weeks": 11,
@@ -2192,12 +2192,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 8280
+      "sales": 18000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 97480
+      "sales": 212000
      },
      "peak": 3,
      "weeks": 7
@@ -2207,12 +2207,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 120520
+      "sales": 262000
      },
      "peak": 2,
      "weeks": 7
@@ -2222,12 +2222,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "sales": 6880
+      "sales": 15000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 19760
+      "sales": 43000
      },
      "peak": 9,
      "weeks": 2
@@ -2237,12 +2237,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 6440
+      "sales": 14000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 247400
+      "sales": 538000
      },
      "peak": 1,
      "weeks": 12,
@@ -2253,12 +2253,12 @@
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 75440
+      "sales": 164000
      },
      "peak": 3,
      "weeks": 4
@@ -2268,12 +2268,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 14,
      "movement": "0",
      "totals": {
-      "sales": 161760
+      "sales": 352000
      },
      "peak": 1,
      "weeks": 12,
@@ -2284,12 +2284,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 15,
      "movement": "0",
      "totals": {
-      "sales": 153520
+      "sales": 334000
      },
      "peak": 2,
      "weeks": 12
@@ -2299,12 +2299,12 @@
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 16,
      "movement": "0",
      "totals": {
-      "sales": 63440
+      "sales": 138000
      },
      "peak": 3,
      "weeks": 5
@@ -2319,12 +2319,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 115440
+      "sales": 251000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 329760
+      "sales": 717000
      },
      "peak": 1,
      "weeks": 5,
@@ -2335,12 +2335,12 @@
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
-      "sales": 62560
+      "sales": 136000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 62560
+      "sales": 136000
      },
      "peak": 2,
      "weeks": 1
@@ -2350,12 +2350,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "sales": 60720
+      "sales": 132000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 60720
+      "sales": 132000
      },
      "peak": 3,
      "weeks": 1
@@ -2365,12 +2365,12 @@
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 51960
+      "sales": 113000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 51960
+      "sales": 113000
      },
      "peak": 4,
      "weeks": 1
@@ -2380,12 +2380,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 51040
+      "sales": 111000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 600600
+      "sales": 1306000
      },
      "peak": 1,
      "weeks": 13,
@@ -2396,12 +2396,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "sales": 48760
+      "sales": 106000
      },
      "last_week": 11,
      "movement": "↑",
      "totals": {
-      "sales": 68520
+      "sales": 149000
      },
      "peak": 6,
      "weeks": 3
@@ -2411,12 +2411,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 47840
+      "sales": 104000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 47840
+      "sales": 104000
      },
      "peak": 7,
      "weeks": 1
@@ -2426,12 +2426,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 47840
+      "sales": 104000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 47840
+      "sales": 104000
      },
      "peak": 8,
      "weeks": 1
@@ -2441,12 +2441,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "sales": 32200
+      "sales": 70000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 88760
+      "sales": 193000
      },
      "peak": 4,
      "weeks": 3
@@ -2456,12 +2456,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 23000
+      "sales": 50000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 186680
+      "sales": 406000
      },
      "peak": 2,
      "weeks": 10
@@ -2471,12 +2471,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 14240
+      "sales": 31000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 133800
+      "sales": 291000
      },
      "peak": 2,
      "weeks": 5
@@ -2486,12 +2486,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 13800
+      "sales": 30000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 219360
+      "sales": 477000
      },
      "peak": 1,
      "weeks": 10,
@@ -2502,12 +2502,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 13800
+      "sales": 30000
      },
      "last_week": 15,
      "movement": "↑",
      "totals": {
-      "sales": 167320
+      "sales": 364000
      },
      "peak": 2,
      "weeks": 13
@@ -2517,12 +2517,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 9200
+      "sales": 20000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 186680
+      "sales": 406000
      },
      "peak": 1,
      "weeks": 12,
@@ -2533,12 +2533,12 @@
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 6880
+      "sales": 15000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 84600
+      "sales": 184000
      },
      "peak": 2,
      "weeks": 3
@@ -2548,12 +2548,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 3680
+      "sales": 8000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 124200
+      "sales": 270000
      },
      "peak": 2,
      "weeks": 8
@@ -2563,12 +2563,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 3680
+      "sales": 8000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 251080
+      "sales": 546000
      },
      "peak": 1,
      "weeks": 13,
@@ -2579,12 +2579,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 3200
+      "sales": 7000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 100680
+      "sales": 219000
      },
      "peak": 3,
      "weeks": 8
@@ -2594,12 +2594,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "sales": 163600
+      "sales": 356000
      },
      "peak": 1,
      "weeks": 13,
@@ -2615,12 +2615,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 138440
+      "sales": 301000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 468200
+      "sales": 1018000
      },
      "peak": 1,
      "weeks": 6,
@@ -2631,12 +2631,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "sales": 84640
+      "sales": 184000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 84640
+      "sales": 184000
      },
      "peak": 2,
      "weeks": 1
@@ -2646,12 +2646,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "sales": 79120
+      "sales": 172000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 79120
+      "sales": 172000
      },
      "peak": 3,
      "weeks": 1
@@ -2661,12 +2661,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "sales": 78200
+      "sales": 170000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 106720
+      "sales": 232000
      },
      "peak": 4,
      "weeks": 5
@@ -2676,12 +2676,12 @@
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
-      "sales": 74520
+      "sales": 162000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 74520
+      "sales": 162000
      },
      "peak": 5,
      "weeks": 1
@@ -2691,12 +2691,12 @@
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
-      "sales": 57520
+      "sales": 125000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 57520
+      "sales": 125000
      },
      "peak": 6,
      "weeks": 1
@@ -2706,12 +2706,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "sales": 45080
+      "sales": 98000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 105800
+      "sales": 230000
      },
      "peak": 3,
      "weeks": 2
@@ -2721,12 +2721,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 30360
+      "sales": 66000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 630960
+      "sales": 1372000
      },
      "peak": 1,
      "weeks": 14,
@@ -2737,12 +2737,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "sales": 28520
+      "sales": 62000
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "sales": 117280
+      "sales": 255000
      },
      "peak": 4,
      "weeks": 4
@@ -2752,12 +2752,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 20680
+      "sales": 45000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 68520
+      "sales": 149000
      },
      "peak": 7,
      "weeks": 2
@@ -2767,12 +2767,12 @@
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
-      "sales": 20240
+      "sales": 44000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 82800
+      "sales": 180000
      },
      "peak": 2,
      "weeks": 2
@@ -2782,12 +2782,12 @@
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 17480
+      "sales": 38000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 69440
+      "sales": 151000
      },
      "peak": 4,
      "weeks": 2
@@ -2797,12 +2797,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "sales": 17000
+      "sales": 37000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 85520
+      "sales": 186000
      },
      "peak": 6,
      "weeks": 4
@@ -2812,12 +2812,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 14720
+      "sales": 32000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 62560
+      "sales": 136000
      },
      "peak": 8,
      "weeks": 2
@@ -2827,12 +2827,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 12880
+      "sales": 28000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 199560
+      "sales": 434000
      },
      "peak": 2,
      "weeks": 11
@@ -2842,12 +2842,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 11040
+      "sales": 24000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "sales": 144840
+      "sales": 315000
      },
      "peak": 2,
      "weeks": 6
@@ -2857,12 +2857,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 7800
+      "sales": 17000
      },
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "sales": 194480
+      "sales": 423000
      },
      "peak": 1,
      "weeks": 13,
@@ -2873,12 +2873,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "sales": 174680
+      "sales": 380000
      },
      "peak": 2,
      "weeks": 14
@@ -2888,12 +2888,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 5960
+      "sales": 13000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 225320
+      "sales": 490000
      },
      "peak": 1,
      "weeks": 11,
@@ -2904,12 +2904,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 16,
      "movement": "↓",
      "totals": {
-      "sales": 126040
+      "sales": 274000
      },
      "peak": 2,
      "weeks": 9
@@ -2919,12 +2919,12 @@
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 17,
      "movement": "↓",
      "totals": {
-      "sales": 252920
+      "sales": 550000
      },
      "peak": 1,
      "weeks": 14,
@@ -2935,12 +2935,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 18,
      "movement": "↓",
      "totals": {
-      "sales": 102520
+      "sales": 223000
      },
      "peak": 3,
      "weeks": 9
@@ -2955,12 +2955,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 148560
+      "sales": 323000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 616760
+      "sales": 1341000
      },
      "peak": 1,
      "weeks": 7,
@@ -2971,12 +2971,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 62080
+      "sales": 135000
      },
      "last_week": 20,
      "movement": "↑",
      "totals": {
-      "sales": 188120
+      "sales": 409000
      },
      "peak": 2,
      "weeks": 10
@@ -2986,12 +2986,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 55200
+      "sales": 120000
      },
      "last_week": 8,
      "movement": "↑",
      "totals": {
-      "sales": 686160
+      "sales": 1492000
      },
      "peak": 1,
      "weeks": 15,
@@ -3002,12 +3002,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "sales": 50600
+      "sales": 110000
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "sales": 156400
+      "sales": 340000
      },
      "peak": 3,
      "weeks": 3
@@ -3017,12 +3017,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "sales": 47360
+      "sales": 103000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 126480
+      "sales": 275000
      },
      "peak": 3,
      "weeks": 2
@@ -3032,12 +3032,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "sales": 46920
+      "sales": 102000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 131560
+      "sales": 286000
      },
      "peak": 2,
      "weeks": 2
@@ -3047,12 +3047,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "sales": 41840
+      "sales": 91000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 148560
+      "sales": 323000
      },
      "peak": 4,
      "weeks": 6
@@ -3062,12 +3062,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 37720
+      "sales": 82000
      },
      "last_week": 15,
      "movement": "↑",
      "totals": {
-      "sales": 237280
+      "sales": 516000
      },
      "peak": 2,
      "weeks": 12
@@ -3077,12 +3077,12 @@
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
-      "sales": 36320
+      "sales": 79000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 110840
+      "sales": 241000
      },
      "peak": 5,
      "weeks": 2
@@ -3092,12 +3092,12 @@
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
-      "sales": 17000
+      "sales": 37000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 74520
+      "sales": 162000
      },
      "peak": 6,
      "weeks": 2
@@ -3107,12 +3107,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 17000
+      "sales": 37000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 180600
+      "sales": 393000
      },
      "peak": 1,
      "weeks": 14,
@@ -3123,12 +3123,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 15640
+      "sales": 34000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 84160
+      "sales": 183000
      },
      "peak": 7,
      "weeks": 3
@@ -3138,12 +3138,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 15160
+      "sales": 33000
      },
      "last_week": 17,
      "movement": "↑",
      "totals": {
-      "sales": 209640
+      "sales": 456000
      },
      "peak": 1,
      "weeks": 14,
@@ -3154,12 +3154,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "sales": 14240
+      "sales": 31000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 131520
+      "sales": 286000
      },
      "peak": 4,
      "weeks": 5
@@ -3169,12 +3169,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 8280
+      "sales": 18000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 30760
+      "sales": 67000
      },
      "peak": 7,
      "weeks": 5
@@ -3184,12 +3184,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "sales": 92880
+      "sales": 202000
      },
      "peak": 6,
      "weeks": 5
@@ -3199,12 +3199,12 @@
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "sales": 90160
+      "sales": 196000
      },
      "peak": 2,
      "weeks": 3
@@ -3214,12 +3214,12 @@
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 6440
+      "sales": 14000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 75880
+      "sales": 165000
      },
      "peak": 4,
      "weeks": 3
@@ -3229,12 +3229,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 5960
+      "sales": 13000
      },
      "last_week": 16,
      "movement": "↓",
      "totals": {
-      "sales": 150800
+      "sales": 328000
      },
      "peak": 2,
      "weeks": 7
@@ -3244,12 +3244,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 5520
+      "sales": 12000
      },
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "sales": 68080
+      "sales": 148000
      },
      "peak": 8,
      "weeks": 3
@@ -3259,12 +3259,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 3680
+      "sales": 8000
      },
      "last_week": 18,
      "movement": "↓",
      "totals": {
-      "sales": 178360
+      "sales": 388000
      },
      "peak": 2,
      "weeks": 15
@@ -3274,12 +3274,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 22,
      "movement": "0",
      "totals": {
-      "sales": 105280
+      "sales": 229000
      },
      "peak": 3,
      "weeks": 10
@@ -3289,12 +3289,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 19,
      "movement": "↓",
      "totals": {
-      "sales": 227160
+      "sales": 494000
      },
      "peak": 1,
      "weeks": 12,
@@ -3310,12 +3310,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 104400
+      "sales": 227000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 721160
+      "sales": 1568000
      },
      "peak": 1,
      "weeks": 8,
@@ -3326,12 +3326,12 @@
      "title": "Manu",
      "artist": "Manu Gavassi",
      "metrics": {
-      "sales": 84640
+      "sales": 184000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 84640
+      "sales": 184000
      },
      "peak": 2,
      "weeks": 1
@@ -3341,12 +3341,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 73120
+      "sales": 159000
      },
      "last_week": 3,
      "movement": "0",
      "totals": {
-      "sales": 759280
+      "sales": 1651000
      },
      "peak": 1,
      "weeks": 16,
@@ -3357,12 +3357,12 @@
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
-      "sales": 59800
+      "sales": 130000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 59800
+      "sales": 130000
      },
      "peak": 4,
      "weeks": 1
@@ -3372,12 +3372,12 @@
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 58880
+      "sales": 128000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 58880
+      "sales": 128000
      },
      "peak": 5,
      "weeks": 1
@@ -3387,12 +3387,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 58880
+      "sales": 128000
      },
      "last_week": 21,
      "movement": "↑",
      "totals": {
-      "sales": 237240
+      "sales": 516000
      },
      "peak": 2,
      "weeks": 16
@@ -3402,12 +3402,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 40480
+      "sales": 88000
      },
      "last_week": 20,
      "movement": "↑",
      "totals": {
-      "sales": 108560
+      "sales": 236000
      },
      "peak": 7,
      "weeks": 4
@@ -3417,12 +3417,12 @@
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 40480
+      "sales": 88000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 40480
+      "sales": 88000
      },
      "peak": 8,
      "weeks": 1
@@ -3432,12 +3432,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 39560
+      "sales": 86000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 39560
+      "sales": 86000
      },
      "peak": 9,
      "weeks": 1
@@ -3447,12 +3447,12 @@
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 37720
+      "sales": 82000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 37720
+      "sales": 82000
      },
      "peak": 10,
      "weeks": 1
@@ -3462,12 +3462,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 27600
+      "sales": 60000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 215720
+      "sales": 469000
      },
      "peak": 2,
      "weeks": 11
@@ -3477,12 +3477,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "sales": 26680
+      "sales": 58000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 183080
+      "sales": 398000
      },
      "peak": 3,
      "weeks": 4
@@ -3492,12 +3492,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 19760
+      "sales": 43000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 257040
+      "sales": 559000
      },
      "peak": 2,
      "weeks": 13
@@ -3507,12 +3507,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "sales": 18400
+      "sales": 40000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 144880
+      "sales": 315000
      },
      "peak": 3,
      "weeks": 3
@@ -3522,12 +3522,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "sales": 17000
+      "sales": 37000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 148560
+      "sales": 323000
      },
      "peak": 2,
      "weeks": 3
@@ -3537,12 +3537,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "sales": 13320
+      "sales": 29000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 161880
+      "sales": 352000
      },
      "peak": 4,
      "weeks": 7
@@ -3552,12 +3552,12 @@
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
-      "sales": 9640
+      "sales": 21000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 120480
+      "sales": 262000
      },
      "peak": 5,
      "weeks": 3
@@ -3567,12 +3567,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 9640
+      "sales": 21000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "sales": 190240
+      "sales": 414000
      },
      "peak": 1,
      "weeks": 15,
@@ -3583,12 +3583,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 9200
+      "sales": 20000
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "sales": 218840
+      "sales": 476000
      },
      "peak": 1,
      "weeks": 15,
@@ -3599,12 +3599,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "sales": 6440
+      "sales": 14000
      },
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "sales": 137960
+      "sales": 300000
      },
      "peak": 4,
      "weeks": 6
@@ -3614,12 +3614,12 @@
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
-      "sales": 6440
+      "sales": 14000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 80960
+      "sales": 176000
      },
      "peak": 6,
      "weeks": 3
@@ -3629,12 +3629,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 6440
+      "sales": 14000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 90600
+      "sales": 197000
      },
      "peak": 7,
      "weeks": 4
@@ -3644,12 +3644,12 @@
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 5520
+      "sales": 12000
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "sales": 36280
+      "sales": 79000
      },
      "peak": 7,
      "weeks": 6
@@ -3659,12 +3659,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 3200
+      "sales": 7000
      },
      "last_week": 19,
      "movement": "↓",
      "totals": {
-      "sales": 154000
+      "sales": 335000
      },
      "peak": 2,
      "weeks": 8
@@ -3674,12 +3674,12 @@
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 16,
      "movement": "↓",
      "totals": {
-      "sales": 94720
+      "sales": 206000
      },
      "peak": 6,
      "weeks": 6
@@ -3689,12 +3689,12 @@
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 17,
      "movement": "↓",
      "totals": {
-      "sales": 92000
+      "sales": 200000
      },
      "peak": 2,
      "weeks": 4
@@ -3704,12 +3704,12 @@
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 22,
      "movement": "↓",
      "totals": {
-      "sales": 107120
+      "sales": 233000
      },
      "peak": 3,
      "weeks": 11
@@ -3724,12 +3724,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 77720
+      "sales": 169000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 798880
+      "sales": 1737000
      },
      "peak": 1,
      "weeks": 9,
@@ -3740,12 +3740,12 @@
      "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
-      "sales": 63480
+      "sales": 138000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 63480
+      "sales": 138000
      },
      "peak": 2,
      "weeks": 1
@@ -3755,12 +3755,12 @@
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
-      "sales": 57040
+      "sales": 124000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 57040
+      "sales": 124000
      },
      "peak": 3,
      "weeks": 1
@@ -3770,12 +3770,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 54280
+      "sales": 118000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 813560
+      "sales": 1769000
      },
      "peak": 1,
      "weeks": 17,
@@ -3786,12 +3786,12 @@
      "title": "Nuestro Amor",
      "artist": "RBD",
      "metrics": {
-      "sales": 48280
+      "sales": 105000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 48280
+      "sales": 105000
      },
      "peak": 5,
      "weeks": 1
@@ -3801,12 +3801,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 33560
+      "sales": 73000
      },
      "last_week": 6,
      "movement": "0",
      "totals": {
-      "sales": 270800
+      "sales": 589000
      },
      "peak": 2,
      "weeks": 17
@@ -3816,12 +3816,12 @@
      "title": "Manu",
      "artist": "Manu Gavassi",
      "metrics": {
-      "sales": 29920
+      "sales": 65000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 114560
+      "sales": 249000
      },
      "peak": 2,
      "weeks": 2
@@ -3831,12 +3831,12 @@
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
-      "sales": 20680
+      "sales": 45000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 80480
+      "sales": 175000
      },
      "peak": 4,
      "weeks": 2
@@ -3846,12 +3846,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 19760
+      "sales": 43000
      },
      "last_week": 18,
      "movement": "↑",
      "totals": {
-      "sales": 210000
+      "sales": 457000
      },
      "peak": 1,
      "weeks": 16,
@@ -3862,12 +3862,12 @@
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 19320
+      "sales": 42000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 78200
+      "sales": 170000
      },
      "peak": 5,
      "weeks": 2
@@ -3877,12 +3877,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 18840
+      "sales": 41000
      },
      "last_week": 19,
      "movement": "↑",
      "totals": {
-      "sales": 237680
+      "sales": 517000
      },
      "peak": 1,
      "weeks": 16,
@@ -3893,12 +3893,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "sales": 15160
+      "sales": 33000
      },
      "last_week": 12,
      "movement": "0",
      "totals": {
-      "sales": 198240
+      "sales": 431000
      },
      "peak": 3,
      "weeks": 5
@@ -3908,12 +3908,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 14720
+      "sales": 32000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 14720
+      "sales": 32000
      },
      "peak": 13,
      "weeks": 1
@@ -3923,12 +3923,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 13800
+      "sales": 30000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "sales": 229520
+      "sales": 499000
      },
      "peak": 2,
      "weeks": 12
@@ -3938,12 +3938,12 @@
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 11960
+      "sales": 26000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 49680
+      "sales": 108000
      },
      "peak": 10,
      "weeks": 2
@@ -3953,12 +3953,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 11960
+      "sales": 26000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 51520
+      "sales": 112000
      },
      "peak": 9,
      "weeks": 2
@@ -3968,12 +3968,12 @@
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 11960
+      "sales": 26000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 52440
+      "sales": 114000
      },
      "peak": 8,
      "weeks": 2
@@ -3983,12 +3983,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 11480
+      "sales": 25000
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "sales": 268520
+      "sales": 584000
      },
      "peak": 2,
      "weeks": 14
@@ -3998,12 +3998,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 10120
+      "sales": 22000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 118680
+      "sales": 258000
      },
      "peak": 7,
      "weeks": 5
@@ -4013,12 +4013,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "sales": 9640
+      "sales": 21000
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "sales": 158200
+      "sales": 344000
      },
      "peak": 2,
      "weeks": 4
@@ -4028,12 +4028,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "sales": 9200
+      "sales": 20000
      },
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "sales": 154080
+      "sales": 335000
      },
      "peak": 3,
      "weeks": 4
@@ -4043,12 +4043,12 @@
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
-      "sales": 5040
+      "sales": 11000
      },
      "last_week": 16,
      "movement": "↓",
      "totals": {
-      "sales": 166920
+      "sales": 363000
      },
      "peak": 4,
      "weeks": 8
@@ -4058,12 +4058,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 3200
+      "sales": 7000
      },
      "last_week": 22,
      "movement": "↓",
      "totals": {
-      "sales": 93800
+      "sales": 204000
      },
      "peak": 7,
      "weeks": 5
@@ -4073,12 +4073,12 @@
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 17,
      "movement": "↓",
      "totals": {
-      "sales": 123240
+      "sales": 268000
      },
      "peak": 5,
      "weeks": 4
@@ -4088,12 +4088,12 @@
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 20,
      "movement": "↓",
      "totals": {
-      "sales": 139800
+      "sales": 304000
      },
      "peak": 4,
      "weeks": 7
@@ -4103,12 +4103,12 @@
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 24,
      "movement": "↓",
      "totals": {
-      "sales": 155840
+      "sales": 339000
      },
      "peak": 2,
      "weeks": 9
@@ -4123,12 +4123,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 91520
+      "sales": 199000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "sales": 905080
+      "sales": 1968000
      },
      "peak": 1,
      "weeks": 18,
@@ -4139,12 +4139,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 89240
+      "sales": 194000
      },
      "last_week": 18,
      "movement": "↑",
      "totals": {
-      "sales": 357760
+      "sales": 778000
      },
      "peak": 2,
      "weeks": 15
@@ -4154,12 +4154,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 73600
+      "sales": 160000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 872480
+      "sales": 1897000
      },
      "peak": 1,
      "weeks": 10,
@@ -4170,12 +4170,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 60720
+      "sales": 132000
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "sales": 75440
+      "sales": 164000
      },
      "peak": 4,
      "weeks": 2
@@ -4185,12 +4185,12 @@
      "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
-      "sales": 18840
+      "sales": 41000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 82320
+      "sales": 179000
      },
      "peak": 2,
      "weeks": 2
@@ -4200,12 +4200,12 @@
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
-      "sales": 18840
+      "sales": 41000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 75880
+      "sales": 165000
      },
      "peak": 3,
      "weeks": 2
@@ -4215,12 +4215,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 17000
+      "sales": 37000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 287800
+      "sales": 626000
      },
      "peak": 2,
      "weeks": 18
@@ -4230,12 +4230,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 16560
+      "sales": 36000
      },
      "last_week": 23,
      "movement": "↑",
      "totals": {
-      "sales": 110360
+      "sales": 240000
      },
      "peak": 7,
      "weeks": 6
@@ -4245,12 +4245,12 @@
      "title": "Nuestro Amor",
      "artist": "RBD",
      "metrics": {
-      "sales": 14720
+      "sales": 32000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 63000
+      "sales": 137000
      },
      "peak": 5,
      "weeks": 2
@@ -4260,12 +4260,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 12400
+      "sales": 27000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 222400
+      "sales": 484000
      },
      "peak": 1,
      "weeks": 17,
@@ -4276,12 +4276,12 @@
      "title": "Manu",
      "artist": "Manu Gavassi",
      "metrics": {
-      "sales": 11040
+      "sales": 24000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 125600
+      "sales": 273000
      },
      "peak": 2,
      "weeks": 3
@@ -4291,12 +4291,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 8720
+      "sales": 19000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "sales": 246400
+      "sales": 536000
      },
      "peak": 1,
      "weeks": 17,
@@ -4307,12 +4307,12 @@
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
-      "sales": 7800
+      "sales": 17000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 88280
+      "sales": 192000
      },
      "peak": 4,
      "weeks": 3
@@ -4322,12 +4322,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 14,
      "movement": "0",
      "totals": {
-      "sales": 236880
+      "sales": 515000
      },
      "peak": 2,
      "weeks": 13
@@ -4337,12 +4337,12 @@
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 7360
+      "sales": 16000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 85560
+      "sales": 186000
      },
      "peak": 5,
      "weeks": 3
@@ -4352,12 +4352,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "sales": 5960
+      "sales": 13000
      },
      "last_week": 20,
      "movement": "↑",
      "totals": {
-      "sales": 164160
+      "sales": 357000
      },
      "peak": 2,
      "weeks": 5
@@ -4367,12 +4367,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "sales": 5040
+      "sales": 11000
      },
      "last_week": 21,
      "movement": "↑",
      "totals": {
-      "sales": 159120
+      "sales": 346000
      },
      "peak": 3,
      "weeks": 5
@@ -4382,12 +4382,12 @@
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "sales": 53800
+      "sales": 117000
      },
      "peak": 10,
      "weeks": 3
@@ -4397,12 +4397,12 @@
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 19,
      "movement": "0",
      "totals": {
-      "sales": 122800
+      "sales": 267000
      },
      "peak": 7,
      "weeks": 6
@@ -4412,12 +4412,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 16,
      "movement": "↓",
      "totals": {
-      "sales": 55640
+      "sales": 121000
      },
      "peak": 9,
      "weeks": 3
@@ -4427,12 +4427,12 @@
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 202360
+      "sales": 440000
      },
      "peak": 3,
      "weeks": 6
@@ -4442,12 +4442,12 @@
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 17,
      "movement": "↓",
      "totals": {
-      "sales": 56560
+      "sales": 123000
      },
      "peak": 8,
      "weeks": 3
@@ -4462,12 +4462,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "sales": 69920
+      "sales": 152000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 69920
+      "sales": 152000
      },
      "peak": 1,
      "weeks": 1,
@@ -4478,12 +4478,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 61160
+      "sales": 133000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 966240
+      "sales": 2101000
      },
      "peak": 1,
      "weeks": 19,
@@ -4494,12 +4494,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 49200
+      "sales": 107000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 406960
+      "sales": 885000
      },
      "peak": 2,
      "weeks": 16
@@ -4509,12 +4509,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 48760
+      "sales": 106000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 921240
+      "sales": 2003000
      },
      "peak": 1,
      "weeks": 11,
@@ -4525,12 +4525,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 46440
+      "sales": 101000
      },
      "last_week": 20,
      "movement": "↑",
      "totals": {
-      "sales": 102080
+      "sales": 222000
      },
      "peak": 5,
      "weeks": 4
@@ -4540,12 +4540,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 20680
+      "sales": 45000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 96120
+      "sales": 209000
      },
      "peak": 4,
      "weeks": 3
@@ -4555,12 +4555,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 19320
+      "sales": 42000
      },
      "last_week": 10,
      "movement": "↑",
      "totals": {
-      "sales": 241720
+      "sales": 526000
      },
      "peak": 1,
      "weeks": 18,
@@ -4571,12 +4571,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "sales": 12880
+      "sales": 28000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 40000
+      "sales": 87000
      },
      "peak": 5,
      "weeks": 5
@@ -4586,12 +4586,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 9640
+      "sales": 21000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 120000
+      "sales": 261000
      },
      "peak": 7,
      "weeks": 7
@@ -4601,12 +4601,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 8280
+      "sales": 18000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 296080
+      "sales": 644000
      },
      "peak": 2,
      "weeks": 19
@@ -4616,12 +4616,12 @@
      "title": "As 20 +",
      "artist": "Calcinha Preta",
      "metrics": {
-      "sales": 6880
+      "sales": 15000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 89200
+      "sales": 194000
      },
      "peak": 2,
      "weeks": 3
@@ -4631,12 +4631,12 @@
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
-      "sales": 6880
+      "sales": 15000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 82760
+      "sales": 180000
      },
      "peak": 3,
      "weeks": 3
@@ -4646,12 +4646,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 5520
+      "sales": 12000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 251920
+      "sales": 548000
      },
      "peak": 1,
      "weeks": 18,
@@ -4662,12 +4662,12 @@
      "title": "Nuestro Amor",
      "artist": "RBD",
      "metrics": {
-      "sales": 5520
+      "sales": 12000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 68520
+      "sales": 149000
      },
      "peak": 5,
      "weeks": 3
@@ -4677,12 +4677,12 @@
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
-      "sales": 3680
+      "sales": 8000
      },
      "last_week": 14,
      "movement": "↓",
      "totals": {
-      "sales": 240560
+      "sales": 523000
      },
      "peak": 2,
      "weeks": 14
@@ -4692,12 +4692,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "sales": 3200
+      "sales": 7000
      },
      "last_week": 16,
      "movement": "0",
      "totals": {
-      "sales": 167360
+      "sales": 364000
      },
      "peak": 2,
      "weeks": 6
@@ -4707,12 +4707,12 @@
      "title": "Manu",
      "artist": "Manu Gavassi",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 11,
      "movement": "↓",
      "totals": {
-      "sales": 128360
+      "sales": 279000
      },
      "peak": 2,
      "weeks": 4
@@ -4722,12 +4722,12 @@
      "title": "Take Me Home",
      "artist": "One Direction",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 17,
      "movement": "↓",
      "totals": {
-      "sales": 161880
+      "sales": 352000
      },
      "peak": 3,
      "weeks": 6
@@ -4737,12 +4737,12 @@
      "title": "Bad",
      "artist": "Michael Jackson",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "sales": 90120
+      "sales": 196000
      },
      "peak": 4,
      "weeks": 4
@@ -4752,12 +4752,12 @@
      "title": "DNA",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 15,
      "movement": "↓",
      "totals": {
-      "sales": 87400
+      "sales": 190000
      },
      "peak": 5,
      "weeks": 4
@@ -4772,12 +4772,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 90600
+      "sales": 197000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "sales": 1011840
+      "sales": 2200000
      },
      "peak": 1,
      "weeks": 12,
@@ -4788,12 +4788,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 55640
+      "sales": 121000
      },
      "last_week": 2,
      "movement": "0",
      "totals": {
-      "sales": 1021880
+      "sales": 2222000
      },
      "peak": 1,
      "weeks": 20,
@@ -4804,12 +4804,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "sales": 30360
+      "sales": 66000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 100280
+      "sales": 218000
      },
      "peak": 1,
      "weeks": 2,
@@ -4820,12 +4820,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 27120
+      "sales": 59000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 434080
+      "sales": 944000
      },
      "peak": 2,
      "weeks": 17
@@ -4835,12 +4835,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 15160
+      "sales": 33000
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "sales": 117240
+      "sales": 255000
      },
      "peak": 5,
      "weeks": 5
@@ -4850,12 +4850,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 9200
+      "sales": 20000
      },
      "last_week": 7,
      "movement": "↑",
      "totals": {
-      "sales": 250920
+      "sales": 546000
      },
      "peak": 1,
      "weeks": 19,
@@ -4866,12 +4866,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 8720
+      "sales": 19000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 104840
+      "sales": 228000
      },
      "peak": 4,
      "weeks": 4
@@ -4881,12 +4881,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "sales": 6880
+      "sales": 15000
      },
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "sales": 46880
+      "sales": 102000
      },
      "peak": 5,
      "weeks": 6
@@ -4896,12 +4896,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 6440
+      "sales": 14000
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "sales": 126440
+      "sales": 275000
      },
      "peak": 7,
      "weeks": 8
@@ -4911,12 +4911,12 @@
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 4600
+      "sales": 10000
      },
      "last_week": 10,
      "movement": "0",
      "totals": {
-      "sales": 300680
+      "sales": 654000
      },
      "peak": 2,
      "weeks": 20
@@ -4926,12 +4926,12 @@
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
-      "sales": 2320
+      "sales": 5000
      },
      "last_week": 13,
      "movement": "↑",
      "totals": {
-      "sales": 254240
+      "sales": 553000
      },
      "peak": 1,
      "weeks": 19,
@@ -4942,12 +4942,12 @@
      "title": "Midnight Memories",
      "artist": "One Direction",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 16,
      "movement": "↑",
      "totals": {
-      "sales": 169200
+      "sales": 368000
      },
      "peak": 2,
      "weeks": 7
@@ -4957,12 +4957,12 @@
      "title": "Supernova",
      "artist": "Malta",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 12,
      "movement": "↓",
      "totals": {
-      "sales": 84600
+      "sales": 184000
      },
      "peak": 3,
      "weeks": 4
@@ -4977,12 +4977,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 110840
+      "sales": 241000
      },
      "last_week": 2,
      "movement": "↑",
      "totals": {
-      "sales": 1132720
+      "sales": 2463000
      },
      "peak": 1,
      "weeks": 21,
@@ -4993,12 +4993,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 86480
+      "sales": 188000
      },
      "last_week": 1,
      "movement": "↓",
      "totals": {
-      "sales": 1098320
+      "sales": 2388000
      },
      "peak": 1,
      "weeks": 13,
@@ -5009,12 +5009,12 @@
      "title": "BADLANDS",
      "artist": "Halsey",
      "metrics": {
-      "sales": 58400
+      "sales": 127000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 58400
+      "sales": 127000
      },
      "peak": 3,
      "weeks": 1
@@ -5024,12 +5024,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 57960
+      "sales": 126000
      },
      "last_week": null,
      "movement": "RE",
      "totals": {
-      "sales": 285120
+      "sales": 620000
      },
      "peak": 1,
      "weeks": 13,
@@ -5040,12 +5040,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "sales": 57960
+      "sales": 126000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 158240
+      "sales": 344000
      },
      "peak": 1,
      "weeks": 3,
@@ -5056,12 +5056,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 30800
+      "sales": 67000
      },
      "last_week": 6,
      "movement": "0",
      "totals": {
-      "sales": 281720
+      "sales": 613000
      },
      "peak": 1,
      "weeks": 20,
@@ -5072,12 +5072,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 14240
+      "sales": 31000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 448320
+      "sales": 975000
      },
      "peak": 2,
      "weeks": 18
@@ -5087,12 +5087,12 @@
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 5520
+      "sales": 12000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 122760
+      "sales": 267000
      },
      "peak": 5,
      "weeks": 6
@@ -5102,12 +5102,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 5040
+      "sales": 11000
      },
      "last_week": 9,
      "movement": "0",
      "totals": {
-      "sales": 131480
+      "sales": 286000
      },
      "peak": 7,
      "weeks": 9
@@ -5117,12 +5117,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "sales": 3680
+      "sales": 8000
      },
      "last_week": 8,
      "movement": "↓",
      "totals": {
-      "sales": 50560
+      "sales": 110000
      },
      "peak": 5,
      "weeks": 7
@@ -5132,12 +5132,12 @@
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
-      "sales": 2320
+      "sales": 5000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 107160
+      "sales": 233000
      },
      "peak": 4,
      "weeks": 5
@@ -5152,12 +5152,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 123720
+      "sales": 269000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 1256440
+      "sales": 2732000
      },
      "peak": 1,
      "weeks": 22,
@@ -5168,12 +5168,12 @@
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
-      "sales": 94760
+      "sales": 206000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 94760
+      "sales": 206000
      },
      "peak": 2,
      "weeks": 1
@@ -5183,12 +5183,12 @@
      "title": "hopeless fountain kingdom",
      "artist": "Halsey",
      "metrics": {
-      "sales": 74520
+      "sales": 162000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 74520
+      "sales": 162000
      },
      "peak": 3,
      "weeks": 1
@@ -5198,12 +5198,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 51040
+      "sales": 111000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 1149360
+      "sales": 2499000
      },
      "peak": 1,
      "weeks": 14,
@@ -5214,12 +5214,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "sales": 36800
+      "sales": 80000
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "sales": 195040
+      "sales": 424000
      },
      "peak": 1,
      "weeks": 4,
@@ -5230,12 +5230,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 20240
+      "sales": 44000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 305360
+      "sales": 664000
      },
      "peak": 1,
      "weeks": 14,
@@ -5246,12 +5246,12 @@
      "title": "BADLANDS",
      "artist": "Halsey",
      "metrics": {
-      "sales": 18840
+      "sales": 41000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 77240
+      "sales": 168000
      },
      "peak": 3,
      "weeks": 2
@@ -5261,12 +5261,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 16560
+      "sales": 36000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 298280
+      "sales": 649000
      },
      "peak": 1,
      "weeks": 21,
@@ -5277,12 +5277,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 7800
+      "sales": 17000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 456120
+      "sales": 992000
      },
      "peak": 2,
      "weeks": 19
@@ -5292,12 +5292,12 @@
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 2760
+      "sales": 6000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 134240
+      "sales": 292000
      },
      "peak": 7,
      "weeks": 10
@@ -5307,12 +5307,12 @@
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
-      "sales": 1840
+      "sales": 4000
      },
      "last_week": 10,
      "movement": "↓",
      "totals": {
-      "sales": 52400
+      "sales": 114000
      },
      "peak": 5,
      "weeks": 8
@@ -5327,12 +5327,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 83240
+      "sales": 181000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 1339680
+      "sales": 2913000
      },
      "peak": 1,
      "weeks": 23,
@@ -5343,12 +5343,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 65760
+      "sales": 143000
      },
      "last_week": 4,
      "movement": "↑",
      "totals": {
-      "sales": 1215120
+      "sales": 2642000
      },
      "peak": 1,
      "weeks": 15,
@@ -5359,12 +5359,12 @@
      "title": "Witness",
      "artist": "Katy Perry",
      "metrics": {
-      "sales": 65320
+      "sales": 142000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 65320
+      "sales": 142000
      },
      "peak": 3,
      "weeks": 1
@@ -5374,12 +5374,12 @@
      "title": "hopeless fountain kingdom",
      "artist": "Halsey",
      "metrics": {
-      "sales": 61160
+      "sales": 133000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 135680
+      "sales": 295000
      },
      "peak": 3,
      "weeks": 2
@@ -5389,12 +5389,12 @@
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
-      "sales": 52880
+      "sales": 115000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 147640
+      "sales": 321000
      },
      "peak": 2,
      "weeks": 2
@@ -5404,12 +5404,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "sales": 19760
+      "sales": 43000
      },
      "last_week": 5,
      "movement": "↓",
      "totals": {
-      "sales": 214800
+      "sales": 467000
      },
      "peak": 1,
      "weeks": 5,
@@ -5420,12 +5420,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 8720
+      "sales": 19000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 314080
+      "sales": 683000
      },
      "peak": 1,
      "weeks": 15,
@@ -5436,12 +5436,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 8280
+      "sales": 18000
      },
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "sales": 306560
+      "sales": 667000
      },
      "peak": 1,
      "weeks": 22,
@@ -5452,12 +5452,12 @@
      "title": "BADLANDS",
      "artist": "Halsey",
      "metrics": {
-      "sales": 6880
+      "sales": 15000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 84120
+      "sales": 183000
      },
      "peak": 3,
      "weeks": 3
@@ -5467,12 +5467,12 @@
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 4120
+      "sales": 9000
      },
      "last_week": 9,
      "movement": "↓",
      "totals": {
-      "sales": 460240
+      "sales": 1001000
      },
      "peak": 2,
      "weeks": 20
@@ -5487,12 +5487,12 @@
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
-      "sales": 97040
+      "sales": 211000
      },
      "last_week": 1,
      "movement": "0",
      "totals": {
-      "sales": 1436720
+      "sales": 3124000
      },
      "peak": 1,
      "weeks": 24,
@@ -5503,12 +5503,12 @@
      "title": "Melodrama",
      "artist": "Lorde",
      "metrics": {
-      "sales": 63480
+      "sales": 138000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 63480
+      "sales": 138000
      },
      "peak": 2,
      "weeks": 1
@@ -5518,12 +5518,12 @@
      "title": "Mind of Mine",
      "artist": "ZAYN",
      "metrics": {
-      "sales": 59320
+      "sales": 129000
      },
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 1274440
+      "sales": 2771000
      },
      "peak": 1,
      "weeks": 16,
@@ -5534,12 +5534,12 @@
      "title": "Que País É Este",
      "artist": "Legião Urbana",
      "metrics": {
-      "sales": 50600
+      "sales": 110000
      },
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "sales": 50600
+      "sales": 110000
      },
      "peak": 4,
      "weeks": 1
@@ -5549,12 +5549,12 @@
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
-      "sales": 46920
+      "sales": 102000
      },
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "sales": 194560
+      "sales": 423000
      },
      "peak": 2,
      "weeks": 3
@@ -5564,12 +5564,12 @@
      "title": "hopeless fountain kingdom",
      "artist": "Halsey",
      "metrics": {
-      "sales": 36320
+      "sales": 79000
      },
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 172000
+      "sales": 374000
      },
      "peak": 3,
      "weeks": 3
@@ -5579,12 +5579,12 @@
      "title": "Witness",
      "artist": "Katy Perry",
      "metrics": {
-      "sales": 21600
+      "sales": 47000
      },
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 86920
+      "sales": 189000
      },
      "peak": 3,
      "weeks": 2
@@ -5594,12 +5594,12 @@
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
-      "sales": 20240
+      "sales": 44000
      },
      "last_week": 8,
      "movement": "0",
      "totals": {
-      "sales": 326800
+      "sales": 711000
      },
      "peak": 1,
      "weeks": 23,
@@ -5610,12 +5610,12 @@
      "title": "Harry Styles",
      "artist": "Harry Styles",
      "metrics": {
-      "sales": 9200
+      "sales": 20000
      },
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 224000
+      "sales": 487000
      },
      "peak": 1,
      "weeks": 6,
@@ -5626,12 +5626,12 @@
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
-      "sales": 3200
+      "sales": 7000
      },
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 317280
+      "sales": 690000
      },
      "peak": 1,
      "weeks": 16,
@@ -5655,7 +5655,7 @@
       "sales": 119000
      },
      "totals": {
-      "sales": 313560
+      "sales": 542000
      }
     },
     {
@@ -5670,7 +5670,7 @@
       "sales": 77000
      },
      "totals": {
-      "sales": 1351440
+      "sales": 2848000
      },
      "weeks_at_1": 8
     },
@@ -5686,7 +5686,7 @@
       "sales": 76000
      },
      "totals": {
-      "sales": 1512720
+      "sales": 3200000
      },
      "weeks_at_1": 9
     },
@@ -5702,7 +5702,7 @@
       "sales": 16000
      },
      "totals": {
-      "sales": 79440
+      "sales": 154000
      }
     },
     {
@@ -5717,7 +5717,7 @@
       "sales": 13000
      },
      "totals": {
-      "sales": 185000
+      "sales": 387000
      }
     },
     {
@@ -5732,7 +5732,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 64800
+      "sales": 128000
      }
     },
     {
@@ -5747,7 +5747,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 335800
+      "sales": 720000
      },
      "weeks_at_1": 1
     },
@@ -5763,7 +5763,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 83880
+      "sales": 173000
      }
     },
     {
@@ -5778,7 +5778,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 64560
+      "sales": 131000
      }
     },
     {
@@ -5793,7 +5793,7 @@
       "sales": 7000
      },
      "totals": {
-      "sales": 43280
+      "sales": 86000
      }
     },
     {
@@ -5808,7 +5808,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 93400
+      "sales": 196000
      }
     },
     {
@@ -5838,7 +5838,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 88120
+      "sales": 187000
      }
     },
     {
@@ -5928,7 +5928,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 65480
+      "sales": 140000
      }
     },
     {
@@ -5958,7 +5958,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 462240
+      "sales": 1003000
      }
     },
     {
@@ -6243,7 +6243,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 167920
+      "sales": 364000
      }
     },
     {
@@ -6258,7 +6258,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 203360
+      "sales": 441000
      }
     },
     {
@@ -6273,7 +6273,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 87920
+      "sales": 190000
      }
     },
     {
@@ -6288,7 +6288,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 93000
+      "sales": 201000
      }
     },
     {
@@ -6324,7 +6324,7 @@
       "sales": 30000
      },
      "totals": {
-      "sales": 118120
+      "sales": 217000
      }
     },
     {
@@ -6339,7 +6339,7 @@
       "sales": 21000
      },
      "totals": {
-      "sales": 206000
+      "sales": 408000
      }
     },
     {
@@ -6354,7 +6354,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 87440
+      "sales": 162000
      }
     },
     {
@@ -6384,7 +6384,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 93920
+      "sales": 196000
      }
     },
     {
@@ -6444,7 +6444,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 67560
+      "sales": 134000
      }
     },
     {
@@ -6474,7 +6474,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 1514720
+      "sales": 3202000
      },
      "weeks_at_1": 9
     },
@@ -6490,7 +6490,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 66800
+      "sales": 130000
      }
     },
     {
@@ -6520,7 +6520,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 319280
+      "sales": 692000
      },
      "weeks_at_1": 1
     },
@@ -6536,7 +6536,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 337800
+      "sales": 722000
      },
      "weeks_at_1": 1
     },
@@ -6567,7 +6567,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 205360
+      "sales": 443000
      }
     },
     {
@@ -6642,7 +6642,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 135240
+      "sales": 293000
      }
     },
     {
@@ -6688,7 +6688,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 314560
+      "sales": 543000
      }
     },
     {
@@ -6763,7 +6763,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 168920
+      "sales": 365000
      }
     },
     {
@@ -6793,7 +6793,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 85600
+      "sales": 185000
      }
     },
     {
@@ -6838,7 +6838,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 108120
+      "sales": 234000
      }
     },
     {
@@ -6853,7 +6853,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1352440
+      "sales": 2849000
      },
      "weeks_at_1": 8
     }
@@ -6875,7 +6875,7 @@
       "sales": 29000
      },
      "totals": {
-      "sales": 122920
+      "sales": 225000
      }
     },
     {
@@ -6890,7 +6890,7 @@
       "sales": 17000
      },
      "totals": {
-      "sales": 1531720
+      "sales": 3219000
      },
      "weeks_at_1": 9
     },
@@ -6906,7 +6906,7 @@
       "sales": 13000
      },
      "totals": {
-      "sales": 219000
+      "sales": 421000
      }
     },
     {
@@ -6951,7 +6951,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 1361440
+      "sales": 2858000
      },
      "weeks_at_1": 8
     },
@@ -6968,7 +6968,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 322560
+      "sales": 551000
      }
     },
     {
@@ -6998,7 +6998,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 227000
+      "sales": 490000
      },
      "weeks_at_1": 1
     },
@@ -7029,7 +7029,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 69560
+      "sales": 136000
      }
     },
     {
@@ -7044,7 +7044,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 67800
+      "sales": 131000
      }
     },
     {
@@ -7060,7 +7060,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 119120
+      "sales": 218000
      }
     },
     {
@@ -7075,7 +7075,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 95720
+      "sales": 207000
      }
     },
     {
@@ -7090,7 +7090,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 111360
+      "sales": 241000
      },
      "weeks_at_1": 1
     },
@@ -7151,7 +7151,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 463240
+      "sales": 1004000
      }
     },
     {
@@ -7166,7 +7166,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 301680
+      "sales": 655000
      }
     },
     {
@@ -7181,7 +7181,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 109120
+      "sales": 235000
      }
     },
     {
@@ -7217,7 +7217,7 @@
       "sales": 27000
      },
      "totals": {
-      "sales": 349560
+      "sales": 578000
      }
     },
     {
@@ -7247,7 +7247,7 @@
       "sales": 12000
      },
      "totals": {
-      "sales": 79800
+      "sales": 143000
      }
     },
     {
@@ -7262,7 +7262,7 @@
       "sales": 12000
      },
      "totals": {
-      "sales": 1373440
+      "sales": 2870000
      },
      "weeks_at_1": 8
     },
@@ -7278,7 +7278,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 230000
+      "sales": 432000
      }
     },
     {
@@ -7294,7 +7294,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 133920
+      "sales": 236000
      }
     },
     {
@@ -7310,7 +7310,7 @@
       "sales": 10000
      },
      "totals": {
-      "sales": 129120
+      "sales": 228000
      }
     },
     {
@@ -7340,7 +7340,7 @@
       "sales": 10000
      },
      "totals": {
-      "sales": 74840
+      "sales": 151000
      },
      "weeks_at_1": 1
     },
@@ -7356,7 +7356,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 327280
+      "sales": 700000
      },
      "weeks_at_1": 1
     },
@@ -7372,7 +7372,7 @@
       "sales": 7000
      },
      "totals": {
-      "sales": 344800
+      "sales": 729000
      },
      "weeks_at_1": 1
     },
@@ -7403,7 +7403,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 1536720
+      "sales": 3224000
      },
      "weeks_at_1": 9
     },
@@ -7419,7 +7419,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 245560
+      "sales": 528000
      }
     },
     {
@@ -7434,7 +7434,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 306680
+      "sales": 660000
      }
     },
     {
@@ -7449,7 +7449,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 74560
+      "sales": 141000
      }
     },
     {
@@ -7494,7 +7494,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 124800
+      "sales": 269000
      }
     },
     {
@@ -7629,7 +7629,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 66480
+      "sales": 141000
      }
     },
     {
@@ -7689,7 +7689,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 88440
+      "sales": 163000
      }
     },
     {
@@ -7725,7 +7725,7 @@
       "sales": 39000
      },
      "totals": {
-      "sales": 388560
+      "sales": 617000
      }
     },
     {
@@ -7740,7 +7740,7 @@
       "sales": 15000
      },
      "totals": {
-      "sales": 245000
+      "sales": 447000
      }
     },
     {
@@ -7755,7 +7755,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 238000
+      "sales": 501000
      },
      "weeks_at_1": 1
     },
@@ -7787,7 +7787,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 144920
+      "sales": 247000
      }
     },
     {
@@ -7817,7 +7817,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 1542720
+      "sales": 3230000
      },
      "weeks_at_1": 9
     },
@@ -7848,7 +7848,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 350800
+      "sales": 735000
      },
      "weeks_at_1": 1
     },
@@ -7864,7 +7864,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 469240
+      "sales": 1010000
      }
     },
     {
@@ -7969,7 +7969,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 1377440
+      "sales": 2874000
      },
      "weeks_at_1": 8
     },
@@ -8000,7 +8000,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 257240
+      "sales": 556000
      },
      "weeks_at_1": 1
     },
@@ -8046,7 +8046,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 90440
+      "sales": 165000
      }
     },
     {
@@ -8061,7 +8061,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 80800
+      "sales": 144000
      }
     },
     {
@@ -8076,7 +8076,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 112360
+      "sales": 242000
      },
      "weeks_at_1": 1
     },
@@ -8092,7 +8092,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 246560
+      "sales": 529000
      }
     },
     {
@@ -8137,7 +8137,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 125800
+      "sales": 270000
      }
     },
     {
@@ -8167,7 +8167,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 307680
+      "sales": 661000
      }
     },
     {
@@ -8182,7 +8182,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 84880
+      "sales": 174000
      }
     },
     {
@@ -8248,7 +8248,7 @@
       "sales": 23000
      },
      "totals": {
-      "sales": 411560
+      "sales": 640000
      }
     },
     {
@@ -8263,7 +8263,7 @@
       "sales": 15000
      },
      "totals": {
-      "sales": 260000
+      "sales": 462000
      }
     },
     {
@@ -8279,7 +8279,7 @@
       "sales": 14000
      },
      "totals": {
-      "sales": 143120
+      "sales": 242000
      }
     },
     {
@@ -8295,7 +8295,7 @@
       "sales": 7000
      },
      "totals": {
-      "sales": 151920
+      "sales": 254000
      }
     },
     {
@@ -8325,7 +8325,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 173920
+      "sales": 370000
      }
     },
     {
@@ -8355,7 +8355,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 95440
+      "sales": 170000
      }
     },
     {
@@ -8370,7 +8370,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 1546720
+      "sales": 3234000
      },
      "weeks_at_1": 9
     },
@@ -8386,7 +8386,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 354800
+      "sales": 739000
      },
      "weeks_at_1": 1
     },
@@ -8432,7 +8432,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 473240
+      "sales": 1014000
      }
     },
     {
@@ -8447,7 +8447,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 138240
+      "sales": 296000
      }
     },
     {
@@ -8477,7 +8477,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 260240
+      "sales": 559000
      },
      "weeks_at_1": 1
     },
@@ -8538,7 +8538,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 91120
+      "sales": 197000
      }
     },
     {
@@ -8568,7 +8568,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 113360
+      "sales": 243000
      },
      "weeks_at_1": 1
     },
@@ -8599,7 +8599,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 328280
+      "sales": 701000
      },
      "weeks_at_1": 1
     },
@@ -8645,7 +8645,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 239000
+      "sales": 502000
      },
      "weeks_at_1": 1
     },
@@ -8691,7 +8691,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 69520
+      "sales": 150000
      }
     },
     {
@@ -8751,7 +8751,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1378440
+      "sales": 2875000
      },
      "weeks_at_1": 8
     }
@@ -8773,7 +8773,7 @@
       "sales": 24000
      },
      "totals": {
-      "sales": 435560
+      "sales": 664000
      }
     },
     {
@@ -8788,7 +8788,7 @@
       "sales": 15000
      },
      "totals": {
-      "sales": 1561720
+      "sales": 3249000
      },
      "weeks_at_1": 9
     },
@@ -8819,7 +8819,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 95200
+      "sales": 200000
      }
     },
     {
@@ -8849,7 +8849,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 167880
+      "sales": 358000
      }
     },
     {
@@ -8865,7 +8865,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 157920
+      "sales": 260000
      }
     },
     {
@@ -8895,7 +8895,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 1383440
+      "sales": 2880000
      },
      "weeks_at_1": 8
     },
@@ -8926,7 +8926,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 99440
+      "sales": 174000
      }
     },
     {
@@ -8942,7 +8942,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 146120
+      "sales": 245000
      }
     },
     {
@@ -8972,7 +8972,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 115360
+      "sales": 245000
      },
      "weeks_at_1": 1
     },
@@ -8988,7 +8988,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 241000
+      "sales": 504000
      },
      "weeks_at_1": 1
     },
@@ -9004,7 +9004,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 262000
+      "sales": 464000
      }
     },
     {
@@ -9079,7 +9079,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 139240
+      "sales": 297000
      }
     },
     {
@@ -9109,7 +9109,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 124240
+      "sales": 269000
      }
     },
     {
@@ -9139,7 +9139,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 126800
+      "sales": 271000
      }
     },
     {
@@ -9154,7 +9154,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 174920
+      "sales": 371000
      }
     },
     {
@@ -9229,7 +9229,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 474240
+      "sales": 1015000
      }
     },
     {
@@ -9325,7 +9325,7 @@
       "sales": 13000
      },
      "totals": {
-      "sales": 1574720
+      "sales": 3262000
      },
      "weeks_at_1": 9
     },
@@ -9357,7 +9357,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 446560
+      "sales": 675000
      }
     },
     {
@@ -9402,7 +9402,7 @@
       "sales": 10000
      },
      "totals": {
-      "sales": 1393440
+      "sales": 2890000
      },
      "weeks_at_1": 8
     },
@@ -9493,7 +9493,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 479240
+      "sales": 1020000
      }
     },
     {
@@ -9508,7 +9508,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 47280
+      "sales": 90000
      }
     },
     {
@@ -9523,7 +9523,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 266000
+      "sales": 468000
      }
     },
     {
@@ -9538,7 +9538,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 178920
+      "sales": 375000
      }
     },
     {
@@ -9553,7 +9553,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 103440
+      "sales": 178000
      }
     },
     {
@@ -9598,7 +9598,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 158840
+      "sales": 342000
      }
     },
     {
@@ -9628,7 +9628,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 69480
+      "sales": 144000
      }
     },
     {
@@ -9643,7 +9643,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 263240
+      "sales": 562000
      },
      "weeks_at_1": 1
     },
@@ -9675,7 +9675,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 148120
+      "sales": 247000
      }
     },
     {
@@ -9750,7 +9750,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 87600
+      "sales": 187000
      }
     },
     {
@@ -9945,7 +9945,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 96720
+      "sales": 208000
      }
     },
     {
@@ -10005,7 +10005,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 247560
+      "sales": 530000
      }
     },
     {
@@ -10056,7 +10056,7 @@
       "sales": 13000
      },
      "totals": {
-      "sales": 137240
+      "sales": 282000
      }
     },
     {
@@ -10146,7 +10146,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 1579720
+      "sales": 3267000
      },
      "weeks_at_1": 9
     },
@@ -10209,7 +10209,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 450560
+      "sales": 679000
      }
     },
     {
@@ -10239,7 +10239,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 269000
+      "sales": 471000
      }
     },
     {
@@ -10269,7 +10269,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 482240
+      "sales": 1023000
      }
     },
     {
@@ -10299,7 +10299,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 1396440
+      "sales": 2893000
      },
      "weeks_at_1": 8
     },
@@ -10315,7 +10315,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 141240
+      "sales": 299000
      }
     },
     {
@@ -10390,7 +10390,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 105440
+      "sales": 180000
      }
     },
     {
@@ -10421,7 +10421,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 149120
+      "sales": 248000
      }
     },
     {
@@ -10481,7 +10481,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 248560
+      "sales": 531000
      }
     },
     {
@@ -10496,7 +10496,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 329280
+      "sales": 702000
      },
      "weeks_at_1": 1
     },
@@ -10602,7 +10602,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 88600
+      "sales": 188000
      }
     },
     {
@@ -10723,7 +10723,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 158920
+      "sales": 261000
      }
     }
    ]
@@ -10759,7 +10759,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 365800
+      "sales": 750000
      },
      "weeks_at_1": 1
     },
@@ -10806,7 +10806,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 99400
+      "sales": 202000
      }
     },
     {
@@ -10836,7 +10836,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 274000
+      "sales": 476000
      }
     },
     {
@@ -10852,7 +10852,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 454560
+      "sales": 683000
      }
     },
     {
@@ -10912,7 +10912,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 144240
+      "sales": 302000
      }
     },
     {
@@ -10957,7 +10957,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 255920
+      "sales": 553000
      },
      "weeks_at_1": 1
     },
@@ -10974,7 +10974,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 151120
+      "sales": 250000
      }
     },
     {
@@ -11019,7 +11019,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 107440
+      "sales": 182000
      }
     },
     {
@@ -11064,7 +11064,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 330280
+      "sales": 703000
      },
      "weeks_at_1": 1
     },
@@ -11110,7 +11110,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 242000
+      "sales": 505000
      },
      "weeks_at_1": 1
     },
@@ -11141,7 +11141,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 264240
+      "sales": 563000
      },
      "weeks_at_1": 1
     },
@@ -11172,7 +11172,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 85880
+      "sales": 175000
      }
     },
     {
@@ -11218,7 +11218,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 159920
+      "sales": 262000
      }
     },
     {
@@ -11263,7 +11263,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1397440
+      "sales": 2894000
      },
      "weeks_at_1": 8
     }
@@ -11316,7 +11316,7 @@
       "sales": 16000
      },
      "totals": {
-      "sales": 381800
+      "sales": 766000
      },
      "weeks_at_1": 1
     },
@@ -11333,7 +11333,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 159120
+      "sales": 258000
      }
     },
     {
@@ -11348,7 +11348,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 279000
+      "sales": 481000
      }
     },
     {
@@ -11378,7 +11378,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 133360
+      "sales": 284000
      }
     },
     {
@@ -11423,7 +11423,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 1581720
+      "sales": 3269000
      },
      "weeks_at_1": 9
     },
@@ -11535,7 +11535,7 @@
       "sales": 16000
      },
      "totals": {
-      "sales": 1597720
+      "sales": 3285000
      },
      "weeks_at_1": 9
     },
@@ -11567,7 +11567,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 462560
+      "sales": 691000
      }
     },
     {
@@ -11582,7 +11582,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 335280
+      "sales": 708000
      },
      "weeks_at_1": 1
     },
@@ -11644,7 +11644,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 385800
+      "sales": 770000
      },
      "weeks_at_1": 1
     },
@@ -11706,7 +11706,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 111440
+      "sales": 186000
      }
     },
     {
@@ -11736,7 +11736,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 99720
+      "sales": 211000
      }
     },
     {
@@ -11811,7 +11811,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 484240
+      "sales": 1025000
      }
     },
     {
@@ -11841,7 +11841,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 1399440
+      "sales": 2896000
      },
      "weeks_at_1": 8
     },
@@ -11858,7 +11858,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 160120
+      "sales": 259000
      }
     },
     {
@@ -11933,7 +11933,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 100400
+      "sales": 203000
      }
     },
     {
@@ -11948,7 +11948,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 280000
+      "sales": 482000
      }
     },
     {
@@ -11978,7 +11978,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 86880
+      "sales": 176000
      }
     },
     {
@@ -12120,7 +12120,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 1601720
+      "sales": 3289000
      },
      "weeks_at_1": 9
     },
@@ -12136,7 +12136,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 311680
+      "sales": 665000
      }
     },
     {
@@ -12152,7 +12152,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 465560
+      "sales": 694000
      }
     },
     {
@@ -12212,7 +12212,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 101720
+      "sales": 213000
      }
     },
     {
@@ -12317,7 +12317,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 1401440
+      "sales": 2898000
      },
      "weeks_at_1": 8
     },
@@ -12595,7 +12595,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 339280
+      "sales": 712000
      },
      "weeks_at_1": 1
     },
@@ -12642,7 +12642,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 163120
+      "sales": 262000
      }
     },
     {
@@ -12658,7 +12658,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 468560
+      "sales": 697000
      }
     },
     {
@@ -12735,7 +12735,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 161920
+      "sales": 264000
      }
     },
     {
@@ -12765,7 +12765,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1602720
+      "sales": 3290000
      },
      "weeks_at_1": 9
     },
@@ -12872,7 +12872,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 89600
+      "sales": 189000
      }
     },
     {
@@ -12953,7 +12953,7 @@
       "sales": 7000
      },
      "totals": {
-      "sales": 1609720
+      "sales": 3297000
      },
      "weeks_at_1": 9
     },
@@ -13031,7 +13031,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 487240
+      "sales": 1028000
      }
     },
     {
@@ -13062,7 +13062,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 470560
+      "sales": 699000
      }
     },
     {
@@ -13092,7 +13092,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 387800
+      "sales": 772000
      },
      "weeks_at_1": 1
     },
@@ -13108,7 +13108,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 282000
+      "sales": 484000
      }
     },
     {
@@ -13184,7 +13184,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 164120
+      "sales": 263000
      }
     },
     {
@@ -13229,7 +13229,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 76440
+      "sales": 165000
      }
     },
     {
@@ -13274,7 +13274,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 312680
+      "sales": 666000
      }
     },
     {
@@ -13305,7 +13305,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 162920
+      "sales": 265000
      }
     }
    ]
@@ -13404,7 +13404,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 479560
+      "sales": 708000
      }
     },
     {
@@ -13435,7 +13435,7 @@
       "sales": 7000
      },
      "totals": {
-      "sales": 1616720
+      "sales": 3304000
      },
      "weeks_at_1": 9
     },
@@ -13466,7 +13466,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 392800
+      "sales": 777000
      },
      "weeks_at_1": 1
     },
@@ -13527,7 +13527,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 284000
+      "sales": 486000
      }
     },
     {
@@ -13542,7 +13542,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 314680
+      "sales": 668000
      }
     },
     {
@@ -13714,7 +13714,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 78480
+      "sales": 153000
      }
     },
     {
@@ -13760,7 +13760,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 485560
+      "sales": 714000
      }
     },
     {
@@ -13775,7 +13775,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 398800
+      "sales": 783000
      },
      "weeks_at_1": 1
     },
@@ -13851,7 +13851,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 115440
+      "sales": 190000
      }
     },
     {
@@ -13866,7 +13866,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 1405440
+      "sales": 2902000
      },
      "weeks_at_1": 8
     },
@@ -13897,7 +13897,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 317680
+      "sales": 671000
      }
     },
     {
@@ -13912,7 +13912,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 1618720
+      "sales": 3306000
      },
      "weeks_at_1": 9
     },
@@ -13928,7 +13928,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 82800
+      "sales": 146000
      }
     },
     {
@@ -13960,7 +13960,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 166120
+      "sales": 265000
      }
     },
     {
@@ -14126,7 +14126,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 285000
+      "sales": 487000
      }
     },
     {
@@ -14156,7 +14156,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 265240
+      "sales": 564000
      },
      "weeks_at_1": 1
     },
@@ -14217,7 +14217,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 488240
+      "sales": 1029000
      }
     },
     {
@@ -14359,7 +14359,7 @@
       "sales": 18000
      },
      "totals": {
-      "sales": 1636720
+      "sales": 3324000
      }
     },
     {
@@ -14374,7 +14374,7 @@
       "sales": 18000
      },
      "totals": {
-      "sales": 196920
+      "sales": 393000
      }
     },
     {
@@ -14434,7 +14434,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 406800
+      "sales": 791000
      },
      "weeks_at_1": 1
     },
@@ -14450,7 +14450,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 177200
+      "sales": 376000
      }
     },
     {
@@ -14496,7 +14496,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 142240
+      "sales": 287000
      }
     },
     {
@@ -14527,7 +14527,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 210360
+      "sales": 448000
      }
     },
     {
@@ -14542,7 +14542,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 90880
+      "sales": 180000
      }
     },
     {
@@ -14557,7 +14557,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 104720
+      "sales": 216000
      }
     },
     {
@@ -14633,7 +14633,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 169880
+      "sales": 360000
      }
     },
     {
@@ -14649,7 +14649,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 486560
+      "sales": 715000
      }
     },
     {
@@ -14754,7 +14754,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 489240
+      "sales": 1030000
      }
     },
     {
@@ -14814,7 +14814,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1406440
+      "sales": 2903000
      },
      "weeks_at_1": 8
     }
@@ -14882,7 +14882,7 @@
       "sales": 13000
      },
      "totals": {
-      "sales": 128360
+      "sales": 258000
      },
      "weeks_at_1": 1
     },
@@ -15019,7 +15019,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 492560
+      "sales": 721000
      }
     },
     {
@@ -15034,7 +15034,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 96880
+      "sales": 186000
      }
     },
     {
@@ -15049,7 +15049,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 51280
+      "sales": 94000
      }
     },
     {
@@ -15094,7 +15094,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 55400
+      "sales": 117000
      }
     },
     {
@@ -15125,7 +15125,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 288000
+      "sales": 490000
      }
     },
     {
@@ -15230,7 +15230,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 408800
+      "sales": 793000
      },
      "weeks_at_1": 1
     },
@@ -15246,7 +15246,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 198920
+      "sales": 395000
      }
     },
     {
@@ -15261,7 +15261,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 111120
+      "sales": 237000
      }
     },
     {
@@ -15277,7 +15277,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1637720
+      "sales": 3325000
      }
     },
     {
@@ -15309,7 +15309,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 167120
+      "sales": 266000
      }
     },
     {
@@ -15340,7 +15340,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 143240
+      "sales": 288000
      }
     },
     {
@@ -15401,7 +15401,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 490240
+      "sales": 1031000
      }
     },
     {
@@ -15491,7 +15491,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1407440
+      "sales": 2904000
      },
      "weeks_at_1": 8
     }
@@ -15513,7 +15513,7 @@
       "sales": 20000
      },
      "totals": {
-      "sales": 71280
+      "sales": 114000
      }
     },
     {
@@ -15575,7 +15575,7 @@
       "sales": 10000
      },
      "totals": {
-      "sales": 502560
+      "sales": 731000
      }
     },
     {
@@ -15637,7 +15637,7 @@
       "sales": 7000
      },
      "totals": {
-      "sales": 415800
+      "sales": 800000
      },
      "weeks_at_1": 1
     },
@@ -15698,7 +15698,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 119440
+      "sales": 194000
      }
     },
     {
@@ -15743,7 +15743,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 291000
+      "sales": 493000
      }
     },
     {
@@ -15774,7 +15774,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 1639720
+      "sales": 3327000
      }
     },
     {
@@ -16029,7 +16029,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 97880
+      "sales": 187000
      }
     },
     {
@@ -16111,7 +16111,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 1645720
+      "sales": 3333000
      }
     },
     {
@@ -16277,7 +16277,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 504560
+      "sales": 733000
      }
     },
     {
@@ -16292,7 +16292,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 492240
+      "sales": 1033000
      }
     },
     {
@@ -16444,7 +16444,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 266240
+      "sales": 565000
      },
      "weeks_at_1": 1
     },
@@ -16536,7 +16536,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1408440
+      "sales": 2905000
      },
      "weeks_at_1": 8
     },
@@ -16710,7 +16710,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 173920
+      "sales": 276000
      }
     },
     {
@@ -16740,7 +16740,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 137360
+      "sales": 267000
      },
      "weeks_at_1": 1
     },
@@ -16756,7 +16756,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 98600
+      "sales": 198000
      }
     },
     {
@@ -16802,7 +16802,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 86480
+      "sales": 161000
      }
     },
     {
@@ -16817,7 +16817,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 82560
+      "sales": 149000
      }
     },
     {
@@ -16907,7 +16907,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 322680
+      "sales": 676000
      }
     },
     {
@@ -16954,7 +16954,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 1649720
+      "sales": 3337000
      }
     },
     {
@@ -16984,7 +16984,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 115120
+      "sales": 241000
      }
     },
     {
@@ -17000,7 +17000,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 507560
+      "sales": 736000
      }
     },
     {
@@ -17107,7 +17107,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 417800
+      "sales": 802000
      },
      "weeks_at_1": 1
     },
@@ -17123,7 +17123,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 293000
+      "sales": 495000
      }
     },
     {
@@ -17228,7 +17228,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 95000
+      "sales": 203000
      }
     },
     {
@@ -17243,7 +17243,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 83800
+      "sales": 147000
      }
     },
     {
@@ -17341,7 +17341,7 @@
       "sales": 15000
      },
      "totals": {
-      "sales": 188920
+      "sales": 291000
      }
     },
     {
@@ -17356,7 +17356,7 @@
       "sales": 14000
      },
      "totals": {
-      "sales": 336680
+      "sales": 690000
      }
     },
     {
@@ -17432,7 +17432,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 207920
+      "sales": 404000
      }
     },
     {
@@ -17613,7 +17613,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 146240
+      "sales": 304000
      }
     },
     {
@@ -17628,7 +17628,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 341280
+      "sales": 714000
      },
      "weeks_at_1": 1
     },
@@ -17645,7 +17645,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 509560
+      "sales": 738000
      }
     },
     {
@@ -17661,7 +17661,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 145240
+      "sales": 290000
      }
     },
     {
@@ -17737,7 +17737,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 294000
+      "sales": 496000
      }
     },
     {
@@ -17752,7 +17752,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 170880
+      "sales": 361000
      }
     },
     {
@@ -17798,7 +17798,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 1409440
+      "sales": 2906000
      },
      "weeks_at_1": 8
     }
@@ -17897,7 +17897,7 @@
       "sales": 16000
      },
      "totals": {
-      "sales": 149360
+      "sales": 300000
      }
     },
     {
@@ -17942,7 +17942,7 @@
       "sales": 14000
      },
      "totals": {
-      "sales": 280240
+      "sales": 579000
      },
      "weeks_at_1": 1
     },
@@ -17974,7 +17974,7 @@
       "sales": 11000
      },
      "totals": {
-      "sales": 520560
+      "sales": 749000
      }
     },
     {
@@ -18020,7 +18020,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 1658720
+      "sales": 3346000
      }
     },
     {
@@ -18125,7 +18125,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 347280
+      "sales": 720000
      },
      "weeks_at_1": 1
     },
@@ -18141,7 +18141,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 82440
+      "sales": 171000
      }
     },
     {
@@ -18171,7 +18171,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 423800
+      "sales": 808000
      },
      "weeks_at_1": 1
     },
@@ -18248,7 +18248,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 102600
+      "sales": 202000
      }
     },
     {
@@ -18263,7 +18263,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 496240
+      "sales": 1037000
      }
     },
     {
@@ -18308,7 +18308,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 99000
+      "sales": 207000
      }
     },
     {
@@ -18414,7 +18414,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 139360
+      "sales": 269000
      },
      "weeks_at_1": 1
     },
@@ -18490,7 +18490,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 338680
+      "sales": 692000
      }
     },
     {
@@ -18646,7 +18646,7 @@
       "sales": 13000
      },
      "totals": {
-      "sales": 117720
+      "sales": 229000
      }
     },
     {
@@ -18661,7 +18661,7 @@
       "sales": 12000
      },
      "totals": {
-      "sales": 306000
+      "sales": 508000
      }
     },
     {
@@ -18676,7 +18676,7 @@
       "sales": 10000
      },
      "totals": {
-      "sales": 348680
+      "sales": 702000
      }
     },
     {
@@ -18706,7 +18706,7 @@
       "sales": 9000
      },
      "totals": {
-      "sales": 135800
+      "sales": 280000
      }
     },
     {
@@ -18782,7 +18782,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 1664720
+      "sales": 3352000
      }
     },
     {
@@ -18828,7 +18828,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 253560
+      "sales": 536000
      }
     },
     {
@@ -18874,7 +18874,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 154360
+      "sales": 305000
      }
     },
     {
@@ -19129,7 +19129,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 88480
+      "sales": 163000
      }
     },
     {
@@ -19159,7 +19159,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 498240
+      "sales": 1039000
      }
     },
     {
@@ -19174,7 +19174,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 124760
+      "sales": 269000
      }
     },
     {
@@ -19311,7 +19311,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 348280
+      "sales": 721000
      },
      "weeks_at_1": 1
     },
@@ -19328,7 +19328,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 521560
+      "sales": 750000
      }
     }
    ]
@@ -19364,7 +19364,7 @@
       "sales": 29000
      },
      "totals": {
-      "sales": 183360
+      "sales": 334000
      }
     },
     {
@@ -19410,7 +19410,7 @@
       "sales": 15000
      },
      "totals": {
-      "sales": 203920
+      "sales": 306000
      }
     },
     {
@@ -19487,7 +19487,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 529560
+      "sales": 758000
      }
     },
     {
@@ -19502,7 +19502,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 431800
+      "sales": 816000
      },
      "weeks_at_1": 1
     },
@@ -19563,7 +19563,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 123120
+      "sales": 249000
      }
     },
     {
@@ -19579,7 +19579,7 @@
       "sales": 7000
      },
      "totals": {
-      "sales": 78280
+      "sales": 121000
      }
     },
     {
@@ -19685,7 +19685,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 1668720
+      "sales": 3356000
      }
     },
     {
@@ -19700,7 +19700,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 352280
+      "sales": 725000
      },
      "weeks_at_1": 1
     },
@@ -19731,7 +19731,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 502240
+      "sales": 1043000
      }
     },
     {
@@ -19761,7 +19761,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 123440
+      "sales": 198000
      }
     },
     {
@@ -19776,7 +19776,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 1413440
+      "sales": 2910000
      },
      "weeks_at_1": 8
     },
@@ -19944,7 +19944,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 209920
+      "sales": 406000
      }
     },
     {
@@ -20223,7 +20223,7 @@
       "sales": 15000
      },
      "totals": {
-      "sales": 1428440
+      "sales": 2925000
      },
      "weeks_at_1": 8
     },
@@ -20240,7 +20240,7 @@
       "sales": 13000
      },
      "totals": {
-      "sales": 542560
+      "sales": 771000
      }
     },
     {
@@ -20331,7 +20331,7 @@
       "sales": 8000
      },
      "totals": {
-      "sales": 178880
+      "sales": 369000
      }
     },
     {
@@ -20392,7 +20392,7 @@
       "sales": 6000
      },
      "totals": {
-      "sales": 189360
+      "sales": 340000
      }
     },
     {
@@ -20498,7 +20498,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 181200
+      "sales": 380000
      }
     },
     {
@@ -20514,7 +20514,7 @@
       "sales": 3000
      },
      "totals": {
-      "sales": 1671720
+      "sales": 3359000
      }
     },
     {
@@ -20605,7 +20605,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 169120
+      "sales": 268000
      }
     },
     {
@@ -20711,7 +20711,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 147240
+      "sales": 305000
      }
     },
     {
@@ -20817,7 +20817,7 @@
       "sales": 1000
      },
      "totals": {
-      "sales": 243000
+      "sales": 506000
      },
      "weeks_at_1": 1
     },
@@ -20930,7 +20930,7 @@
       "sales": 26000
      },
      "totals": {
-      "sales": 378280
+      "sales": 751000
      },
      "weeks_at_1": 1
     },
@@ -20976,7 +20976,7 @@
       "sales": 14000
      },
      "totals": {
-      "sales": 203360
+      "sales": 354000
      }
     },
     {
@@ -21006,7 +21006,7 @@
       "sales": 14000
      },
      "totals": {
-      "sales": 137440
+      "sales": 212000
      }
     },
     {
@@ -21022,7 +21022,7 @@
       "sales": 13000
      },
      "totals": {
-      "sales": 555560
+      "sales": 784000
      }
     },
     {
@@ -21202,7 +21202,7 @@
       "sales": 5000
      },
      "totals": {
-      "sales": 107600
+      "sales": 207000
      }
     },
     {
@@ -21248,7 +21248,7 @@
       "sales": 4000
      },
      "totals": {
-      "sales": 1675720
+      "sales": 3363000
      }
     },
     {
@@ -21564,7 +21564,7 @@
       "sales": 2000
      },
      "totals": {
-      "sales": 350680
+      "sales": 704000
      }
     },
     {
