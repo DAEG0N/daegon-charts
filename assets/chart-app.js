@@ -10,16 +10,14 @@ const DC_CREDIT=DC_PAGE.creditMode||'apple';
 const DC_SQUARE_ART=DC_PAGE.artistArt==='square-deezer';
 const DC_GHOST_WIDE=DC_PAGE.chartImageGhost==='wide';
 const SHEET='https://docs.google.com/spreadsheets/d/1t6_7SOlspmNYrXq8PSfJ74frIdrWwQBFITQ3bQmRzeg/export?format=csv&gid=';
-const HIST='https://docs.google.com/spreadsheets/d/1BUo5KNCtoWAMpezDYwv80MY9njOUyuJJRPQbmPbCZH4/gviz/tq?tq=select%20*&tqx=out:csv&gid=';
-const HIST_SONGS='https://docs.google.com/spreadsheets/d/1BUo5KNCtoWAMpezDYwv80MY9njOUyuJJRPQbmPbCZH4/gviz/tq?tq=select%20A,B,C,D,E,F,G,H,I,J&tqx=out:csv&gid=';
 const SUPABASE_URL='https://kvnzhuwmgadqicixbzvb.supabase.co';
 const SUPABASE_KEY='sb_publishable_h5gDNPl6krj8av3fJnVMbw_QiHf1P01';
 const SUPABASE_ANON_JWT='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imt2bnpodXdtZ2FkcWljaXhienZiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODkzMDYxNTYsImV4cCI6MjEwNDg4MjE1Nn0.7e6Fa7sCTUI9mqjNXhY7fXlp1EdATk2qSbSEVb9a4ss';
 
 const charts={
-  songs:{id:'songs',title:'Daegon 100',kind:'song',url:SHEET+'904867620',secondaryUrl:HIST_SONGS+'1011796371'},
-  artists:{id:'artists',title:'Artist 50',kind:'artist',url:SHEET+'1568177610',secondaryUrl:HIST+'1959135946'},
-  albums:{id:'albums',title:'Top 100 Albums',kind:'album',url:SHEET+'1940039611',secondaryUrl:HIST+'765580865'},
+  songs:{id:'songs',title:'Daegon 100',kind:'song',url:SHEET+'904867620'},
+  artists:{id:'artists',title:'Artist 50',kind:'artist',url:SHEET+'1568177610'},
+  albums:{id:'albums',title:'Top 100 Albums',kind:'album',url:SHEET+'1940039611'},
   radioSongs:{id:'radioSongs',title:'Radio Songs',kind:'song',url:SHEET+'1681272096'},
   topStreamingAlbums:{id:'topStreamingAlbums',title:'Top Streaming Albums',kind:'album',url:SHEET+'1028545573'},
   topAlbumSales:{id:'topAlbumSales',title:'Top Album Sales',kind:'album',url:SHEET+'1111633725'},
@@ -28,8 +26,8 @@ const charts={
   topMusicVideos:{id:'topMusicVideos',title:'Top Music Videos',kind:'song',staticOnly:true}
 };
 const SITE_ORIGIN='https://daegoncharts.com.br';
-// Both modern and historical weekly archives are published as static JSON on GitHub Pages.
-const PUBLIC_CHART_START='2000-01-01';
+// The public weekly archive starts with the first Last.fm-era chart.
+const PUBLIC_CHART_START='2017-06-24';
 const MODERN_CHART_START='2017-06-24';
 // Retained for the portal's legacy optional credit-enrichment guard, not used by the chart archive.
 const PUBLIC_HISTORICAL_SUPABASE_ENABLED=false;
@@ -523,44 +521,6 @@ function computeDiffs(dates,entriesByDate){
     }
   }
 }
-// Historical snapshots contain the original archived rows, without recalculating the chart data.
-const historicalArchiveJobs=new Map();
-let historicalManifestJob=null;
-function loadHistoricalManifest(){
-  if(!historicalManifestJob){
-    historicalManifestJob=staticJson('/data/charts/historical/manifest.json');
-    historicalManifestJob.catch(()=>{historicalManifestJob=null});
-  }
-  return historicalManifestJob;
-}
-function loadHistoricalArchive(chartId){
-  if(!charts[chartId]?.secondaryUrl)return Promise.resolve({});
-  if(historicalArchiveJobs.has(chartId))return historicalArchiveJobs.get(chartId);
-  const job=(async()=>{
-    const manifest=await loadHistoricalManifest();
-    const files=manifest?.charts?.[chartId]?.files;
-    if(!Array.isArray(files)||files.length!==18)throw new Error('Historical archive manifest incomplete');
-    const parts=await Promise.all(files.map(async file=>{
-      const payload=await staticJson('/data/charts/historical/'+chartId+'/'+file.year+'.json');
-      if(payload?.format!=='daegon-historical/v1'||payload.chartId!==chartId||payload.year!==file.year||!Array.isArray(payload.weeks)||payload.weeks.length!==file.weeks)throw new Error('Invalid historical year '+file.year);
-      const result={};let entries=0;
-      for(const week of payload.weeks){
-        if(!week.date||week.date<PUBLIC_CHART_START||week.date>=MODERN_CHART_START||!Array.isArray(week.entries)||result[week.date])throw new Error('Invalid historical week '+week.date);
-        result[week.date]=week.entries.map(e=>({...e})).sort((a,b)=>a.position-b.position);
-        entries+=week.entries.length;
-      }
-      if(entries!==file.entries)throw new Error('Historical entries incomplete: '+file.year);
-      return result;
-    }));
-    const merged=Object.assign({},...parts);
-    if(Object.keys(merged).length!==manifest.charts[chartId].weeks)throw new Error('Historical archive incomplete');
-    return merged;
-  })();
-  historicalArchiveJobs.set(chartId,job);
-  job.catch(()=>{if(historicalArchiveJobs.get(chartId)===job)historicalArchiveJobs.delete(chartId)});
-  return job;
-}
-
 // Static chart data (data/charts) is the primary weekly source. The sheet
 // remains a safe fallback when static data is missing or stale. Partial
 // loads fetch only the latest published year (or only the generated latest
@@ -687,19 +647,14 @@ async function loadStaticWeekly(chartId,{partial=false,latestOnly=false}={}){
   const latestYear=Number(asOf.slice(0,4));
   const firstYear=STATIC_FIRST_YEAR[chartId]||2017;
   const years=partial?[latestYear]:Array.from({length:latestYear-firstYear+1},(_,i)=>firstYear+i);
-  const [parts,historical]=await Promise.all([
-    Promise.all(years.map(year=>loadStaticYear(chartId,year))),
-    partial?Promise.resolve({}):loadHistoricalArchive(chartId)
-  ]);
-  const entriesByDate=Object.assign({},historical,...parts);
+  const parts=await Promise.all(years.map(year=>loadStaticYear(chartId,year)));
+  const entriesByDate=Object.assign({},...parts);
   await mergeGeneratedWeek(chartId,entriesByDate,asOf);
   for(const d of Object.keys(entriesByDate))if(d<PUBLIC_CHART_START)delete entriesByDate[d];
   const dates=Object.keys(entriesByDate).sort();
   if(!dates.length||(!cfg.staticOnly&&dates[dates.length-1]<asOf))throw new Error('Static chart data is stale');
   if(!partial){
-    // Keep the original modern-era opening week and historical-era calculations independent.
-    computeDiffs(dates.filter(d=>d<MODERN_CHART_START),entriesByDate);
-    computeDiffs(dates.filter(d=>d>=MODERN_CHART_START),entriesByDate);
+    computeDiffs(dates,entriesByDate);
   }
   return {chartId,title:cfg.title,kind:cfg.kind,dates,entriesByDate,partial,static:true};
 }
@@ -729,17 +684,8 @@ function loadWeekly(chartId,opts={}){
 }
 async function loadWeeklyUncached(chartId){
   const cfg=charts[chartId];
-  const primaryPromise=fetchRows(cfg.url);
-  const secondaryPromise=loadHistoricalArchive(chartId);
-  const [primaryRows,secondaryEntries]=await Promise.all([primaryPromise,secondaryPromise]);
+  const primaryRows=await fetchRows(cfg.url);
   const entriesByDate=parseSheet(primaryRows,cfg);
-  if(secondaryEntries){
-    for(const [d,list] of Object.entries(secondaryEntries)){
-      if(!Array.isArray(list))continue;
-      if(DC_MODERN&&d<MODERN_CHART_START)entriesByDate[d]=list.map(e=>({...e}));
-      else (entriesByDate[d]??=[]).push(...list.map(e=>({...e})));
-    }
-  }
   if(DC_MODERN)for(const d of Object.keys(entriesByDate)){
     if(d<PUBLIC_CHART_START)delete entriesByDate[d];
   }
@@ -751,9 +697,9 @@ async function loadWeeklyUncached(chartId){
       const k=itemKey(e),existing=byKey.get(k);
       if(!existing){byKey.set(k,e);dedup.push(e)}
       else{
-        // Historical Supabase rows can carry enrichment fields (notably album)
-        // that are absent from the primary sheet row. Preserve them while
-        // keeping the strongest chart position as the authoritative row.
+        // Duplicate sheet rows can carry enrichment fields (notably album)
+        // absent from another row. Preserve them while keeping the
+        // strongest chart position as the authoritative row.
         const winner=e.position<existing.position?e:existing;
         const donor=e.position<existing.position?existing:e;
         for(const field of ['album','certification','totalUnits','totalStreams','totalSales']){
@@ -767,10 +713,9 @@ async function loadWeeklyUncached(chartId){
     }
     entriesByDate[d]=dedup.sort((a,b)=>a.position-b.position);
   }
-  if(cfg.secondaryUrl){
+  if(['songs','artists','albums'].includes(chartId)){
     const running=new Map(),prevPos=new Map();
     for(const d of dates){
-      if(DC_MODERN&&d<MODERN_CHART_START)continue;
       for(const e of entriesByDate[d]){
         e.position=toInt(e.position);e.peak=toInt(e.peak);e.weeks=toInt(e.weeks);e.weeksAt1=toInt(e.weeksAt1);
         e.name=String(e.name||'').trim();e.artist=String(e.artist||'').trim();
@@ -785,13 +730,12 @@ async function loadWeeklyUncached(chartId){
       prevPos.clear();for(const e of entriesByDate[d])prevPos.set(itemKey(e),e.position);
     }
   }
-  if(DC_MODERN){computeDiffs(dates.filter(d=>d<MODERN_CHART_START),entriesByDate);computeDiffs(dates.filter(d=>d>=MODERN_CHART_START),entriesByDate)}
-  else computeDiffs(dates,entriesByDate);
+  computeDiffs(dates,entriesByDate);
   const data={chartId,title:cfg.title,kind:cfg.kind,dates,entriesByDate};
   state.cache.set(chartId,data);return data;
 }
 
-function visibleCharts(date){return date&&date<MODERN_CHART_START?['songs','artists','albums']:weeklyIds}
+function visibleCharts(date){return weeklyIds}
 function renderNav(){
   const ids=visibleCharts(state.date);
 

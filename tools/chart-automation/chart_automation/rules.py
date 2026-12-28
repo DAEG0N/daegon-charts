@@ -19,9 +19,8 @@ Rules (About page + calibration against the published weeks of 2026):
   from album names before keying, Singles stay out, pre-release plays
   become pre-sale Sales only in the first post-release week, and
   Units = Sales + floor(Streaming/2) in sheet scale.
-- Pre-Last.fm guard: weeks before the Last.fm era are the reconstructed
-  historical archive (01/01/2000-17/06/2017, in data/charts/historical/)
-  and are never collected, generated or counted by this automation.
+- Pre-Last.fm guard: weeks before the Last.fm era are not part of the
+  public archive and are never collected, generated or counted.
   The Last.fm era starts with the chart dated 24/06/2017, whose tracking
   week opens Friday 16/06/2017. No --force overrides this.
 """
@@ -40,8 +39,8 @@ AUDIENCE_DECAY = 0.90
 AUDIENCE_PER_SPIN_M = 1.0  # spins*10 in 100k units == spins*1M
 AUDIENCE_CAP_M = 100.0
 
-# Pre-Last.fm guard (see module docstring): the reconstructed archive
-# ends 17/06/2017; the first Last.fm-era chart is dated 24/06/2017 and
+# Pre-Last.fm guard (see module docstring): the first Last.fm-era
+# chart is dated 24/06/2017 and
 # its tracking week opens Friday 16/06/2017 00:00 America/Maceio.
 LASTFM_ERA_FIRST_CHART_DATE = date(2017, 6, 24)
 LASTFM_ERA_TRACKING_START = date(2017, 6, 16)

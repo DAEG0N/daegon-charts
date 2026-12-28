@@ -15,7 +15,7 @@ A contagem de cada semana vai de sexta-feira 00:00 até quinta-feira 23:59, no f
 
 ## Guarda pré-Last.fm
 
-As semanas anteriores à era Last.fm são o arquivo histórico reconstruído de 01/01/2000 a 17/06/2017, em `data/charts/historical/`, e nunca são coletadas, geradas ou contadas por esta automação. A era Last.fm começa no chart datado de sábado, 24/06/2017, cuja contagem abre na sexta, 16/06/2017, às 00:00 (America/Maceio). O coletor corta qualquer janela nessa fronteira e recusa janela inteiramente anterior a ela, scrobble anterior à abertura nunca entra nos agregados, e o gerador e o building recusam chart datado antes de 24/06/2017, mesmo com `--force`.
+As semanas anteriores à era Last.fm não fazem parte do arquivo público e nunca são coletadas, geradas ou contadas por esta automação. A era Last.fm começa no chart datado de sábado, 24/06/2017, cuja contagem abre na sexta, 16/06/2017, às 00:00 (America/Maceio). O coletor corta qualquer janela nessa fronteira e recusa janela inteiramente anterior a ela, scrobble anterior à abertura nunca entra nos agregados, e o gerador e o building recusam chart datado antes de 24/06/2017, mesmo com `--force`.
 
 ## Como funciona
 
