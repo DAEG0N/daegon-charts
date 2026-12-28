@@ -1021,6 +1021,21 @@
     },
     {
      "rank": 2,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "sales": 45080
+     },
+     "last_week": 11,
+     "movement": "↑",
+     "totals": {
+      "sales": 99760
+     },
+     "peak": 2,
+     "weeks": 7
+    },
+    {
+     "rank": 3,
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -1034,21 +1049,6 @@
      "peak": 1,
      "weeks": 7,
      "weeks_at_1": 1
-    },
-    {
-     "rank": 3,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "sales": 32200
-     },
-     "last_week": 11,
-     "movement": "↑",
-     "totals": {
-      "sales": 86880
-     },
-     "peak": 3,
-     "weeks": 7
     },
     {
      "rank": 4,
@@ -1202,7 +1202,7 @@
      "metrics": {
       "sales": 61160
      },
-     "last_week": 2,
+     "last_week": 3,
      "movement": "↑",
      "totals": {
       "sales": 288800
@@ -1244,6 +1244,21 @@
     },
     {
      "rank": 4,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "sales": 26680
+     },
+     "last_week": 2,
+     "movement": "↓",
+     "totals": {
+      "sales": 126440
+     },
+     "peak": 2,
+     "weeks": 8
+    },
+    {
+     "rank": 5,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
@@ -1259,7 +1274,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 5,
+     "rank": 6,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -1273,21 +1288,6 @@
      "peak": 1,
      "weeks": 8,
      "weeks_at_1": 1
-    },
-    {
-     "rank": 6,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "sales": 18840
-     },
-     "last_week": 3,
-     "movement": "↓",
-     "totals": {
-      "sales": 105720
-     },
-     "peak": 3,
-     "weeks": 8
     },
     {
      "rank": 7,
@@ -1496,12 +1496,27 @@
     },
     {
      "rank": 9,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "sales": 13320
+     },
+     "last_week": 4,
+     "movement": "↓",
+     "totals": {
+      "sales": 139760
+     },
+     "peak": 2,
+     "weeks": 9
+    },
+    {
+     "rank": 10,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "sales": 12400
      },
-     "last_week": 5,
+     "last_week": 6,
      "movement": "↓",
      "totals": {
       "sales": 146600
@@ -1511,13 +1526,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 9200
      },
-     "last_week": 4,
+     "last_week": 5,
      "movement": "↓",
      "totals": {
       "sales": 106680
@@ -1525,21 +1540,6 @@
      "peak": 1,
      "weeks": 7,
      "weeks_at_1": 1
-    },
-    {
-     "rank": 11,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "sales": 9200
-     },
-     "last_week": 6,
-     "movement": "↓",
-     "totals": {
-      "sales": 114920
-     },
-     "peak": 3,
-     "weeks": 9
     },
     {
      "rank": 12,
@@ -1706,8 +1706,8 @@
      "metrics": {
       "sales": 7800
      },
-     "last_week": 9,
-     "movement": "0",
+     "last_week": 10,
+     "movement": "↑",
      "totals": {
       "sales": 154400
      },
@@ -1717,6 +1717,21 @@
     },
     {
      "rank": 10,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "sales": 6880
+     },
+     "last_week": 9,
+     "movement": "↓",
+     "totals": {
+      "sales": 146640
+     },
+     "peak": 2,
+     "weeks": 10
+    },
+    {
+     "rank": 11,
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
@@ -1731,7 +1746,7 @@
      "weeks": 3
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -1747,28 +1762,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 12,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "sales": 4600
-     },
-     "last_week": 11,
-     "movement": "↓",
-     "totals": {
-      "sales": 119520
-     },
-     "peak": 3,
-     "weeks": 10
-    },
-    {
      "rank": 13,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 110360
@@ -2014,12 +2014,27 @@
     },
     {
      "rank": 15,
+     "title": "Revival",
+     "artist": "Selena Gomez",
+     "metrics": {
+      "sales": 4120
+     },
+     "last_week": 10,
+     "movement": "↓",
+     "totals": {
+      "sales": 150760
+     },
+     "peak": 2,
+     "weeks": 11
+    },
+    {
+     "rank": 16,
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 61600
@@ -2028,28 +2043,13 @@
      "weeks": 4
     },
     {
-     "rank": 16,
-     "title": "Revival",
-     "artist": "Selena Gomez",
-     "metrics": {
-      "sales": 2760
-     },
-     "last_week": 12,
-     "movement": "↓",
-     "totals": {
-      "sales": 122280
-     },
-     "peak": 3,
-     "weeks": 11
-    },
-    {
      "rank": 17,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 161400
@@ -2158,21 +2158,6 @@
     },
     {
      "rank": 7,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "sales": 17480
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "sales": 17480
-     },
-     "peak": 7,
-     "weeks": 1
-    },
-    {
-     "rank": 8,
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -2187,7 +2172,7 @@
      "weeks": 9
     },
     {
-     "rank": 9,
+     "rank": 8,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -2203,7 +2188,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 10,
+     "rank": 9,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2218,7 +2203,7 @@
      "weeks": 7
     },
     {
-     "rank": 11,
+     "rank": 10,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -2233,7 +2218,7 @@
      "weeks": 7
     },
     {
-     "rank": 12,
+     "rank": 11,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -2248,7 +2233,7 @@
      "weeks": 2
     },
     {
-     "rank": 13,
+     "rank": 12,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -2264,7 +2249,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 14,
+     "rank": 13,
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
@@ -2279,14 +2264,14 @@
      "weeks": 4
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "sales": 2760
      },
      "last_week": 14,
-     "movement": "↓",
+     "movement": "0",
      "totals": {
       "sales": 161760
      },
@@ -2295,29 +2280,29 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 16,
+     "rank": 15,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
-      "sales": 1840
+      "sales": 2760
      },
-     "last_week": 16,
+     "last_week": 15,
      "movement": "0",
      "totals": {
-      "sales": 124120
+      "sales": 153520
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 12
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 15,
-     "movement": "↓",
+     "last_week": 16,
+     "movement": "0",
      "totals": {
       "sales": 63440
      },
@@ -2413,7 +2398,7 @@
      "metrics": {
       "sales": 48760
      },
-     "last_week": 12,
+     "last_week": 11,
      "movement": "↑",
      "totals": {
       "sales": 68520
@@ -2473,7 +2458,7 @@
      "metrics": {
       "sales": 23000
      },
-     "last_week": 8,
+     "last_week": 7,
      "movement": "↓",
      "totals": {
       "sales": 186680
@@ -2519,37 +2504,22 @@
      "metrics": {
       "sales": 13800
      },
-     "last_week": 16,
+     "last_week": 15,
      "movement": "↑",
      "totals": {
-      "sales": 137920
+      "sales": 167320
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 13
     },
     {
      "rank": 14,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "sales": 11040
-     },
-     "last_week": 7,
-     "movement": "↓",
-     "totals": {
-      "sales": 28520
-     },
-     "peak": 7,
-     "weeks": 2
-    },
-    {
-     "rank": 15,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 9200
      },
-     "last_week": 9,
+     "last_week": 8,
      "movement": "↓",
      "totals": {
       "sales": 186680
@@ -2559,7 +2529,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 16,
+     "rank": 15,
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2574,13 +2544,13 @@
      "weeks": 3
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 11,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 124200
@@ -2589,13 +2559,13 @@
      "weeks": 8
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 13,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 251080
@@ -2605,13 +2575,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 19,
+     "rank": 18,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 3200
      },
-     "last_week": 10,
+     "last_week": 9,
      "movement": "↓",
      "totals": {
       "sales": 100680
@@ -2620,13 +2590,13 @@
      "weeks": 8
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 15,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "sales": 163600
@@ -2748,21 +2718,6 @@
     },
     {
      "rank": 8,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "sales": 35880
-     },
-     "last_week": 14,
-     "movement": "↑",
-     "totals": {
-      "sales": 64400
-     },
-     "peak": 7,
-     "weeks": 3
-    },
-    {
-     "rank": 9,
      "title": "7/27",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -2778,14 +2733,14 @@
      "weeks_at_1": 4
     },
     {
-     "rank": 10,
+     "rank": 9,
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 28520
      },
      "last_week": 9,
-     "movement": "↓",
+     "movement": "0",
      "totals": {
       "sales": 117280
      },
@@ -2793,7 +2748,7 @@
      "weeks": 4
     },
     {
-     "rank": 11,
+     "rank": 10,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -2808,7 +2763,7 @@
      "weeks": 2
     },
     {
-     "rank": 12,
+     "rank": 11,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
@@ -2823,7 +2778,7 @@
      "weeks": 2
     },
     {
-     "rank": 13,
+     "rank": 12,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
@@ -2838,7 +2793,7 @@
      "weeks": 2
     },
     {
-     "rank": 14,
+     "rank": 13,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -2853,7 +2808,7 @@
      "weeks": 4
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -2868,7 +2823,7 @@
      "weeks": 2
     },
     {
-     "rank": 16,
+     "rank": 15,
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -2883,7 +2838,7 @@
      "weeks": 11
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -2898,13 +2853,13 @@
      "weeks": 6
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 7800
      },
-     "last_week": 15,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "sales": 194480
@@ -2914,7 +2869,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 19,
+     "rank": 18,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -2923,13 +2878,13 @@
      "last_week": 13,
      "movement": "↓",
      "totals": {
-      "sales": 145280
+      "sales": 174680
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 14
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2945,13 +2900,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 17,
+     "last_week": 16,
      "movement": "↓",
      "totals": {
       "sales": 126040
@@ -2960,13 +2915,13 @@
      "weeks": 9
     },
     {
-     "rank": 22,
+     "rank": 21,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 18,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "sales": 252920
@@ -2976,13 +2931,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 23,
+     "rank": 22,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 19,
+     "last_week": 18,
      "movement": "↓",
      "totals": {
       "sales": 102520
@@ -3018,7 +2973,7 @@
      "metrics": {
       "sales": 62080
      },
-     "last_week": 21,
+     "last_week": 20,
      "movement": "↑",
      "totals": {
       "sales": 188120
@@ -3033,7 +2988,7 @@
      "metrics": {
       "sales": 55200
      },
-     "last_week": 9,
+     "last_week": 8,
      "movement": "↑",
      "totals": {
       "sales": 686160
@@ -3109,7 +3064,7 @@
      "metrics": {
       "sales": 37720
      },
-     "last_week": 16,
+     "last_week": 15,
      "movement": "↑",
      "totals": {
       "sales": 237280
@@ -3134,21 +3089,6 @@
     },
     {
      "rank": 10,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "sales": 20240
-     },
-     "last_week": 8,
-     "movement": "↓",
-     "totals": {
-      "sales": 84640
-     },
-     "peak": 7,
-     "weeks": 4
-    },
-    {
-     "rank": 11,
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
@@ -3163,7 +3103,7 @@
      "weeks": 2
     },
     {
-     "rank": 12,
+     "rank": 11,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -3179,13 +3119,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 13,
+     "rank": 12,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
       "sales": 15640
      },
-     "last_week": 11,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 84160
@@ -3194,13 +3134,13 @@
      "weeks": 3
     },
     {
-     "rank": 14,
+     "rank": 13,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 15160
      },
-     "last_week": 18,
+     "last_week": 17,
      "movement": "↑",
      "totals": {
       "sales": 209640
@@ -3210,13 +3150,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 15,
+     "rank": 14,
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 14240
      },
-     "last_week": 10,
+     "last_week": 9,
      "movement": "↓",
      "totals": {
       "sales": 131520
@@ -3225,7 +3165,7 @@
      "weeks": 5
     },
     {
-     "rank": 16,
+     "rank": 15,
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
@@ -3240,13 +3180,13 @@
      "weeks": 5
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 7360
      },
-     "last_week": 14,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "sales": 92880
@@ -3255,13 +3195,13 @@
      "weeks": 5
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "sales": 7360
      },
-     "last_week": 12,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 90160
@@ -3270,13 +3210,13 @@
      "weeks": 3
     },
     {
-     "rank": 19,
+     "rank": 18,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
       "sales": 6440
      },
-     "last_week": 13,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 75880
@@ -3285,13 +3225,13 @@
      "weeks": 3
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 5960
      },
-     "last_week": 17,
+     "last_week": 16,
      "movement": "↓",
      "totals": {
       "sales": 150800
@@ -3300,13 +3240,13 @@
      "weeks": 7
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "sales": 5520
      },
-     "last_week": 15,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "sales": 68080
@@ -3315,28 +3255,28 @@
      "weeks": 3
     },
     {
-     "rank": 22,
+     "rank": 21,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 19,
+     "last_week": 18,
      "movement": "↓",
      "totals": {
-      "sales": 148960
+      "sales": 178360
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 15
     },
     {
-     "rank": 23,
+     "rank": 22,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 2760
      },
-     "last_week": 23,
+     "last_week": 22,
      "movement": "0",
      "totals": {
       "sales": 105280
@@ -3345,13 +3285,13 @@
      "weeks": 10
     },
     {
-     "rank": 24,
+     "rank": 23,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 20,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "sales": 227160
@@ -3449,12 +3389,12 @@
      "metrics": {
       "sales": 58880
      },
-     "last_week": 22,
+     "last_week": 21,
      "movement": "↑",
      "totals": {
-      "sales": 207840
+      "sales": 237240
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 16
     },
     {
@@ -3464,7 +3404,7 @@
      "metrics": {
       "sales": 40480
      },
-     "last_week": 21,
+     "last_week": 20,
      "movement": "↑",
      "totals": {
       "sales": 108560
@@ -3609,21 +3549,6 @@
     },
     {
      "rank": 17,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "sales": 11480
-     },
-     "last_week": 10,
-     "movement": "↓",
-     "totals": {
-      "sales": 96120
-     },
-     "peak": 7,
-     "weeks": 5
-    },
-    {
-     "rank": 18,
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
@@ -3638,13 +3563,13 @@
      "weeks": 3
     },
     {
-     "rank": 19,
+     "rank": 18,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "sales": 9640
      },
-     "last_week": 12,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 190240
@@ -3654,13 +3579,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 9200
      },
-     "last_week": 14,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "sales": 218840
@@ -3670,13 +3595,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 6440
      },
-     "last_week": 15,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "sales": 137960
@@ -3685,13 +3610,13 @@
      "weeks": 6
     },
     {
-     "rank": 22,
+     "rank": 21,
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
       "sales": 6440
      },
-     "last_week": 11,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 80960
@@ -3700,13 +3625,13 @@
      "weeks": 3
     },
     {
-     "rank": 23,
+     "rank": 22,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
       "sales": 6440
      },
-     "last_week": 13,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 90600
@@ -3715,13 +3640,13 @@
      "weeks": 4
     },
     {
-     "rank": 24,
+     "rank": 23,
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
       "sales": 5520
      },
-     "last_week": 16,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "sales": 36280
@@ -3730,13 +3655,13 @@
      "weeks": 6
     },
     {
-     "rank": 25,
+     "rank": 24,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 3200
      },
-     "last_week": 20,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "sales": 154000
@@ -3745,13 +3670,13 @@
      "weeks": 8
     },
     {
-     "rank": 26,
+     "rank": 25,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 17,
+     "last_week": 16,
      "movement": "↓",
      "totals": {
       "sales": 94720
@@ -3760,13 +3685,13 @@
      "weeks": 6
     },
     {
-     "rank": 27,
+     "rank": 26,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 18,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "sales": 92000
@@ -3775,13 +3700,13 @@
      "weeks": 4
     },
     {
-     "rank": 28,
+     "rank": 27,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 23,
+     "last_week": 22,
      "movement": "↓",
      "totals": {
       "sales": 107120
@@ -3881,9 +3806,9 @@
      "last_week": 6,
      "movement": "0",
      "totals": {
-      "sales": 241400
+      "sales": 270800
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 17
     },
     {
@@ -3923,7 +3848,7 @@
      "metrics": {
       "sales": 19760
      },
-     "last_week": 19,
+     "last_week": 18,
      "movement": "↑",
      "totals": {
       "sales": 210000
@@ -3954,7 +3879,7 @@
      "metrics": {
       "sales": 18840
      },
-     "last_week": 20,
+     "last_week": 19,
      "movement": "↑",
      "totals": {
       "sales": 237680
@@ -4115,21 +4040,6 @@
     },
     {
      "rank": 22,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "sales": 6880
-     },
-     "last_week": 17,
-     "movement": "↓",
-     "totals": {
-      "sales": 103000
-     },
-     "peak": 7,
-     "weeks": 6
-    },
-    {
-     "rank": 23,
      "title": "Made in the A.M.",
      "artist": "One Direction",
      "metrics": {
@@ -4144,13 +4054,13 @@
      "weeks": 8
     },
     {
-     "rank": 24,
+     "rank": 23,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
       "sales": 3200
      },
-     "last_week": 23,
+     "last_week": 22,
      "movement": "↓",
      "totals": {
       "sales": 93800
@@ -4159,13 +4069,13 @@
      "weeks": 5
     },
     {
-     "rank": 25,
+     "rank": 24,
      "title": "FOUR",
      "artist": "One Direction",
      "metrics": {
       "sales": 2760
      },
-     "last_week": 18,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "sales": 123240
@@ -4174,13 +4084,13 @@
      "weeks": 4
     },
     {
-     "rank": 26,
+     "rank": 25,
      "title": "All Your Fault: Pt. 1",
      "artist": "Bebe Rexha",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 21,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "sales": 139800
@@ -4189,13 +4099,13 @@
      "weeks": 7
     },
     {
-     "rank": 27,
+     "rank": 26,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 25,
+     "last_week": 24,
      "movement": "↓",
      "totals": {
       "sales": 155840
@@ -4310,9 +4220,9 @@
      "last_week": 6,
      "movement": "↓",
      "totals": {
-      "sales": 258400
+      "sales": 287800
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 18
     },
     {
@@ -4322,7 +4232,7 @@
      "metrics": {
       "sales": 16560
      },
-     "last_week": 24,
+     "last_week": 23,
      "movement": "↑",
      "totals": {
       "sales": 110360
@@ -4469,21 +4379,6 @@
     },
     {
      "rank": 18,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "sales": 4600
-     },
-     "last_week": 22,
-     "movement": "↑",
-     "totals": {
-      "sales": 107600
-     },
-     "peak": 7,
-     "weeks": 7
-    },
-    {
-     "rank": 19,
      "title": "A Year Without Rain",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -4498,14 +4393,14 @@
      "weeks": 3
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "sales": 4120
      },
      "last_week": 19,
-     "movement": "↓",
+     "movement": "0",
      "totals": {
       "sales": 122800
      },
@@ -4513,7 +4408,7 @@
      "weeks": 6
     },
     {
-     "rank": 21,
+     "rank": 20,
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
@@ -4528,7 +4423,7 @@
      "weeks": 3
     },
     {
-     "rank": 22,
+     "rank": 21,
      "title": "Up All Night",
      "artist": "One Direction",
      "metrics": {
@@ -4543,7 +4438,7 @@
      "weeks": 6
     },
     {
-     "rank": 23,
+     "rank": 22,
      "title": "When the Sun Goes Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -4632,7 +4527,7 @@
      "metrics": {
       "sales": 46440
      },
-     "last_week": 21,
+     "last_week": 20,
      "movement": "↑",
      "totals": {
       "sales": 102080
@@ -4711,9 +4606,9 @@
      "last_week": 7,
      "movement": "↓",
      "totals": {
-      "sales": 266680
+      "sales": 296080
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 19
     },
     {
@@ -4866,21 +4761,6 @@
      },
      "peak": 5,
      "weeks": 4
-    },
-    {
-     "rank": 21,
-     "title": "Dua Lipa",
-     "artist": "Dua Lipa",
-     "metrics": {
-      "sales": 1840
-     },
-     "last_week": 18,
-     "movement": "↓",
-     "totals": {
-      "sales": 109440
-     },
-     "peak": 7,
-     "weeks": 8
     }
    ]
   },
@@ -5036,9 +4916,9 @@
      "last_week": 10,
      "movement": "0",
      "totals": {
-      "sales": 271280
+      "sales": 300680
      },
-     "peak": 3,
+     "peak": 2,
      "weeks": 20
     },
     {
@@ -5189,21 +5069,6 @@
     },
     {
      "rank": 7,
-     "title": "hopeless fountain kingdom",
-     "artist": "Halsey",
-     "metrics": {
-      "sales": 16560
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "sales": 16560
-     },
-     "peak": 7,
-     "weeks": 1
-    },
-    {
-     "rank": 8,
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -5218,7 +5083,7 @@
      "weeks": 18
     },
     {
-     "rank": 9,
+     "rank": 8,
      "title": "Stars Dance",
      "artist": "Selena Gomez",
      "metrics": {
@@ -5233,14 +5098,14 @@
      "weeks": 6
     },
     {
-     "rank": 10,
+     "rank": 9,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
       "sales": 5040
      },
      "last_week": 9,
-     "movement": "↓",
+     "movement": "0",
      "totals": {
       "sales": 131480
      },
@@ -5248,7 +5113,7 @@
      "weeks": 9
     },
     {
-     "rank": 11,
+     "rank": 10,
      "title": "Chiquititas",
      "artist": "Chiquititas",
      "metrics": {
@@ -5263,7 +5128,7 @@
      "weeks": 7
     },
     {
-     "rank": 12,
+     "rank": 11,
      "title": "Sounds Good Feels Good",
      "artist": "5 Seconds of Summer",
      "metrics": {
@@ -5306,12 +5171,12 @@
       "sales": 94760
      },
      "last_week": null,
-     "movement": "RE",
+     "movement": "NEW",
      "totals": {
-      "sales": 204200
+      "sales": 94760
      },
      "peak": 2,
-     "weeks": 9
+     "weeks": 1
     },
     {
      "rank": 3,
@@ -5320,13 +5185,13 @@
      "metrics": {
       "sales": 74520
      },
-     "last_week": 7,
-     "movement": "↑",
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "sales": 91080
+      "sales": 74520
      },
      "peak": 3,
-     "weeks": 2
+     "weeks": 1
     },
     {
      "rank": 4,
@@ -5414,7 +5279,7 @@
      "metrics": {
       "sales": 7800
      },
-     "last_week": 8,
+     "last_week": 7,
      "movement": "↓",
      "totals": {
       "sales": 456120
@@ -5429,8 +5294,8 @@
      "metrics": {
       "sales": 2760
      },
-     "last_week": 10,
-     "movement": "0",
+     "last_week": 9,
+     "movement": "↓",
      "totals": {
       "sales": 134240
      },
@@ -5444,8 +5309,8 @@
      "metrics": {
       "sales": 1840
      },
-     "last_week": 11,
-     "movement": "0",
+     "last_week": 10,
+     "movement": "↓",
      "totals": {
       "sales": 52400
      },
@@ -5514,10 +5379,10 @@
      "last_week": 3,
      "movement": "↓",
      "totals": {
-      "sales": 152240
+      "sales": 135680
      },
      "peak": 3,
-     "weeks": 3
+     "weeks": 2
     },
     {
      "rank": 5,
@@ -5529,10 +5394,10 @@
      "last_week": 2,
      "movement": "↓",
      "totals": {
-      "sales": 257080
+      "sales": 147640
      },
      "peak": 2,
-     "weeks": 10
+     "weeks": 2
     },
     {
      "rank": 6,
@@ -5689,10 +5554,10 @@
      "last_week": 5,
      "movement": "0",
      "totals": {
-      "sales": 304000
+      "sales": 194560
      },
      "peak": 2,
-     "weeks": 11
+     "weeks": 3
     },
     {
      "rank": 6,
@@ -5704,10 +5569,10 @@
      "last_week": 4,
      "movement": "↓",
      "totals": {
-      "sales": 188560
+      "sales": 172000
      },
      "peak": 3,
-     "weeks": 4
+     "weeks": 3
     },
     {
      "rank": 7,
@@ -5784,13 +5649,13 @@
      "movement": "↑",
      "last_week": 5,
      "peak": 1,
-     "weeks": 12,
+     "weeks": 4,
      "weeks_at_1": 1,
      "metrics": {
       "sales": 119000
      },
      "totals": {
-      "sales": 423000
+      "sales": 313560
      }
     },
     {
@@ -5847,12 +5712,12 @@
      "movement": "↑",
      "last_week": 6,
      "peak": 3,
-     "weeks": 5,
+     "weeks": 4,
      "metrics": {
       "sales": 13000
      },
      "totals": {
-      "sales": 201560
+      "sales": 185000
      }
     },
     {
@@ -6094,8 +5959,7 @@
      },
      "totals": {
       "sales": 462240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 22,
@@ -6470,12 +6334,12 @@
      "movement": "↑",
      "last_week": 5,
      "peak": 2,
-     "weeks": 6,
+     "weeks": 5,
      "metrics": {
       "sales": 21000
      },
      "totals": {
-      "sales": 222560
+      "sales": 206000
      }
     },
     {
@@ -6818,13 +6682,13 @@
      "movement": "↓",
      "last_week": 1,
      "peak": 1,
-     "weeks": 13,
+     "weeks": 5,
      "weeks_at_1": 1,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 424000
+      "sales": 314560
      }
     },
     {
@@ -7037,12 +6901,12 @@
      "movement": "↓",
      "last_week": 2,
      "peak": 2,
-     "weeks": 7,
+     "weeks": 6,
      "metrics": {
       "sales": 13000
      },
      "totals": {
-      "sales": 235560
+      "sales": 219000
      }
     },
     {
@@ -7098,13 +6962,13 @@
      "movement": "↑",
      "last_week": 25,
      "peak": 1,
-     "weeks": 14,
+     "weeks": 6,
      "weeks_at_1": 1,
      "metrics": {
       "sales": 8000
      },
      "totals": {
-      "sales": 432000
+      "sales": 322560
      }
     },
     {
@@ -7288,8 +7152,7 @@
      },
      "totals": {
       "sales": 463240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 20,
@@ -7297,13 +7160,13 @@
      "artist": "Selena Gomez",
      "movement": "RE",
      "last_week": null,
-     "peak": 3,
+     "peak": 2,
      "weeks": 21,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 272280
+      "sales": 301680
      }
     },
     {
@@ -7348,13 +7211,13 @@
      "movement": "↑",
      "last_week": 7,
      "peak": 1,
-     "weeks": 15,
+     "weeks": 7,
      "weeks_at_1": 2,
      "metrics": {
       "sales": 27000
      },
      "totals": {
-      "sales": 459000
+      "sales": 349560
      }
     },
     {
@@ -7410,12 +7273,12 @@
      "movement": "↓",
      "last_week": 3,
      "peak": 2,
-     "weeks": 8,
+     "weeks": 7,
      "metrics": {
       "sales": 11000
      },
      "totals": {
-      "sales": 246560
+      "sales": 230000
      }
     },
     {
@@ -7565,13 +7428,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 20,
-     "peak": 3,
+     "peak": 2,
      "weeks": 22,
      "metrics": {
       "sales": 5000
      },
      "totals": {
-      "sales": 277280
+      "sales": 306680
      }
     },
     {
@@ -7856,13 +7719,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 16,
+     "weeks": 8,
      "weeks_at_1": 3,
      "metrics": {
       "sales": 39000
      },
      "totals": {
-      "sales": 498000
+      "sales": 388560
      }
     },
     {
@@ -7872,12 +7735,12 @@
      "movement": "↑",
      "last_week": 5,
      "peak": 2,
-     "weeks": 9,
+     "weeks": 8,
      "metrics": {
       "sales": 15000
      },
      "totals": {
-      "sales": 261560
+      "sales": 245000
      }
     },
     {
@@ -8002,8 +7865,7 @@
      },
      "totals": {
       "sales": 469240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 11,
@@ -8299,13 +8161,13 @@
      "artist": "Selena Gomez",
      "movement": "↓",
      "last_week": 15,
-     "peak": 3,
+     "peak": 2,
      "weeks": 23,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 278280
+      "sales": 307680
      }
     },
     {
@@ -8380,13 +8242,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 17,
+     "weeks": 9,
      "weeks_at_1": 4,
      "metrics": {
       "sales": 23000
      },
      "totals": {
-      "sales": 521000
+      "sales": 411560
      }
     },
     {
@@ -8396,12 +8258,12 @@
      "movement": "0",
      "last_week": 2,
      "peak": 2,
-     "weeks": 10,
+     "weeks": 9,
      "metrics": {
       "sales": 15000
      },
      "totals": {
-      "sales": 276560
+      "sales": 260000
      }
     },
     {
@@ -8571,8 +8433,7 @@
      },
      "totals": {
       "sales": 473240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 14,
@@ -8906,13 +8767,13 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 18,
+     "weeks": 10,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 24000
      },
      "totals": {
-      "sales": 545000
+      "sales": 435560
      }
     },
     {
@@ -9138,12 +8999,12 @@
      "movement": "↓",
      "last_week": 2,
      "peak": 2,
-     "weeks": 11,
+     "weeks": 10,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 278560
+      "sales": 262000
      }
     },
     {
@@ -9369,8 +9230,7 @@
      },
      "totals": {
       "sales": 474240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 32,
@@ -9491,13 +9351,13 @@
      "movement": "↓",
      "last_week": 1,
      "peak": 1,
-     "weeks": 19,
+     "weeks": 11,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 11000
      },
      "totals": {
-      "sales": 556000
+      "sales": 446560
      }
     },
     {
@@ -9634,8 +9494,7 @@
      },
      "totals": {
       "sales": 479240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 15,
@@ -9659,12 +9518,12 @@
      "movement": "0",
      "last_week": 16,
      "peak": 2,
-     "weeks": 12,
+     "weeks": 11,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 282560
+      "sales": 266000
      }
     },
     {
@@ -10344,13 +10203,13 @@
      "movement": "↓",
      "last_week": 5,
      "peak": 1,
-     "weeks": 20,
+     "weeks": 12,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 560000
+      "sales": 450560
      }
     },
     {
@@ -10375,12 +10234,12 @@
      "movement": "↑",
      "last_week": 16,
      "peak": 2,
-     "weeks": 13,
+     "weeks": 12,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 285560
+      "sales": 269000
      }
     },
     {
@@ -10411,8 +10270,7 @@
      },
      "totals": {
       "sales": 482240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 16,
@@ -10973,12 +10831,12 @@
      "movement": "↑",
      "last_week": 13,
      "peak": 2,
-     "weeks": 14,
+     "weeks": 13,
      "metrics": {
       "sales": 5000
      },
      "totals": {
-      "sales": 290560
+      "sales": 274000
      }
     },
     {
@@ -10988,13 +10846,13 @@
      "movement": "↑",
      "last_week": 11,
      "peak": 1,
-     "weeks": 21,
+     "weeks": 13,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 564000
+      "sales": 454560
      }
     },
     {
@@ -11485,12 +11343,12 @@
      "movement": "↑",
      "last_week": 7,
      "peak": 2,
-     "weeks": 15,
+     "weeks": 14,
      "metrics": {
       "sales": 5000
      },
      "totals": {
-      "sales": 295560
+      "sales": 279000
      }
     },
     {
@@ -11521,8 +11379,7 @@
      },
      "totals": {
       "sales": 133360
-     },
-     "weeks_at_1": 2
+     }
     },
     {
      "rank": 8,
@@ -11704,13 +11561,13 @@
      "movement": "RE",
      "last_week": null,
      "peak": 1,
-     "weeks": 22,
+     "weeks": 14,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 8000
      },
      "totals": {
-      "sales": 572000
+      "sales": 462560
      }
     },
     {
@@ -11955,8 +11812,7 @@
      },
      "totals": {
       "sales": 484240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 21,
@@ -12087,12 +11943,12 @@
      "movement": "↓",
      "last_week": 5,
      "peak": 2,
-     "weeks": 16,
+     "weeks": 15,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 296560
+      "sales": 280000
      }
     },
     {
@@ -12274,13 +12130,13 @@
      "artist": "Selena Gomez",
      "movement": "RE",
      "last_week": null,
-     "peak": 3,
+     "peak": 2,
      "weeks": 24,
      "metrics": {
       "sales": 4000
      },
      "totals": {
-      "sales": 282280
+      "sales": 311680
      }
     },
     {
@@ -12290,13 +12146,13 @@
      "movement": "↓",
      "last_week": 4,
      "peak": 1,
-     "weeks": 23,
+     "weeks": 15,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 575000
+      "sales": 465560
      }
     },
     {
@@ -12796,13 +12652,13 @@
      "movement": "↓",
      "last_week": 8,
      "peak": 1,
-     "weeks": 24,
+     "weeks": 16,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 578000
+      "sales": 468560
      }
     },
     {
@@ -13176,8 +13032,7 @@
      },
      "totals": {
       "sales": 487240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 8,
@@ -13201,13 +13056,13 @@
      "movement": "↑",
      "last_week": 16,
      "peak": 1,
-     "weeks": 25,
+     "weeks": 17,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 580000
+      "sales": 470560
      }
     },
     {
@@ -13248,12 +13103,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 2,
-     "weeks": 17,
+     "weeks": 16,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 298560
+      "sales": 282000
      }
     },
     {
@@ -13413,13 +13268,13 @@
      "artist": "Selena Gomez",
      "movement": "RE",
      "last_week": null,
-     "peak": 3,
+     "peak": 2,
      "weeks": 25,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 283280
+      "sales": 312680
      }
     },
     {
@@ -13543,13 +13398,13 @@
      "movement": "↑",
      "last_week": 9,
      "peak": 1,
-     "weeks": 26,
+     "weeks": 18,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 9000
      },
      "totals": {
-      "sales": 589000
+      "sales": 479560
      }
     },
     {
@@ -13667,12 +13522,12 @@
      "movement": "↓",
      "last_week": 12,
      "peak": 2,
-     "weeks": 18,
+     "weeks": 17,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 300560
+      "sales": 284000
      }
     },
     {
@@ -13681,13 +13536,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 23,
-     "peak": 3,
+     "peak": 2,
      "weeks": 26,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 285280
+      "sales": 314680
      }
     },
     {
@@ -13899,13 +13754,13 @@
      "movement": "↓",
      "last_week": 6,
      "peak": 1,
-     "weeks": 27,
+     "weeks": 19,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 6000
      },
      "totals": {
-      "sales": 595000
+      "sales": 485560
      }
     },
     {
@@ -14036,13 +13891,13 @@
      "artist": "Selena Gomez",
      "movement": "↓",
      "last_week": 15,
-     "peak": 3,
+     "peak": 2,
      "weeks": 27,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 288280
+      "sales": 317680
      }
     },
     {
@@ -14266,12 +14121,12 @@
      "movement": "↓",
      "last_week": 14,
      "peak": 2,
-     "weeks": 19,
+     "weeks": 18,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 301560
+      "sales": 285000
      }
     },
     {
@@ -14363,8 +14218,7 @@
      },
      "totals": {
       "sales": 488240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 40,
@@ -14789,13 +14643,13 @@
      "movement": "↓",
      "last_week": 9,
      "peak": 1,
-     "weeks": 28,
+     "weeks": 20,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 596000
+      "sales": 486560
      }
     },
     {
@@ -14901,8 +14755,7 @@
      },
      "totals": {
       "sales": 489240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 28,
@@ -15160,13 +15013,13 @@
      "movement": "↑",
      "last_week": 20,
      "peak": 1,
-     "weeks": 29,
+     "weeks": 21,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 6000
      },
      "totals": {
-      "sales": 602000
+      "sales": 492560
      }
     },
     {
@@ -15267,12 +15120,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 2,
-     "weeks": 20,
+     "weeks": 19,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 304560
+      "sales": 288000
      }
     },
     {
@@ -15549,8 +15402,7 @@
      },
      "totals": {
       "sales": 490240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 39,
@@ -15717,13 +15569,13 @@
      "movement": "↑",
      "last_week": 13,
      "peak": 1,
-     "weeks": 30,
+     "weeks": 22,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 10000
      },
      "totals": {
-      "sales": 612000
+      "sales": 502560
      }
     },
     {
@@ -15886,12 +15738,12 @@
      "movement": "↑",
      "last_week": 20,
      "peak": 2,
-     "weeks": 21,
+     "weeks": 20,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 307560
+      "sales": 291000
      }
     },
     {
@@ -16419,13 +16271,13 @@
      "movement": "↓",
      "last_week": 5,
      "peak": 1,
-     "weeks": 31,
+     "weeks": 23,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 614000
+      "sales": 504560
      }
     },
     {
@@ -16441,8 +16293,7 @@
      },
      "totals": {
       "sales": 492240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 16,
@@ -17050,13 +16901,13 @@
      "artist": "Selena Gomez",
      "movement": "RE",
      "last_week": null,
-     "peak": 3,
+     "peak": 2,
      "weeks": 28,
      "metrics": {
       "sales": 5000
      },
      "totals": {
-      "sales": 293280
+      "sales": 322680
      }
     },
     {
@@ -17143,13 +16994,13 @@
      "movement": "↓",
      "last_week": 14,
      "peak": 1,
-     "weeks": 32,
+     "weeks": 24,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 3000
      },
      "totals": {
-      "sales": 617000
+      "sales": 507560
      }
     },
     {
@@ -17267,12 +17118,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 2,
-     "weeks": 22,
+     "weeks": 21,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 309560
+      "sales": 293000
      }
     },
     {
@@ -17499,13 +17350,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 23,
-     "peak": 3,
+     "peak": 2,
      "weeks": 29,
      "metrics": {
       "sales": 14000
      },
      "totals": {
-      "sales": 307280
+      "sales": 336680
      }
     },
     {
@@ -17788,13 +17639,13 @@
      "movement": "↑",
      "last_week": 29,
      "peak": 1,
-     "weeks": 33,
+     "weeks": 25,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 619000
+      "sales": 509560
      }
     },
     {
@@ -17881,12 +17732,12 @@
      "movement": "↑",
      "last_week": 37,
      "peak": 2,
-     "weeks": 23,
+     "weeks": 22,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 310560
+      "sales": 294000
      }
     },
     {
@@ -18047,8 +17898,7 @@
      },
      "totals": {
       "sales": 149360
-     },
-     "weeks_at_1": 2
+     }
     },
     {
      "rank": 7,
@@ -18118,13 +17968,13 @@
      "movement": "↑",
      "last_week": 22,
      "peak": 1,
-     "weeks": 34,
+     "weeks": 26,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 11000
      },
      "totals": {
-      "sales": 630000
+      "sales": 520560
      }
     },
     {
@@ -18414,8 +18264,7 @@
      },
      "totals": {
       "sales": 496240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 31,
@@ -18635,13 +18484,13 @@
      "artist": "Selena Gomez",
      "movement": "↓",
      "last_week": 3,
-     "peak": 3,
+     "peak": 2,
      "weeks": 30,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 309280
+      "sales": 338680
      }
     },
     {
@@ -18807,12 +18656,12 @@
      "movement": "RE",
      "last_week": null,
      "peak": 2,
-     "weeks": 24,
+     "weeks": 23,
      "metrics": {
       "sales": 12000
      },
      "totals": {
-      "sales": 322560
+      "sales": 306000
      }
     },
     {
@@ -18821,13 +18670,13 @@
      "artist": "Selena Gomez",
      "movement": "↑",
      "last_week": 45,
-     "peak": 3,
+     "peak": 2,
      "weeks": 31,
      "metrics": {
       "sales": 10000
      },
      "totals": {
-      "sales": 319280
+      "sales": 348680
      }
     },
     {
@@ -19026,8 +18875,7 @@
      },
      "totals": {
       "sales": 154360
-     },
-     "weeks_at_1": 2
+     }
     },
     {
      "rank": 21,
@@ -19312,8 +19160,7 @@
      },
      "totals": {
       "sales": 498240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 40,
@@ -19475,13 +19322,13 @@
      "movement": "↓",
      "last_week": 11,
      "peak": 1,
-     "weeks": 35,
+     "weeks": 27,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 1000
      },
      "totals": {
-      "sales": 631000
+      "sales": 521560
      }
     }
    ]
@@ -19518,8 +19365,7 @@
      },
      "totals": {
       "sales": 183360
-     },
-     "weeks_at_1": 2
+     }
     },
     {
      "rank": 3,
@@ -19635,13 +19481,13 @@
      "movement": "↑",
      "last_week": 50,
      "peak": 1,
-     "weeks": 36,
+     "weeks": 28,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 8000
      },
      "totals": {
-      "sales": 639000
+      "sales": 529560
      }
     },
     {
@@ -19886,8 +19732,7 @@
      },
      "totals": {
       "sales": 502240
-     },
-     "weeks_at_1": 1
+     }
     },
     {
      "rank": 27,
@@ -20389,13 +20234,13 @@
      "movement": "↑",
      "last_week": 10,
      "peak": 1,
-     "weeks": 37,
+     "weeks": 29,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 13000
      },
      "totals": {
-      "sales": 652000
+      "sales": 542560
      }
     },
     {
@@ -20548,8 +20393,7 @@
      },
      "totals": {
       "sales": 189360
-     },
-     "weeks_at_1": 2
+     }
     },
     {
      "rank": 20,
@@ -21133,8 +20977,7 @@
      },
      "totals": {
       "sales": 203360
-     },
-     "weeks_at_1": 2
+     }
     },
     {
      "rank": 8,
@@ -21173,13 +21016,13 @@
      "movement": "↓",
      "last_week": 9,
      "peak": 1,
-     "weeks": 38,
+     "weeks": 30,
      "weeks_at_1": 5,
      "metrics": {
       "sales": 13000
      },
      "totals": {
-      "sales": 665000
+      "sales": 555560
      }
     },
     {
@@ -21715,13 +21558,13 @@
      "artist": "Selena Gomez",
      "movement": "RE",
      "last_week": null,
-     "peak": 3,
+     "peak": 2,
      "weeks": 32,
      "metrics": {
       "sales": 2000
      },
      "totals": {
-      "sales": 321280
+      "sales": 350680
      }
     },
     {
