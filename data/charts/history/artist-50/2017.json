@@ -1962,12 +1962,12 @@
     {
      "rank": 1,
      "artist": "Fifth Harmony",
-     "points": 100.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 10.0
      },
+     "points": 100.0,
      "last_week": 1,
      "movement": "0",
      "totals": {
@@ -1980,12 +1980,12 @@
     {
      "rank": 2,
      "artist": "Ariana Grande",
-     "points": 32.8,
      "metrics": {
       "songs_points": 12.6,
       "albums_points": 18.1,
       "radio_points": 2.0
      },
+     "points": 32.8,
      "last_week": 9,
      "movement": "▲",
      "totals": {
@@ -1997,12 +1997,12 @@
     {
      "rank": 3,
      "artist": "Justin Bieber",
-     "points": 21.2,
      "metrics": {
       "songs_points": 11.9,
       "albums_points": 5.6,
       "radio_points": 3.7
      },
+     "points": 21.2,
      "last_week": 2,
      "movement": "▼",
      "totals": {
@@ -2015,12 +2015,12 @@
     {
      "rank": 4,
      "artist": "Selena Gomez",
-     "points": 18.3,
      "metrics": {
       "songs_points": 9.4,
       "albums_points": 7.5,
       "radio_points": 1.4
      },
+     "points": 18.3,
      "last_week": 4,
      "movement": "0",
      "totals": {
@@ -2032,12 +2032,12 @@
     {
      "rank": 5,
      "artist": "Demi Lovato",
-     "points": 18.0,
      "metrics": {
       "songs_points": 6.1,
       "albums_points": 10.8,
       "radio_points": 1.1
      },
+     "points": 18.0,
      "last_week": 3,
      "movement": "▼",
      "totals": {
@@ -2049,12 +2049,12 @@
     {
      "rank": 6,
      "artist": "Little Mix",
-     "points": 15.9,
      "metrics": {
       "songs_points": 8.8,
       "albums_points": 5.1,
       "radio_points": 2.0
      },
+     "points": 15.9,
      "last_week": 11,
      "movement": "▲",
      "totals": {
@@ -2066,12 +2066,12 @@
     {
      "rank": 7,
      "artist": "Pabllo Vittar",
-     "points": 13.9,
      "metrics": {
       "songs_points": 4.5,
       "albums_points": 8.9,
       "radio_points": 0.5
      },
+     "points": 13.9,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -2083,12 +2083,12 @@
     {
      "rank": 8,
      "artist": "5 Seconds of Summer",
-     "points": 13.6,
      "metrics": {
       "songs_points": 8.6,
       "albums_points": 3.8,
       "radio_points": 1.2
      },
+     "points": 13.6,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -2100,12 +2100,12 @@
     {
      "rank": 9,
      "artist": "Ty Dolla $ign",
-     "points": 12.4,
      "metrics": {
       "songs_points": 10.9,
       "albums_points": 0.0,
       "radio_points": 1.5
      },
+     "points": 12.4,
      "last_week": 12,
      "movement": "▲",
      "totals": {
@@ -2117,12 +2117,12 @@
     {
      "rank": 10,
      "artist": "Charlie Puth",
-     "points": 11.9,
      "metrics": {
       "songs_points": 8.0,
       "albums_points": 2.6,
       "radio_points": 1.3
      },
+     "points": 11.9,
      "last_week": 10,
      "movement": "0",
      "totals": {
@@ -2134,12 +2134,12 @@
     {
      "rank": 11,
      "artist": "Fetty Wap",
-     "points": 7.0,
      "metrics": {
       "songs_points": 6.1,
       "albums_points": 0.0,
       "radio_points": 0.9
      },
+     "points": 7.0,
      "last_week": 15,
      "movement": "▲",
      "totals": {
@@ -2151,12 +2151,12 @@
     {
      "rank": 12,
      "artist": "Camila Cabello",
-     "points": 6.0,
      "metrics": {
       "songs_points": 4.4,
       "albums_points": 0.0,
       "radio_points": 1.6
      },
+     "points": 6.0,
      "last_week": 7,
      "movement": "▼",
      "totals": {
@@ -2168,12 +2168,12 @@
     {
      "rank": 13,
      "artist": "mgk",
-     "points": 6.0,
      "metrics": {
       "songs_points": 4.4,
       "albums_points": 0.0,
       "radio_points": 1.6
      },
+     "points": 6.0,
      "last_week": 8,
      "movement": "▼",
      "totals": {
@@ -2185,12 +2185,12 @@
     {
      "rank": 14,
      "artist": "Lana Del Rey",
-     "points": 4.7,
      "metrics": {
       "songs_points": 4.2,
       "albums_points": 0.0,
       "radio_points": 0.6
      },
+     "points": 4.7,
      "last_week": 16,
      "movement": "▲",
      "totals": {
@@ -2202,12 +2202,12 @@
     {
      "rank": 15,
      "artist": "A$AP Rocky",
-     "points": 3.0,
      "metrics": {
       "songs_points": 2.6,
       "albums_points": 0.0,
       "radio_points": 0.4
      },
+     "points": 3.0,
      "last_week": 17,
      "movement": "▲",
      "totals": {
@@ -2219,12 +2219,12 @@
     {
      "rank": 16,
      "artist": "Melanie Martinez",
-     "points": 2.3,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 2.3,
       "radio_points": 0.0
      },
+     "points": 2.3,
      "last_week": 5,
      "movement": "▼",
      "totals": {
@@ -2236,12 +2236,12 @@
     {
      "rank": 17,
      "artist": "Rouge",
-     "points": 1.5,
      "metrics": {
       "songs_points": 1.3,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.5,
      "last_week": 18,
      "movement": "▲",
      "totals": {
@@ -2253,12 +2253,12 @@
     {
      "rank": 18,
      "artist": "The Pussycat Dolls",
-     "points": 1.4,
      "metrics": {
       "songs_points": 1.2,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.4,
      "last_week": 19,
      "movement": "▲",
      "totals": {
@@ -2270,12 +2270,12 @@
     {
      "rank": 19,
      "artist": "Beyoncé",
-     "points": 1.3,
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.3,
      "last_week": 20,
      "movement": "▲",
      "totals": {
@@ -2287,12 +2287,12 @@
     {
      "rank": 20,
      "artist": "Troye Sivan",
-     "points": 1.2,
      "metrics": {
       "songs_points": 1.0,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.2,
      "last_week": 21,
      "movement": "▲",
      "totals": {
@@ -2304,12 +2304,12 @@
     {
      "rank": 21,
      "artist": "Gym Class Heroes",
-     "points": 0.9,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.9,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -2321,12 +2321,12 @@
     {
      "rank": 22,
      "artist": "One Direction",
-     "points": 0.8,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 0.8,
      "last_week": 13,
      "movement": "▼",
      "totals": {
@@ -2338,12 +2338,12 @@
     {
      "rank": 23,
      "artist": "Adam Levine",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.5,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -2355,12 +2355,12 @@
     {
      "rank": 24,
      "artist": "Nicki Minaj",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.5,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -2371,111 +2371,105 @@
     },
     {
      "rank": 25,
-     "artist": "Fifth Harmony",
-     "points": 0.0,
+     "artist": "Diplo",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
-     "last_week": 1,
-     "movement": "▼",
+     "points": 0.0,
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "points": 774.8
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 9,
-     "weeks_at_1": 7
+     "peak": 25,
+     "weeks": 1
     },
     {
      "rank": 26,
-     "artist": "Fifth Harmony",
-     "points": 0.0,
+     "artist": "DJ Gorky",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
-     "last_week": 1,
-     "movement": "▼",
+     "points": 0.0,
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "points": 774.8
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 10,
-     "weeks_at_1": 7
+     "peak": 26,
+     "weeks": 1
     },
     {
      "rank": 27,
-     "artist": "Fifth Harmony",
-     "points": 0.0,
+     "artist": "Laura Taylor",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
-     "last_week": 1,
-     "movement": "▼",
+     "points": 0.0,
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "points": 774.8
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 11,
-     "weeks_at_1": 7
+     "peak": 27,
+     "weeks": 1
     },
     {
      "rank": 28,
-     "artist": "Fifth Harmony",
-     "points": 0.0,
+     "artist": "Lia Clark",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
-     "last_week": 1,
-     "movement": "▼",
+     "points": 0.0,
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "points": 774.8
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 12,
-     "weeks_at_1": 7
+     "peak": 28,
+     "weeks": 1
     },
     {
      "rank": 29,
-     "artist": "Fifth Harmony",
-     "points": 0.0,
+     "artist": "Mateus Carrilho",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
-     "last_week": 1,
-     "movement": "▼",
+     "points": 0.0,
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "points": 774.8
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 13,
-     "weeks_at_1": 7
+     "peak": 29,
+     "weeks": 1
     },
     {
      "rank": 30,
-     "artist": "Fifth Harmony",
-     "points": 0.0,
+     "artist": "Rico Dalasam",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
-     "last_week": 1,
-     "movement": "▼",
+     "points": 0.0,
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "points": 774.8
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 14,
-     "weeks_at_1": 7
+     "peak": 30,
+     "weeks": 1
     }
    ]
   },
@@ -2485,30 +2479,30 @@
     {
      "rank": 1,
      "artist": "Fifth Harmony",
-     "points": 100.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 10.0
      },
-     "last_week": 30,
-     "movement": "▲",
+     "points": 100.0,
+     "last_week": 1,
+     "movement": "0",
      "totals": {
       "points": 874.8
      },
      "peak": 1,
-     "weeks": 15,
+     "weeks": 9,
      "weeks_at_1": 8
     },
     {
      "rank": 2,
      "artist": "Justin Bieber",
-     "points": 31.8,
      "metrics": {
-      "songs_points": 17.7,
+      "songs_points": 17.8,
       "albums_points": 9.6,
       "radio_points": 4.4
      },
+     "points": 31.8,
      "last_week": 3,
      "movement": "▲",
      "totals": {
@@ -2521,12 +2515,12 @@
     {
      "rank": 3,
      "artist": "Charlie Puth",
-     "points": 25.8,
      "metrics": {
       "songs_points": 8.7,
       "albums_points": 15.9,
       "radio_points": 1.2
      },
+     "points": 25.8,
      "last_week": 10,
      "movement": "▲",
      "totals": {
@@ -2538,12 +2532,12 @@
     {
      "rank": 4,
      "artist": "Demi Lovato",
-     "points": 25.4,
      "metrics": {
       "songs_points": 7.6,
       "albums_points": 16.7,
       "radio_points": 1.1
      },
+     "points": 25.4,
      "last_week": 5,
      "movement": "▲",
      "totals": {
@@ -2555,12 +2549,12 @@
     {
      "rank": 5,
      "artist": "Selena Gomez",
-     "points": 14.4,
      "metrics": {
       "songs_points": 9.1,
       "albums_points": 4.0,
       "radio_points": 1.3
      },
+     "points": 14.4,
      "last_week": 4,
      "movement": "▼",
      "totals": {
@@ -2572,12 +2566,12 @@
     {
      "rank": 6,
      "artist": "Little Mix",
-     "points": 10.7,
      "metrics": {
       "songs_points": 6.6,
       "albums_points": 2.7,
       "radio_points": 1.4
      },
+     "points": 10.7,
      "last_week": 6,
      "movement": "0",
      "totals": {
@@ -2589,12 +2583,12 @@
     {
      "rank": 7,
      "artist": "Ariana Grande",
-     "points": 10.3,
      "metrics": {
       "songs_points": 4.1,
       "albums_points": 5.4,
       "radio_points": 0.9
      },
+     "points": 10.3,
      "last_week": 2,
      "movement": "▼",
      "totals": {
@@ -2606,12 +2600,12 @@
     {
      "rank": 8,
      "artist": "Camila Cabello",
-     "points": 10.3,
      "metrics": {
       "songs_points": 8.2,
       "albums_points": 0.0,
       "radio_points": 2.2
      },
+     "points": 10.3,
      "last_week": 12,
      "movement": "▲",
      "totals": {
@@ -2623,12 +2617,12 @@
     {
      "rank": 9,
      "artist": "mgk",
-     "points": 10.3,
      "metrics": {
       "songs_points": 8.2,
       "albums_points": 0.0,
       "radio_points": 2.2
      },
+     "points": 10.3,
      "last_week": 13,
      "movement": "▲",
      "totals": {
@@ -2640,12 +2634,12 @@
     {
      "rank": 10,
      "artist": "Ty Dolla $ign",
-     "points": 9.9,
      "metrics": {
       "songs_points": 8.5,
       "albums_points": 0.0,
       "radio_points": 1.4
      },
+     "points": 9.9,
      "last_week": 9,
      "movement": "▼",
      "totals": {
@@ -2657,12 +2651,12 @@
     {
      "rank": 11,
      "artist": "Glee Cast",
-     "points": 9.1,
      "metrics": {
       "songs_points": 1.5,
       "albums_points": 7.4,
       "radio_points": 0.1
      },
+     "points": 9.1,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -2674,12 +2668,12 @@
     {
      "rank": 12,
      "artist": "Pabllo Vittar",
-     "points": 8.6,
      "metrics": {
       "songs_points": 4.6,
       "albums_points": 3.4,
       "radio_points": 0.6
      },
+     "points": 8.6,
      "last_week": 7,
      "movement": "▼",
      "totals": {
@@ -2691,12 +2685,12 @@
     {
      "rank": 13,
      "artist": "Fetty Wap",
-     "points": 7.2,
      "metrics": {
       "songs_points": 6.4,
       "albums_points": 0.0,
       "radio_points": 0.9
      },
+     "points": 7.2,
      "last_week": 11,
      "movement": "▼",
      "totals": {
@@ -2708,12 +2702,12 @@
     {
      "rank": 14,
      "artist": "ZAYN",
-     "points": 5.6,
      "metrics": {
       "songs_points": 3.5,
       "albums_points": 1.7,
       "radio_points": 0.4
      },
+     "points": 5.6,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -2725,12 +2719,12 @@
     {
      "rank": 15,
      "artist": "5 Seconds of Summer",
-     "points": 2.8,
      "metrics": {
       "songs_points": 1.2,
       "albums_points": 1.3,
       "radio_points": 0.3
      },
+     "points": 2.8,
      "last_week": 8,
      "movement": "▼",
      "totals": {
@@ -2742,12 +2736,12 @@
     {
      "rank": 16,
      "artist": "A$AP Rocky",
-     "points": 2.7,
      "metrics": {
       "songs_points": 2.4,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 2.7,
      "last_week": 15,
      "movement": "▼",
      "totals": {
@@ -2759,12 +2753,12 @@
     {
      "rank": 17,
      "artist": "Lana Del Rey",
-     "points": 2.6,
      "metrics": {
       "songs_points": 2.3,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 2.6,
      "last_week": 14,
      "movement": "▼",
      "totals": {
@@ -2776,12 +2770,12 @@
     {
      "rank": 18,
      "artist": "The Pussycat Dolls",
-     "points": 2.2,
      "metrics": {
       "songs_points": 1.9,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 2.2,
      "last_week": 18,
      "movement": "0",
      "totals": {
@@ -2793,12 +2787,12 @@
     {
      "rank": 19,
      "artist": "Rouge",
-     "points": 1.5,
      "metrics": {
       "songs_points": 1.3,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.5,
      "last_week": 17,
      "movement": "▼",
      "totals": {
@@ -2810,12 +2804,12 @@
     {
      "rank": 20,
      "artist": "Beyoncé",
-     "points": 1.3,
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.3,
      "last_week": 19,
      "movement": "▼",
      "totals": {
@@ -2827,12 +2821,12 @@
     {
      "rank": 21,
      "artist": "Troye Sivan",
-     "points": 1.2,
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.2,
      "last_week": 20,
      "movement": "▼",
      "totals": {
@@ -2844,12 +2838,12 @@
     {
      "rank": 22,
      "artist": "Gym Class Heroes",
-     "points": 1.0,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.0,
      "last_week": 21,
      "movement": "▼",
      "totals": {
@@ -2861,12 +2855,12 @@
     {
      "rank": 23,
      "artist": "Adam Levine",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.5,
      "last_week": 23,
      "movement": "0",
      "totals": {
@@ -2878,12 +2872,12 @@
     {
      "rank": 24,
      "artist": "Cher Lloyd",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -2895,12 +2889,12 @@
     {
      "rank": 25,
      "artist": "Nicki Minaj",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": 24,
      "movement": "▼",
      "totals": {
@@ -2912,16 +2906,16 @@
     {
      "rank": 26,
      "artist": "Mike Ballz",
-     "points": 0.1,
      "metrics": {
-      "songs_points": 0.1,
+      "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": null,
      "movement": "NEW",
      "totals": {
-      "points": 0.1
+      "points": 0
      },
      "peak": 26,
      "weeks": 1
@@ -2934,30 +2928,30 @@
     {
      "rank": 1,
      "artist": "Fifth Harmony",
-     "points": 100.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 10.0
      },
+     "points": 100.0,
      "last_week": 1,
      "movement": "0",
      "totals": {
       "points": 974.8
      },
      "peak": 1,
-     "weeks": 16,
+     "weeks": 10,
      "weeks_at_1": 9
     },
     {
      "rank": 2,
      "artist": "Justin Bieber",
-     "points": 25.0,
      "metrics": {
       "songs_points": 16.1,
       "albums_points": 5.1,
       "radio_points": 3.9
      },
+     "points": 25.0,
      "last_week": 2,
      "movement": "0",
      "totals": {
@@ -2970,12 +2964,12 @@
     {
      "rank": 3,
      "artist": "Ariana Grande",
-     "points": 17.0,
      "metrics": {
       "songs_points": 6.2,
       "albums_points": 9.8,
       "radio_points": 1.0
      },
+     "points": 17.0,
      "last_week": 7,
      "movement": "▲",
      "totals": {
@@ -2987,12 +2981,12 @@
     {
      "rank": 4,
      "artist": "Charlie Puth",
-     "points": 13.4,
      "metrics": {
       "songs_points": 6.1,
       "albums_points": 6.4,
       "radio_points": 0.8
      },
+     "points": 13.4,
      "last_week": 3,
      "movement": "▼",
      "totals": {
@@ -3004,12 +2998,12 @@
     {
      "rank": 5,
      "artist": "Demi Lovato",
-     "points": 12.2,
      "metrics": {
       "songs_points": 4.3,
       "albums_points": 7.2,
       "radio_points": 0.6
      },
+     "points": 12.2,
      "last_week": 4,
      "movement": "▼",
      "totals": {
@@ -3021,12 +3015,12 @@
     {
      "rank": 6,
      "artist": "Selena Gomez",
-     "points": 10.1,
      "metrics": {
       "songs_points": 7.3,
       "albums_points": 1.9,
       "radio_points": 0.9
      },
+     "points": 10.1,
      "last_week": 5,
      "movement": "▼",
      "totals": {
@@ -3038,12 +3032,12 @@
     {
      "rank": 7,
      "artist": "Ty Dolla $ign",
-     "points": 9.2,
      "metrics": {
       "songs_points": 7.9,
       "albums_points": 0.0,
       "radio_points": 1.3
      },
+     "points": 9.2,
      "last_week": 10,
      "movement": "▲",
      "totals": {
@@ -3055,12 +3049,12 @@
     {
      "rank": 8,
      "artist": "Camila Cabello",
-     "points": 8.4,
      "metrics": {
       "songs_points": 6.6,
       "albums_points": 0.0,
       "radio_points": 1.8
      },
+     "points": 8.4,
      "last_week": 8,
      "movement": "0",
      "totals": {
@@ -3072,12 +3066,12 @@
     {
      "rank": 9,
      "artist": "mgk",
-     "points": 8.4,
      "metrics": {
       "songs_points": 6.6,
       "albums_points": 0.0,
       "radio_points": 1.8
      },
+     "points": 8.4,
      "last_week": 9,
      "movement": "0",
      "totals": {
@@ -3089,12 +3083,12 @@
     {
      "rank": 10,
      "artist": "Little Mix",
-     "points": 8.2,
      "metrics": {
       "songs_points": 5.8,
       "albums_points": 1.3,
       "radio_points": 1.1
      },
+     "points": 8.2,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -3106,12 +3100,12 @@
     {
      "rank": 11,
      "artist": "Pabllo Vittar",
-     "points": 6.4,
      "metrics": {
       "songs_points": 4.2,
       "albums_points": 1.7,
       "radio_points": 0.5
      },
+     "points": 6.4,
      "last_week": 12,
      "movement": "▲",
      "totals": {
@@ -3123,12 +3117,12 @@
     {
      "rank": 12,
      "artist": "Fetty Wap",
-     "points": 6.3,
      "metrics": {
       "songs_points": 5.5,
       "albums_points": 0.0,
       "radio_points": 0.9
      },
+     "points": 6.3,
      "last_week": 13,
      "movement": "▲",
      "totals": {
@@ -3140,12 +3134,12 @@
     {
      "rank": 13,
      "artist": "ZAYN",
-     "points": 5.7,
      "metrics": {
       "songs_points": 4.3,
       "albums_points": 0.9,
       "radio_points": 0.5
      },
+     "points": 5.7,
      "last_week": 14,
      "movement": "▲",
      "totals": {
@@ -3157,12 +3151,12 @@
     {
      "rank": 14,
      "artist": "Glee Cast",
-     "points": 3.6,
      "metrics": {
       "songs_points": 1.3,
       "albums_points": 2.1,
       "radio_points": 0.2
      },
+     "points": 3.6,
      "last_week": 11,
      "movement": "▼",
      "totals": {
@@ -3174,12 +3168,12 @@
     {
      "rank": 15,
      "artist": "Lana Del Rey",
-     "points": 2.3,
      "metrics": {
       "songs_points": 2.1,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 2.3,
      "last_week": 17,
      "movement": "▲",
      "totals": {
@@ -3191,12 +3185,12 @@
     {
      "rank": 16,
      "artist": "A$AP Rocky",
-     "points": 2.1,
      "metrics": {
       "songs_points": 1.9,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 2.1,
      "last_week": 16,
      "movement": "0",
      "totals": {
@@ -3208,12 +3202,12 @@
     {
      "rank": 17,
      "artist": "The Pussycat Dolls",
-     "points": 1.4,
      "metrics": {
       "songs_points": 1.3,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.4,
      "last_week": 18,
      "movement": "▲",
      "totals": {
@@ -3224,47 +3218,47 @@
     },
     {
      "rank": 18,
-     "artist": "Shawn Mendes",
+     "artist": "Beyoncé",
+     "metrics": {
+      "songs_points": 1.0,
+      "albums_points": 0.0,
+      "radio_points": 0.1
+     },
      "points": 1.2,
+     "last_week": 20,
+     "movement": "▲",
+     "totals": {
+      "points": 5.2
+     },
+     "peak": 18,
+     "weeks": 4
+    },
+    {
+     "rank": 19,
+     "artist": "Shawn Mendes",
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.2,
      "last_week": null,
      "movement": "NEW",
      "totals": {
       "points": 1.2
      },
-     "peak": 18,
-     "weeks": 1
-    },
-    {
-     "rank": 19,
-     "artist": "Beyoncé",
-     "points": 1.1,
-     "metrics": {
-      "songs_points": 1.0,
-      "albums_points": 0.0,
-      "radio_points": 0.1
-     },
-     "last_week": 20,
-     "movement": "▲",
-     "totals": {
-      "points": 5.1
-     },
      "peak": 19,
-     "weeks": 4
+     "weeks": 1
     },
     {
      "rank": 20,
      "artist": "Kid Ink",
-     "points": 1.1,
      "metrics": {
       "songs_points": 1.0,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.1,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -3276,12 +3270,12 @@
     {
      "rank": 21,
      "artist": "Troye Sivan",
-     "points": 1.1,
      "metrics": {
       "songs_points": 1.0,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.1,
      "last_week": 21,
      "movement": "0",
      "totals": {
@@ -3293,12 +3287,12 @@
     {
      "rank": 22,
      "artist": "Gym Class Heroes",
-     "points": 0.9,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.9,
      "last_week": 22,
      "movement": "0",
      "totals": {
@@ -3310,12 +3304,12 @@
     {
      "rank": 23,
      "artist": "Adam Levine",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.5,
      "last_week": 23,
      "movement": "0",
      "totals": {
@@ -3327,12 +3321,12 @@
     {
      "rank": 24,
      "artist": "5 Seconds of Summer",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.4,
       "radio_points": 0.0
      },
+     "points": 0.4,
      "last_week": 15,
      "movement": "▼",
      "totals": {
@@ -3344,12 +3338,12 @@
     {
      "rank": 25,
      "artist": "Cher Lloyd",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.4,
      "last_week": 24,
      "movement": "▼",
      "totals": {
@@ -3361,12 +3355,12 @@
     {
      "rank": 26,
      "artist": "Mac Miller",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -3378,12 +3372,12 @@
     {
      "rank": 27,
      "artist": "Meghan Trainor",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -3395,12 +3389,12 @@
     {
      "rank": 28,
      "artist": "Big Sean",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -3412,16 +3406,16 @@
     {
      "rank": 29,
      "artist": "Mike Ballz",
-     "points": 0.1,
      "metrics": {
-      "songs_points": 0.1,
+      "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 26,
      "movement": "▼",
      "totals": {
-      "points": 0.2
+      "points": 0
      },
      "peak": 26,
      "weeks": 2
@@ -3434,30 +3428,30 @@
     {
      "rank": 1,
      "artist": "Fifth Harmony",
-     "points": 100.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 10.0
      },
+     "points": 100.0,
      "last_week": 1,
      "movement": "0",
      "totals": {
       "points": 1074.8
      },
      "peak": 1,
-     "weeks": 17,
+     "weeks": 11,
      "weeks_at_1": 10
     },
     {
      "rank": 2,
      "artist": "ZAYN",
-     "points": 41.5,
      "metrics": {
       "songs_points": 19.6,
       "albums_points": 19.8,
       "radio_points": 2.0
      },
+     "points": 41.5,
      "last_week": 13,
      "movement": "▲",
      "totals": {
@@ -3469,12 +3463,12 @@
     {
      "rank": 3,
      "artist": "Ariana Grande",
-     "points": 23.2,
      "metrics": {
       "songs_points": 5.7,
       "albums_points": 16.7,
       "radio_points": 0.8
      },
+     "points": 23.2,
      "last_week": 3,
      "movement": "0",
      "totals": {
@@ -3486,12 +3480,12 @@
     {
      "rank": 4,
      "artist": "Charlie Puth",
-     "points": 18.7,
      "metrics": {
       "songs_points": 9.9,
       "albums_points": 7.5,
       "radio_points": 1.3
      },
+     "points": 18.7,
      "last_week": 4,
      "movement": "0",
      "totals": {
@@ -3503,12 +3497,12 @@
     {
      "rank": 5,
      "artist": "Justin Bieber",
-     "points": 17.4,
      "metrics": {
       "songs_points": 11.0,
       "albums_points": 3.5,
       "radio_points": 2.9
      },
+     "points": 17.4,
      "last_week": 2,
      "movement": "▼",
      "totals": {
@@ -3521,12 +3515,12 @@
     {
      "rank": 6,
      "artist": "Ty Dolla $ign",
-     "points": 9.0,
      "metrics": {
       "songs_points": 7.7,
       "albums_points": 0.0,
       "radio_points": 1.3
      },
+     "points": 9.0,
      "last_week": 7,
      "movement": "▲",
      "totals": {
@@ -3538,12 +3532,12 @@
     {
      "rank": 7,
      "artist": "Camila Cabello",
-     "points": 8.4,
      "metrics": {
       "songs_points": 6.7,
       "albums_points": 0.0,
       "radio_points": 1.7
      },
+     "points": 8.4,
      "last_week": 8,
      "movement": "▲",
      "totals": {
@@ -3555,12 +3549,12 @@
     {
      "rank": 8,
      "artist": "mgk",
-     "points": 8.4,
      "metrics": {
       "songs_points": 6.7,
       "albums_points": 0.0,
       "radio_points": 1.7
      },
+     "points": 8.4,
      "last_week": 9,
      "movement": "▲",
      "totals": {
@@ -3572,12 +3566,12 @@
     {
      "rank": 9,
      "artist": "Little Mix",
-     "points": 7.8,
      "metrics": {
       "songs_points": 5.7,
       "albums_points": 1.1,
       "radio_points": 0.9
      },
+     "points": 7.8,
      "last_week": 10,
      "movement": "▲",
      "totals": {
@@ -3589,12 +3583,12 @@
     {
      "rank": 10,
      "artist": "Bebe Rexha",
-     "points": 7.7,
      "metrics": {
       "songs_points": 2.5,
       "albums_points": 5.0,
       "radio_points": 0.2
      },
+     "points": 7.7,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -3606,12 +3600,12 @@
     {
      "rank": 11,
      "artist": "Pabllo Vittar",
-     "points": 6.1,
      "metrics": {
       "songs_points": 3.8,
       "albums_points": 1.9,
       "radio_points": 0.4
      },
+     "points": 6.1,
      "last_week": 11,
      "movement": "0",
      "totals": {
@@ -3623,12 +3617,12 @@
     {
      "rank": 12,
      "artist": "Demi Lovato",
-     "points": 5.4,
      "metrics": {
       "songs_points": 2.2,
       "albums_points": 3.0,
       "radio_points": 0.3
      },
+     "points": 5.4,
      "last_week": 5,
      "movement": "▼",
      "totals": {
@@ -3640,12 +3634,12 @@
     {
      "rank": 13,
      "artist": "Fetty Wap",
-     "points": 5.4,
      "metrics": {
       "songs_points": 4.6,
       "albums_points": 0.0,
       "radio_points": 0.8
      },
+     "points": 5.4,
      "last_week": 12,
      "movement": "▼",
      "totals": {
@@ -3657,12 +3651,12 @@
     {
      "rank": 14,
      "artist": "Melanie Martinez",
-     "points": 2.7,
      "metrics": {
       "songs_points": 1.7,
       "albums_points": 0.8,
       "radio_points": 0.2
      },
+     "points": 2.7,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -3674,12 +3668,12 @@
     {
      "rank": 15,
      "artist": "Glee Cast",
-     "points": 2.2,
      "metrics": {
       "songs_points": 0.6,
       "albums_points": 1.5,
       "radio_points": 0.1
      },
+     "points": 2.2,
      "last_week": 14,
      "movement": "▼",
      "totals": {
@@ -3691,12 +3685,12 @@
     {
      "rank": 16,
      "artist": "Selena Gomez",
-     "points": 2.1,
      "metrics": {
       "songs_points": 1.2,
       "albums_points": 0.7,
       "radio_points": 0.2
      },
+     "points": 2.1,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -3708,12 +3702,12 @@
     {
      "rank": 17,
      "artist": "Kid Ink",
-     "points": 1.7,
      "metrics": {
       "songs_points": 1.5,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.7,
      "last_week": 20,
      "movement": "▲",
      "totals": {
@@ -3725,12 +3719,12 @@
     {
      "rank": 18,
      "artist": "Rouge",
-     "points": 1.7,
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.6,
       "radio_points": 0.1
      },
+     "points": 1.7,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -3742,12 +3736,12 @@
     {
      "rank": 19,
      "artist": "The Pussycat Dolls",
-     "points": 1.6,
      "metrics": {
       "songs_points": 1.4,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.6,
      "last_week": 17,
      "movement": "▼",
      "totals": {
@@ -3759,29 +3753,29 @@
     {
      "rank": 20,
      "artist": "Shawn Mendes",
-     "points": 1.4,
      "metrics": {
       "songs_points": 1.3,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
-     "last_week": 18,
+     "points": 1.4,
+     "last_week": 19,
      "movement": "▼",
      "totals": {
       "points": 2.6
      },
-     "peak": 18,
+     "peak": 19,
      "weeks": 2
     },
     {
      "rank": 21,
      "artist": "Gym Class Heroes",
-     "points": 0.9,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.9,
      "last_week": 22,
      "movement": "▲",
      "totals": {
@@ -3793,12 +3787,12 @@
     {
      "rank": 22,
      "artist": "Iggy Azalea",
-     "points": 0.6,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.6,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -3810,12 +3804,12 @@
     {
      "rank": 23,
      "artist": "Adam Levine",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.5,
      "last_week": 23,
      "movement": "0",
      "totals": {
@@ -3827,12 +3821,12 @@
     {
      "rank": 24,
      "artist": "Meghan Trainor",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.5,
      "last_week": 27,
      "movement": "▲",
      "totals": {
@@ -3844,12 +3838,12 @@
     {
      "rank": 25,
      "artist": "The Weeknd",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.5,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -3861,12 +3855,12 @@
     {
      "rank": 26,
      "artist": "A$AP Rocky",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.4,
      "last_week": 16,
      "movement": "▼",
      "totals": {
@@ -3878,12 +3872,12 @@
     {
      "rank": 27,
      "artist": "Zedd",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.4,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -3895,12 +3889,12 @@
     {
      "rank": 28,
      "artist": "Cher Lloyd",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": 25,
      "movement": "▼",
      "totals": {
@@ -3912,12 +3906,12 @@
     {
      "rank": 29,
      "artist": "Jessie J",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -3929,12 +3923,12 @@
     {
      "rank": 30,
      "artist": "Mac Miller",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": 26,
      "movement": "▼",
      "totals": {
@@ -3946,12 +3940,12 @@
     {
      "rank": 31,
      "artist": "Nicki Minaj",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -3963,12 +3957,12 @@
     {
      "rank": 32,
      "artist": "Big Sean",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 28,
      "movement": "▼",
      "totals": {
@@ -3980,12 +3974,12 @@
     {
      "rank": 33,
      "artist": "Kehlani",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -3996,21 +3990,20 @@
     },
     {
      "rank": 34,
-     "artist": "Fifth Harmony",
-     "points": 0.0,
+     "artist": "G-Eazy",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
-     "last_week": 1,
-     "movement": "▼",
+     "points": 0.0,
+     "last_week": null,
+     "movement": "NEW",
      "totals": {
-      "points": 1074.8
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 18,
-     "weeks_at_1": 10
+     "peak": 34,
+     "weeks": 1
     }
    ]
   },
@@ -4020,30 +4013,30 @@
     {
      "rank": 1,
      "artist": "Fifth Harmony",
-     "points": 100.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 10.0
      },
-     "last_week": 34,
-     "movement": "▲",
+     "points": 100.0,
+     "last_week": 1,
+     "movement": "0",
      "totals": {
       "points": 1174.8
      },
      "peak": 1,
-     "weeks": 19,
+     "weeks": 12,
      "weeks_at_1": 11
     },
     {
      "rank": 2,
      "artist": "ZAYN",
-     "points": 70.1,
      "metrics": {
       "songs_points": 35.6,
       "albums_points": 30.7,
       "radio_points": 3.8
      },
+     "points": 70.1,
      "last_week": 2,
      "movement": "0",
      "totals": {
@@ -4055,12 +4048,12 @@
     {
      "rank": 3,
      "artist": "Charlie Puth",
-     "points": 35.4,
      "metrics": {
       "songs_points": 20.6,
       "albums_points": 12.5,
       "radio_points": 2.3
      },
+     "points": 35.4,
      "last_week": 4,
      "movement": "▲",
      "totals": {
@@ -4072,12 +4065,12 @@
     {
      "rank": 4,
      "artist": "Ariana Grande",
-     "points": 27.1,
      "metrics": {
       "songs_points": 8.2,
       "albums_points": 17.6,
       "radio_points": 1.3
      },
+     "points": 27.1,
      "last_week": 3,
      "movement": "▼",
      "totals": {
@@ -4089,12 +4082,12 @@
     {
      "rank": 5,
      "artist": "Justin Bieber",
-     "points": 12.5,
      "metrics": {
       "songs_points": 8.0,
       "albums_points": 2.6,
       "radio_points": 2.0
      },
+     "points": 12.5,
      "last_week": 5,
      "movement": "0",
      "totals": {
@@ -4107,12 +4100,12 @@
     {
      "rank": 6,
      "artist": "Camila Cabello",
-     "points": 9.6,
      "metrics": {
       "songs_points": 8.0,
       "albums_points": 0.0,
       "radio_points": 1.6
      },
+     "points": 9.6,
      "last_week": 7,
      "movement": "▲",
      "totals": {
@@ -4124,12 +4117,12 @@
     {
      "rank": 7,
      "artist": "mgk",
-     "points": 7.7,
      "metrics": {
       "songs_points": 6.2,
       "albums_points": 0.0,
       "radio_points": 1.4
      },
+     "points": 7.7,
      "last_week": 8,
      "movement": "▲",
      "totals": {
@@ -4141,12 +4134,12 @@
     {
      "rank": 8,
      "artist": "Bebe Rexha",
-     "points": 7.0,
      "metrics": {
       "songs_points": 2.8,
       "albums_points": 3.9,
       "radio_points": 0.3
      },
+     "points": 7.0,
      "last_week": 10,
      "movement": "▲",
      "totals": {
@@ -4158,12 +4151,12 @@
     {
      "rank": 9,
      "artist": "Ty Dolla $ign",
-     "points": 6.7,
      "metrics": {
       "songs_points": 5.6,
       "albums_points": 0.0,
       "radio_points": 1.1
      },
+     "points": 6.7,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -4175,12 +4168,12 @@
     {
      "rank": 10,
      "artist": "Fetty Wap",
-     "points": 4.4,
      "metrics": {
       "songs_points": 3.7,
       "albums_points": 0.0,
       "radio_points": 0.7
      },
+     "points": 4.4,
      "last_week": 13,
      "movement": "▲",
      "totals": {
@@ -4192,12 +4185,12 @@
     {
      "rank": 11,
      "artist": "Dua Lipa",
-     "points": 4.3,
      "metrics": {
       "songs_points": 2.7,
       "albums_points": 1.3,
       "radio_points": 0.2
      },
+     "points": 4.3,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -4209,12 +4202,12 @@
     {
      "rank": 12,
      "artist": "Little Mix",
-     "points": 3.0,
      "metrics": {
       "songs_points": 1.8,
       "albums_points": 0.7,
       "radio_points": 0.4
      },
+     "points": 3.0,
      "last_week": 9,
      "movement": "▼",
      "totals": {
@@ -4226,12 +4219,12 @@
     {
      "rank": 13,
      "artist": "Demi Lovato",
-     "points": 2.9,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 2.9,
       "radio_points": 0.0
      },
+     "points": 2.9,
      "last_week": 12,
      "movement": "▼",
      "totals": {
@@ -4243,12 +4236,12 @@
     {
      "rank": 14,
      "artist": "Melanie Martinez",
-     "points": 2.4,
      "metrics": {
       "songs_points": 1.4,
       "albums_points": 0.8,
       "radio_points": 0.2
      },
+     "points": 2.4,
      "last_week": 14,
      "movement": "0",
      "totals": {
@@ -4260,12 +4253,12 @@
     {
      "rank": 15,
      "artist": "Shawn Mendes",
-     "points": 2.2,
      "metrics": {
       "songs_points": 2.0,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 2.2,
      "last_week": 20,
      "movement": "▲",
      "totals": {
@@ -4277,12 +4270,12 @@
     {
      "rank": 16,
      "artist": "Rouge",
-     "points": 2.0,
      "metrics": {
       "songs_points": 1.2,
       "albums_points": 0.6,
       "radio_points": 0.1
      },
+     "points": 2.0,
      "last_week": 18,
      "movement": "▲",
      "totals": {
@@ -4294,12 +4287,12 @@
     {
      "rank": 17,
      "artist": "Kid Ink",
-     "points": 1.9,
      "metrics": {
       "songs_points": 1.6,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.9,
      "last_week": 17,
      "movement": "0",
      "totals": {
@@ -4311,12 +4304,12 @@
     {
      "rank": 18,
      "artist": "J Balvin",
-     "points": 1.7,
      "metrics": {
       "songs_points": 1.6,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.7,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -4328,12 +4321,12 @@
     {
      "rank": 19,
      "artist": "Pitbull",
-     "points": 1.7,
      "metrics": {
       "songs_points": 1.6,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.7,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -4345,12 +4338,12 @@
     {
      "rank": 20,
      "artist": "PARTYNEXTDOOR",
-     "points": 1.4,
      "metrics": {
       "songs_points": 1.3,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.4,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -4362,12 +4355,12 @@
     {
      "rank": 21,
      "artist": "The Pussycat Dolls",
-     "points": 1.2,
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.2,
      "last_week": 19,
      "movement": "▼",
      "totals": {
@@ -4379,12 +4372,12 @@
     {
      "rank": 22,
      "artist": "Anitta",
-     "points": 0.9,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.9,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -4396,12 +4389,12 @@
     {
      "rank": 23,
      "artist": "Pabllo Vittar",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.5,
       "radio_points": 0.0
      },
+     "points": 0.5,
      "last_week": 11,
      "movement": "▼",
      "totals": {
@@ -4413,12 +4406,12 @@
     {
      "rank": 24,
      "artist": "Iggy Azalea",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.4,
      "last_week": 22,
      "movement": "▼",
      "totals": {
@@ -4430,12 +4423,12 @@
     {
      "rank": 25,
      "artist": "Meghan Trainor",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.4,
      "last_week": 24,
      "movement": "▼",
      "totals": {
@@ -4447,12 +4440,12 @@
     {
      "rank": 26,
      "artist": "Selena Gomez",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.4,
       "radio_points": 0.0
      },
+     "points": 0.4,
      "last_week": 16,
      "movement": "▼",
      "totals": {
@@ -4464,12 +4457,12 @@
     {
      "rank": 27,
      "artist": "Nicki Minaj",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": 31,
      "movement": "▲",
      "totals": {
@@ -4481,12 +4474,12 @@
     {
      "rank": 28,
      "artist": "The Weeknd",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": 25,
      "movement": "▼",
      "totals": {
@@ -4498,12 +4491,12 @@
     {
      "rank": 29,
      "artist": "Zedd",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": 27,
      "movement": "▼",
      "totals": {
@@ -4515,12 +4508,12 @@
     {
      "rank": 30,
      "artist": "Jessie J",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 29,
      "movement": "▼",
      "totals": {
@@ -4532,12 +4525,12 @@
     {
      "rank": 31,
      "artist": "Kehlani",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 33,
      "movement": "▲",
      "totals": {
@@ -4549,12 +4542,12 @@
     {
      "rank": 32,
      "artist": "Mac Miller",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 30,
      "movement": "▼",
      "totals": {
@@ -4565,21 +4558,20 @@
     },
     {
      "rank": 33,
-     "artist": "Fifth Harmony",
-     "points": 0.0,
+     "artist": "G-Eazy",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 34,
      "movement": "▲",
      "totals": {
-      "points": 1174.8
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 20,
-     "weeks_at_1": 11
+     "peak": 33,
+     "weeks": 2
     }
    ]
   },
@@ -4589,12 +4581,12 @@
     {
      "rank": 1,
      "artist": "ZAYN",
-     "points": 97.1,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 7.1
      },
+     "points": 97.1,
      "last_week": 2,
      "movement": "▲",
      "totals": {
@@ -4607,30 +4599,30 @@
     {
      "rank": 2,
      "artist": "Fifth Harmony",
-     "points": 87.8,
      "metrics": {
       "songs_points": 44.0,
       "albums_points": 33.9,
       "radio_points": 10.0
      },
-     "last_week": 33,
-     "movement": "▲",
+     "points": 87.8,
+     "last_week": 1,
+     "movement": "▼",
      "totals": {
       "points": 1262.6
      },
      "peak": 1,
-     "weeks": 21,
+     "weeks": 13,
      "weeks_at_1": 11
     },
     {
      "rank": 3,
      "artist": "Charlie Puth",
-     "points": 21.1,
      "metrics": {
       "songs_points": 15.1,
       "albums_points": 3.5,
       "radio_points": 2.5
      },
+     "points": 21.1,
      "last_week": 3,
      "movement": "0",
      "totals": {
@@ -4642,12 +4634,12 @@
     {
      "rank": 4,
      "artist": "Bebe Rexha",
-     "points": 15.5,
      "metrics": {
       "songs_points": 9.0,
       "albums_points": 5.4,
       "radio_points": 1.1
      },
+     "points": 15.5,
      "last_week": 8,
      "movement": "▲",
      "totals": {
@@ -4659,12 +4651,12 @@
     {
      "rank": 5,
      "artist": "Rouge",
-     "points": 13.3,
      "metrics": {
       "songs_points": 6.2,
       "albums_points": 6.4,
       "radio_points": 0.7
      },
+     "points": 13.3,
      "last_week": 16,
      "movement": "▲",
      "totals": {
@@ -4676,12 +4668,12 @@
     {
      "rank": 6,
      "artist": "BTS",
-     "points": 11.4,
      "metrics": {
       "songs_points": 2.5,
       "albums_points": 8.7,
       "radio_points": 0.2
      },
+     "points": 11.4,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -4693,12 +4685,12 @@
     {
      "rank": 7,
      "artist": "One Direction",
-     "points": 9.5,
      "metrics": {
       "songs_points": 1.7,
       "albums_points": 7.6,
       "radio_points": 0.2
      },
+     "points": 9.5,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -4710,12 +4702,12 @@
     {
      "rank": 8,
      "artist": "Ariana Grande",
-     "points": 9.0,
      "metrics": {
       "songs_points": 2.9,
       "albums_points": 5.5,
       "radio_points": 0.6
      },
+     "points": 9.0,
      "last_week": 4,
      "movement": "▼",
      "totals": {
@@ -4727,12 +4719,12 @@
     {
      "rank": 9,
      "artist": "Little Mix",
-     "points": 6.2,
      "metrics": {
       "songs_points": 1.0,
       "albums_points": 5.0,
       "radio_points": 0.2
      },
+     "points": 6.2,
      "last_week": 12,
      "movement": "▲",
      "totals": {
@@ -4744,12 +4736,12 @@
     {
      "rank": 10,
      "artist": "Camila Cabello",
-     "points": 5.2,
      "metrics": {
       "songs_points": 4.2,
       "albums_points": 0.0,
       "radio_points": 1.0
      },
+     "points": 5.2,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -4761,12 +4753,12 @@
     {
      "rank": 11,
      "artist": "Ty Dolla $ign",
-     "points": 5.1,
      "metrics": {
       "songs_points": 4.0,
       "albums_points": 0.0,
       "radio_points": 1.1
      },
+     "points": 5.1,
      "last_week": 9,
      "movement": "▼",
      "totals": {
@@ -4778,12 +4770,12 @@
     {
      "rank": 12,
      "artist": "Dua Lipa",
-     "points": 4.8,
      "metrics": {
       "songs_points": 3.6,
       "albums_points": 0.7,
       "radio_points": 0.5
      },
+     "points": 4.8,
      "last_week": 11,
      "movement": "▼",
      "totals": {
@@ -4795,12 +4787,12 @@
     {
      "rank": 13,
      "artist": "Selena Gomez & the Scene",
-     "points": 4.6,
      "metrics": {
       "songs_points": 0.9,
       "albums_points": 3.6,
       "radio_points": 0.1
      },
+     "points": 4.6,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -4812,12 +4804,12 @@
     {
      "rank": 14,
      "artist": "PARTYNEXTDOOR",
-     "points": 3.9,
      "metrics": {
       "songs_points": 3.5,
       "albums_points": 0.0,
       "radio_points": 0.4
      },
+     "points": 3.9,
      "last_week": 20,
      "movement": "▲",
      "totals": {
@@ -4829,12 +4821,12 @@
     {
      "rank": 15,
      "artist": "mgk",
-     "points": 2.9,
      "metrics": {
       "songs_points": 2.2,
       "albums_points": 0.0,
       "radio_points": 0.8
      },
+     "points": 2.9,
      "last_week": 7,
      "movement": "▼",
      "totals": {
@@ -4846,12 +4838,12 @@
     {
      "rank": 16,
      "artist": "Justin Bieber",
-     "points": 2.8,
      "metrics": {
       "songs_points": 1.6,
       "albums_points": 0.6,
       "radio_points": 0.6
      },
+     "points": 2.8,
      "last_week": 5,
      "movement": "▼",
      "totals": {
@@ -4864,12 +4856,12 @@
     {
      "rank": 17,
      "artist": "Selena Gomez",
-     "points": 2.8,
      "metrics": {
       "songs_points": 1.8,
       "albums_points": 0.6,
       "radio_points": 0.3
      },
+     "points": 2.8,
      "last_week": 26,
      "movement": "▲",
      "totals": {
@@ -4881,12 +4873,12 @@
     {
      "rank": 18,
      "artist": "Fetty Wap",
-     "points": 2.6,
      "metrics": {
       "songs_points": 2.1,
       "albums_points": 0.0,
       "radio_points": 0.5
      },
+     "points": 2.6,
      "last_week": 10,
      "movement": "▼",
      "totals": {
@@ -4898,12 +4890,12 @@
     {
      "rank": 19,
      "artist": "J Balvin",
-     "points": 2.3,
      "metrics": {
       "songs_points": 2.0,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 2.3,
      "last_week": 18,
      "movement": "▼",
      "totals": {
@@ -4915,12 +4907,12 @@
     {
      "rank": 20,
      "artist": "Pitbull",
-     "points": 2.3,
      "metrics": {
       "songs_points": 2.0,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 2.3,
      "last_week": 19,
      "movement": "▼",
      "totals": {
@@ -4932,12 +4924,12 @@
     {
      "rank": 21,
      "artist": "Shawn Mendes",
-     "points": 2.1,
      "metrics": {
       "songs_points": 1.9,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 2.1,
      "last_week": 15,
      "movement": "▼",
      "totals": {
@@ -4949,12 +4941,12 @@
     {
      "rank": 22,
      "artist": "Melanie Martinez",
-     "points": 1.9,
      "metrics": {
       "songs_points": 1.4,
       "albums_points": 0.4,
       "radio_points": 0.2
      },
+     "points": 1.9,
      "last_week": 14,
      "movement": "▼",
      "totals": {
@@ -4966,12 +4958,12 @@
     {
      "rank": 23,
      "artist": "Kid Ink",
-     "points": 1.4,
      "metrics": {
       "songs_points": 1.2,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.4,
      "last_week": 17,
      "movement": "▼",
      "totals": {
@@ -4983,12 +4975,12 @@
     {
      "rank": 24,
      "artist": "A$AP Rocky",
-     "points": 1.1,
      "metrics": {
       "songs_points": 0.9,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.1,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -5000,12 +4992,12 @@
     {
      "rank": 25,
      "artist": "Anitta",
-     "points": 0.8,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.8,
      "last_week": 22,
      "movement": "▼",
      "totals": {
@@ -5017,12 +5009,12 @@
     {
      "rank": 26,
      "artist": "Christina Aguilera",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.4,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -5034,12 +5026,12 @@
     {
      "rank": 27,
      "artist": "Meghan Trainor",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": 25,
      "movement": "▼",
      "totals": {
@@ -5051,12 +5043,12 @@
     {
      "rank": 28,
      "artist": "Iggy Azalea",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": 24,
      "movement": "▼",
      "totals": {
@@ -5068,12 +5060,12 @@
     {
      "rank": 29,
      "artist": "Kehlani",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 31,
      "movement": "▲",
      "totals": {
@@ -5085,12 +5077,12 @@
     {
      "rank": 30,
      "artist": "The Weeknd",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 28,
      "movement": "▼",
      "totals": {
@@ -5102,12 +5094,12 @@
     {
      "rank": 31,
      "artist": "Zedd",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 29,
      "movement": "▼",
      "totals": {
@@ -5118,31 +5110,30 @@
     },
     {
      "rank": 32,
-     "artist": "ZAYN",
-     "points": 0.0,
+     "artist": "G-Eazy",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
-     "last_week": 2,
-     "movement": "▼",
+     "points": 0.0,
+     "last_week": 33,
+     "movement": "▲",
      "totals": {
-      "points": 220
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 6,
-     "weeks_at_1": 1
+     "peak": 32,
+     "weeks": 3
     },
     {
      "rank": 33,
      "artist": "Nicki Minaj",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 27,
      "movement": "▼",
      "totals": {
@@ -5159,30 +5150,30 @@
     {
      "rank": 1,
      "artist": "ZAYN",
-     "points": 98.1,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 33.1,
       "radio_points": 10.0
      },
-     "last_week": 32,
-     "movement": "▲",
+     "points": 98.1,
+     "last_week": 1,
+     "movement": "0",
      "totals": {
       "points": 318.1
      },
      "peak": 1,
-     "weeks": 7,
+     "weeks": 6,
      "weeks_at_1": 2
     },
     {
      "rank": 2,
      "artist": "One Direction",
-     "points": 45.3,
      "metrics": {
       "songs_points": 9.0,
       "albums_points": 35.0,
       "radio_points": 1.3
      },
+     "points": 45.3,
      "last_week": 7,
      "movement": "▲",
      "totals": {
@@ -5194,30 +5185,30 @@
     {
      "rank": 3,
      "artist": "Fifth Harmony",
-     "points": 40.6,
      "metrics": {
       "songs_points": 19.5,
       "albums_points": 13.7,
       "radio_points": 7.3
      },
+     "points": 40.6,
      "last_week": 2,
      "movement": "▼",
      "totals": {
       "points": 1303.2
      },
      "peak": 1,
-     "weeks": 22,
+     "weeks": 14,
      "weeks_at_1": 11
     },
     {
      "rank": 4,
      "artist": "Bebe Rexha",
-     "points": 13.2,
      "metrics": {
       "songs_points": 7.9,
       "albums_points": 4.0,
       "radio_points": 1.3
      },
+     "points": 13.2,
      "last_week": 4,
      "movement": "0",
      "totals": {
@@ -5229,12 +5220,12 @@
     {
      "rank": 5,
      "artist": "Charlie Puth",
-     "points": 12.7,
      "metrics": {
       "songs_points": 9.3,
       "albums_points": 1.3,
       "radio_points": 2.2
      },
+     "points": 12.7,
      "last_week": 3,
      "movement": "▼",
      "totals": {
@@ -5246,12 +5237,12 @@
     {
      "rank": 6,
      "artist": "Dua Lipa",
-     "points": 8.3,
      "metrics": {
       "songs_points": 5.0,
       "albums_points": 2.5,
       "radio_points": 0.8
      },
+     "points": 8.3,
      "last_week": 12,
      "movement": "▲",
      "totals": {
@@ -5263,12 +5254,12 @@
     {
      "rank": 7,
      "artist": "Rouge",
-     "points": 6.1,
      "metrics": {
       "songs_points": 3.6,
       "albums_points": 1.9,
       "radio_points": 0.6
      },
+     "points": 6.1,
      "last_week": 5,
      "movement": "▼",
      "totals": {
@@ -5280,12 +5271,12 @@
     {
      "rank": 8,
      "artist": "PARTYNEXTDOOR",
-     "points": 4.7,
      "metrics": {
       "songs_points": 4.0,
       "albums_points": 0.0,
       "radio_points": 0.7
      },
+     "points": 4.7,
      "last_week": 14,
      "movement": "▲",
      "totals": {
@@ -5297,12 +5288,12 @@
     {
      "rank": 9,
      "artist": "Banda Calypso",
-     "points": 3.8,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 3.4,
       "radio_points": 0.0
      },
+     "points": 3.8,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -5314,12 +5305,12 @@
     {
      "rank": 10,
      "artist": "BTS",
-     "points": 3.7,
      "metrics": {
       "songs_points": 1.4,
       "albums_points": 2.1,
       "radio_points": 0.2
      },
+     "points": 3.7,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -5331,12 +5322,12 @@
     {
      "rank": 11,
      "artist": "Camila Cabello",
-     "points": 2.7,
      "metrics": {
       "songs_points": 2.3,
       "albums_points": 0.0,
       "radio_points": 0.5
      },
+     "points": 2.7,
      "last_week": 10,
      "movement": "▼",
      "totals": {
@@ -5348,12 +5339,12 @@
     {
      "rank": 12,
      "artist": "J Balvin",
-     "points": 2.0,
      "metrics": {
       "songs_points": 1.7,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 2.0,
      "last_week": 19,
      "movement": "▲",
      "totals": {
@@ -5365,12 +5356,12 @@
     {
      "rank": 13,
      "artist": "Pitbull",
-     "points": 2.0,
      "metrics": {
       "songs_points": 1.7,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 2.0,
      "last_week": 20,
      "movement": "▲",
      "totals": {
@@ -5382,12 +5373,12 @@
     {
      "rank": 14,
      "artist": "Selena Gomez",
-     "points": 2.0,
      "metrics": {
       "songs_points": 1.4,
       "albums_points": 0.3,
       "radio_points": 0.4
      },
+     "points": 2.0,
      "last_week": 17,
      "movement": "▲",
      "totals": {
@@ -5399,12 +5390,12 @@
     {
      "rank": 15,
      "artist": "Ty Dolla $ign",
-     "points": 1.7,
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.0,
       "radio_points": 0.6
      },
+     "points": 1.7,
      "last_week": 11,
      "movement": "▼",
      "totals": {
@@ -5416,12 +5407,12 @@
     {
      "rank": 16,
      "artist": "Little Mix",
-     "points": 1.6,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 1.2,
       "radio_points": 0.1
      },
+     "points": 1.6,
      "last_week": 9,
      "movement": "▼",
      "totals": {
@@ -5433,12 +5424,12 @@
     {
      "rank": 17,
      "artist": "Melanie Martinez",
-     "points": 1.5,
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.2,
       "radio_points": 0.2
      },
+     "points": 1.5,
      "last_week": 22,
      "movement": "▲",
      "totals": {
@@ -5450,12 +5441,12 @@
     {
      "rank": 18,
      "artist": "Shawn Mendes",
-     "points": 1.5,
      "metrics": {
       "songs_points": 1.3,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.5,
      "last_week": 21,
      "movement": "▲",
      "totals": {
@@ -5467,12 +5458,12 @@
     {
      "rank": 19,
      "artist": "Selena Gomez & the Scene",
-     "points": 1.4,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 1.0,
       "radio_points": 0.1
      },
+     "points": 1.4,
      "last_week": 13,
      "movement": "▼",
      "totals": {
@@ -5484,12 +5475,12 @@
     {
      "rank": 20,
      "artist": "Ariana Grande",
-     "points": 1.3,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.9,
       "radio_points": 0.1
      },
+     "points": 1.3,
      "last_week": 8,
      "movement": "▼",
      "totals": {
@@ -5501,12 +5492,12 @@
     {
      "rank": 21,
      "artist": "A$AP Rocky",
-     "points": 0.9,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 0.9,
      "last_week": 24,
      "movement": "▲",
      "totals": {
@@ -5518,12 +5509,12 @@
     {
      "rank": 22,
      "artist": "Anitta",
-     "points": 0.8,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.8,
      "last_week": 25,
      "movement": "▲",
      "totals": {
@@ -5535,12 +5526,12 @@
     {
      "rank": 23,
      "artist": "Fetty Wap",
-     "points": 0.8,
      "metrics": {
       "songs_points": 0.6,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 0.8,
      "last_week": 18,
      "movement": "▼",
      "totals": {
@@ -5552,12 +5543,12 @@
     {
      "rank": 24,
      "artist": "Justin Bieber",
-     "points": 0.3,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.1,
       "radio_points": 0.1
      },
+     "points": 0.3,
      "last_week": 16,
      "movement": "▼",
      "totals": {
@@ -5570,12 +5561,12 @@
     {
      "rank": 25,
      "artist": "Christina Aguilera",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": 26,
      "movement": "▲",
      "totals": {
@@ -5587,12 +5578,12 @@
     {
      "rank": 26,
      "artist": "mgk",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.2,
      "last_week": 15,
      "movement": "▼",
      "totals": {
@@ -5604,12 +5595,12 @@
     {
      "rank": 27,
      "artist": "Kehlani",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 29,
      "movement": "▲",
      "totals": {
@@ -5621,12 +5612,12 @@
     {
      "rank": 28,
      "artist": "Kid Ink",
-     "points": 0.1,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.1,
      "last_week": 23,
      "movement": "▼",
      "totals": {
@@ -5637,21 +5628,20 @@
     },
     {
      "rank": 29,
-     "artist": "ZAYN",
-     "points": 0.0,
+     "artist": "G-Eazy",
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 32,
      "movement": "▲",
      "totals": {
-      "points": 318.1
+      "points": 0
      },
-     "peak": 1,
-     "weeks": 8,
-     "weeks_at_1": 2
+     "peak": 29,
+     "weeks": 4
     }
    ]
   },
@@ -5661,30 +5651,30 @@
     {
      "rank": 1,
      "artist": "ZAYN",
-     "points": 100.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 10.0
      },
-     "last_week": 29,
-     "movement": "▲",
+     "points": 100.0,
+     "last_week": 1,
+     "movement": "0",
      "totals": {
       "points": 418.1
      },
      "peak": 1,
-     "weeks": 9,
+     "weeks": 7,
      "weeks_at_1": 3
     },
     {
      "rank": 2,
      "artist": "One Direction",
-     "points": 45.4,
      "metrics": {
       "songs_points": 11.1,
       "albums_points": 32.5,
       "radio_points": 1.8
      },
+     "points": 45.4,
      "last_week": 2,
      "movement": "0",
      "totals": {
@@ -5696,30 +5686,30 @@
     {
      "rank": 3,
      "artist": "Fifth Harmony",
-     "points": 42.5,
      "metrics": {
       "songs_points": 19.0,
       "albums_points": 17.4,
       "radio_points": 6.1
      },
+     "points": 42.5,
      "last_week": 3,
      "movement": "0",
      "totals": {
       "points": 1345.7
      },
      "peak": 1,
-     "weeks": 23,
+     "weeks": 15,
      "weeks_at_1": 11
     },
     {
      "rank": 4,
      "artist": "Dua Lipa",
-     "points": 8.4,
      "metrics": {
       "songs_points": 5.3,
       "albums_points": 2.3,
       "radio_points": 0.9
      },
+     "points": 8.4,
      "last_week": 6,
      "movement": "▲",
      "totals": {
@@ -5731,12 +5721,12 @@
     {
      "rank": 5,
      "artist": "Melanie Martinez",
-     "points": 7.5,
      "metrics": {
       "songs_points": 2.4,
       "albums_points": 4.7,
       "radio_points": 0.5
      },
+     "points": 7.5,
      "last_week": 17,
      "movement": "▲",
      "totals": {
@@ -5748,12 +5738,12 @@
     {
      "rank": 6,
      "artist": "Bebe Rexha",
-     "points": 6.6,
      "metrics": {
       "songs_points": 3.8,
       "albums_points": 2.0,
       "radio_points": 0.8
      },
+     "points": 6.6,
      "last_week": 4,
      "movement": "▼",
      "totals": {
@@ -5765,12 +5755,12 @@
     {
      "rank": 7,
      "artist": "Charlie Puth",
-     "points": 6.6,
      "metrics": {
       "songs_points": 4.4,
       "albums_points": 1.1,
       "radio_points": 1.2
      },
+     "points": 6.6,
      "last_week": 5,
      "movement": "▼",
      "totals": {
@@ -5782,12 +5772,12 @@
     {
      "rank": 8,
      "artist": "PARTYNEXTDOOR",
-     "points": 4.2,
      "metrics": {
       "songs_points": 3.6,
       "albums_points": 0.0,
       "radio_points": 0.6
      },
+     "points": 4.2,
      "last_week": 8,
      "movement": "0",
      "totals": {
@@ -5799,12 +5789,12 @@
     {
      "rank": 9,
      "artist": "Rouge",
-     "points": 3.1,
      "metrics": {
       "songs_points": 1.7,
       "albums_points": 1.1,
       "radio_points": 0.4
      },
+     "points": 3.1,
      "last_week": 7,
      "movement": "▼",
      "totals": {
@@ -5816,12 +5806,12 @@
     {
      "rank": 10,
      "artist": "Fetty Wap",
-     "points": 2.7,
      "metrics": {
       "songs_points": 2.1,
       "albums_points": 0.0,
       "radio_points": 0.6
      },
+     "points": 2.7,
      "last_week": 23,
      "movement": "▲",
      "totals": {
@@ -5833,12 +5823,12 @@
     {
      "rank": 11,
      "artist": "BTS",
-     "points": 2.1,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 1.3,
       "radio_points": 0.1
      },
+     "points": 2.1,
      "last_week": 10,
      "movement": "▼",
      "totals": {
@@ -5850,12 +5840,12 @@
     {
      "rank": 12,
      "artist": "Camila Cabello",
-     "points": 1.9,
      "metrics": {
       "songs_points": 1.7,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 1.9,
      "last_week": 11,
      "movement": "▼",
      "totals": {
@@ -5867,12 +5857,12 @@
     {
      "rank": 13,
      "artist": "Banda Calypso",
-     "points": 1.7,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 1.5,
       "radio_points": 0.0
      },
+     "points": 1.7,
      "last_week": 9,
      "movement": "▼",
      "totals": {
@@ -5884,12 +5874,12 @@
     {
      "rank": 14,
      "artist": "J Balvin",
-     "points": 1.7,
      "metrics": {
       "songs_points": 1.5,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.7,
      "last_week": 12,
      "movement": "▼",
      "totals": {
@@ -5901,12 +5891,12 @@
     {
      "rank": 15,
      "artist": "Little Mix",
-     "points": 1.7,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 1.3,
       "radio_points": 0.1
      },
+     "points": 1.7,
      "last_week": 16,
      "movement": "▲",
      "totals": {
@@ -5918,12 +5908,12 @@
     {
      "rank": 16,
      "artist": "Pitbull",
-     "points": 1.7,
      "metrics": {
       "songs_points": 1.5,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.7,
      "last_week": 13,
      "movement": "▼",
      "totals": {
@@ -5935,12 +5925,12 @@
     {
      "rank": 17,
      "artist": "Ty Dolla $ign",
-     "points": 1.3,
      "metrics": {
       "songs_points": 0.9,
       "albums_points": 0.0,
       "radio_points": 0.4
      },
+     "points": 1.3,
      "last_week": 15,
      "movement": "▼",
      "totals": {
@@ -5952,12 +5942,12 @@
     {
      "rank": 18,
      "artist": "Selena Gomez",
-     "points": 1.2,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 0.2,
       "radio_points": 0.2
      },
+     "points": 1.2,
      "last_week": 14,
      "movement": "▼",
      "totals": {
@@ -5969,12 +5959,12 @@
     {
      "rank": 19,
      "artist": "Shawn Mendes",
-     "points": 1.1,
      "metrics": {
       "songs_points": 0.9,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.1,
      "last_week": 18,
      "movement": "▼",
      "totals": {
@@ -5986,12 +5976,12 @@
     {
      "rank": 20,
      "artist": "Selena Gomez & the Scene",
-     "points": 1.0,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.7,
       "radio_points": 0.0
      },
+     "points": 1.0,
      "last_week": 19,
      "movement": "▼",
      "totals": {
@@ -6003,12 +5993,12 @@
     {
      "rank": 21,
      "artist": "Ariana Grande",
-     "points": 0.9,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.6,
       "radio_points": 0.1
      },
+     "points": 0.9,
      "last_week": 20,
      "movement": "▼",
      "totals": {
@@ -6020,12 +6010,12 @@
     {
      "rank": 22,
      "artist": "TWICE",
-     "points": 0.6,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.6,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -6037,12 +6027,12 @@
     {
      "rank": 23,
      "artist": "A$AP Rocky",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.5,
      "last_week": 21,
      "movement": "▼",
      "totals": {
@@ -6054,12 +6044,12 @@
     {
      "rank": 24,
      "artist": "Anitta",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.5,
      "last_week": 22,
      "movement": "▼",
      "totals": {
@@ -6071,16 +6061,16 @@
     {
      "rank": 25,
      "artist": "Christina Aguilera",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.3,
      "last_week": 25,
      "movement": "0",
      "totals": {
-      "points": 0.8
+      "points": 0.9
      },
      "peak": 25,
      "weeks": 3
@@ -6088,12 +6078,12 @@
     {
      "rank": 26,
      "artist": "Troye Sivan",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -6105,12 +6095,12 @@
     {
      "rank": 27,
      "artist": "Justin Bieber",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 24,
      "movement": "▼",
      "totals": {
@@ -6123,12 +6113,12 @@
     {
      "rank": 28,
      "artist": "Kehlani",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 27,
      "movement": "▼",
      "totals": {
@@ -6140,12 +6130,12 @@
     {
      "rank": 29,
      "artist": "Kid Ink",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 28,
      "movement": "▼",
      "totals": {
@@ -6156,30 +6146,13 @@
     },
     {
      "rank": 30,
-     "artist": "Meghan Trainor",
-     "points": 0.0,
-     "metrics": {
-      "songs_points": 0.0,
-      "albums_points": 0.0,
-      "radio_points": 0.0
-     },
-     "last_week": null,
-     "movement": "RE",
-     "totals": {
-      "points": 19.7
-     },
-     "peak": 10,
-     "weeks": 11
-    },
-    {
-     "rank": 31,
      "artist": "mgk",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 26,
      "movement": "▼",
      "totals": {
@@ -6187,6 +6160,23 @@
      },
      "peak": 5,
      "weeks": 15
+    },
+    {
+     "rank": 31,
+     "artist": "Meghan Trainor",
+     "metrics": {
+      "songs_points": 0.0,
+      "albums_points": 0.0,
+      "radio_points": 0.0
+     },
+     "points": 0.0,
+     "last_week": null,
+     "movement": "RE",
+     "totals": {
+      "points": 19.7
+     },
+     "peak": 10,
+     "weeks": 11
     }
    ]
   },
@@ -6196,48 +6186,48 @@
     {
      "rank": 1,
      "artist": "ZAYN",
-     "points": 100.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 10.0
      },
+     "points": 100.0,
      "last_week": 1,
      "movement": "0",
      "totals": {
       "points": 518.1
      },
      "peak": 1,
-     "weeks": 10,
+     "weeks": 8,
      "weeks_at_1": 4
     },
     {
      "rank": 2,
      "artist": "Fifth Harmony",
-     "points": 42.2,
      "metrics": {
       "songs_points": 18.7,
       "albums_points": 18.2,
       "radio_points": 5.3
      },
+     "points": 42.2,
      "last_week": 3,
      "movement": "▲",
      "totals": {
       "points": 1387.9
      },
      "peak": 1,
-     "weeks": 24,
+     "weeks": 16,
      "weeks_at_1": 11
     },
     {
      "rank": 3,
      "artist": "One Direction",
-     "points": 36.9,
      "metrics": {
       "songs_points": 12.1,
       "albums_points": 23.1,
       "radio_points": 1.7
      },
+     "points": 36.9,
      "last_week": 2,
      "movement": "▼",
      "totals": {
@@ -6249,12 +6239,12 @@
     {
      "rank": 4,
      "artist": "Manu Gavassi",
-     "points": 12.4,
      "metrics": {
       "songs_points": 2.4,
       "albums_points": 9.7,
       "radio_points": 0.3
      },
+     "points": 12.4,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -6266,12 +6256,12 @@
     {
      "rank": 5,
      "artist": "Selena Gomez & the Scene",
-     "points": 12.3,
      "metrics": {
       "songs_points": 3.8,
       "albums_points": 8.0,
       "radio_points": 0.4
      },
+     "points": 12.3,
      "last_week": 20,
      "movement": "▲",
      "totals": {
@@ -6283,12 +6273,12 @@
     {
      "rank": 6,
      "artist": "Selena Gomez",
-     "points": 12.1,
      "metrics": {
       "songs_points": 3.9,
       "albums_points": 7.6,
       "radio_points": 0.7
      },
+     "points": 12.1,
      "last_week": 18,
      "movement": "▲",
      "totals": {
@@ -6300,12 +6290,12 @@
     {
      "rank": 7,
      "artist": "Charlie Puth",
-     "points": 5.5,
      "metrics": {
       "songs_points": 4.3,
       "albums_points": 0.5,
       "radio_points": 0.7
      },
+     "points": 5.5,
      "last_week": 7,
      "movement": "0",
      "totals": {
@@ -6317,12 +6307,12 @@
     {
      "rank": 8,
      "artist": "Dua Lipa",
-     "points": 5.4,
      "metrics": {
       "songs_points": 3.8,
       "albums_points": 0.8,
       "radio_points": 0.7
      },
+     "points": 5.4,
      "last_week": 4,
      "movement": "▼",
      "totals": {
@@ -6334,12 +6324,12 @@
     {
      "rank": 9,
      "artist": "Michael Jackson",
-     "points": 4.5,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 3.8,
       "radio_points": 0.1
      },
+     "points": 4.5,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -6351,12 +6341,12 @@
     {
      "rank": 10,
      "artist": "Melanie Martinez",
-     "points": 4.3,
      "metrics": {
       "songs_points": 1.6,
       "albums_points": 2.4,
       "radio_points": 0.3
      },
+     "points": 4.3,
      "last_week": 5,
      "movement": "▼",
      "totals": {
@@ -6368,12 +6358,12 @@
     {
      "rank": 11,
      "artist": "Little Mix",
-     "points": 4.2,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 3.7,
       "radio_points": 0.1
      },
+     "points": 4.2,
      "last_week": 15,
      "movement": "▲",
      "totals": {
@@ -6385,12 +6375,12 @@
     {
      "rank": 12,
      "artist": "Bebe Rexha",
-     "points": 3.7,
      "metrics": {
       "songs_points": 2.6,
       "albums_points": 0.6,
       "radio_points": 0.5
      },
+     "points": 3.7,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -6402,12 +6392,12 @@
     {
      "rank": 13,
      "artist": "PARTYNEXTDOOR",
-     "points": 3.6,
      "metrics": {
       "songs_points": 3.1,
       "albums_points": 0.0,
       "radio_points": 0.5
      },
+     "points": 3.6,
      "last_week": 8,
      "movement": "▼",
      "totals": {
@@ -6419,12 +6409,12 @@
     {
      "rank": 14,
      "artist": "Fetty Wap",
-     "points": 3.0,
      "metrics": {
       "songs_points": 2.4,
       "albums_points": 0.0,
       "radio_points": 0.6
      },
+     "points": 3.0,
      "last_week": 10,
      "movement": "▼",
      "totals": {
@@ -6436,12 +6426,12 @@
     {
      "rank": 15,
      "artist": "Camila Cabello",
-     "points": 2.7,
      "metrics": {
       "songs_points": 2.1,
       "albums_points": 0.0,
       "radio_points": 0.7
      },
+     "points": 2.7,
      "last_week": 12,
      "movement": "▼",
      "totals": {
@@ -6453,13 +6443,13 @@
     {
      "rank": 16,
      "artist": "mgk",
-     "points": 2.7,
      "metrics": {
       "songs_points": 2.0,
       "albums_points": 0.0,
       "radio_points": 0.7
      },
-     "last_week": 31,
+     "points": 2.7,
+     "last_week": 30,
      "movement": "▲",
      "totals": {
       "points": 238.5
@@ -6470,12 +6460,12 @@
     {
      "rank": 17,
      "artist": "A$AP Rocky",
-     "points": 2.0,
      "metrics": {
       "songs_points": 1.7,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 2.0,
      "last_week": 23,
      "movement": "▲",
      "totals": {
@@ -6487,12 +6477,12 @@
     {
      "rank": 18,
      "artist": "Rouge",
-     "points": 1.2,
      "metrics": {
       "songs_points": 0.6,
       "albums_points": 0.4,
       "radio_points": 0.1
      },
+     "points": 1.2,
      "last_week": 9,
      "movement": "▼",
      "totals": {
@@ -6504,12 +6494,12 @@
     {
      "rank": 19,
      "artist": "TWICE",
-     "points": 1.1,
      "metrics": {
       "songs_points": 1.0,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.1,
      "last_week": 22,
      "movement": "▲",
      "totals": {
@@ -6521,12 +6511,12 @@
     {
      "rank": 20,
      "artist": "Ty Dolla $ign",
-     "points": 0.8,
      "metrics": {
       "songs_points": 0.6,
       "albums_points": 0.0,
       "radio_points": 0.3
      },
+     "points": 0.8,
      "last_week": 17,
      "movement": "▼",
      "totals": {
@@ -6538,12 +6528,12 @@
     {
      "rank": 21,
      "artist": "Banda Calypso",
-     "points": 0.7,
      "metrics": {
       "songs_points": 0.1,
       "albums_points": 0.6,
       "radio_points": 0.0
      },
+     "points": 0.7,
      "last_week": 13,
      "movement": "▼",
      "totals": {
@@ -6555,12 +6545,12 @@
     {
      "rank": 22,
      "artist": "BTS",
-     "points": 0.7,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.7,
       "radio_points": 0.0
      },
+     "points": 0.7,
      "last_week": 11,
      "movement": "▼",
      "totals": {
@@ -6572,12 +6562,12 @@
     {
      "rank": 23,
      "artist": "Missy Elliott",
-     "points": 0.4,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.4,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -6589,16 +6579,16 @@
     {
      "rank": 24,
      "artist": "Christina Aguilera",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": 25,
      "movement": "▲",
      "totals": {
-      "points": 1
+      "points": 1.1
      },
      "peak": 24,
      "weeks": 4
@@ -6606,12 +6596,12 @@
     {
      "rank": 25,
      "artist": "Troye Sivan",
-     "points": 0.2,
      "metrics": {
       "songs_points": 0.2,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.2,
      "last_week": 26,
      "movement": "▲",
      "totals": {
@@ -6623,12 +6613,12 @@
     {
      "rank": 26,
      "artist": "Ariana Grande",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 21,
      "movement": "▼",
      "totals": {
@@ -6640,12 +6630,12 @@
     {
      "rank": 27,
      "artist": "J Balvin",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 14,
      "movement": "▼",
      "totals": {
@@ -6657,12 +6647,12 @@
     {
      "rank": 28,
      "artist": "Kehlani",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 28,
      "movement": "0",
      "totals": {
@@ -6674,12 +6664,12 @@
     {
      "rank": 29,
      "artist": "Pitbull",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 16,
      "movement": "▼",
      "totals": {
@@ -6691,12 +6681,12 @@
     {
      "rank": 30,
      "artist": "Shawn Mendes",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": 19,
      "movement": "▼",
      "totals": {
@@ -6713,48 +6703,48 @@
     {
      "rank": 1,
      "artist": "ZAYN",
-     "points": 100.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
       "radio_points": 10.0
      },
+     "points": 100.0,
      "last_week": 1,
      "movement": "0",
      "totals": {
       "points": 618.1
      },
      "peak": 1,
-     "weeks": 11,
+     "weeks": 9,
      "weeks_at_1": 5
     },
     {
      "rank": 2,
      "artist": "Fifth Harmony",
-     "points": 41.7,
      "metrics": {
       "songs_points": 19.1,
       "albums_points": 17.7,
       "radio_points": 4.8
      },
+     "points": 41.7,
      "last_week": 2,
      "movement": "0",
      "totals": {
       "points": 1429.6
      },
      "peak": 1,
-     "weeks": 25,
+     "weeks": 17,
      "weeks_at_1": 11
     },
     {
      "rank": 3,
      "artist": "One Direction",
-     "points": 37.0,
      "metrics": {
       "songs_points": 10.7,
       "albums_points": 25.0,
       "radio_points": 1.3
      },
+     "points": 37.0,
      "last_week": 3,
      "movement": "0",
      "totals": {
@@ -6766,12 +6756,12 @@
     {
      "rank": 4,
      "artist": "Selena Gomez",
-     "points": 10.3,
      "metrics": {
       "songs_points": 4.3,
       "albums_points": 5.2,
       "radio_points": 0.8
      },
+     "points": 10.3,
      "last_week": 6,
      "movement": "▲",
      "totals": {
@@ -6783,12 +6773,12 @@
     {
      "rank": 5,
      "artist": "Charlie Puth",
-     "points": 9.8,
      "metrics": {
       "songs_points": 7.9,
       "albums_points": 0.9,
       "radio_points": 1.0
      },
+     "points": 9.8,
      "last_week": 7,
      "movement": "▲",
      "totals": {
@@ -6800,12 +6790,12 @@
     {
      "rank": 6,
      "artist": "Manu Gavassi",
-     "points": 8.8,
      "metrics": {
       "songs_points": 2.6,
       "albums_points": 5.9,
       "radio_points": 0.3
      },
+     "points": 8.8,
      "last_week": 4,
      "movement": "▼",
      "totals": {
@@ -6817,12 +6807,12 @@
     {
      "rank": 7,
      "artist": "Calcinha Preta",
-     "points": 8.7,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 8.3,
       "radio_points": 0.0
      },
+     "points": 8.7,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -6834,12 +6824,12 @@
     {
      "rank": 8,
      "artist": "Malta",
-     "points": 4.9,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 4.1,
       "radio_points": 0.1
      },
+     "points": 4.9,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -6851,12 +6841,12 @@
     {
      "rank": 9,
      "artist": "Dua Lipa",
-     "points": 4.7,
      "metrics": {
       "songs_points": 3.2,
       "albums_points": 0.9,
       "radio_points": 0.6
      },
+     "points": 4.7,
      "last_week": 8,
      "movement": "▼",
      "totals": {
@@ -6868,12 +6858,12 @@
     {
      "rank": 10,
      "artist": "Melanie Martinez",
-     "points": 4.6,
      "metrics": {
       "songs_points": 1.8,
       "albums_points": 2.5,
       "radio_points": 0.4
      },
+     "points": 4.6,
      "last_week": 10,
      "movement": "0",
      "totals": {
@@ -6885,12 +6875,12 @@
     {
      "rank": 11,
      "artist": "Camila Cabello",
-     "points": 4.2,
      "metrics": {
       "songs_points": 3.2,
       "albums_points": 0.0,
       "radio_points": 0.9
      },
+     "points": 4.2,
      "last_week": 15,
      "movement": "▲",
      "totals": {
@@ -6902,12 +6892,12 @@
     {
      "rank": 12,
      "artist": "mgk",
-     "points": 4.2,
      "metrics": {
       "songs_points": 3.2,
       "albums_points": 0.0,
       "radio_points": 0.9
      },
+     "points": 4.2,
      "last_week": 16,
      "movement": "▲",
      "totals": {
@@ -6919,12 +6909,12 @@
     {
      "rank": 13,
      "artist": "Little Mix",
-     "points": 3.9,
      "metrics": {
       "songs_points": 1.4,
       "albums_points": 2.3,
       "radio_points": 0.2
      },
+     "points": 3.9,
      "last_week": 11,
      "movement": "▼",
      "totals": {
@@ -6936,12 +6926,12 @@
     {
      "rank": 14,
      "artist": "Selena Gomez & the Scene",
-     "points": 3.7,
      "metrics": {
       "songs_points": 1.4,
       "albums_points": 2.1,
       "radio_points": 0.2
      },
+     "points": 3.7,
      "last_week": 5,
      "movement": "▼",
      "totals": {
@@ -6953,12 +6943,12 @@
     {
      "rank": 15,
      "artist": "Fetty Wap",
-     "points": 3.4,
      "metrics": {
       "songs_points": 2.8,
       "albums_points": 0.0,
       "radio_points": 0.6
      },
+     "points": 3.4,
      "last_week": 14,
      "movement": "▼",
      "totals": {
@@ -6970,12 +6960,12 @@
     {
      "rank": 16,
      "artist": "RBD",
-     "points": 3.3,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 2.8,
       "radio_points": 0.0
      },
+     "points": 3.3,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -6987,12 +6977,12 @@
     {
      "rank": 17,
      "artist": "PARTYNEXTDOOR",
-     "points": 3.0,
      "metrics": {
       "songs_points": 2.6,
       "albums_points": 0.0,
       "radio_points": 0.5
      },
+     "points": 3.0,
      "last_week": 13,
      "movement": "▼",
      "totals": {
@@ -7004,12 +6994,12 @@
     {
      "rank": 18,
      "artist": "Michael Jackson",
-     "points": 2.8,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 1.8,
       "radio_points": 0.1
      },
+     "points": 2.8,
      "last_week": 9,
      "movement": "▼",
      "totals": {
@@ -7021,12 +7011,12 @@
     {
      "rank": 19,
      "artist": "TWICE",
-     "points": 1.7,
      "metrics": {
       "songs_points": 1.5,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.7,
      "last_week": 19,
      "movement": "0",
      "totals": {
@@ -7038,12 +7028,12 @@
     {
      "rank": 20,
      "artist": "Bebe Rexha",
-     "points": 1.6,
      "metrics": {
       "songs_points": 1.0,
       "albums_points": 0.3,
       "radio_points": 0.2
      },
+     "points": 1.6,
      "last_week": 12,
      "movement": "▼",
      "totals": {
@@ -7055,12 +7045,12 @@
     {
      "rank": 21,
      "artist": "A$AP Rocky",
-     "points": 1.4,
      "metrics": {
       "songs_points": 1.2,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 1.4,
      "last_week": 17,
      "movement": "▼",
      "totals": {
@@ -7072,12 +7062,12 @@
     {
      "rank": 22,
      "artist": "Missy Elliott",
-     "points": 1.2,
      "metrics": {
       "songs_points": 1.1,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.2,
      "last_week": 23,
      "movement": "▲",
      "totals": {
@@ -7089,12 +7079,12 @@
     {
      "rank": 23,
      "artist": "5 Seconds of Summer",
-     "points": 0.8,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.2,
       "radio_points": 0.0
      },
+     "points": 0.8,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -7106,12 +7096,12 @@
     {
      "rank": 24,
      "artist": "Troye Sivan",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.5,
      "last_week": 25,
      "movement": "▲",
      "totals": {
@@ -7123,12 +7113,12 @@
     {
      "rank": 25,
      "artist": "Ty Dolla $ign",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 0.5,
      "last_week": 20,
      "movement": "▼",
      "totals": {
@@ -7140,12 +7130,12 @@
     {
      "rank": 26,
      "artist": "Kid Ink",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -7157,12 +7147,12 @@
     {
      "rank": 27,
      "artist": "Meghan Trainor",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": null,
      "movement": "RE",
      "totals": {
@@ -7179,48 +7169,48 @@
     {
      "rank": 1,
      "artist": "ZAYN",
-     "points": 93.0,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 28.0,
       "radio_points": 10.0
      },
+     "points": 93.0,
      "last_week": 1,
      "movement": "0",
      "totals": {
       "points": 711.1
      },
      "peak": 1,
-     "weeks": 12,
+     "weeks": 10,
      "weeks_at_1": 6
     },
     {
      "rank": 2,
      "artist": "Fifth Harmony",
-     "points": 81.7,
      "metrics": {
       "songs_points": 39.3,
       "albums_points": 35.0,
       "radio_points": 7.4
      },
+     "points": 81.7,
      "last_week": 2,
      "movement": "0",
      "totals": {
       "points": 1511.3
      },
      "peak": 1,
-     "weeks": 26,
+     "weeks": 18,
      "weeks_at_1": 11
     },
     {
      "rank": 3,
      "artist": "Charlie Puth",
-     "points": 11.5,
      "metrics": {
       "songs_points": 9.8,
       "albums_points": 0.6,
       "radio_points": 1.2
      },
+     "points": 11.5,
      "last_week": 5,
      "movement": "▲",
      "totals": {
@@ -7232,12 +7222,12 @@
     {
      "rank": 4,
      "artist": "5 Seconds of Summer",
-     "points": 10.8,
      "metrics": {
       "songs_points": 3.4,
       "albums_points": 7.1,
       "radio_points": 0.3
      },
+     "points": 10.8,
      "last_week": 23,
      "movement": "▲",
      "totals": {
@@ -7249,12 +7239,12 @@
     {
      "rank": 5,
      "artist": "Selena Gomez",
-     "points": 9.0,
      "metrics": {
       "songs_points": 3.4,
       "albums_points": 5.0,
       "radio_points": 0.6
      },
+     "points": 9.0,
      "last_week": 4,
      "movement": "▼",
      "totals": {
@@ -7266,12 +7256,12 @@
     {
      "rank": 6,
      "artist": "One Direction",
-     "points": 8.0,
      "metrics": {
       "songs_points": 2.8,
       "albums_points": 4.8,
       "radio_points": 0.4
      },
+     "points": 8.0,
      "last_week": 3,
      "movement": "▼",
      "totals": {
@@ -7283,12 +7273,12 @@
     {
      "rank": 7,
      "artist": "Manu Gavassi",
-     "points": 7.6,
      "metrics": {
       "songs_points": 2.3,
       "albums_points": 5.1,
       "radio_points": 0.3
      },
+     "points": 7.6,
      "last_week": 6,
      "movement": "▼",
      "totals": {
@@ -7300,12 +7290,12 @@
     {
      "rank": 8,
      "artist": "Melanie Martinez",
-     "points": 5.4,
      "metrics": {
       "songs_points": 1.6,
       "albums_points": 3.6,
       "radio_points": 0.2
      },
+     "points": 5.4,
      "last_week": 10,
      "movement": "▲",
      "totals": {
@@ -7317,12 +7307,12 @@
     {
      "rank": 9,
      "artist": "Little Mix",
-     "points": 5.1,
      "metrics": {
       "songs_points": 2.2,
       "albums_points": 2.7,
       "radio_points": 0.2
      },
+     "points": 5.1,
      "last_week": 13,
      "movement": "▲",
      "totals": {
@@ -7334,12 +7324,12 @@
     {
      "rank": 10,
      "artist": "Camila Cabello",
-     "points": 4.9,
      "metrics": {
       "songs_points": 4.0,
       "albums_points": 0.0,
       "radio_points": 0.9
      },
+     "points": 4.9,
      "last_week": 11,
      "movement": "▲",
      "totals": {
@@ -7351,12 +7341,12 @@
     {
      "rank": 11,
      "artist": "mgk",
-     "points": 4.9,
      "metrics": {
       "songs_points": 4.0,
       "albums_points": 0.0,
       "radio_points": 0.9
      },
+     "points": 4.9,
      "last_week": 12,
      "movement": "▲",
      "totals": {
@@ -7368,12 +7358,12 @@
     {
      "rank": 12,
      "artist": "Fetty Wap",
-     "points": 4.1,
      "metrics": {
       "songs_points": 3.5,
       "albums_points": 0.0,
       "radio_points": 0.6
      },
+     "points": 4.1,
      "last_week": 15,
      "movement": "▲",
      "totals": {
@@ -7385,12 +7375,12 @@
     {
      "rank": 13,
      "artist": "Calcinha Preta",
-     "points": 3.4,
      "metrics": {
       "songs_points": 0.3,
       "albums_points": 3.0,
       "radio_points": 0.0
      },
+     "points": 3.4,
      "last_week": 7,
      "movement": "▼",
      "totals": {
@@ -7402,12 +7392,12 @@
     {
      "rank": 14,
      "artist": "Ty Dolla $ign",
-     "points": 3.4,
      "metrics": {
       "songs_points": 2.8,
       "albums_points": 0.0,
       "radio_points": 0.6
      },
+     "points": 3.4,
      "last_week": 25,
      "movement": "▲",
      "totals": {
@@ -7419,12 +7409,12 @@
     {
      "rank": 15,
      "artist": "Malta",
-     "points": 3.3,
      "metrics": {
       "songs_points": 0.6,
       "albums_points": 2.6,
       "radio_points": 0.1
      },
+     "points": 3.3,
      "last_week": 8,
      "movement": "▼",
      "totals": {
@@ -7436,12 +7426,12 @@
     {
      "rank": 16,
      "artist": "Michael Jackson",
-     "points": 2.9,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 2.0,
       "radio_points": 0.1
      },
+     "points": 2.9,
      "last_week": 18,
      "movement": "▲",
      "totals": {
@@ -7453,12 +7443,12 @@
     {
      "rank": 17,
      "artist": "PARTYNEXTDOOR",
-     "points": 2.6,
      "metrics": {
       "songs_points": 2.2,
       "albums_points": 0.0,
       "radio_points": 0.4
      },
+     "points": 2.6,
      "last_week": 17,
      "movement": "0",
      "totals": {
@@ -7470,12 +7460,12 @@
     {
      "rank": 18,
      "artist": "Selena Gomez & the Scene",
-     "points": 2.5,
      "metrics": {
       "songs_points": 0.9,
       "albums_points": 1.5,
       "radio_points": 0.1
      },
+     "points": 2.5,
      "last_week": 14,
      "movement": "▼",
      "totals": {
@@ -7487,12 +7477,12 @@
     {
      "rank": 19,
      "artist": "Missy Elliott",
-     "points": 2.0,
      "metrics": {
       "songs_points": 1.8,
       "albums_points": 0.0,
       "radio_points": 0.2
      },
+     "points": 2.0,
      "last_week": 22,
      "movement": "▲",
      "totals": {
@@ -7504,12 +7494,12 @@
     {
      "rank": 20,
      "artist": "RBD",
-     "points": 1.7,
      "metrics": {
       "songs_points": 0.4,
       "albums_points": 1.3,
       "radio_points": 0.0
      },
+     "points": 1.7,
      "last_week": 16,
      "movement": "▼",
      "totals": {
@@ -7521,12 +7511,12 @@
     {
      "rank": 21,
      "artist": "TWICE",
-     "points": 1.6,
      "metrics": {
       "songs_points": 1.4,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.6,
      "last_week": 19,
      "movement": "▼",
      "totals": {
@@ -7538,12 +7528,12 @@
     {
      "rank": 22,
      "artist": "Dua Lipa",
-     "points": 1.1,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 0.3,
       "radio_points": 0.2
      },
+     "points": 1.1,
      "last_week": 9,
      "movement": "▼",
      "totals": {
@@ -7555,12 +7545,12 @@
     {
      "rank": 23,
      "artist": "Kid Ink",
-     "points": 1.1,
      "metrics": {
       "songs_points": 1.0,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 1.1,
      "last_week": 26,
      "movement": "▲",
      "totals": {
@@ -7572,12 +7562,12 @@
     {
      "rank": 24,
      "artist": "A$AP Rocky",
-     "points": 0.6,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.6,
      "last_week": 21,
      "movement": "▼",
      "totals": {
@@ -7589,12 +7579,12 @@
     {
      "rank": 25,
      "artist": "Troye Sivan",
-     "points": 0.6,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.6,
      "last_week": 24,
      "movement": "▼",
      "totals": {
@@ -7606,12 +7596,12 @@
     {
      "rank": 26,
      "artist": "Meghan Trainor",
-     "points": 0.5,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
       "radio_points": 0.1
      },
+     "points": 0.5,
      "last_week": 27,
      "movement": "▲",
      "totals": {
@@ -7623,12 +7613,12 @@
     {
      "rank": 27,
      "artist": "Tyga",
-     "points": 0.0,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 0.0,
       "radio_points": 0.0
      },
+     "points": 0.0,
      "last_week": null,
      "movement": "NEW",
      "totals": {
@@ -7657,7 +7647,7 @@
       "points": 1610.7
      },
      "peak": 1,
-     "weeks": 27,
+     "weeks": 19,
      "weeks_at_1": 12
     },
     {
@@ -7675,7 +7665,7 @@
       "points": 798.6
      },
      "peak": 1,
-     "weeks": 13,
+     "weeks": 11,
      "weeks_at_1": 6
     },
     {
@@ -8140,7 +8130,7 @@
       "points": 1708.8
      },
      "peak": 1,
-     "weeks": 28,
+     "weeks": 20,
      "weeks_at_1": 13
     },
     {
@@ -8158,7 +8148,7 @@
       "points": 893.4
      },
      "peak": 1,
-     "weeks": 14,
+     "weeks": 12,
      "weeks_at_1": 6
     },
     {
@@ -8589,7 +8579,7 @@
       "points": 1808.8
      },
      "peak": 1,
-     "weeks": 29,
+     "weeks": 21,
      "weeks_at_1": 14
     },
     {
@@ -8607,7 +8597,7 @@
       "points": 961.7
      },
      "peak": 1,
-     "weeks": 15,
+     "weeks": 13,
      "weeks_at_1": 6
     },
     {
@@ -8867,23 +8857,6 @@
     },
     {
      "rank": 18,
-     "artist": "Lauren Jauregui",
-     "metrics": {
-      "songs_points": 1.0,
-      "albums_points": 0.0,
-      "radio_points": 0.1
-     },
-     "points": 1.1,
-     "last_week": null,
-     "movement": "NEW",
-     "totals": {
-      "points": 1.1
-     },
-     "peak": 18,
-     "weeks": 1
-    },
-    {
-     "rank": 19,
      "artist": "Alessia Cara",
      "metrics": {
       "songs_points": 0.9,
@@ -8892,7 +8865,7 @@
      },
      "points": 1.0,
      "last_week": 18,
-     "movement": "▼",
+     "movement": "0",
      "totals": {
       "points": 2.9
      },
@@ -8900,7 +8873,7 @@
      "weeks": 3
     },
     {
-     "rank": 20,
+     "rank": 19,
      "artist": "Liam Payne",
      "metrics": {
       "songs_points": 0.9,
@@ -8912,6 +8885,23 @@
      "movement": "NEW",
      "totals": {
       "points": 0.9
+     },
+     "peak": 19,
+     "weeks": 1
+    },
+    {
+     "rank": 20,
+     "artist": "Lauren Jauregui",
+     "metrics": {
+      "songs_points": 0.8,
+      "albums_points": 0.0,
+      "radio_points": 0.1
+     },
+     "points": 0.8,
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "points": 0.8
      },
      "peak": 20,
      "weeks": 1
@@ -9140,7 +9130,7 @@
       "points": 1908.8
      },
      "peak": 1,
-     "weeks": 30,
+     "weeks": 22,
      "weeks_at_1": 15
     },
     {
@@ -9158,7 +9148,7 @@
       "points": 1019.5
      },
      "peak": 1,
-     "weeks": 16,
+     "weeks": 14,
      "weeks_at_1": 6
     },
     {
@@ -9386,15 +9376,15 @@
      "rank": 16,
      "artist": "Lauren Jauregui",
      "metrics": {
-      "songs_points": 2.8,
+      "songs_points": 2.4,
       "albums_points": 0.0,
-      "radio_points": 0.3
+      "radio_points": 0.2
      },
-     "points": 3.1,
-     "last_week": 18,
+     "points": 2.6,
+     "last_week": 20,
      "movement": "▲",
      "totals": {
-      "points": 4.2
+      "points": 3.4
      },
      "peak": 16,
      "weeks": 2
@@ -9459,12 +9449,12 @@
       "radio_points": 0.1
      },
      "points": 1.4,
-     "last_week": 20,
-     "movement": "0",
+     "last_week": 19,
+     "movement": "▼",
      "totals": {
       "points": 2.3
      },
-     "peak": 20,
+     "peak": 19,
      "weeks": 2
     },
     {
@@ -9510,7 +9500,7 @@
       "radio_points": 0.1
      },
      "points": 1.1,
-     "last_week": 19,
+     "last_week": 18,
      "movement": "▼",
      "totals": {
       "points": 4
@@ -9742,7 +9732,7 @@
       "points": 2008.8
      },
      "peak": 1,
-     "weeks": 31,
+     "weeks": 23,
      "weeks_at_1": 16
     },
     {
@@ -9760,7 +9750,7 @@
       "points": 1086.4
      },
      "peak": 1,
-     "weeks": 17,
+     "weeks": 15,
      "weeks_at_1": 6
     },
     {
@@ -9954,15 +9944,15 @@
      "rank": 14,
      "artist": "Lauren Jauregui",
      "metrics": {
-      "songs_points": 4.7,
+      "songs_points": 4.2,
       "albums_points": 0.0,
-      "radio_points": 0.5
+      "radio_points": 0.4
      },
-     "points": 5.2,
+     "points": 4.7,
      "last_week": 16,
      "movement": "▲",
      "totals": {
-      "points": 9.4
+      "points": 8.1
      },
      "peak": 14,
      "weeks": 3
@@ -10100,7 +10090,7 @@
      "totals": {
       "points": 4
      },
-     "peak": 20,
+     "peak": 19,
      "weeks": 3
     },
     {
@@ -10259,7 +10249,7 @@
       "points": 2108.8
      },
      "peak": 1,
-     "weeks": 32,
+     "weeks": 24,
      "weeks_at_1": 17
     },
     {
@@ -10294,7 +10284,7 @@
       "points": 1138.6
      },
      "peak": 1,
-     "weeks": 18,
+     "weeks": 16,
      "weeks_at_1": 6
     },
     {
@@ -10437,15 +10427,15 @@
      "rank": 12,
      "artist": "Lauren Jauregui",
      "metrics": {
-      "songs_points": 6.7,
+      "songs_points": 6.3,
       "albums_points": 0.0,
-      "radio_points": 0.7
+      "radio_points": 0.6
      },
-     "points": 7.4,
+     "points": 7.0,
      "last_week": 14,
      "movement": "▲",
      "totals": {
-      "points": 16.8
+      "points": 15.1
      },
      "peak": 12,
      "weeks": 4
@@ -10600,7 +10590,7 @@
      "totals": {
       "points": 6.2
      },
-     "peak": 20,
+     "peak": 19,
      "weeks": 4
     },
     {
@@ -10819,7 +10809,7 @@
      "movement": "▼",
      "last_week": 1,
      "peak": 1,
-     "weeks": 33,
+     "weeks": 25,
      "metrics": {
       "songs_points": 38.7,
       "albums_points": 22.9,
@@ -10837,7 +10827,7 @@
      "movement": "0",
      "last_week": 3,
      "peak": 1,
-     "weeks": 19,
+     "weeks": 17,
      "metrics": {
       "songs_points": 35.5,
       "albums_points": 22.6,
@@ -11005,10 +10995,10 @@
     {
      "rank": 13,
      "artist": "Mateus Carrilho",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
      "peak": 13,
-     "weeks": 1,
+     "weeks": 2,
      "metrics": {
       "songs_points": 1.9,
       "albums_points": 0.0,
@@ -11203,7 +11193,7 @@
      },
      "points": 1.4,
      "totals": {
-      "points": 18.2
+      "points": 16.5
      }
     },
     {
@@ -11211,7 +11201,7 @@
      "artist": "Beyoncé",
      "movement": "RE",
      "last_week": null,
-     "peak": 19,
+     "peak": 18,
      "weeks": 5,
      "metrics": {
       "songs_points": 0.0,
@@ -11220,7 +11210,7 @@
      },
      "points": 1.2,
      "totals": {
-      "points": 6.3
+      "points": 6.4
      }
     },
     {
@@ -11373,7 +11363,7 @@
      },
      "points": 0.3,
      "totals": {
-      "points": 1.3
+      "points": 1.4
      }
     },
     {
@@ -11610,7 +11600,7 @@
      "movement": "▼",
      "last_week": 2,
      "peak": 1,
-     "weeks": 34,
+     "weeks": 26,
      "metrics": {
       "songs_points": 34.9,
       "albums_points": 17.9,
@@ -11628,7 +11618,7 @@
      "movement": "▼",
      "last_week": 3,
      "peak": 1,
-     "weeks": 20,
+     "weeks": 18,
      "metrics": {
       "songs_points": 33.4,
       "albums_points": 16.5,
@@ -11824,7 +11814,7 @@
      },
      "points": 4.5,
      "totals": {
-      "points": 10.8
+      "points": 10.9
      }
     },
     {
@@ -11918,7 +11908,7 @@
      "movement": "▼",
      "last_week": 13,
      "peak": 13,
-     "weeks": 2,
+     "weeks": 3,
      "metrics": {
       "songs_points": 2.4,
       "albums_points": 0.0,
@@ -12130,7 +12120,7 @@
      },
      "points": 1.2,
      "totals": {
-      "points": 19.4
+      "points": 17.7
      }
     },
     {
@@ -12408,10 +12398,10 @@
     {
      "rank": 50,
      "artist": "Diplo",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 50,
-     "weeks": 1,
+     "peak": 25,
+     "weeks": 2,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
@@ -12451,7 +12441,7 @@
      "movement": "▲",
      "last_week": 3,
      "peak": 1,
-     "weeks": 35,
+     "weeks": 27,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 32.8,
@@ -12469,7 +12459,7 @@
      "movement": "▲",
      "last_week": 4,
      "peak": 1,
-     "weeks": 21,
+     "weeks": 19,
      "metrics": {
       "songs_points": 40.0,
       "albums_points": 25.5,
@@ -12862,7 +12852,7 @@
      "movement": "▼",
      "last_week": 21,
      "peak": 13,
-     "weeks": 3,
+     "weeks": 4,
      "metrics": {
       "songs_points": 2.1,
       "albums_points": 0.0,
@@ -12921,7 +12911,7 @@
      },
      "points": 2.4,
      "totals": {
-      "points": 13.2
+      "points": 13.3
      }
     },
     {
@@ -13057,7 +13047,7 @@
      },
      "points": 1.6,
      "totals": {
-      "points": 21
+      "points": 19.3
      }
     },
     {
@@ -13328,7 +13318,7 @@
      "movement": "▼",
      "last_week": 2,
      "peak": 1,
-     "weeks": 36,
+     "weeks": 28,
      "metrics": {
       "songs_points": 32.4,
       "albums_points": 19.1,
@@ -13346,7 +13336,7 @@
      "movement": "▼",
      "last_week": 3,
      "peak": 1,
-     "weeks": 22,
+     "weeks": 20,
      "metrics": {
       "songs_points": 32.7,
       "albums_points": 20.6,
@@ -13738,7 +13728,7 @@
      "movement": "▼",
      "last_week": 26,
      "peak": 13,
-     "weeks": 4,
+     "weeks": 5,
      "metrics": {
       "songs_points": 1.5,
       "albums_points": 0.0,
@@ -13814,7 +13804,7 @@
      },
      "points": 1.7,
      "totals": {
-      "points": 14.9
+      "points": 15
      }
     },
     {
@@ -13848,7 +13838,7 @@
      },
      "points": 1.6,
      "totals": {
-      "points": 22.6
+      "points": 20.9
      }
     },
     {
@@ -14204,7 +14194,7 @@
      "movement": "▼",
      "last_week": 3,
      "peak": 1,
-     "weeks": 37,
+     "weeks": 29,
      "metrics": {
       "songs_points": 22.3,
       "albums_points": 14.2,
@@ -14256,7 +14246,7 @@
      "movement": "▼",
      "last_week": 4,
      "peak": 1,
-     "weeks": 23,
+     "weeks": 21,
      "metrics": {
       "songs_points": 10.7,
       "albums_points": 7.8,
@@ -14750,7 +14740,7 @@
      "movement": "▼",
      "last_week": 27,
      "peak": 13,
-     "weeks": 5,
+     "weeks": 6,
      "metrics": {
       "songs_points": 1.2,
       "albums_points": 0.0,
@@ -14860,7 +14850,7 @@
      },
      "points": 1.4,
      "totals": {
-      "points": 16.3
+      "points": 16.4
      }
     },
     {
@@ -14894,7 +14884,7 @@
      },
      "points": 1.0,
      "totals": {
-      "points": 23.6
+      "points": 21.9
      }
     },
     {
@@ -15063,7 +15053,7 @@
      "movement": "0",
      "last_week": 4,
      "peak": 1,
-     "weeks": 38,
+     "weeks": 30,
      "metrics": {
       "songs_points": 31.5,
       "albums_points": 16.6,
@@ -15132,7 +15122,7 @@
      "movement": "▼",
      "last_week": 7,
      "peak": 1,
-     "weeks": 24,
+     "weeks": 22,
      "metrics": {
       "songs_points": 8.1,
       "albums_points": 6.9,
@@ -15549,7 +15539,7 @@
      },
      "points": 3.7,
      "totals": {
-      "points": 20
+      "points": 20.1
      }
     },
     {
@@ -15634,7 +15624,7 @@
      },
      "points": 2.3,
      "totals": {
-      "points": 25.9
+      "points": 24.2
      }
     },
     {
@@ -15762,7 +15752,7 @@
      "movement": "▼",
      "last_week": 36,
      "peak": 13,
-     "weeks": 6,
+     "weeks": 7,
      "metrics": {
       "songs_points": 0.8,
       "albums_points": 0.0,
@@ -15905,7 +15895,7 @@
      "movement": "▲",
      "last_week": 4,
      "peak": 1,
-     "weeks": 39,
+     "weeks": 31,
      "metrics": {
       "songs_points": 27.0,
       "albums_points": 17.2,
@@ -15974,7 +15964,7 @@
      "movement": "▲",
      "last_week": 8,
      "peak": 1,
-     "weeks": 25,
+     "weeks": 23,
      "metrics": {
       "songs_points": 9.0,
       "albums_points": 7.0,
@@ -16689,7 +16679,7 @@
      "movement": "▼",
      "last_week": 45,
      "peak": 13,
-     "weeks": 7,
+     "weeks": 8,
      "metrics": {
       "songs_points": 0.7,
       "albums_points": 0.0,
@@ -16781,7 +16771,7 @@
      "movement": "▼",
      "last_week": 3,
      "peak": 1,
-     "weeks": 40,
+     "weeks": 32,
      "metrics": {
       "songs_points": 23.3,
       "albums_points": 12.0,
@@ -16834,7 +16824,7 @@
      "movement": "0",
      "last_week": 7,
      "peak": 1,
-     "weeks": 26,
+     "weeks": 24,
      "metrics": {
       "songs_points": 12.6,
       "albums_points": 5.1,
@@ -17234,7 +17224,7 @@
      },
      "points": 3.1,
      "totals": {
-      "points": 23.1
+      "points": 23.2
      }
     },
     {
@@ -17549,7 +17539,7 @@
      "movement": "0",
      "last_week": 49,
      "peak": 13,
-     "weeks": 8,
+     "weeks": 9,
      "metrics": {
       "songs_points": 0.5,
       "albums_points": 0.0,
@@ -17641,7 +17631,7 @@
      "movement": "0",
      "last_week": 4,
      "peak": 1,
-     "weeks": 41,
+     "weeks": 33,
      "metrics": {
       "songs_points": 28.2,
       "albums_points": 23.5,
@@ -17753,7 +17743,7 @@
      },
      "points": 23.1,
      "totals": {
-      "points": 46.2
+      "points": 46.3
      }
     },
     {
@@ -17762,7 +17752,7 @@
      "movement": "▼",
      "last_week": 7,
      "peak": 1,
-     "weeks": 27,
+     "weeks": 25,
      "metrics": {
       "songs_points": 9.6,
       "albums_points": 7.7,
@@ -18501,7 +18491,7 @@
      "movement": "0",
      "last_week": 4,
      "peak": 1,
-     "weeks": 42,
+     "weeks": 34,
      "metrics": {
       "songs_points": 20.8,
       "albums_points": 14.4,
@@ -18622,7 +18612,7 @@
      "movement": "0",
      "last_week": 11,
      "peak": 1,
-     "weeks": 28,
+     "weeks": 26,
      "metrics": {
       "songs_points": 6.3,
       "albums_points": 5.6,
@@ -18870,7 +18860,7 @@
      },
      "points": 4.0,
      "totals": {
-      "points": 50.2
+      "points": 50.3
      }
     },
     {
@@ -19309,7 +19299,7 @@
      "movement": "▲",
      "last_week": 4,
      "peak": 1,
-     "weeks": 43,
+     "weeks": 35,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
@@ -19500,7 +19490,7 @@
      "movement": "▼",
      "last_week": 11,
      "peak": 1,
-     "weeks": 29,
+     "weeks": 27,
      "metrics": {
       "songs_points": 5.8,
       "albums_points": 1.7,
@@ -19900,7 +19890,7 @@
      },
      "points": 1.9,
      "totals": {
-      "points": 52.1
+      "points": 52.2
      }
     },
     {
@@ -20169,7 +20159,7 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 44,
+     "weeks": 36,
      "metrics": {
       "songs_points": 55.0,
       "albums_points": 35.0,
@@ -20462,7 +20452,7 @@
      "movement": "▼",
      "last_week": 12,
      "peak": 1,
-     "weeks": 30,
+     "weeks": 28,
      "metrics": {
       "songs_points": 4.0,
       "albums_points": 1.7,
@@ -20896,7 +20886,7 @@
      },
      "points": 2.2,
      "totals": {
-      "points": 54.3
+      "points": 54.4
      }
     },
     {
@@ -21029,7 +21019,7 @@
      "movement": "0",
      "last_week": 1,
      "peak": 1,
-     "weeks": 45,
+     "weeks": 37,
      "metrics": {
       "songs_points": 28.9,
       "albums_points": 35.0,
@@ -21271,7 +21261,7 @@
      "movement": "▲",
      "last_week": 18,
      "peak": 1,
-     "weeks": 31,
+     "weeks": 29,
      "metrics": {
       "songs_points": 6.3,
       "albums_points": 2.6,
@@ -21924,7 +21914,7 @@
      "movement": "▼",
      "last_week": 1,
      "peak": 1,
-     "weeks": 46,
+     "weeks": 38,
      "metrics": {
       "songs_points": 23.5,
       "albums_points": 13.5,
@@ -22080,7 +22070,7 @@
      "movement": "▲",
      "last_week": 15,
      "peak": 1,
-     "weeks": 32,
+     "weeks": 30,
      "metrics": {
       "songs_points": 3.5,
       "albums_points": 0.5,
@@ -22429,7 +22419,7 @@
      },
      "points": 2.1,
      "totals": {
-      "points": 56.4
+      "points": 56.5
      }
     },
     {
@@ -22784,7 +22774,7 @@
      "movement": "0",
      "last_week": 3,
      "peak": 1,
-     "weeks": 47,
+     "weeks": 39,
      "metrics": {
       "songs_points": 26.4,
       "albums_points": 16.8,
@@ -22957,7 +22947,7 @@
      "movement": "▼",
      "last_week": 12,
      "peak": 1,
-     "weeks": 33,
+     "weeks": 31,
      "metrics": {
       "songs_points": 5.6,
       "albums_points": 0.8,
@@ -23272,7 +23262,7 @@
      },
      "points": 2.9,
      "totals": {
-      "points": 59.3
+      "points": 59.4
      }
     },
     {
@@ -23644,7 +23634,7 @@
      "movement": "0",
      "last_week": 3,
      "peak": 1,
-     "weeks": 48,
+     "weeks": 40,
      "metrics": {
       "songs_points": 20.0,
       "albums_points": 13.5,
@@ -23834,7 +23824,7 @@
      "movement": "▼",
      "last_week": 13,
      "peak": 1,
-     "weeks": 34,
+     "weeks": 32,
      "metrics": {
       "songs_points": 3.5,
       "albums_points": 0.3,
@@ -24387,7 +24377,7 @@
      },
      "points": 0.9,
      "totals": {
-      "points": 60.2
+      "points": 60.3
      }
     },
     {
@@ -24504,7 +24494,7 @@
      "movement": "0",
      "last_week": 3,
      "peak": 1,
-     "weeks": 49,
+     "weeks": 41,
      "metrics": {
       "songs_points": 17.7,
       "albums_points": 11.1,
@@ -24599,7 +24589,7 @@
      },
      "points": 12.4,
      "totals": {
-      "points": 13.7
+      "points": 13.8
      }
     },
     {
@@ -24728,7 +24718,7 @@
      "movement": "▼",
      "last_week": 14,
      "peak": 1,
-     "weeks": 35,
+     "weeks": 33,
      "metrics": {
       "songs_points": 3.2,
       "albums_points": 1.7,
@@ -25315,7 +25305,7 @@
      },
      "points": 1.0,
      "totals": {
-      "points": 61.2
+      "points": 61.3
      }
     }
    ]
@@ -25347,7 +25337,7 @@
      "movement": "▲",
      "last_week": 3,
      "peak": 1,
-     "weeks": 50,
+     "weeks": 42,
      "metrics": {
       "songs_points": 38.7,
       "albums_points": 30.5,
@@ -25673,7 +25663,7 @@
      "movement": "▼",
      "last_week": 16,
      "peak": 1,
-     "weeks": 36,
+     "weeks": 34,
      "metrics": {
       "songs_points": 5.3,
       "albums_points": 2.0,
@@ -25750,7 +25740,7 @@
      },
      "points": 6.7,
      "totals": {
-      "points": 20.4
+      "points": 20.5
      }
     },
     {
@@ -26241,7 +26231,7 @@
      "movement": "▼",
      "last_week": 2,
      "peak": 1,
-     "weeks": 51,
+     "weeks": 43,
      "metrics": {
       "songs_points": 31.7,
       "albums_points": 18.9,
@@ -26387,7 +26377,7 @@
      },
      "points": 19.8,
      "totals": {
-      "points": 40.2
+      "points": 40.3
      }
     },
     {
@@ -26550,7 +26540,7 @@
      "movement": "▼",
      "last_week": 21,
      "peak": 1,
-     "weeks": 37,
+     "weeks": 35,
      "metrics": {
       "songs_points": 6.1,
       "albums_points": 2.0,
@@ -26678,7 +26668,7 @@
      },
      "points": 5.0,
      "totals": {
-      "points": 30.9
+      "points": 29.2
      }
     },
     {
@@ -27118,7 +27108,7 @@
      "movement": "▼",
      "last_week": 4,
      "peak": 1,
-     "weeks": 52,
+     "weeks": 44,
      "metrics": {
       "songs_points": 16.8,
       "albums_points": 12.7,
@@ -27435,7 +27425,7 @@
      },
      "points": 7.1,
      "totals": {
-      "points": 47.3
+      "points": 47.4
      }
     },
     {
@@ -27461,7 +27451,7 @@
      "movement": "▼",
      "last_week": 22,
      "peak": 1,
-     "weeks": 38,
+     "weeks": 36,
      "metrics": {
       "songs_points": 3.7,
       "albums_points": 1.1,
@@ -27793,7 +27783,7 @@
      },
      "points": 2.0,
      "totals": {
-      "points": 32.9
+      "points": 31.2
      }
     },
     {
@@ -27962,7 +27952,7 @@
      "movement": "▲",
      "last_week": 5,
      "peak": 1,
-     "weeks": 53,
+     "weeks": 45,
      "metrics": {
       "songs_points": 30.7,
       "albums_points": 25.7,
@@ -28339,7 +28329,7 @@
      "movement": "▼",
      "last_week": 25,
      "peak": 1,
-     "weeks": 39,
+     "weeks": 37,
      "metrics": {
       "songs_points": 7.2,
       "albums_points": 2.1,
@@ -28552,7 +28542,7 @@
      },
      "points": 4.2,
      "totals": {
-      "points": 51.5
+      "points": 51.6
      }
     },
     {
@@ -28603,7 +28593,7 @@
      },
      "points": 3.5,
      "totals": {
-      "points": 36.4
+      "points": 34.7
      }
     },
     {
@@ -28841,7 +28831,7 @@
      "movement": "▼",
      "last_week": 4,
      "peak": 1,
-     "weeks": 54,
+     "weeks": 46,
      "metrics": {
       "songs_points": 46.1,
       "albums_points": 11.8,
@@ -29430,7 +29420,7 @@
      },
      "points": 3.4,
      "totals": {
-      "points": 64.6
+      "points": 64.7
      }
     },
     {
@@ -29481,7 +29471,7 @@
      },
      "points": 2.8,
      "totals": {
-      "points": 39.2
+      "points": 37.5
      }
     },
     {
@@ -29490,7 +29480,7 @@
      "movement": "▼",
      "last_week": 26,
      "peak": 1,
-     "weeks": 40,
+     "weeks": 38,
      "metrics": {
       "songs_points": 1.7,
       "albums_points": 0.2,
@@ -29754,7 +29744,7 @@
      "movement": "▼",
      "last_week": 5,
      "peak": 1,
-     "weeks": 55,
+     "weeks": 47,
      "metrics": {
       "songs_points": 15.3,
       "albums_points": 10.5,
@@ -30352,7 +30342,7 @@
      "movement": "0",
      "last_week": 43,
      "peak": 1,
-     "weeks": 41,
+     "weeks": 39,
      "metrics": {
       "songs_points": 1.3,
       "albums_points": 0.7,
@@ -30633,7 +30623,7 @@
      "movement": "▼",
      "last_week": 8,
      "peak": 1,
-     "weeks": 56,
+     "weeks": 48,
      "metrics": {
       "songs_points": 7.9,
       "albums_points": 7.1,
@@ -31511,7 +31501,7 @@
      "movement": "▼",
      "last_week": 9,
      "peak": 1,
-     "weeks": 57,
+     "weeks": 49,
      "metrics": {
       "songs_points": 5.5,
       "albums_points": 5.0,
@@ -32134,7 +32124,7 @@
      },
      "points": 1.2,
      "totals": {
-      "points": 52.7
+      "points": 52.8
      }
     },
     {
@@ -32355,7 +32345,7 @@
      "movement": "▲",
      "last_week": 10,
      "peak": 1,
-     "weeks": 58,
+     "weeks": 50,
      "metrics": {
       "songs_points": 9.9,
       "albums_points": 8.2,
@@ -32970,7 +32960,7 @@
      "movement": "RE",
      "last_week": null,
      "peak": 1,
-     "weeks": 42,
+     "weeks": 40,
      "metrics": {
       "songs_points": 0.0,
       "albums_points": 1.2,
@@ -32996,7 +32986,7 @@
      },
      "points": 1.1,
      "totals": {
-      "points": 53.8
+      "points": 53.9
      }
     },
     {
@@ -33269,7 +33259,7 @@
      "movement": "▼",
      "last_week": 9,
      "peak": 1,
-     "weeks": 59,
+     "weeks": 51,
      "metrics": {
       "songs_points": 3.7,
       "albums_points": 3.2,
@@ -33474,7 +33464,7 @@
      "movement": "▲",
      "last_week": 45,
      "peak": 1,
-     "weeks": 43,
+     "weeks": 41,
      "metrics": {
       "songs_points": 1.5,
       "albums_points": 2.5,
@@ -34165,7 +34155,7 @@
      "movement": "▼",
      "last_week": 12,
      "peak": 1,
-     "weeks": 60,
+     "weeks": 52,
      "metrics": {
       "songs_points": 3.8,
       "albums_points": 3.7,
@@ -34684,7 +34674,7 @@
      },
      "points": 1.7,
      "totals": {
-      "points": 66.3
+      "points": 66.4
      }
     },
     {
