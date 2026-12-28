@@ -76,7 +76,7 @@
     {
      "rank": 6,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 1.75,
       "audience": 700
@@ -264,7 +264,7 @@
     {
      "rank": 4,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 2.8,
       "audience": 1752
@@ -518,7 +518,7 @@
     {
      "rank": 4,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 1.89,
       "audience": 2332
@@ -772,7 +772,7 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 2.38,
       "audience": 3052
@@ -1169,7 +1169,7 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 1.47,
       "audience": 3336
@@ -1644,7 +1644,7 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 1.05,
       "audience": 3424
@@ -2080,7 +2080,7 @@
     {
      "rank": 3,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.63,
       "audience": 3332
@@ -2516,7 +2516,7 @@
     {
      "rank": 5,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.35,
       "audience": 3140
@@ -2926,7 +2926,7 @@
     {
      "rank": 4,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 2.38,
       "audience": 3780
@@ -3120,8 +3120,8 @@
     },
     {
      "rank": 19,
-     "title": "Ego",
-     "artist": "Charlie Puth",
+     "title": "Squeeze",
+     "artist": "Fifth Harmony",
      "metrics": {
       "spins": 2.52,
       "audience": 1008
@@ -3133,19 +3133,6 @@
     },
     {
      "rank": 20,
-     "title": "Squeeze",
-     "artist": "Fifth Harmony",
-     "metrics": {
-      "spins": 2.52,
-      "audience": 1008
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 20,
-     "weeks": 1
-    },
-    {
-     "rank": 21,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3153,12 +3140,12 @@
       "audience": 1008
      },
      "last_week": 17,
-     "movement": "↓4",
+     "movement": "↓3",
      "peak": 14,
      "weeks": 5
     },
     {
-     "rank": 22,
+     "rank": 21,
      "title": "Pillowtalk",
      "artist": "ZAYN",
      "metrics": {
@@ -3167,11 +3154,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 22,
+     "peak": 21,
      "weeks": 1
     },
     {
-     "rank": 23,
+     "rank": 22,
      "title": "Confident",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3179,12 +3166,12 @@
       "audience": 952
      },
      "last_week": 21,
-     "movement": "↓2",
+     "movement": "↓1",
      "peak": 21,
      "weeks": 3
     },
     {
-     "rank": 24,
+     "rank": 23,
      "title": "Side to Side",
      "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
@@ -3192,9 +3179,22 @@
       "audience": 920
      },
      "last_week": 22,
-     "movement": "↓2",
+     "movement": "↓1",
      "peak": 22,
      "weeks": 5
+    },
+    {
+     "rank": 24,
+     "title": "Kiss Me",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 2.24,
+      "audience": 896
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 24,
+     "weeks": 1
     },
     {
      "rank": 25,
@@ -3237,6 +3237,19 @@
     },
     {
      "rank": 28,
+     "title": "Beautiful Corruption",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 2.03,
+      "audience": 812
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 28,
+     "weeks": 1
+    },
+    {
+     "rank": 29,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
@@ -3244,12 +3257,12 @@
       "audience": 808
      },
      "last_week": 32,
-     "movement": "↑4",
-     "peak": 28,
+     "movement": "↑3",
+     "peak": 29,
      "weeks": 2
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Blá Blá Blá",
      "artist": "Rouge",
      "metrics": {
@@ -3257,12 +3270,12 @@
       "audience": 804
      },
      "last_week": 24,
-     "movement": "↓5",
+     "movement": "↓6",
      "peak": 20,
      "weeks": 4
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3270,12 +3283,12 @@
       "audience": 800
      },
      "last_week": 30,
-     "movement": "0",
+     "movement": "↓1",
      "peak": 27,
      "weeks": 5
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Stickwitu",
      "artist": "The Pussycat Dolls",
      "metrics": {
@@ -3283,12 +3296,12 @@
       "audience": 784
      },
      "last_week": 25,
-     "movement": "↓6",
+     "movement": "↓7",
      "peak": 21,
      "weeks": 4
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3297,11 +3310,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 32,
+     "peak": 33,
      "weeks": 1
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "metrics": {
@@ -3310,11 +3323,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 33,
+     "peak": 34,
      "weeks": 1
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "metrics": {
@@ -3323,11 +3336,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 34,
+     "peak": 35,
      "weeks": 1
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Cool for the Summer",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3335,12 +3348,12 @@
       "audience": 568
      },
      "last_week": 31,
-     "movement": "↓4",
+     "movement": "↓5",
      "peak": 31,
      "weeks": 3
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "Really Don't Care",
      "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
@@ -3349,11 +3362,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 36,
+     "peak": 37,
      "weeks": 1
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "metrics": {
@@ -3362,11 +3375,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 37,
+     "peak": 38,
      "weeks": 1
     },
     {
-     "rank": 38,
+     "rank": 39,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "metrics": {
@@ -3375,26 +3388,13 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 38,
-     "weeks": 1
-    },
-    {
-     "rank": 39,
-     "title": "Animal",
-     "artist": "Glee Cast",
-     "metrics": {
-      "spins": 0.84,
-      "audience": 336
-     },
-     "last_week": null,
-     "movement": "NEW",
      "peak": 39,
      "weeks": 1
     },
     {
      "rank": 40,
-     "title": "Made in the USA",
-     "artist": "Demi Lovato",
+     "title": "Animal",
+     "artist": "Glee Cast",
      "metrics": {
       "spins": 0.84,
       "audience": 336
@@ -3406,6 +3406,19 @@
     },
     {
      "rank": 41,
+     "title": "Made in the USA",
+     "artist": "Demi Lovato",
+     "metrics": {
+      "spins": 0.84,
+      "audience": 336
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 41,
+     "weeks": 1
+    },
+    {
+     "rank": 42,
      "title": "Raise Your Glass",
      "artist": "Glee Cast",
      "metrics": {
@@ -3414,7 +3427,111 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 41,
+     "peak": 42,
+     "weeks": 1
+    },
+    {
+     "rank": 43,
+     "title": "Full of It",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.42,
+      "audience": 168
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 43,
+     "weeks": 1
+    },
+    {
+     "rank": 44,
+     "title": "In the Dark",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.42,
+      "audience": 168
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 44,
+     "weeks": 1
+    },
+    {
+     "rank": 45,
+     "title": "Lights Go Out",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.42,
+      "audience": 168
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 45,
+     "weeks": 1
+    },
+    {
+     "rank": 46,
+     "title": "Look at Me Now",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.42,
+      "audience": 168
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 46,
+     "weeks": 1
+    },
+    {
+     "rank": 47,
+     "title": "Ride to Melrose",
+     "artist": "Charlie Puth & Mike Ballz",
+     "metrics": {
+      "spins": 0.42,
+      "audience": 168
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 47,
+     "weeks": 1
+    },
+    {
+     "rank": 48,
+     "title": "Seventeen",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.42,
+      "audience": 168
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 48,
+     "weeks": 1
+    },
+    {
+     "rank": 49,
+     "title": "Tangerine Dreams",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.42,
+      "audience": 168
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 49,
+     "weeks": 1
+    },
+    {
+     "rank": 50,
+     "title": "Your Name (The Ukulele Song)",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.42,
+      "audience": 168
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 50,
      "weeks": 1
     }
    ]
@@ -3466,7 +3583,7 @@
     {
      "rank": 4,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 1.47,
       "audience": 3988
@@ -3523,8 +3640,8 @@
       "spins": 1.82,
       "audience": 1636
      },
-     "last_week": 21,
-     "movement": "↑13",
+     "last_week": 20,
+     "movement": "↑12",
      "peak": 8,
      "weeks": 6
     },
@@ -3562,8 +3679,8 @@
       "spins": 1.4,
       "audience": 1468
      },
-     "last_week": 20,
-     "movement": "↑9",
+     "last_week": 19,
+     "movement": "↑8",
      "peak": 11,
      "weeks": 2
     },
@@ -3575,8 +3692,8 @@
       "spins": 1.47,
       "audience": 1444
      },
-     "last_week": 22,
-     "movement": "↑10",
+     "last_week": 21,
+     "movement": "↑9",
      "peak": 12,
      "weeks": 2
     },
@@ -3595,19 +3712,6 @@
     },
     {
      "rank": 14,
-     "title": "Ego",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 1.26,
-      "audience": 1412
-     },
-     "last_week": 19,
-     "movement": "↑5",
-     "peak": 14,
-     "weeks": 2
-    },
-    {
-     "rank": 15,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
@@ -3620,7 +3724,7 @@
      "weeks": 6
     },
     {
-     "rank": 16,
+     "rank": 15,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
@@ -3628,12 +3732,12 @@
       "audience": 1348
      },
      "last_week": 12,
-     "movement": "↓4",
+     "movement": "↓3",
      "peak": 12,
      "weeks": 4
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "metrics": {
@@ -3641,12 +3745,12 @@
       "audience": 1284
      },
      "last_week": 13,
-     "movement": "↓4",
+     "movement": "↓3",
      "peak": 13,
      "weeks": 4
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -3657,6 +3761,19 @@
      "movement": "RE",
      "peak": 10,
      "weeks": 5
+    },
+    {
+     "rank": 18,
+     "title": "Kiss Me",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 1.12,
+      "audience": 1256
+     },
+     "last_week": 24,
+     "movement": "↑6",
+     "peak": 18,
+     "weeks": 2
     },
     {
      "rank": 19,
@@ -3673,6 +3790,19 @@
     },
     {
      "rank": 20,
+     "title": "Beautiful Corruption",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.98,
+      "audience": 1124
+     },
+     "last_week": 28,
+     "movement": "↑8",
+     "peak": 20,
+     "weeks": 2
+    },
+    {
+     "rank": 21,
      "title": "Into You",
      "artist": "Ariana Grande",
      "metrics": {
@@ -3680,12 +3810,12 @@
       "audience": 1048
      },
      "last_week": 15,
-     "movement": "↓5",
+     "movement": "↓6",
      "peak": 15,
      "weeks": 6
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Love",
      "artist": "Lana Del Rey",
      "metrics": {
@@ -3693,30 +3823,17 @@
       "audience": 1032
      },
      "last_week": 17,
-     "movement": "↓4",
+     "movement": "↓5",
      "peak": 17,
      "weeks": 4
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "metrics": {
       "spins": 0.77,
       "audience": 964
-     },
-     "last_week": 32,
-     "movement": "↑10",
-     "peak": 22,
-     "weeks": 2
-    },
-    {
-     "rank": 23,
-     "title": "When I Grow Up",
-     "artist": "The Pussycat Dolls",
-     "metrics": {
-      "spins": 0.84,
-      "audience": 940
      },
      "last_week": 33,
      "movement": "↑10",
@@ -3725,19 +3842,32 @@
     },
     {
      "rank": 24,
+     "title": "When I Grow Up",
+     "artist": "The Pussycat Dolls",
+     "metrics": {
+      "spins": 0.84,
+      "audience": 940
+     },
+     "last_week": 34,
+     "movement": "↑10",
+     "peak": 24,
+     "weeks": 2
+    },
+    {
+     "rank": 25,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "spins": 0.28,
       "audience": 840
      },
-     "last_week": 28,
+     "last_week": 29,
      "movement": "↑4",
-     "peak": 24,
+     "peak": 25,
      "weeks": 3
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Broken-Hearted Girl",
      "artist": "Beyoncé",
      "metrics": {
@@ -3745,12 +3875,12 @@
       "audience": 804
      },
      "last_week": 26,
-     "movement": "↑1",
-     "peak": 25,
+     "movement": "0",
+     "peak": 26,
      "weeks": 4
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
      "metrics": {
@@ -3758,51 +3888,51 @@
       "audience": 804
      },
      "last_week": 27,
-     "movement": "↑1",
-     "peak": 26,
+     "movement": "0",
+     "peak": 27,
      "weeks": 4
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.14,
       "audience": 776
      },
-     "last_week": 30,
+     "last_week": 31,
      "movement": "↑3",
      "peak": 27,
      "weeks": 6
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "metrics": {
       "spins": 0.49,
       "audience": 752
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "↑6",
-     "peak": 28,
+     "peak": 29,
      "weeks": 2
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Really Don't Care",
      "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
       "spins": 0.56,
       "audience": 728
      },
-     "last_week": 36,
+     "last_week": 37,
      "movement": "↑7",
-     "peak": 29,
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
      "metrics": {
@@ -3811,39 +3941,26 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 30,
+     "peak": 31,
      "weeks": 1
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "metrics": {
       "spins": 0.56,
       "audience": 676
      },
-     "last_week": 37,
+     "last_week": 38,
      "movement": "↑6",
-     "peak": 31,
+     "peak": 32,
      "weeks": 2
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Brave Honest Beautiful",
      "artist": "Fifth Harmony & Meghan Trainor",
-     "metrics": {
-      "spins": 1.4,
-      "audience": 560
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 32,
-     "weeks": 1
-    },
-    {
-     "rank": 33,
-     "title": "The Way",
-     "artist": "Ariana Grande & Mac Miller",
      "metrics": {
       "spins": 1.4,
       "audience": 560
@@ -3855,34 +3972,34 @@
     },
     {
      "rank": 34,
+     "title": "The Way",
+     "artist": "Ariana Grande & Mac Miller",
+     "metrics": {
+      "spins": 1.4,
+      "audience": 560
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 34,
+     "weeks": 1
+    },
+    {
+     "rank": 35,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "metrics": {
       "spins": 0.35,
       "audience": 544
      },
-     "last_week": 38,
+     "last_week": 39,
      "movement": "↑4",
-     "peak": 34,
+     "peak": 35,
      "weeks": 2
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Baby I",
      "artist": "Ariana Grande",
-     "metrics": {
-      "spins": 1.12,
-      "audience": 448
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 35,
-     "weeks": 1
-    },
-    {
-     "rank": 36,
-     "title": "Sledgehammer",
-     "artist": "Fifth Harmony",
      "metrics": {
       "spins": 1.12,
       "audience": 448
@@ -3894,33 +4011,33 @@
     },
     {
      "rank": 37,
+     "title": "Sledgehammer",
+     "artist": "Fifth Harmony",
+     "metrics": {
+      "spins": 1.12,
+      "audience": 448
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 37,
+     "weeks": 1
+    },
+    {
+     "rank": 38,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "metrics": {
       "spins": 0.35,
       "audience": 444
      },
-     "last_week": 40,
+     "last_week": 41,
      "movement": "↑3",
-     "peak": 37,
+     "peak": 38,
      "weeks": 2
     },
     {
-     "rank": 38,
-     "title": "BO$$",
-     "artist": "Fifth Harmony",
-     "metrics": {
-      "spins": 0.98,
-      "audience": 392
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 38,
-     "weeks": 1
-    },
-    {
      "rank": 39,
-     "title": "The Life",
+     "title": "BO$$",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.98,
@@ -3933,19 +4050,32 @@
     },
     {
      "rank": 40,
+     "title": "The Life",
+     "artist": "Fifth Harmony",
+     "metrics": {
+      "spins": 0.98,
+      "audience": 392
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 40,
+     "weeks": 1
+    },
+    {
+     "rank": 41,
      "title": "Animal",
      "artist": "Glee Cast",
      "metrics": {
       "spins": 0.21,
       "audience": 388
      },
-     "last_week": 39,
+     "last_week": 40,
      "movement": "↓1",
-     "peak": 39,
+     "peak": 40,
      "weeks": 2
     },
     {
-     "rank": 41,
+     "rank": 42,
      "title": "Right There",
      "artist": "Ariana Grande & Big Sean",
      "metrics": {
@@ -3954,20 +4084,111 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 41,
+     "peak": 42,
      "weeks": 1
     },
     {
-     "rank": 42,
+     "rank": 43,
      "title": "Raise Your Glass",
      "artist": "Glee Cast",
      "metrics": {
       "spins": 0.21,
       "audience": 360
      },
-     "last_week": 41,
+     "last_week": 42,
      "movement": "↓1",
-     "peak": 41,
+     "peak": 42,
+     "weeks": 2
+    },
+    {
+     "rank": 44,
+     "title": "Full of It",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.07,
+      "audience": 180
+     },
+     "last_week": 43,
+     "movement": "↓1",
+     "peak": 43,
+     "weeks": 2
+    },
+    {
+     "rank": 45,
+     "title": "In the Dark",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.07,
+      "audience": 180
+     },
+     "last_week": 44,
+     "movement": "↓1",
+     "peak": 44,
+     "weeks": 2
+    },
+    {
+     "rank": 46,
+     "title": "Lights Go Out",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.07,
+      "audience": 180
+     },
+     "last_week": 45,
+     "movement": "↓1",
+     "peak": 45,
+     "weeks": 2
+    },
+    {
+     "rank": 47,
+     "title": "Look at Me Now",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.07,
+      "audience": 180
+     },
+     "last_week": 46,
+     "movement": "↓1",
+     "peak": 46,
+     "weeks": 2
+    },
+    {
+     "rank": 48,
+     "title": "Ride to Melrose",
+     "artist": "Charlie Puth & Mike Ballz",
+     "metrics": {
+      "spins": 0.07,
+      "audience": 180
+     },
+     "last_week": 47,
+     "movement": "↓1",
+     "peak": 47,
+     "weeks": 2
+    },
+    {
+     "rank": 49,
+     "title": "Seventeen",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.07,
+      "audience": 180
+     },
+     "last_week": 48,
+     "movement": "↓1",
+     "peak": 48,
+     "weeks": 2
+    },
+    {
+     "rank": 50,
+     "title": "Tangerine Dreams",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.07,
+      "audience": 180
+     },
+     "last_week": 49,
+     "movement": "↓1",
+     "peak": 49,
      "weeks": 2
     }
    ]
@@ -4019,7 +4240,7 @@
     {
      "rank": 4,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 1.05,
       "audience": 4008
@@ -4115,8 +4336,8 @@
       "spins": 1.26,
       "audience": 1760
      },
-     "last_week": 15,
-     "movement": "↑4",
+     "last_week": 14,
+     "movement": "↑3",
      "peak": 9,
      "weeks": 7
     },
@@ -4154,22 +4375,22 @@
       "spins": 1.05,
       "audience": 1572
      },
-     "last_week": 18,
-     "movement": "↑4",
+     "last_week": 17,
+     "movement": "↑3",
      "peak": 10,
      "weeks": 6
     },
     {
      "rank": 15,
-     "title": "Ego",
+     "title": "Kiss Me",
      "artist": "Charlie Puth",
      "metrics": {
-      "spins": 0.7,
-      "audience": 1552
+      "spins": 0.63,
+      "audience": 1384
      },
-     "last_week": 14,
-     "movement": "↓1",
-     "peak": 14,
+     "last_week": 18,
+     "movement": "↑3",
+     "peak": 15,
      "weeks": 3
     },
     {
@@ -4180,26 +4401,39 @@
       "spins": 0.07,
       "audience": 1240
      },
-     "last_week": 16,
-     "movement": "0",
+     "last_week": 15,
+     "movement": "↓1",
      "peak": 12,
      "weeks": 5
     },
     {
      "rank": 17,
+     "title": "Beautiful Corruption",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.56,
+      "audience": 1236
+     },
+     "last_week": 20,
+     "movement": "↑3",
+     "peak": 17,
+     "weeks": 3
+    },
+    {
+     "rank": 18,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "metrics": {
       "spins": 0.07,
       "audience": 1184
      },
-     "last_week": 17,
-     "movement": "0",
+     "last_week": 16,
+     "movement": "↓2",
      "peak": 13,
      "weeks": 5
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -4208,11 +4442,11 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 18,
+     "peak": 19,
      "weeks": 5
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
@@ -4220,51 +4454,51 @@
       "audience": 1096
      },
      "last_week": 19,
-     "movement": "0",
+     "movement": "↓1",
      "peak": 16,
      "weeks": 4
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 0.35,
       "audience": 988
      },
-     "last_week": 23,
+     "last_week": 24,
      "movement": "↑3",
-     "peak": 20,
+     "peak": 21,
      "weeks": 3
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
      "metrics": {
       "spins": 0.84,
       "audience": 968
      },
-     "last_week": 30,
+     "last_week": 31,
      "movement": "↑9",
-     "peak": 21,
+     "peak": 22,
      "weeks": 2
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Heart Attack",
      "artist": "Demi Lovato",
      "metrics": {
       "spins": 0.21,
       "audience": 952
      },
-     "last_week": 22,
+     "last_week": 23,
      "movement": "0",
-     "peak": 22,
+     "peak": 23,
      "weeks": 3
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "All Your Fault",
      "artist": "Bebe Rexha",
      "metrics": {
@@ -4273,52 +4507,39 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 23,
+     "peak": 24,
      "weeks": 1
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Brave Honest Beautiful",
      "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.84,
       "audience": 840
      },
-     "last_week": 32,
+     "last_week": 33,
      "movement": "↑8",
-     "peak": 24,
+     "peak": 25,
      "weeks": 2
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Stereo Hearts",
      "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "spins": 0.07,
       "audience": 784
      },
-     "last_week": 24,
+     "last_week": 25,
      "movement": "↓1",
-     "peak": 24,
+     "peak": 25,
      "weeks": 4
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
-     "metrics": {
-      "spins": 1.82,
-      "audience": 728
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 26,
-     "weeks": 1
-    },
-    {
-     "rank": 27,
-     "title": "Problem",
-     "artist": "Ariana Grande & Iggy Azalea",
      "metrics": {
       "spins": 1.82,
       "audience": 728
@@ -4330,71 +4551,84 @@
     },
     {
      "rank": 28,
+     "title": "Problem",
+     "artist": "Ariana Grande & Iggy Azalea",
+     "metrics": {
+      "spins": 1.82,
+      "audience": 728
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 28,
+     "weeks": 1
+    },
+    {
+     "rank": 29,
      "title": "Really Don't Care",
      "artist": "Demi Lovato & Cher Lloyd",
      "metrics": {
       "spins": 0.14,
       "audience": 712
      },
-     "last_week": 29,
+     "last_week": 30,
      "movement": "↑1",
-     "peak": 28,
+     "peak": 29,
      "weeks": 3
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Teenage Dream",
      "artist": "Glee Cast",
      "metrics": {
       "spins": 0.07,
       "audience": 704
      },
-     "last_week": 28,
+     "last_week": 29,
      "movement": "↓1",
-     "peak": 28,
+     "peak": 29,
      "weeks": 3
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "The Way",
      "artist": "Ariana Grande & Mac Miller",
      "metrics": {
       "spins": 0.42,
       "audience": 672
      },
-     "last_week": 33,
+     "last_week": 34,
      "movement": "↑3",
-     "peak": 30,
+     "peak": 31,
      "weeks": 2
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Neon Lights",
      "artist": "Demi Lovato",
      "metrics": {
       "spins": 0.14,
       "audience": 664
      },
-     "last_week": 31,
+     "last_week": 32,
      "movement": "0",
-     "peak": 31,
+     "peak": 32,
      "weeks": 3
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.63,
       "audience": 656
      },
-     "last_week": 36,
+     "last_week": 37,
      "movement": "↑4",
-     "peak": 32,
+     "peak": 33,
      "weeks": 2
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
@@ -4403,26 +4637,13 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 33,
-     "weeks": 1
-    },
-    {
-     "rank": 34,
-     "title": "Befour",
-     "artist": "ZAYN",
-     "metrics": {
-      "spins": 1.54,
-      "audience": 616
-     },
-     "last_week": null,
-     "movement": "NEW",
      "peak": 34,
      "weeks": 1
     },
     {
      "rank": 35,
-     "title": "Break Free",
-     "artist": "Ariana Grande & Zedd",
+     "title": "Befour",
+     "artist": "ZAYN",
      "metrics": {
       "spins": 1.54,
       "audience": 616
@@ -4434,33 +4655,33 @@
     },
     {
      "rank": 36,
+     "title": "Break Free",
+     "artist": "Ariana Grande & Zedd",
+     "metrics": {
+      "spins": 1.54,
+      "audience": 616
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 36,
+     "weeks": 1
+    },
+    {
+     "rank": 37,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.49,
       "audience": 600
      },
-     "last_week": 35,
+     "last_week": 36,
      "movement": "↓1",
-     "peak": 35,
-     "weeks": 2
-    },
-    {
-     "rank": 37,
-     "title": "BO$$",
-     "artist": "Fifth Harmony",
-     "metrics": {
-      "spins": 0.56,
-      "audience": 576
-     },
-     "last_week": 38,
-     "movement": "↑1",
-     "peak": 37,
+     "peak": 36,
      "weeks": 2
     },
     {
      "rank": 38,
-     "title": "The Life",
+     "title": "BO$$",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.56,
@@ -4473,6 +4694,19 @@
     },
     {
      "rank": 39,
+     "title": "The Life",
+     "artist": "Fifth Harmony",
+     "metrics": {
+      "spins": 0.56,
+      "audience": 576
+     },
+     "last_week": 40,
+     "movement": "↑1",
+     "peak": 39,
+     "weeks": 2
+    },
+    {
+     "rank": 40,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "metrics": {
@@ -4481,24 +4715,24 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 39,
+     "peak": 40,
      "weeks": 1
     },
     {
-     "rank": 40,
+     "rank": 41,
      "title": "Hey, Soul Sister",
      "artist": "Glee Cast",
      "metrics": {
       "spins": 0.07,
       "audience": 516
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "↓6",
-     "peak": 34,
+     "peak": 35,
      "weeks": 3
     },
     {
-     "rank": 41,
+     "rank": 42,
      "title": "She",
      "artist": "ZAYN",
      "metrics": {
@@ -4507,26 +4741,13 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 41,
-     "weeks": 1
-    },
-    {
-     "rank": 42,
-     "title": "Drunk",
-     "artist": "ZAYN",
-     "metrics": {
-      "spins": 1.12,
-      "audience": 448
-     },
-     "last_week": null,
-     "movement": "NEW",
      "peak": 42,
      "weeks": 1
     },
     {
      "rank": 43,
-     "title": "One Last Time",
-     "artist": "Ariana Grande",
+     "title": "Drunk",
+     "artist": "ZAYN",
      "metrics": {
       "spins": 1.12,
       "audience": 448
@@ -4538,32 +4759,45 @@
     },
     {
      "rank": 44,
+     "title": "One Last Time",
+     "artist": "Ariana Grande",
+     "metrics": {
+      "spins": 1.12,
+      "audience": 448
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 44,
+     "weeks": 1
+    },
+    {
+     "rank": 45,
      "title": "Right There",
      "artist": "Ariana Grande & Big Sean",
      "metrics": {
       "spins": 0.28,
       "audience": 440
      },
-     "last_week": 41,
+     "last_week": 42,
      "movement": "↓3",
-     "peak": 41,
+     "peak": 42,
      "weeks": 2
     },
     {
-     "rank": 45,
+     "rank": 46,
      "title": "Made in the USA",
      "artist": "Demi Lovato",
      "metrics": {
       "spins": 0.07,
       "audience": 428
      },
-     "last_week": 37,
+     "last_week": 38,
      "movement": "↓8",
-     "peak": 37,
+     "peak": 38,
      "weeks": 3
     },
     {
-     "rank": 46,
+     "rank": 47,
      "title": "Bang Bang",
      "artist": "Jessie J, Ariana Grande & Nicki Minaj",
      "metrics": {
@@ -4572,11 +4806,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 46,
+     "peak": 47,
      "weeks": 1
     },
     {
-     "rank": 47,
+     "rank": 48,
      "title": "Wrong",
      "artist": "ZAYN & Kehlani",
      "metrics": {
@@ -4585,7 +4819,7 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 47,
+     "peak": 48,
      "weeks": 1
     }
    ]
@@ -4637,7 +4871,7 @@
     {
      "rank": 4,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.63,
       "audience": 3860
@@ -4740,6 +4974,19 @@
     },
     {
      "rank": 12,
+     "title": "Kiss Me",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 1.82,
+      "audience": 1972
+     },
+     "last_week": 15,
+     "movement": "↑3",
+     "peak": 12,
+     "weeks": 4
+    },
+    {
+     "rank": 13,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "metrics": {
@@ -4747,12 +4994,12 @@
       "audience": 1820
      },
      "last_week": 10,
-     "movement": "↓2",
+     "movement": "↓3",
      "peak": 8,
      "weeks": 8
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
@@ -4760,12 +5007,25 @@
       "audience": 1808
      },
      "last_week": 11,
-     "movement": "↓2",
+     "movement": "↓3",
      "peak": 9,
      "weeks": 8
     },
     {
-     "rank": 14,
+     "rank": 15,
+     "title": "Beautiful Corruption",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 1.54,
+      "audience": 1728
+     },
+     "last_week": 17,
+     "movement": "↑2",
+     "peak": 15,
+     "weeks": 4
+    },
+    {
+     "rank": 16,
      "title": "Squeeze",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -4773,12 +5033,12 @@
       "audience": 1632
      },
      "last_week": 13,
-     "movement": "↓1",
+     "movement": "↓3",
      "peak": 11,
      "weeks": 4
     },
     {
-     "rank": 15,
+     "rank": 17,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -4786,51 +5046,38 @@
       "audience": 1612
      },
      "last_week": 14,
-     "movement": "↓1",
+     "movement": "↓3",
      "peak": 10,
      "weeks": 7
     },
     {
-     "rank": 16,
-     "title": "Ego",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 0.28,
-      "audience": 1508
-     },
-     "last_week": 15,
-     "movement": "↓1",
-     "peak": 14,
-     "weeks": 4
-    },
-    {
-     "rank": 17,
+     "rank": 18,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "metrics": {
       "spins": 0.98,
       "audience": 1444
      },
-     "last_week": 18,
+     "last_week": 19,
      "movement": "↑1",
-     "peak": 17,
+     "peak": 18,
      "weeks": 6
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "The Life",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 1.96,
       "audience": 1304
      },
-     "last_week": 38,
+     "last_week": 39,
      "movement": "↑20",
-     "peak": 18,
+     "peak": 19,
      "weeks": 3
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Into You",
      "artist": "Ariana Grande",
      "metrics": {
@@ -4843,74 +5090,61 @@
      "weeks": 7
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "All Your Fault",
      "artist": "Bebe Rexha",
      "metrics": {
       "spins": 1.12,
       "audience": 1256
      },
-     "last_week": 23,
+     "last_week": 24,
      "movement": "↑3",
-     "peak": 20,
+     "peak": 21,
      "weeks": 2
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Befour",
      "artist": "ZAYN",
      "metrics": {
       "spins": 1.4,
       "audience": 1116
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "↑13",
-     "peak": 21,
+     "peak": 22,
      "weeks": 2
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 0.91,
       "audience": 1020
      },
-     "last_week": 26,
+     "last_week": 27,
      "movement": "↑4",
-     "peak": 22,
+     "peak": 23,
      "weeks": 2
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
      "metrics": {
       "spins": 0.35,
       "audience": 1012
      },
-     "last_week": 21,
+     "last_week": 22,
      "movement": "↓2",
-     "peak": 21,
+     "peak": 22,
      "weeks": 3
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Be the One",
      "artist": "Dua Lipa",
-     "metrics": {
-      "spins": 2.52,
-      "audience": 1008
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 24,
-     "weeks": 1
-    },
-    {
-     "rank": 25,
-     "title": "Still Got Time",
-     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 2.52,
       "audience": 1008
@@ -4922,6 +5156,19 @@
     },
     {
      "rank": 26,
+     "title": "Still Got Time",
+     "artist": "ZAYN & PARTYNEXTDOOR",
+     "metrics": {
+      "spins": 2.52,
+      "audience": 1008
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 26,
+     "weeks": 1
+    },
+    {
+     "rank": 27,
      "title": "Side to Side",
      "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
@@ -4934,7 +5181,7 @@
      "weeks": 6
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "metrics": {
@@ -4947,33 +5194,33 @@
      "weeks": 7
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "When I Grow Up",
      "artist": "The Pussycat Dolls",
      "metrics": {
       "spins": 0.14,
       "audience": 944
      },
-     "last_week": 20,
+     "last_week": 21,
      "movement": "↓8",
-     "peak": 20,
+     "peak": 21,
      "weeks": 4
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "Problem",
      "artist": "Ariana Grande & Iggy Azalea",
      "metrics": {
       "spins": 0.63,
       "audience": 908
      },
-     "last_week": 27,
+     "last_week": 28,
      "movement": "↓2",
-     "peak": 27,
+     "peak": 28,
      "weeks": 2
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "Hey Ma",
      "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
@@ -4982,37 +5229,37 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 30,
+     "peak": 31,
      "weeks": 1
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Brave Honest Beautiful",
      "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.35,
       "audience": 896
      },
-     "last_week": 24,
+     "last_week": 25,
      "movement": "↓7",
-     "peak": 24,
+     "peak": 25,
      "weeks": 3
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
       "spins": 0.77,
       "audience": 888
      },
-     "last_week": 33,
+     "last_week": 34,
      "movement": "↑1",
-     "peak": 32,
+     "peak": 33,
      "weeks": 2
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
      "metrics": {
@@ -5021,24 +5268,24 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 33,
+     "peak": 34,
      "weeks": 1
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "Break Free",
      "artist": "Ariana Grande & Zedd",
      "metrics": {
       "spins": 0.49,
       "audience": 752
      },
-     "last_week": 35,
+     "last_week": 36,
      "movement": "↑1",
-     "peak": 34,
+     "peak": 35,
      "weeks": 2
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Sim ou Não",
      "artist": "Anitta",
      "metrics": {
@@ -5047,24 +5294,24 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 35,
+     "peak": 36,
      "weeks": 1
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "Sledgehammer",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.28,
       "audience": 704
      },
-     "last_week": 32,
+     "last_week": 33,
      "movement": "↓4",
-     "peak": 32,
+     "peak": 33,
      "weeks": 3
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "I Lied",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -5073,73 +5320,60 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 37,
+     "peak": 38,
      "weeks": 1
     },
     {
-     "rank": 38,
+     "rank": 39,
      "title": "She",
      "artist": "ZAYN",
      "metrics": {
       "spins": 0.56,
       "audience": 676
      },
-     "last_week": 41,
+     "last_week": 42,
      "movement": "↑3",
-     "peak": 38,
+     "peak": 39,
      "weeks": 2
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "Love Me Harder",
      "artist": "Ariana Grande & The Weeknd",
      "metrics": {
       "spins": 0.42,
       "audience": 672
      },
-     "last_week": 39,
+     "last_week": 40,
      "movement": "0",
-     "peak": 39,
+     "peak": 40,
      "weeks": 2
     },
     {
-     "rank": 40,
+     "rank": 41,
      "title": "The Way",
      "artist": "Ariana Grande & Mac Miller",
      "metrics": {
       "spins": 0.07,
       "audience": 632
      },
-     "last_week": 30,
+     "last_week": 31,
      "movement": "↓10",
-     "peak": 30,
+     "peak": 31,
      "weeks": 3
     },
     {
-     "rank": 41,
+     "rank": 42,
      "title": "Baby I",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.21,
       "audience": 624
      },
-     "last_week": 36,
+     "last_week": 37,
      "movement": "↓5",
-     "peak": 35,
+     "peak": 36,
      "weeks": 3
-    },
-    {
-     "rank": 42,
-     "title": "Beautiful Corruption",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 1.54,
-      "audience": 616
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 42,
-     "weeks": 1
     },
     {
      "rank": 43,
@@ -5149,9 +5383,9 @@
       "spins": 0.21,
       "audience": 604
      },
-     "last_week": 37,
-     "movement": "↓6",
-     "peak": 37,
+     "last_week": 38,
+     "movement": "↓5",
+     "peak": 38,
      "weeks": 3
     },
     {
@@ -5162,9 +5396,9 @@
       "spins": 0.49,
       "audience": 600
      },
-     "last_week": 42,
-     "movement": "↓2",
-     "peak": 42,
+     "last_week": 43,
+     "movement": "↓1",
+     "peak": 43,
      "weeks": 2
     },
     {
@@ -5175,9 +5409,9 @@
       "spins": 0.35,
       "audience": 544
      },
-     "last_week": 43,
-     "movement": "↓2",
-     "peak": 43,
+     "last_week": 44,
+     "movement": "↓1",
+     "peak": 44,
      "weeks": 2
     },
     {
@@ -5188,8 +5422,8 @@
       "spins": 0.42,
       "audience": 520
      },
-     "last_week": 47,
-     "movement": "↑1",
+     "last_week": 48,
+     "movement": "↑2",
      "peak": 46,
      "weeks": 2
     },
@@ -5227,9 +5461,9 @@
       "spins": 0.28,
       "audience": 464
      },
-     "last_week": 46,
-     "movement": "↓3",
-     "peak": 46,
+     "last_week": 47,
+     "movement": "↓2",
+     "peak": 47,
      "weeks": 2
     }
    ]
@@ -5307,7 +5541,7 @@
     {
      "rank": 6,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.35,
       "audience": 3616
@@ -5358,6 +5592,19 @@
     },
     {
      "rank": 10,
+     "title": "Kiss Me",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 1.05,
+      "audience": 2196
+     },
+     "last_week": 12,
+     "movement": "↑2",
+     "peak": 10,
+     "weeks": 5
+    },
+    {
+     "rank": 11,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -5365,38 +5612,51 @@
       "audience": 2096
      },
      "last_week": 11,
-     "movement": "↑1",
+     "movement": "0",
      "peak": 9,
      "weeks": 8
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "All Your Fault",
      "artist": "Bebe Rexha",
      "metrics": {
       "spins": 2.1,
       "audience": 1972
      },
-     "last_week": 20,
+     "last_week": 21,
      "movement": "↑9",
-     "peak": 11,
+     "peak": 12,
      "weeks": 3
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Still Got Time",
      "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "spins": 2.59,
       "audience": 1944
      },
-     "last_week": 25,
+     "last_week": 26,
      "movement": "↑13",
-     "peak": 12,
+     "peak": 13,
      "weeks": 2
     },
     {
-     "rank": 13,
+     "rank": 14,
+     "title": "Beautiful Corruption",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.84,
+      "audience": 1892
+     },
+     "last_week": 15,
+     "movement": "↑1",
+     "peak": 14,
+     "weeks": 5
+    },
+    {
+     "rank": 15,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
@@ -5409,163 +5669,150 @@
      "weeks": 6
     },
     {
-     "rank": 14,
+     "rank": 16,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.21,
       "audience": 1712
      },
-     "last_week": 13,
-     "movement": "↓1",
+     "last_week": 14,
+     "movement": "↓2",
      "peak": 9,
      "weeks": 9
     },
     {
-     "rank": 15,
+     "rank": 17,
      "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 1.96,
       "audience": 1700
      },
-     "last_week": 22,
-     "movement": "↑7",
-     "peak": 15,
+     "last_week": 23,
+     "movement": "↑6",
+     "peak": 17,
      "weeks": 3
     },
     {
-     "rank": 16,
+     "rank": 18,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.14,
       "audience": 1692
      },
-     "last_week": 12,
-     "movement": "↓4",
+     "last_week": 13,
+     "movement": "↓5",
      "peak": 8,
      "weeks": 9
     },
     {
-     "rank": 17,
+     "rank": 19,
      "title": "Befour",
      "artist": "ZAYN",
      "metrics": {
       "spins": 1.61,
       "audience": 1648
      },
-     "last_week": 21,
-     "movement": "↑4",
-     "peak": 17,
+     "last_week": 22,
+     "movement": "↑3",
+     "peak": 19,
      "weeks": 3
     },
     {
-     "rank": 18,
+     "rank": 20,
      "title": "The Life",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 1.19,
       "audience": 1648
      },
-     "last_week": 18,
-     "movement": "0",
-     "peak": 18,
+     "last_week": 19,
+     "movement": "↓1",
+     "peak": 19,
      "weeks": 4
     },
     {
-     "rank": 19,
+     "rank": 21,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.21,
       "audience": 1536
      },
-     "last_week": 15,
+     "last_week": 17,
      "movement": "↓4",
      "peak": 10,
      "weeks": 8
     },
     {
-     "rank": 20,
+     "rank": 22,
      "title": "Be the One",
      "artist": "Dua Lipa",
      "metrics": {
       "spins": 1.54,
       "audience": 1524
      },
-     "last_week": 24,
-     "movement": "↑4",
-     "peak": 20,
+     "last_week": 25,
+     "movement": "↑3",
+     "peak": 22,
      "weeks": 2
     },
     {
-     "rank": 21,
+     "rank": 23,
      "title": "Squeeze",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.14,
       "audience": 1524
      },
-     "last_week": 14,
+     "last_week": 16,
      "movement": "↓7",
      "peak": 11,
      "weeks": 5
     },
     {
-     "rank": 22,
+     "rank": 24,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "metrics": {
       "spins": 0.42,
       "audience": 1468
      },
-     "last_week": 17,
-     "movement": "↓5",
-     "peak": 17,
+     "last_week": 18,
+     "movement": "↓6",
+     "peak": 18,
      "weeks": 7
     },
     {
-     "rank": 23,
-     "title": "Ego",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 0.07,
-      "audience": 1384
-     },
-     "last_week": 16,
-     "movement": "↓7",
-     "peak": 14,
-     "weeks": 5
-    },
-    {
-     "rank": 24,
+     "rank": 25,
      "title": "Into You",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.35,
       "audience": 1308
      },
-     "last_week": 19,
+     "last_week": 20,
      "movement": "↓5",
      "peak": 15,
      "weeks": 8
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "Hey Ma",
      "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 1.12,
       "audience": 1256
      },
-     "last_week": 30,
+     "last_week": 31,
      "movement": "↑5",
-     "peak": 25,
+     "peak": 26,
      "weeks": 2
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "Blue",
      "artist": "ZAYN",
      "metrics": {
@@ -5573,12 +5820,12 @@
       "audience": 1236
      },
      "last_week": 47,
-     "movement": "↑21",
-     "peak": 26,
+     "movement": "↑20",
+     "peak": 27,
      "weeks": 2
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "Bright",
      "artist": "ZAYN",
      "metrics": {
@@ -5586,90 +5833,90 @@
       "audience": 1236
      },
      "last_week": 48,
-     "movement": "↑21",
-     "peak": 27,
+     "movement": "↑20",
+     "peak": 28,
      "weeks": 2
     },
     {
-     "rank": 28,
+     "rank": 29,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
      "metrics": {
       "spins": 0.98,
       "audience": 1096
      },
-     "last_week": 33,
+     "last_week": 34,
      "movement": "↑5",
-     "peak": 28,
+     "peak": 29,
      "weeks": 2
     },
     {
-     "rank": 29,
+     "rank": 30,
      "title": "I Lied",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 1.05,
       "audience": 1048
      },
-     "last_week": 37,
+     "last_week": 38,
      "movement": "↑8",
-     "peak": 29,
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 30,
+     "rank": 31,
      "title": "Sim ou Não",
      "artist": "Anitta",
      "metrics": {
       "spins": 0.91,
       "audience": 1020
      },
-     "last_week": 35,
+     "last_week": 36,
      "movement": "↑5",
-     "peak": 30,
+     "peak": 31,
      "weeks": 2
     },
     {
-     "rank": 31,
+     "rank": 32,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.35,
       "audience": 1012
      },
-     "last_week": 27,
+     "last_week": 28,
      "movement": "↓4",
      "peak": 27,
      "weeks": 8
     },
     {
-     "rank": 32,
+     "rank": 33,
      "title": "Side to Side",
      "artist": "Ariana Grande & Nicki Minaj",
      "metrics": {
       "spins": 0.21,
       "audience": 988
      },
-     "last_week": 26,
+     "last_week": 27,
      "movement": "↓6",
      "peak": 22,
      "weeks": 7
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "Kid in Love",
      "artist": "Shawn Mendes",
      "metrics": {
       "spins": 0.14,
       "audience": 968
      },
-     "last_week": 23,
+     "last_week": 24,
      "movement": "↓10",
-     "peak": 21,
+     "peak": 22,
      "weeks": 4
     },
     {
-     "rank": 34,
+     "rank": 35,
      "title": "Stigma",
      "artist": "BTS",
      "metrics": {
@@ -5678,24 +5925,24 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 34,
+     "peak": 35,
      "weeks": 1
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
       "spins": 0.35,
       "audience": 940
      },
-     "last_week": 32,
+     "last_week": 33,
      "movement": "↓3",
-     "peak": 32,
+     "peak": 33,
      "weeks": 3
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "What Makes You Beautiful",
      "artist": "One Direction",
      "metrics": {
@@ -5704,21 +5951,8 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 36,
-     "weeks": 1
-    },
-    {
-     "rank": 37,
-     "title": "Beautiful Corruption",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 0.84,
-      "audience": 892
-     },
-     "last_week": 42,
-     "movement": "↑5",
      "peak": 37,
-     "weeks": 2
+     "weeks": 1
     },
     {
      "rank": 38,
@@ -5728,9 +5962,9 @@
       "spins": 0.14,
       "audience": 872
      },
-     "last_week": 29,
-     "movement": "↓9",
-     "peak": 27,
+     "last_week": 30,
+     "movement": "↓8",
+     "peak": 28,
      "weeks": 3
     },
     {
@@ -5741,9 +5975,9 @@
       "spins": 0.14,
       "audience": 864
      },
-     "last_week": 31,
-     "movement": "↓8",
-     "peak": 24,
+     "last_week": 32,
+     "movement": "↓7",
+     "peak": 25,
      "weeks": 4
     },
     {
@@ -5806,9 +6040,9 @@
       "spins": 0.35,
       "audience": 748
      },
-     "last_week": 38,
-     "movement": "↓6",
-     "peak": 38,
+     "last_week": 39,
+     "movement": "↓5",
+     "peak": 39,
      "weeks": 3
     },
     {
@@ -5832,9 +6066,9 @@
       "spins": 0.07,
       "audience": 704
      },
-     "last_week": 34,
-     "movement": "↓12",
-     "peak": 34,
+     "last_week": 35,
+     "movement": "↓11",
+     "peak": 35,
      "weeks": 3
     },
     {
@@ -5847,7 +6081,7 @@
      },
      "last_week": 44,
      "movement": "↓3",
-     "peak": 42,
+     "peak": 43,
      "weeks": 3
     },
     {
@@ -5871,9 +6105,9 @@
       "spins": 0.07,
       "audience": 660
      },
-     "last_week": 36,
-     "movement": "↓13",
-     "peak": 32,
+     "last_week": 37,
+     "movement": "↓12",
+     "peak": 33,
      "weeks": 4
     },
     {
@@ -5964,7 +6198,7 @@
     {
      "rank": 6,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.14,
       "audience": 3312
@@ -6008,8 +6242,8 @@
       "spins": 2.66,
       "audience": 2812
      },
-     "last_week": 12,
-     "movement": "↑3",
+     "last_week": 13,
+     "movement": "↑4",
      "peak": 9,
      "weeks": 3
     },
@@ -6021,8 +6255,8 @@
       "spins": 1.96,
       "audience": 2560
      },
-     "last_week": 11,
-     "movement": "↑1",
+     "last_week": 12,
+     "movement": "↑2",
      "peak": 10,
      "weeks": 4
     },
@@ -6034,8 +6268,8 @@
       "spins": 3.22,
       "audience": 2400
      },
-     "last_week": 26,
-     "movement": "↑15",
+     "last_week": 27,
+     "movement": "↑16",
      "peak": 11,
      "weeks": 3
     },
@@ -6047,39 +6281,52 @@
       "spins": 3.22,
       "audience": 2400
      },
-     "last_week": 27,
-     "movement": "↑15",
+     "last_week": 28,
+     "movement": "↑16",
      "peak": 12,
      "weeks": 3
     },
     {
      "rank": 13,
+     "title": "Kiss Me",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.77,
+      "audience": 2284
+     },
+     "last_week": 10,
+     "movement": "↓3",
+     "peak": 10,
+     "weeks": 6
+    },
+    {
+     "rank": 14,
      "title": "Be the One",
      "artist": "Dua Lipa",
      "metrics": {
       "spins": 2.24,
       "audience": 2268
      },
-     "last_week": 20,
-     "movement": "↑7",
-     "peak": 13,
+     "last_week": 22,
+     "movement": "↑8",
+     "peak": 14,
      "weeks": 3
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Befour",
      "artist": "ZAYN",
      "metrics": {
       "spins": 1.68,
       "audience": 2156
      },
-     "last_week": 17,
-     "movement": "↑3",
-     "peak": 14,
+     "last_week": 19,
+     "movement": "↑4",
+     "peak": 15,
      "weeks": 4
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Shout Out to My Ex",
      "artist": "Little Mix",
      "metrics": {
@@ -6087,129 +6334,142 @@
       "audience": 2028
      },
      "last_week": 9,
-     "movement": "↓6",
+     "movement": "↓7",
      "peak": 3,
      "weeks": 13
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.98,
       "audience": 2000
      },
-     "last_week": 13,
-     "movement": "↓3",
+     "last_week": 15,
+     "movement": "↓2",
      "peak": 12,
      "weeks": 7
     },
     {
-     "rank": 17,
+     "rank": 18,
+     "title": "Beautiful Corruption",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.63,
+      "audience": 1956
+     },
+     "last_week": 14,
+     "movement": "↓4",
+     "peak": 14,
+     "weeks": 6
+    },
+    {
+     "rank": 19,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.14,
       "audience": 1944
      },
-     "last_week": 10,
-     "movement": "↓7",
+     "last_week": 11,
+     "movement": "↓8",
      "peak": 9,
      "weeks": 9
     },
     {
-     "rank": 18,
+     "rank": 20,
      "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 0.98,
       "audience": 1920
      },
-     "last_week": 15,
+     "last_week": 17,
      "movement": "↓3",
-     "peak": 15,
+     "peak": 17,
      "weeks": 4
     },
     {
-     "rank": 19,
+     "rank": 21,
      "title": "The Life",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.56,
       "audience": 1708
      },
-     "last_week": 18,
+     "last_week": 20,
      "movement": "↓1",
-     "peak": 18,
+     "peak": 19,
      "weeks": 5
     },
     {
-     "rank": 20,
+     "rank": 22,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.07,
       "audience": 1568
      },
-     "last_week": 14,
+     "last_week": 16,
      "movement": "↓6",
      "peak": 9,
      "weeks": 10
     },
     {
-     "rank": 21,
+     "rank": 23,
      "title": "Body Rock",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.07,
       "audience": 1412
      },
-     "last_week": 19,
+     "last_week": 21,
      "movement": "↓2",
      "peak": 10,
      "weeks": 9
     },
     {
-     "rank": 22,
+     "rank": 24,
      "title": "Hey Ma",
      "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.63,
       "audience": 1384
      },
-     "last_week": 25,
-     "movement": "↑3",
-     "peak": 22,
+     "last_week": 26,
+     "movement": "↑2",
+     "peak": 24,
      "weeks": 3
     },
     {
-     "rank": 23,
+     "rank": 25,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "metrics": {
       "spins": 0.14,
       "audience": 1376
      },
-     "last_week": 22,
+     "last_week": 24,
      "movement": "↓1",
-     "peak": 17,
+     "peak": 18,
      "weeks": 8
     },
     {
-     "rank": 24,
+     "rank": 26,
      "title": "What Makes You Beautiful",
      "artist": "One Direction",
      "metrics": {
       "spins": 1.4,
       "audience": 1368
      },
-     "last_week": 36,
-     "movement": "↑12",
-     "peak": 24,
+     "last_week": 37,
+     "movement": "↑11",
+     "peak": 26,
      "weeks": 2
     },
     {
-     "rank": 25,
+     "rank": 27,
      "title": "History",
      "artist": "One Direction",
      "metrics": {
@@ -6222,59 +6482,59 @@
      "weeks": 6
     },
     {
-     "rank": 26,
+     "rank": 28,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
      "metrics": {
       "spins": 0.56,
       "audience": 1212
      },
-     "last_week": 28,
-     "movement": "↑2",
-     "peak": 26,
+     "last_week": 29,
+     "movement": "↑1",
+     "peak": 28,
      "weeks": 3
     },
     {
-     "rank": 27,
+     "rank": 29,
      "title": "Into You",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.07,
       "audience": 1204
      },
-     "last_week": 24,
-     "movement": "↓3",
+     "last_week": 25,
+     "movement": "↓4",
      "peak": 15,
      "weeks": 9
     },
     {
-     "rank": 28,
+     "rank": 30,
      "title": "Stigma",
      "artist": "BTS",
      "metrics": {
       "spins": 0.84,
       "audience": 1192
      },
-     "last_week": 34,
-     "movement": "↑6",
-     "peak": 28,
+     "last_week": 35,
+     "movement": "↑5",
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 29,
+     "rank": 31,
      "title": "I Lied",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.49,
       "audience": 1140
      },
-     "last_week": 29,
-     "movement": "0",
-     "peak": 29,
+     "last_week": 30,
+     "movement": "↓1",
+     "peak": 30,
      "weeks": 3
     },
     {
-     "rank": 30,
+     "rank": 32,
      "title": "Story of My Life",
      "artist": "One Direction",
      "metrics": {
@@ -6283,11 +6543,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 30,
+     "peak": 32,
      "weeks": 1
     },
     {
-     "rank": 31,
+     "rank": 33,
      "title": "Going Nowhere",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -6295,38 +6555,25 @@
       "audience": 1096
      },
      "last_week": 42,
-     "movement": "↑11",
-     "peak": 31,
+     "movement": "↑9",
+     "peak": 33,
      "weeks": 2
     },
     {
-     "rank": 32,
+     "rank": 34,
      "title": "Sim ou Não",
      "artist": "Anitta",
      "metrics": {
       "spins": 0.42,
       "audience": 1084
      },
-     "last_week": 30,
-     "movement": "↓2",
-     "peak": 30,
+     "last_week": 31,
+     "movement": "↓3",
+     "peak": 31,
      "weeks": 3
     },
     {
-     "rank": 33,
-     "title": "Beautiful Corruption",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 0.63,
-      "audience": 1056
-     },
-     "last_week": 37,
-     "movement": "↑4",
-     "peak": 33,
-     "weeks": 3
-    },
-    {
-     "rank": 34,
+     "rank": 35,
      "title": "Miss Movin' On",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -6334,25 +6581,25 @@
       "audience": 1036
      },
      "last_week": 40,
-     "movement": "↑6",
-     "peak": 34,
+     "movement": "↑5",
+     "peak": 35,
      "weeks": 2
     },
     {
-     "rank": 35,
+     "rank": 36,
      "title": "Be Alright",
      "artist": "Ariana Grande",
      "metrics": {
       "spins": 0.14,
       "audience": 968
      },
-     "last_week": 31,
+     "last_week": 32,
      "movement": "↓4",
      "peak": 27,
      "weeks": 9
     },
     {
-     "rank": 36,
+     "rank": 37,
      "title": "Blood Sweat & Tears",
      "artist": "BTS",
      "metrics": {
@@ -6360,12 +6607,12 @@
       "audience": 956
      },
      "last_week": 41,
-     "movement": "↑5",
-     "peak": 36,
+     "movement": "↑4",
+     "peak": 37,
      "weeks": 2
     },
     {
-     "rank": 37,
+     "rank": 38,
      "title": "Naturally",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -6373,12 +6620,12 @@
       "audience": 956
      },
      "last_week": 43,
-     "movement": "↑6",
-     "peak": 37,
+     "movement": "↑5",
+     "peak": 38,
      "weeks": 2
     },
     {
-     "rank": 38,
+     "rank": 39,
      "title": "Me & My Girls",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -6386,12 +6633,12 @@
       "audience": 940
      },
      "last_week": 48,
-     "movement": "↑10",
-     "peak": 38,
+     "movement": "↑9",
+     "peak": 39,
      "weeks": 2
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "One Thing",
      "artist": "One Direction",
      "metrics": {
@@ -6400,11 +6647,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 39,
+     "peak": 40,
      "weeks": 1
     },
     {
-     "rank": 40,
+     "rank": 41,
      "title": "Move",
      "artist": "Little Mix",
      "metrics": {
@@ -6412,25 +6659,25 @@
       "audience": 908
      },
      "last_week": 45,
-     "movement": "↑5",
-     "peak": 40,
+     "movement": "↑4",
+     "peak": 41,
      "weeks": 2
     },
     {
-     "rank": 41,
+     "rank": 42,
      "title": "Atmosphere",
      "artist": "Bebe Rexha",
      "metrics": {
       "spins": 0.14,
       "audience": 904
      },
-     "last_week": 35,
+     "last_week": 36,
      "movement": "↓6",
-     "peak": 32,
+     "peak": 33,
      "weeks": 4
     },
     {
-     "rank": 42,
+     "rank": 43,
      "title": "Drag Me Down",
      "artist": "One Direction",
      "metrics": {
@@ -6439,11 +6686,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 42,
+     "peak": 43,
      "weeks": 1
     },
     {
-     "rank": 43,
+     "rank": 44,
      "title": "Beautiful",
      "artist": "Christina Aguilera",
      "metrics": {
@@ -6451,26 +6698,13 @@
       "audience": 888
      },
      "last_week": 50,
-     "movement": "↑7",
-     "peak": 43,
+     "movement": "↑6",
+     "peak": 44,
      "weeks": 2
     },
     {
-     "rank": 44,
-     "title": "Kiss You",
-     "artist": "One Direction",
-     "metrics": {
-      "spins": 2.1,
-      "audience": 840
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 44,
-     "weeks": 1
-    },
-    {
      "rank": 45,
-     "title": "Steal My Girl",
+     "title": "Kiss You",
      "artist": "One Direction",
      "metrics": {
       "spins": 2.1,
@@ -6483,6 +6717,19 @@
     },
     {
      "rank": 46,
+     "title": "Steal My Girl",
+     "artist": "One Direction",
+     "metrics": {
+      "spins": 2.1,
+      "audience": 840
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 46,
+     "weeks": 1
+    },
+    {
+     "rank": 47,
      "title": "She",
      "artist": "ZAYN",
      "metrics": {
@@ -6490,26 +6737,13 @@
       "audience": 840
      },
      "last_week": 44,
-     "movement": "↓2",
-     "peak": 38,
+     "movement": "↓3",
+     "peak": 39,
      "weeks": 4
     },
     {
-     "rank": 47,
-     "title": "Best Song Ever",
-     "artist": "One Direction",
-     "metrics": {
-      "spins": 1.96,
-      "audience": 784
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 47,
-     "weeks": 1
-    },
-    {
      "rank": 48,
-     "title": "Night Changes",
+     "title": "Best Song Ever",
      "artist": "One Direction",
      "metrics": {
       "spins": 1.96,
@@ -6522,6 +6756,19 @@
     },
     {
      "rank": 49,
+     "title": "Night Changes",
+     "artist": "One Direction",
+     "metrics": {
+      "spins": 1.96,
+      "audience": 784
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "peak": 49,
+     "weeks": 1
+    },
+    {
+     "rank": 50,
      "title": "Drunk",
      "artist": "ZAYN",
      "metrics": {
@@ -6529,22 +6776,9 @@
       "audience": 780
      },
      "last_week": 47,
-     "movement": "↓2",
-     "peak": 42,
+     "movement": "↓3",
+     "peak": 43,
      "weeks": 4
-    },
-    {
-     "rank": 50,
-     "title": "Brilha La Luna",
-     "artist": "Rouge",
-     "metrics": {
-      "spins": 0.49,
-      "audience": 752
-     },
-     "last_week": null,
-     "movement": "NEW",
-     "peak": 50,
-     "weeks": 1
     }
    ]
   },
@@ -6673,7 +6907,7 @@
     {
      "rank": 10,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.07,
       "audience": 3008
@@ -6717,8 +6951,8 @@
       "spins": 1.4,
       "audience": 2600
      },
-     "last_week": 13,
-     "movement": "0",
+     "last_week": 14,
+     "movement": "↑1",
      "peak": 13,
      "weeks": 4
     },
@@ -6730,130 +6964,156 @@
       "spins": 1.26,
       "audience": 2444
      },
-     "last_week": 14,
-     "movement": "0",
+     "last_week": 15,
+     "movement": "↑1",
      "peak": 14,
      "weeks": 5
     },
     {
      "rank": 15,
+     "title": "Kiss Me",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.35,
+      "audience": 2196
+     },
+     "last_week": 13,
+     "movement": "↓2",
+     "peak": 10,
+     "weeks": 7
+    },
+    {
+     "rank": 16,
      "title": "Shout Out to My Ex",
      "artist": "Little Mix",
      "metrics": {
       "spins": 0.63,
       "audience": 2076
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "0",
      "peak": 3,
      "weeks": 14
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Pacify Her",
      "artist": "Melanie Martinez",
      "metrics": {
       "spins": 1.96,
       "audience": 2024
      },
-     "last_week": 23,
-     "movement": "↑7",
-     "peak": 16,
+     "last_week": 25,
+     "movement": "↑8",
+     "peak": 17,
      "weeks": 9
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Good for You",
      "artist": "Selena Gomez & A$AP Rocky",
      "metrics": {
       "spins": 0.42,
       "audience": 1968
      },
-     "last_week": 16,
+     "last_week": 17,
      "movement": "↓1",
      "peak": 12,
      "weeks": 8
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 0.42,
       "audience": 1896
      },
-     "last_week": 18,
-     "movement": "0",
-     "peak": 15,
+     "last_week": 20,
+     "movement": "↑1",
+     "peak": 17,
      "weeks": 5
     },
     {
-     "rank": 19,
+     "rank": 20,
+     "title": "Beautiful Corruption",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.28,
+      "audience": 1872
+     },
+     "last_week": 18,
+     "movement": "↓2",
+     "peak": 14,
+     "weeks": 7
+    },
+    {
+     "rank": 21,
      "title": "Story of My Life",
      "artist": "One Direction",
      "metrics": {
       "spins": 1.96,
       "audience": 1792
      },
-     "last_week": 30,
+     "last_week": 32,
      "movement": "↑11",
-     "peak": 19,
+     "peak": 21,
      "weeks": 2
     },
     {
-     "rank": 20,
+     "rank": 22,
      "title": "The Life",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.21,
       "audience": 1620
      },
-     "last_week": 19,
+     "last_week": 21,
      "movement": "↓1",
-     "peak": 18,
+     "peak": 19,
      "weeks": 6
     },
     {
-     "rank": 21,
+     "rank": 23,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.49,
       "audience": 1608
      },
-     "last_week": 20,
+     "last_week": 22,
      "movement": "↓1",
      "peak": 9,
      "weeks": 11
     },
     {
-     "rank": 22,
+     "rank": 24,
      "title": "What Makes You Beautiful",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.84,
       "audience": 1568
      },
-     "last_week": 24,
+     "last_week": 26,
      "movement": "↑2",
-     "peak": 22,
+     "peak": 24,
      "weeks": 3
     },
     {
-     "rank": 23,
+     "rank": 25,
      "title": "History",
      "artist": "One Direction",
      "metrics": {
       "spins": 1.05,
       "audience": 1552
      },
-     "last_week": 25,
+     "last_week": 27,
      "movement": "↑2",
      "peak": 9,
      "weeks": 7
     },
     {
-     "rank": 24,
+     "rank": 26,
      "title": "Honeymoon Avenue",
      "artist": "Ariana Grande",
      "metrics": {
@@ -6866,111 +7126,111 @@
      "weeks": 10
     },
     {
-     "rank": 25,
+     "rank": 27,
      "title": "Hey Ma",
      "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.28,
       "audience": 1356
      },
-     "last_week": 22,
+     "last_week": 24,
      "movement": "↓3",
-     "peak": 22,
+     "peak": 24,
      "weeks": 4
     },
     {
-     "rank": 26,
+     "rank": 28,
      "title": "Going Nowhere",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.84,
       "audience": 1324
      },
-     "last_week": 31,
+     "last_week": 33,
      "movement": "↑5",
-     "peak": 26,
+     "peak": 28,
      "weeks": 3
     },
     {
-     "rank": 27,
+     "rank": 29,
      "title": "I Lied",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.63,
       "audience": 1276
      },
-     "last_week": 29,
+     "last_week": 31,
      "movement": "↑2",
-     "peak": 27,
+     "peak": 29,
      "weeks": 4
     },
     {
-     "rank": 28,
+     "rank": 30,
      "title": "Kiss You",
      "artist": "One Direction",
      "metrics": {
       "spins": 1.26,
       "audience": 1260
      },
-     "last_week": 44,
-     "movement": "↑16",
-     "peak": 28,
+     "last_week": 45,
+     "movement": "↑15",
+     "peak": 30,
      "weeks": 2
     },
     {
-     "rank": 29,
+     "rank": 31,
      "title": "Drag Me Down",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.98,
       "audience": 1200
      },
-     "last_week": 42,
-     "movement": "↑13",
-     "peak": 29,
+     "last_week": 43,
+     "movement": "↑12",
+     "peak": 31,
      "weeks": 2
     },
     {
-     "rank": 30,
+     "rank": 32,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
      "metrics": {
       "spins": 0.21,
       "audience": 1176
      },
-     "last_week": 26,
+     "last_week": 28,
      "movement": "↓4",
-     "peak": 26,
+     "peak": 28,
      "weeks": 4
     },
     {
-     "rank": 31,
+     "rank": 33,
      "title": "Me & My Girls",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.77,
       "audience": 1156
      },
-     "last_week": 38,
-     "movement": "↑7",
-     "peak": 31,
+     "last_week": 39,
+     "movement": "↑6",
+     "peak": 33,
      "weeks": 3
     },
     {
-     "rank": 32,
+     "rank": 34,
      "title": "Stigma",
      "artist": "BTS",
      "metrics": {
       "spins": 0.21,
       "audience": 1156
      },
-     "last_week": 28,
+     "last_week": 30,
      "movement": "↓4",
-     "peak": 28,
+     "peak": 30,
      "weeks": 3
     },
     {
-     "rank": 33,
+     "rank": 35,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
      "metrics": {
@@ -6979,24 +7239,24 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 26,
+     "peak": 27,
      "weeks": 5
     },
     {
-     "rank": 34,
+     "rank": 36,
      "title": "Steal My Girl",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.91,
       "audience": 1120
      },
-     "last_week": 45,
-     "movement": "↑11",
-     "peak": 34,
+     "last_week": 46,
+     "movement": "↑10",
+     "peak": 36,
      "weeks": 2
     },
     {
-     "rank": 35,
+     "rank": 37,
      "title": "Little Things",
      "artist": "One Direction",
      "metrics": {
@@ -7005,11 +7265,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 35,
+     "peak": 37,
      "weeks": 1
     },
     {
-     "rank": 36,
+     "rank": 38,
      "title": "Same Mistakes",
      "artist": "One Direction",
      "metrics": {
@@ -7018,51 +7278,25 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 36,
+     "peak": 38,
      "weeks": 1
     },
     {
-     "rank": 37,
-     "title": "Beautiful Corruption",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 0.28,
-      "audience": 1064
-     },
-     "last_week": 33,
-     "movement": "↓4",
-     "peak": 33,
-     "weeks": 4
-    },
-    {
-     "rank": 38,
+     "rank": 39,
      "title": "One Thing",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.56,
       "audience": 1052
      },
-     "last_week": 39,
+     "last_week": 40,
      "movement": "↑1",
-     "peak": 38,
-     "weeks": 2
-    },
-    {
-     "rank": 39,
-     "title": "Best Song Ever",
-     "artist": "One Direction",
-     "metrics": {
-      "spins": 0.84,
-      "audience": 1040
-     },
-     "last_week": 47,
-     "movement": "↑8",
      "peak": 39,
      "weeks": 2
     },
     {
      "rank": 40,
-     "title": "Night Changes",
+     "title": "Best Song Ever",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.84,
@@ -7075,6 +7309,19 @@
     },
     {
      "rank": 41,
+     "title": "Night Changes",
+     "artist": "One Direction",
+     "metrics": {
+      "spins": 0.84,
+      "audience": 1040
+     },
+     "last_week": 49,
+     "movement": "↑8",
+     "peak": 41,
+     "weeks": 2
+    },
+    {
+     "rank": 42,
      "title": "My Gospel",
      "artist": "Charlie Puth",
      "metrics": {
@@ -7087,20 +7334,20 @@
      "weeks": 10
     },
     {
-     "rank": 42,
+     "rank": 43,
      "title": "Sim ou Não",
      "artist": "Anitta",
      "metrics": {
       "spins": 0.14,
       "audience": 1032
      },
-     "last_week": 32,
-     "movement": "↓10",
-     "peak": 30,
+     "last_week": 34,
+     "movement": "↓9",
+     "peak": 31,
      "weeks": 4
     },
     {
-     "rank": 43,
+     "rank": 44,
      "title": "Live While We're Young",
      "artist": "One Direction",
      "metrics": {
@@ -7109,11 +7356,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 43,
+     "peak": 44,
      "weeks": 1
     },
     {
-     "rank": 44,
+     "rank": 45,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -7126,20 +7373,20 @@
      "weeks": 5
     },
     {
-     "rank": 45,
+     "rank": 46,
      "title": "Miss Movin' On",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.21,
       "audience": 1016
      },
-     "last_week": 34,
+     "last_week": 35,
      "movement": "↓11",
-     "peak": 34,
+     "peak": 35,
      "weeks": 3
     },
     {
-     "rank": 46,
+     "rank": 47,
      "title": "Dollhouse",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -7152,7 +7399,7 @@
      "weeks": 5
     },
     {
-     "rank": 47,
+     "rank": 48,
      "title": "Perfect",
      "artist": "One Direction",
      "metrics": {
@@ -7161,11 +7408,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 47,
+     "peak": 48,
      "weeks": 1
     },
     {
-     "rank": 48,
+     "rank": 49,
      "title": "Brave Honest Beautiful",
      "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
@@ -7174,34 +7421,21 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 24,
+     "peak": 25,
      "weeks": 5
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "Beautiful",
      "artist": "Christina Aguilera",
      "metrics": {
       "spins": 0.35,
       "audience": 940
      },
-     "last_week": 43,
+     "last_week": 44,
      "movement": "↓6",
-     "peak": 43,
+     "peak": 44,
      "weeks": 3
-    },
-    {
-     "rank": 50,
-     "title": "She",
-     "artist": "ZAYN",
-     "metrics": {
-      "spins": 0.42,
-      "audience": 924
-     },
-     "last_week": 46,
-     "movement": "↓4",
-     "peak": 38,
-     "weeks": 5
     }
    ]
   },
@@ -7303,7 +7537,7 @@
     {
      "rank": 8,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 2.52,
       "audience": 3716
@@ -7386,8 +7620,8 @@
       "spins": 1.82,
       "audience": 2500
      },
-     "last_week": 17,
-     "movement": "↑3",
+     "last_week": 18,
+     "movement": "↑4",
      "peak": 12,
      "weeks": 9
     },
@@ -7399,8 +7633,8 @@
       "spins": 0.98,
       "audience": 2212
      },
-     "last_week": 16,
-     "movement": "↑1",
+     "last_week": 17,
+     "movement": "↑2",
      "peak": 15,
      "weeks": 10
     },
@@ -7412,52 +7646,78 @@
       "spins": 1.19,
       "audience": 2088
      },
-     "last_week": 19,
-     "movement": "↑3",
+     "last_week": 21,
+     "movement": "↑5",
      "peak": 16,
      "weeks": 3
     },
     {
      "rank": 17,
+     "title": "Kiss Me",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.14,
+      "audience": 2032
+     },
+     "last_week": 15,
+     "movement": "↓2",
+     "peak": 10,
+     "weeks": 8
+    },
+    {
+     "rank": 18,
      "title": "Shout Out to My Ex",
      "artist": "Little Mix",
      "metrics": {
       "spins": 0.35,
       "audience": 2008
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "↓2",
      "peak": 3,
      "weeks": 15
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
      "metrics": {
       "spins": 0.14,
       "audience": 1764
      },
-     "last_week": 18,
+     "last_week": 19,
      "movement": "0",
-     "peak": 15,
+     "peak": 17,
      "weeks": 6
     },
     {
-     "rank": 19,
+     "rank": 20,
+     "title": "Beautiful Corruption",
+     "artist": "Charlie Puth",
+     "metrics": {
+      "spins": 0.07,
+      "audience": 1712
+     },
+     "last_week": 20,
+     "movement": "0",
+     "peak": 14,
+     "weeks": 8
+    },
+    {
+     "rank": 21,
      "title": "History",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.49,
       "audience": 1592
      },
-     "last_week": 23,
+     "last_week": 25,
      "movement": "↑4",
      "peak": 9,
      "weeks": 8
     },
     {
-     "rank": 20,
+     "rank": 22,
      "title": "Attention",
      "artist": "Charlie Puth",
      "metrics": {
@@ -7466,37 +7726,37 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 20,
+     "peak": 22,
      "weeks": 1
     },
     {
-     "rank": 21,
+     "rank": 23,
      "title": "What Makes You Beautiful",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.35,
       "audience": 1552
      },
-     "last_week": 22,
+     "last_week": 24,
      "movement": "↑1",
-     "peak": 21,
+     "peak": 23,
      "weeks": 4
     },
     {
-     "rank": 22,
+     "rank": 24,
      "title": "Worth It",
      "artist": "Fifth Harmony & Kid Ink",
      "metrics": {
       "spins": 0.21,
       "audience": 1532
      },
-     "last_week": 21,
+     "last_week": 23,
      "movement": "↓1",
      "peak": 9,
      "weeks": 12
     },
     {
-     "rank": 23,
+     "rank": 25,
      "title": "Naturally",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -7505,76 +7765,76 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 23,
+     "peak": 25,
      "weeks": 3
     },
     {
-     "rank": 24,
+     "rank": 26,
      "title": "The Life",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.07,
       "audience": 1484
      },
-     "last_week": 20,
+     "last_week": 22,
      "movement": "↓4",
-     "peak": 18,
+     "peak": 19,
      "weeks": 7
     },
     {
-     "rank": 25,
+     "rank": 27,
      "title": "Talk Me Down",
      "artist": "Troye Sivan",
      "metrics": {
       "spins": 0.84,
       "audience": 1368
      },
-     "last_week": 33,
+     "last_week": 35,
      "movement": "↑8",
-     "peak": 25,
+     "peak": 27,
      "weeks": 6
     },
     {
-     "rank": 26,
+     "rank": 28,
      "title": "Kiss You",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.56,
       "audience": 1360
      },
-     "last_week": 28,
+     "last_week": 30,
      "movement": "↑2",
-     "peak": 26,
+     "peak": 28,
      "weeks": 3
     },
     {
-     "rank": 27,
+     "rank": 29,
      "title": "Going Nowhere",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.35,
       "audience": 1332
      },
-     "last_week": 26,
+     "last_week": 28,
      "movement": "↓1",
-     "peak": 26,
+     "peak": 28,
      "weeks": 4
     },
     {
-     "rank": 28,
+     "rank": 30,
      "title": "I Lied",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.28,
       "audience": 1260
      },
-     "last_week": 27,
+     "last_week": 29,
      "movement": "↓1",
-     "peak": 27,
+     "peak": 29,
      "weeks": 5
     },
     {
-     "rank": 29,
+     "rank": 31,
      "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "metrics": {
@@ -7583,102 +7843,102 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 29,
+     "peak": 31,
      "weeks": 1
     },
     {
-     "rank": 30,
+     "rank": 32,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
       "spins": 0.84,
       "audience": 1252
      },
-     "last_week": 44,
-     "movement": "↑14",
+     "last_week": 45,
+     "movement": "↑13",
      "peak": 20,
      "weeks": 6
     },
     {
-     "rank": 31,
+     "rank": 33,
      "title": "Hey Ma",
      "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "spins": 0.07,
       "audience": 1248
      },
-     "last_week": 25,
+     "last_week": 27,
      "movement": "↓6",
-     "peak": 22,
+     "peak": 24,
      "weeks": 5
     },
     {
-     "rank": 32,
+     "rank": 34,
      "title": "Drag Me Down",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.28,
       "audience": 1192
      },
-     "last_week": 29,
+     "last_week": 31,
      "movement": "↓3",
-     "peak": 29,
+     "peak": 31,
      "weeks": 3
     },
     {
-     "rank": 33,
+     "rank": 35,
      "title": "Little Things",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.49,
       "audience": 1188
      },
-     "last_week": 35,
+     "last_week": 37,
      "movement": "↑2",
-     "peak": 33,
+     "peak": 35,
      "weeks": 2
     },
     {
-     "rank": 34,
+     "rank": 36,
      "title": "Same Mistakes",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.49,
       "audience": 1188
      },
-     "last_week": 36,
+     "last_week": 38,
      "movement": "↑2",
-     "peak": 34,
+     "peak": 36,
      "weeks": 2
     },
     {
-     "rank": 35,
+     "rank": 37,
      "title": "Me & My Girls",
      "artist": "Fifth Harmony",
      "metrics": {
       "spins": 0.35,
       "audience": 1180
      },
-     "last_week": 31,
+     "last_week": 33,
      "movement": "↓4",
-     "peak": 31,
+     "peak": 33,
      "weeks": 4
     },
     {
-     "rank": 36,
+     "rank": 38,
      "title": "Dollhouse",
      "artist": "Melanie Martinez",
      "metrics": {
       "spins": 0.63,
       "audience": 1156
      },
-     "last_week": 46,
-     "movement": "↑10",
+     "last_week": 47,
+     "movement": "↑9",
      "peak": 15,
      "weeks": 6
     },
     {
-     "rank": 37,
+     "rank": 39,
      "title": "Hipnose",
      "artist": "Manu Gavassi",
      "metrics": {
@@ -7687,37 +7947,37 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 37,
+     "peak": 39,
      "weeks": 1
     },
     {
-     "rank": 38,
+     "rank": 40,
      "title": "Steal My Girl",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.28,
       "audience": 1120
      },
-     "last_week": 34,
+     "last_week": 36,
      "movement": "↓4",
-     "peak": 34,
+     "peak": 36,
      "weeks": 3
     },
     {
-     "rank": 39,
+     "rank": 41,
      "title": "Live While We're Young",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.49,
       "audience": 1116
      },
-     "last_week": 43,
-     "movement": "↑4",
-     "peak": 39,
+     "last_week": 44,
+     "movement": "↑3",
+     "peak": 41,
      "weeks": 2
     },
     {
-     "rank": 40,
+     "rank": 42,
      "title": "Perfect",
      "artist": "Selena Gomez",
      "metrics": {
@@ -7730,59 +7990,59 @@
      "weeks": 6
     },
     {
-     "rank": 41,
+     "rank": 43,
      "title": "I Know What You Did Last Summer",
      "artist": "Shawn Mendes & Camila Cabello",
      "metrics": {
       "spins": 0.07,
       "audience": 1088
      },
-     "last_week": 30,
+     "last_week": 32,
      "movement": "↓11",
-     "peak": 26,
+     "peak": 28,
      "weeks": 5
     },
     {
-     "rank": 42,
+     "rank": 44,
      "title": "One Thing",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.21,
       "audience": 1032
      },
-     "last_week": 38,
-     "movement": "↓4",
-     "peak": 38,
+     "last_week": 39,
+     "movement": "↓5",
+     "peak": 39,
      "weeks": 3
     },
     {
-     "rank": 43,
+     "rank": 45,
      "title": "Best Song Ever",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.21,
       "audience": 1020
      },
-     "last_week": 39,
-     "movement": "↓4",
-     "peak": 39,
+     "last_week": 40,
+     "movement": "↓5",
+     "peak": 40,
      "weeks": 3
     },
     {
-     "rank": 44,
+     "rank": 46,
      "title": "Night Changes",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.21,
       "audience": 1020
      },
-     "last_week": 40,
-     "movement": "↓4",
-     "peak": 40,
+     "last_week": 41,
+     "movement": "↓5",
+     "peak": 41,
      "weeks": 3
     },
     {
-     "rank": 45,
+     "rank": 47,
      "title": "Falling Down",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -7791,11 +8051,11 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 45,
+     "peak": 47,
      "weeks": 1
     },
     {
-     "rank": 46,
+     "rank": 48,
      "title": "Not That Kinda Girl",
      "artist": "Fifth Harmony & Missy Elliott",
      "metrics": {
@@ -7804,60 +8064,34 @@
      },
      "last_week": null,
      "movement": "NEW",
-     "peak": 46,
+     "peak": 48,
      "weeks": 1
     },
     {
-     "rank": 47,
-     "title": "Beautiful Corruption",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 0.07,
-      "audience": 984
-     },
-     "last_week": 37,
-     "movement": "↓10",
-     "peak": 33,
-     "weeks": 5
-    },
-    {
-     "rank": 48,
+     "rank": 49,
      "title": "Perfect",
      "artist": "One Direction",
      "metrics": {
       "spins": 0.21,
       "audience": 976
      },
-     "last_week": 47,
+     "last_week": 48,
      "movement": "↓1",
-     "peak": 47,
+     "peak": 48,
      "weeks": 2
     },
     {
-     "rank": 49,
+     "rank": 50,
      "title": "Brave Honest Beautiful",
      "artist": "Fifth Harmony & Meghan Trainor",
      "metrics": {
       "spins": 0.28,
       "audience": 968
      },
-     "last_week": 48,
+     "last_week": 49,
      "movement": "↓1",
-     "peak": 24,
+     "peak": 25,
      "weeks": 6
-    },
-    {
-     "rank": 50,
-     "title": "My Gospel",
-     "artist": "Charlie Puth",
-     "metrics": {
-      "spins": 0.07,
-      "audience": 964
-     },
-     "last_week": 41,
-     "movement": "↓9",
-     "peak": 7,
-     "weeks": 11
     }
    ]
   },
@@ -7959,7 +8193,7 @@
     {
      "rank": 8,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 1.54,
       "audience": 3960
@@ -7990,8 +8224,8 @@
       "spins": 3.36,
       "audience": 2756
      },
-     "last_week": 20,
-     "movement": "↑10",
+     "last_week": 22,
+     "movement": "↑12",
      "peak": 10,
      "weeks": 2
     },
@@ -8094,8 +8328,8 @@
       "spins": 0.14,
       "audience": 1864
      },
-     "last_week": 17,
-     "movement": "↓1",
+     "last_week": 18,
+     "movement": "0",
      "peak": 3,
      "weeks": 16
     },
@@ -8107,8 +8341,8 @@
       "spins": 1.82,
       "audience": 1712
      },
-     "last_week": 40,
-     "movement": "↑21",
+     "last_week": 42,
+     "movement": "↑23",
      "peak": 13,
      "weeks": 7
     },
@@ -8120,10 +8354,10 @@
       "spins": 1.96,
       "audience": 1652
      },
-     "last_week": 50,
-     "movement": "↑30",
+     "last_week": null,
+     "movement": "RE",
      "peak": 7,
-     "weeks": 12
+     "weeks": 11
     },
     {
      "rank": 21,
@@ -8133,8 +8367,8 @@
       "spins": 0.56,
       "audience": 1572
      },
-     "last_week": 23,
-     "movement": "↑2",
+     "last_week": 25,
+     "movement": "↑4",
      "peak": 21,
      "weeks": 4
     },
@@ -8146,8 +8380,8 @@
       "spins": 0.21,
       "audience": 1516
      },
-     "last_week": 19,
-     "movement": "↓3",
+     "last_week": 21,
+     "movement": "↓1",
      "peak": 9,
      "weeks": 9
     },
@@ -8159,9 +8393,9 @@
       "spins": 0.14,
       "audience": 1452
      },
-     "last_week": 21,
-     "movement": "↓2",
-     "peak": 21,
+     "last_week": 23,
+     "movement": "0",
+     "peak": 23,
      "weeks": 5
     },
     {
@@ -8172,8 +8406,8 @@
       "spins": 1.4,
       "audience": 1444
      },
-     "last_week": 46,
-     "movement": "↑22",
+     "last_week": 48,
+     "movement": "↑24",
      "peak": 24,
      "weeks": 2
     },
@@ -8185,8 +8419,8 @@
       "spins": 0.07,
       "audience": 1408
      },
-     "last_week": 22,
-     "movement": "↓3",
+     "last_week": 24,
+     "movement": "↓1",
      "peak": 9,
      "weeks": 13
     },
@@ -8198,8 +8432,8 @@
       "spins": 0.98,
       "audience": 1400
      },
-     "last_week": 37,
-     "movement": "↑11",
+     "last_week": 39,
+     "movement": "↑13",
      "peak": 26,
      "weeks": 2
     },
@@ -8211,9 +8445,9 @@
       "spins": 0.35,
       "audience": 1372
      },
-     "last_week": 25,
-     "movement": "↓2",
-     "peak": 25,
+     "last_week": 27,
+     "movement": "0",
+     "peak": 27,
      "weeks": 7
     },
     {
@@ -8237,8 +8471,8 @@
       "spins": 0.49,
       "audience": 1328
      },
-     "last_week": 29,
-     "movement": "0",
+     "last_week": 31,
+     "movement": "↑2",
      "peak": 29,
      "weeks": 2
     },
@@ -8250,9 +8484,9 @@
       "spins": 0.21,
       "audience": 1308
      },
-     "last_week": 26,
-     "movement": "↓4",
-     "peak": 26,
+     "last_week": 28,
+     "movement": "↓2",
+     "peak": 28,
      "weeks": 4
     },
     {
@@ -8263,8 +8497,8 @@
       "spins": 0.35,
       "audience": 1268
      },
-     "last_week": 30,
-     "movement": "↓1",
+     "last_week": 32,
+     "movement": "↑1",
      "peak": 20,
      "weeks": 7
     },
@@ -8276,9 +8510,9 @@
       "spins": 0.14,
       "audience": 1256
      },
-     "last_week": 27,
-     "movement": "↓5",
-     "peak": 26,
+     "last_week": 29,
+     "movement": "↓3",
+     "peak": 28,
      "weeks": 5
     },
     {
@@ -8289,9 +8523,9 @@
       "spins": 0.07,
       "audience": 1160
      },
-     "last_week": 28,
-     "movement": "↓5",
-     "peak": 27,
+     "last_week": 30,
+     "movement": "↓3",
+     "peak": 29,
      "weeks": 6
     },
     {
@@ -8302,8 +8536,8 @@
       "spins": 0.28,
       "audience": 1152
      },
-     "last_week": 36,
-     "movement": "↑2",
+     "last_week": 38,
+     "movement": "↑4",
      "peak": 15,
      "weeks": 7
     },
@@ -8315,9 +8549,9 @@
       "spins": 0.21,
       "audience": 1152
      },
-     "last_week": 33,
-     "movement": "↓2",
-     "peak": 33,
+     "last_week": 35,
+     "movement": "0",
+     "peak": 35,
      "weeks": 3
     },
     {
@@ -8328,9 +8562,9 @@
       "spins": 0.21,
       "audience": 1152
      },
-     "last_week": 34,
-     "movement": "↓2",
-     "peak": 34,
+     "last_week": 36,
+     "movement": "0",
+     "peak": 36,
      "weeks": 3
     },
     {
@@ -8341,9 +8575,9 @@
       "spins": 0.14,
       "audience": 1120
      },
-     "last_week": 35,
-     "movement": "↓2",
-     "peak": 31,
+     "last_week": 37,
+     "movement": "0",
+     "peak": 33,
      "weeks": 5
     },
     {
@@ -8393,9 +8627,9 @@
       "spins": 0.21,
       "audience": 1088
      },
-     "last_week": 39,
-     "movement": "↓2",
-     "peak": 39,
+     "last_week": 41,
+     "movement": "0",
+     "peak": 41,
      "weeks": 3
     },
     {
@@ -8406,8 +8640,8 @@
       "spins": 0.35,
       "audience": 1056
      },
-     "last_week": 45,
-     "movement": "↑3",
+     "last_week": 47,
+     "movement": "↑5",
      "peak": 42,
      "weeks": 2
     },
@@ -8497,9 +8731,9 @@
       "spins": 0.07,
       "audience": 956
      },
-     "last_week": 42,
-     "movement": "↓7",
-     "peak": 38,
+     "last_week": 44,
+     "movement": "↓5",
+     "peak": 39,
      "weeks": 4
     },
     {
@@ -8615,7 +8849,7 @@
     {
      "rank": 8,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 1.05,
       "audience": 3984
@@ -8805,7 +9039,7 @@
      "last_week": 20,
      "movement": "↓2",
      "peak": 7,
-     "weeks": 13
+     "weeks": 12
     },
     {
      "rank": 23,
@@ -8895,7 +9129,7 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 24,
+     "peak": 25,
      "weeks": 7
     },
     {
@@ -8934,7 +9168,7 @@
      },
      "last_week": 27,
      "movement": "↓5",
-     "peak": 25,
+     "peak": 27,
      "weeks": 8
     },
     {
@@ -8986,7 +9220,7 @@
      },
      "last_week": 30,
      "movement": "↓6",
-     "peak": 26,
+     "peak": 28,
      "weeks": 5
     },
     {
@@ -9012,7 +9246,7 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 32,
+     "peak": 33,
      "weeks": 5
     },
     {
@@ -9077,7 +9311,7 @@
      },
      "last_week": 35,
      "movement": "↓8",
-     "peak": 33,
+     "peak": 35,
      "weeks": 4
     },
     {
@@ -9090,7 +9324,7 @@
      },
      "last_week": 36,
      "movement": "↓8",
-     "peak": 34,
+     "peak": 36,
      "weeks": 4
     },
     {
@@ -9103,7 +9337,7 @@
      },
      "last_week": 41,
      "movement": "↓4",
-     "peak": 39,
+     "peak": 41,
      "weeks": 4
     },
     {
@@ -9271,7 +9505,7 @@
     {
      "rank": 8,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.63,
       "audience": 3836
@@ -9435,7 +9669,7 @@
      "last_week": 22,
      "movement": "↑2",
      "peak": 7,
-     "weeks": 14
+     "weeks": 13
     },
     {
      "rank": 21,
@@ -9512,7 +9746,7 @@
      },
      "last_week": 29,
      "movement": "↑3",
-     "peak": 24,
+     "peak": 25,
      "weeks": 8
     },
     {
@@ -9811,7 +10045,7 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 37,
+     "peak": 38,
      "weeks": 4
     },
     {
@@ -9927,7 +10161,7 @@
     {
      "rank": 8,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.35,
       "audience": 3592
@@ -10104,7 +10338,7 @@
      "last_week": 20,
      "movement": "↓1",
      "peak": 7,
-     "weeks": 15
+     "weeks": 14
     },
     {
      "rank": 22,
@@ -10129,7 +10363,7 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 22,
+     "peak": 23,
      "weeks": 6
     },
     {
@@ -10168,7 +10402,7 @@
      },
      "last_week": 26,
      "movement": "0",
-     "peak": 24,
+     "peak": 25,
      "weeks": 9
     },
     {
@@ -10428,8 +10662,8 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 38,
-     "weeks": 6
+     "peak": 39,
+     "weeks": 5
     },
     {
      "rank": 47,
@@ -10454,7 +10688,7 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 42,
+     "peak": 43,
      "weeks": 5
     },
     {
@@ -10596,7 +10830,7 @@
     {
      "rank": 9,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.14,
       "audience": 3288
@@ -10851,7 +11085,7 @@
      "last_week": 21,
      "movement": "↓7",
      "peak": 7,
-     "weeks": 16
+     "weeks": 15
     },
     {
      "rank": 29,
@@ -10876,7 +11110,7 @@
      },
      "last_week": 26,
      "movement": "↓4",
-     "peak": 24,
+     "peak": 25,
      "weeks": 10
     },
     {
@@ -11110,7 +11344,7 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 27,
+     "peak": 29,
      "weeks": 7
     },
     {
@@ -11291,7 +11525,7 @@
     {
      "rank": 12,
      "title": "Bad Things (with Camila Cabello)",
-     "artist": "mgk",
+     "artist": "mgk & Camila Cabello",
      "metrics": {
       "spins": 0.07,
       "audience": 2988
@@ -11597,7 +11831,7 @@
      },
      "last_week": 30,
      "movement": "↓5",
-     "peak": 24,
+     "peak": 25,
      "weeks": 11
     },
     {
@@ -12201,7 +12435,7 @@
      },
      "last_week": null,
      "movement": "RE",
-     "peak": 26,
+     "peak": 28,
      "weeks": 6
     },
     {
@@ -13392,10 +13626,10 @@
      "rank": 22,
      "title": "Bad Things (with Camila Cabello)",
      "artist": "mgk",
-     "movement": "RE",
+     "movement": "NEW",
      "last_week": null,
-     "peak": 3,
-     "weeks": 23,
+     "peak": 22,
+     "weeks": 1,
      "metrics": {
       "spins": 1,
       "audience": 500
@@ -13576,7 +13810,7 @@
      "artist": "The Pussycat Dolls",
      "movement": "RE",
      "last_week": null,
-     "peak": 20,
+     "peak": 21,
      "weeks": 5,
      "metrics": {
       "spins": 0,
@@ -14013,8 +14247,8 @@
      "artist": "mgk",
      "movement": "↓7",
      "last_week": 22,
-     "peak": 3,
-     "weeks": 24,
+     "peak": 22,
+     "weeks": 2,
      "metrics": {
       "spins": 0,
       "audience": 825
@@ -14437,8 +14671,8 @@
      "artist": "mgk",
      "movement": "↑8",
      "last_week": 29,
-     "peak": 3,
-     "weeks": 25,
+     "peak": 21,
+     "weeks": 3,
      "metrics": {
       "spins": 1,
       "audience": 2024
@@ -14991,8 +15225,8 @@
      "artist": "mgk",
      "movement": "↓2",
      "last_week": 21,
-     "peak": 3,
-     "weeks": 26,
+     "peak": 21,
+     "weeks": 4,
      "metrics": {
       "spins": 1,
       "audience": 3282
@@ -15544,8 +15778,8 @@
      "artist": "mgk",
      "movement": "↓2",
      "last_week": 23,
-     "peak": 3,
-     "weeks": 27,
+     "peak": 21,
+     "weeks": 5,
      "metrics": {
       "spins": 1,
       "audience": 4050
@@ -16059,8 +16293,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 25,
-     "peak": 3,
-     "weeks": 28,
+     "peak": 21,
+     "weeks": 6,
      "metrics": {
       "spins": 1,
       "audience": 4967
@@ -16587,8 +16821,8 @@
      "artist": "mgk",
      "movement": "0",
      "last_week": 24,
-     "peak": 3,
-     "weeks": 29,
+     "peak": 21,
+     "weeks": 7,
      "metrics": {
       "spins": 1,
       "audience": 5461
@@ -17102,8 +17336,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 24,
-     "peak": 3,
-     "weeks": 30,
+     "peak": 21,
+     "weeks": 8,
      "metrics": {
       "spins": 1,
       "audience": 5659
@@ -17669,8 +17903,8 @@
      "artist": "mgk",
      "movement": "↓3",
      "last_week": 23,
-     "peak": 3,
-     "weeks": 31,
+     "peak": 21,
+     "weeks": 9,
      "metrics": {
       "spins": 1,
       "audience": 5900
@@ -18210,8 +18444,8 @@
      "artist": "mgk",
      "movement": "↓1",
      "last_week": 26,
-     "peak": 3,
-     "weeks": 32,
+     "peak": 21,
+     "weeks": 10,
      "metrics": {
       "spins": 1,
       "audience": 5916
@@ -18712,8 +18946,8 @@
      "artist": "mgk",
      "movement": "↑2",
      "last_week": 27,
-     "peak": 3,
-     "weeks": 33,
+     "peak": 21,
+     "weeks": 11,
      "metrics": {
       "spins": 1,
       "audience": 6279
@@ -19278,8 +19512,8 @@
      "artist": "mgk",
      "movement": "↓3",
      "last_week": 25,
-     "peak": 3,
-     "weeks": 34,
+     "peak": 21,
+     "weeks": 12,
      "metrics": {
       "spins": 1,
       "audience": 6617
@@ -19792,8 +20026,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 28,
-     "peak": 3,
-     "weeks": 35,
+     "peak": 21,
+     "weeks": 13,
      "metrics": {
       "spins": 1,
       "audience": 6679
@@ -20320,8 +20554,8 @@
      "artist": "mgk",
      "movement": "0",
      "last_week": 27,
-     "peak": 3,
-     "weeks": 36,
+     "peak": 21,
+     "weeks": 14,
      "metrics": {
       "spins": 1,
       "audience": 6805
@@ -20835,8 +21069,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 27,
-     "peak": 3,
-     "weeks": 37,
+     "peak": 21,
+     "weeks": 15,
      "metrics": {
       "spins": 1,
       "audience": 6719
@@ -21376,8 +21610,8 @@
      "artist": "mgk",
      "movement": "↓1",
      "last_week": 26,
-     "peak": 3,
-     "weeks": 38,
+     "peak": 21,
+     "weeks": 16,
      "metrics": {
       "spins": 0,
       "audience": 6493
@@ -21851,8 +22085,8 @@
      "artist": "mgk",
      "movement": "↑4",
      "last_week": 27,
-     "peak": 3,
-     "weeks": 39,
+     "peak": 21,
+     "weeks": 17,
      "metrics": {
       "spins": 3,
       "audience": 8929
@@ -22327,8 +22561,8 @@
      "artist": "mgk",
      "movement": "↑4",
      "last_week": 23,
-     "peak": 3,
-     "weeks": 40,
+     "peak": 19,
+     "weeks": 18,
      "metrics": {
       "spins": 2,
       "audience": 10349
@@ -22842,8 +23076,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 19,
-     "peak": 3,
-     "weeks": 41,
+     "peak": 18,
+     "weeks": 19,
      "metrics": {
       "spins": 2,
       "audience": 11549
@@ -23370,8 +23604,8 @@
      "artist": "mgk",
      "movement": "0",
      "last_week": 18,
-     "peak": 3,
-     "weeks": 42,
+     "peak": 18,
+     "weeks": 20,
      "metrics": {
       "spins": 3,
       "audience": 13071
@@ -23859,8 +24093,8 @@
      "artist": "mgk",
      "movement": "↑3",
      "last_week": 18,
-     "peak": 3,
-     "weeks": 43,
+     "peak": 15,
+     "weeks": 21,
      "metrics": {
       "spins": 3,
       "audience": 14771
@@ -24361,8 +24595,8 @@
      "artist": "mgk",
      "movement": "↑2",
      "last_week": 15,
-     "peak": 3,
-     "weeks": 44,
+     "peak": 13,
+     "weeks": 22,
      "metrics": {
       "spins": 4,
       "audience": 17549
@@ -24810,8 +25044,8 @@
      "artist": "mgk",
      "movement": "↑6",
      "last_week": 13,
-     "peak": 3,
-     "weeks": 45,
+     "peak": 7,
+     "weeks": 23,
      "metrics": {
       "spins": 5,
       "audience": 21236
@@ -25325,8 +25559,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 7,
-     "peak": 3,
-     "weeks": 46,
+     "peak": 6,
+     "weeks": 24,
      "metrics": {
       "spins": 5,
       "audience": 23694
@@ -25664,7 +25898,7 @@
      "artist": "Fifth Harmony",
      "movement": "RE",
      "last_week": null,
-     "peak": 27,
+     "peak": 29,
      "weeks": 8,
      "metrics": {
       "spins": 1,
@@ -25839,8 +26073,8 @@
      "artist": "mgk",
      "movement": "↑1",
      "last_week": 6,
-     "peak": 3,
-     "weeks": 47,
+     "peak": 5,
+     "weeks": 25,
      "metrics": {
       "spins": 4,
       "audience": 25010
@@ -26191,7 +26425,7 @@
      "artist": "Fifth Harmony",
      "movement": "0",
      "last_week": 32,
-     "peak": 27,
+     "peak": 29,
      "weeks": 9,
      "metrics": {
       "spins": 1,
@@ -26392,8 +26626,8 @@
      "artist": "mgk",
      "movement": "↓2",
      "last_week": 5,
-     "peak": 3,
-     "weeks": 48,
+     "peak": 5,
+     "weeks": 26,
      "metrics": {
       "spins": 3,
       "audience": 25523
@@ -26744,7 +26978,7 @@
      "artist": "Fifth Harmony",
      "movement": "↓2",
      "last_week": 32,
-     "peak": 27,
+     "peak": 29,
      "weeks": 10,
      "metrics": {
       "spins": 1,
@@ -26959,8 +27193,8 @@
      "artist": "mgk",
      "movement": "↓3",
      "last_week": 7,
-     "peak": 3,
-     "weeks": 49,
+     "peak": 5,
+     "weeks": 27,
      "metrics": {
       "spins": 2,
       "audience": 25232
@@ -27486,8 +27720,8 @@
      "artist": "mgk",
      "movement": "0",
      "last_week": 10,
-     "peak": 3,
-     "weeks": 50,
+     "peak": 5,
+     "weeks": 28,
      "metrics": {
       "spins": 3,
       "audience": 25904
