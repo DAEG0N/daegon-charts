@@ -26,8 +26,8 @@
     },
     {
      "rank": 2,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 40960
      },
@@ -37,7 +37,8 @@
       "streams": 40960
      },
      "peak": 2,
-     "weeks": 1
+     "weeks": 1,
+     "album": "Bloom"
     },
     {
      "rank": 3,
@@ -185,7 +186,7 @@
     {
      "rank": 12,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 8960
@@ -217,7 +218,7 @@
     {
      "rank": 14,
      "title": "We Don't Talk Anymore",
-     "artist": "Charlie Puth feat. Selena Gomez",
+     "artist": "Charlie Puth & Selena Gomez",
      "album": "Nine Track Mind",
      "metrics": {
       "streams": 5840
@@ -233,7 +234,7 @@
     {
      "rank": 15,
      "title": "Marvin Gaye",
-     "artist": "Charlie Puth feat. Meghan Trainor",
+     "artist": "Charlie Puth & Meghan Trainor",
      "album": "Nine Track Mind",
      "metrics": {
       "streams": 5080
@@ -286,8 +287,8 @@
     },
     {
      "rank": 2,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 48760
      },
@@ -297,7 +298,8 @@
       "streams": 89720
      },
      "peak": 2,
-     "weeks": 2
+     "weeks": 2,
+     "album": "Bloom"
     },
     {
      "rank": 3,
@@ -445,7 +447,7 @@
     {
      "rank": 12,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 14800
@@ -477,8 +479,8 @@
     {
      "rank": 14,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
-     "album": "Chiquititas 2013",
+     "artist": "Chiquititas",
+     "album": "Chiquititas",
      "metrics": {
       "streams": 12080
      },
@@ -509,7 +511,7 @@
     {
      "rank": 16,
      "title": "We Don't Talk Anymore",
-     "artist": "Charlie Puth feat. Selena Gomez",
+     "artist": "Charlie Puth & Selena Gomez",
      "album": "Nine Track Mind",
      "metrics": {
       "streams": 8200
@@ -525,7 +527,7 @@
     {
      "rank": 17,
      "title": "Marvin Gaye",
-     "artist": "Charlie Puth feat. Meghan Trainor",
+     "artist": "Charlie Puth & Meghan Trainor",
      "album": "Nine Track Mind",
      "metrics": {
       "streams": 7800
@@ -609,8 +611,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 49920
      },
@@ -620,7 +622,8 @@
       "streams": 139640
      },
      "peak": 2,
-     "weeks": 3
+     "weeks": 3,
+     "album": "Bloom"
     },
     {
      "rank": 4,
@@ -737,7 +740,7 @@
     {
      "rank": 11,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 18720
@@ -769,8 +772,8 @@
     {
      "rank": 13,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
-     "album": "Chiquititas 2013",
+     "artist": "Chiquititas",
+     "album": "Chiquititas",
      "metrics": {
       "streams": 18320
      },
@@ -863,7 +866,7 @@
     {
      "rank": 19,
      "title": "Marvin Gaye",
-     "artist": "Charlie Puth feat. Meghan Trainor",
+     "artist": "Charlie Puth & Meghan Trainor",
      "album": "Nine Track Mind",
      "metrics": {
       "streams": 9360
@@ -895,7 +898,7 @@
     {
      "rank": 21,
      "title": "We Don't Talk Anymore",
-     "artist": "Charlie Puth feat. Selena Gomez",
+     "artist": "Charlie Puth & Selena Gomez",
      "album": "Nine Track Mind",
      "metrics": {
       "streams": 8960
@@ -948,8 +951,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 52280
      },
@@ -959,7 +962,8 @@
       "streams": 191920
      },
      "peak": 2,
-     "weeks": 4
+     "weeks": 4,
+     "album": "Bloom"
     },
     {
      "rank": 4,
@@ -1044,8 +1048,8 @@
     {
      "rank": 9,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
-     "album": "Chiquititas 2013",
+     "artist": "Chiquititas",
+     "album": "Chiquititas",
      "metrics": {
       "streams": 21440
      },
@@ -1060,7 +1064,7 @@
     {
      "rank": 10,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 20680
@@ -1282,7 +1286,7 @@
     {
      "rank": 24,
      "title": "Marvin Gaye",
-     "artist": "Charlie Puth feat. Meghan Trainor",
+     "artist": "Charlie Puth & Meghan Trainor",
      "album": "Nine Track Mind",
      "metrics": {
       "streams": 10120
@@ -1346,7 +1350,7 @@
     {
      "rank": 28,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 7800
@@ -1479,8 +1483,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 50720
      },
@@ -1490,7 +1494,8 @@
       "streams": 242640
      },
      "peak": 2,
-     "weeks": 5
+     "weeks": 5,
+     "album": "Bloom"
     },
     {
      "rank": 4,
@@ -1527,8 +1532,8 @@
     {
      "rank": 6,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
-     "album": "Chiquititas 2013",
+     "artist": "Chiquititas",
+     "album": "Chiquititas",
      "metrics": {
       "streams": 23000
      },
@@ -1687,7 +1692,7 @@
     {
      "rank": 16,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 16360
@@ -1782,7 +1787,7 @@
     {
      "rank": 22,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 12880
@@ -1798,7 +1803,7 @@
     {
      "rank": 23,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 11680
@@ -1814,7 +1819,7 @@
     {
      "rank": 24,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 10920
@@ -1830,7 +1835,7 @@
     {
      "rank": 25,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 10920
@@ -1974,7 +1979,7 @@
     {
      "rank": 34,
      "title": "Great Escape",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 8560
@@ -2006,7 +2011,7 @@
     {
      "rank": 36,
      "title": "Siempre Brillarás",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 7800
@@ -2054,7 +2059,7 @@
     {
      "rank": 39,
      "title": "Got Me Started",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 6240
@@ -2070,7 +2075,7 @@
     {
      "rank": 40,
      "title": "Born to Shine",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 5480
@@ -2123,8 +2128,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 40960
      },
@@ -2134,7 +2139,8 @@
       "streams": 283600
      },
      "peak": 2,
-     "weeks": 6
+     "weeks": 6,
+     "album": "Bloom"
     },
     {
      "rank": 4,
@@ -2155,7 +2161,7 @@
     {
      "rank": 5,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 28080
@@ -2267,7 +2273,7 @@
     {
      "rank": 12,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 19120
@@ -2315,7 +2321,7 @@
     {
      "rank": 15,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 17960
@@ -2363,7 +2369,7 @@
     {
      "rank": 18,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 15600
@@ -2427,7 +2433,7 @@
     {
      "rank": 22,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 12080
@@ -2443,7 +2449,7 @@
     {
      "rank": 23,
      "title": "Great Escape",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 11680
@@ -2459,8 +2465,8 @@
     {
      "rank": 24,
      "title": "Amigas",
-     "artist": "Chiquititas 2013",
-     "album": "Chiquititas 2013",
+     "artist": "Chiquititas",
+     "album": "Chiquititas",
      "metrics": {
       "streams": 11680
      },
@@ -2507,7 +2513,7 @@
     {
      "rank": 27,
      "title": "Siempre Brillarás",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 10920
@@ -2587,7 +2593,7 @@
     {
      "rank": 32,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 8960
      },
@@ -2602,7 +2608,7 @@
     {
      "rank": 33,
      "title": "Got Me Started",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 8560
@@ -2649,7 +2655,7 @@
     {
      "rank": 36,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 7800
@@ -2665,7 +2671,7 @@
     {
      "rank": 37,
      "title": "Born to Shine",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 7400
@@ -2735,7 +2741,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 37840
@@ -2750,8 +2756,8 @@
     },
     {
      "rank": 3,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 33920
      },
@@ -2761,7 +2767,8 @@
       "streams": 317520
      },
      "peak": 2,
-     "weeks": 7
+     "weeks": 7,
+     "album": "Bloom"
     },
     {
      "rank": 4,
@@ -2782,7 +2789,7 @@
     {
      "rank": 5,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 28080
@@ -2862,7 +2869,7 @@
     {
      "rank": 10,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 23000
@@ -2894,7 +2901,7 @@
     {
      "rank": 12,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 21440
@@ -3022,7 +3029,7 @@
     {
      "rank": 20,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 13640
      },
@@ -3053,7 +3060,7 @@
     {
      "rank": 22,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 13240
@@ -3069,7 +3076,7 @@
     {
      "rank": 23,
      "title": "Great Escape",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 12880
@@ -3101,7 +3108,7 @@
     {
      "rank": 25,
      "title": "Siempre Brillarás",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 12080
@@ -3259,7 +3266,7 @@
     {
      "rank": 35,
      "title": "Got Me Started",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 9360
@@ -3291,7 +3298,7 @@
     {
      "rank": 37,
      "title": "Born to Shine",
-     "artist": "TINI",
+     "artist": "Tini",
      "album": "TINI (Martina Stoessel)",
      "metrics": {
       "streams": 8200
@@ -3360,7 +3367,7 @@
     {
      "rank": 1,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 57320
@@ -3394,7 +3401,7 @@
     {
      "rank": 3,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 38200
@@ -3442,7 +3449,7 @@
     {
      "rank": 6,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 24960
@@ -3458,7 +3465,7 @@
     {
      "rank": 7,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 23400
@@ -3473,8 +3480,8 @@
     },
     {
      "rank": 8,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 22600
      },
@@ -3484,7 +3491,8 @@
       "streams": 340120
      },
      "peak": 2,
-     "weeks": 8
+     "weeks": 8,
+     "album": "Bloom"
     },
     {
      "rank": 9,
@@ -3505,7 +3513,7 @@
     {
      "rank": 10,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 21040
@@ -3665,7 +3673,7 @@
     {
      "rank": 20,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 16000
      },
@@ -3822,7 +3830,7 @@
     {
      "rank": 30,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 10920
@@ -3886,7 +3894,7 @@
     {
      "rank": 34,
      "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes feat. Adam Levine",
+     "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "streams": 8960
      },
@@ -3971,7 +3979,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 55760
@@ -3988,7 +3996,7 @@
     {
      "rank": 3,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 47200
@@ -4019,8 +4027,8 @@
     },
     {
      "rank": 5,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 27680
      },
@@ -4030,7 +4038,8 @@
       "streams": 367800
      },
      "peak": 2,
-     "weeks": 9
+     "weeks": 9,
+     "album": "Bloom"
     },
     {
      "rank": 6,
@@ -4067,7 +4076,7 @@
     {
      "rank": 8,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 24960
@@ -4211,7 +4220,7 @@
     {
      "rank": 17,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 17160
      },
@@ -4303,7 +4312,7 @@
     {
      "rank": 23,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 14440
@@ -4335,7 +4344,7 @@
     {
      "rank": 25,
      "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes feat. Adam Levine",
+     "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "streams": 13640
      },
@@ -4350,7 +4359,7 @@
     {
      "rank": 26,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 13640
@@ -4446,7 +4455,7 @@
     {
      "rank": 32,
      "title": "When I Grow Up",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 10120
      },
@@ -4477,7 +4486,7 @@
     {
      "rank": 34,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 10120
@@ -4525,7 +4534,7 @@
     {
      "rank": 37,
      "title": "Really Don't Care",
-     "artist": "Demi Lovato feat. Cher Lloyd",
+     "artist": "Demi Lovato & Cher Lloyd",
      "album": "Demi",
      "metrics": {
       "streams": 8560
@@ -4675,7 +4684,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 58880
@@ -4692,7 +4701,7 @@
     {
      "rank": 3,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 43280
@@ -4755,8 +4764,8 @@
     },
     {
      "rank": 7,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 30040
      },
@@ -4766,12 +4775,13 @@
       "streams": 397840
      },
      "peak": 2,
-     "weeks": 10
+     "weeks": 10,
+     "album": "Bloom"
     },
     {
      "rank": 8,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 26920
@@ -5008,7 +5018,7 @@
     {
      "rank": 23,
      "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes feat. Adam Levine",
+     "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "streams": 16000
      },
@@ -5023,7 +5033,7 @@
     {
      "rank": 24,
      "title": "When I Grow Up",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 15600
      },
@@ -5070,7 +5080,7 @@
     {
      "rank": 27,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 12480
@@ -5086,7 +5096,7 @@
     {
      "rank": 28,
      "title": "Really Don't Care",
-     "artist": "Demi Lovato feat. Cher Lloyd",
+     "artist": "Demi Lovato & Cher Lloyd",
      "album": "Demi",
      "metrics": {
       "streams": 12480
@@ -5197,7 +5207,7 @@
     {
      "rank": 35,
      "title": "Side to Side",
-     "artist": "Ariana Grande feat. Nicki Minaj",
+     "artist": "Ariana Grande & Nicki Minaj",
      "album": "Dangerous Woman",
      "metrics": {
       "streams": 9760
@@ -5229,7 +5239,7 @@
     {
      "rank": 37,
      "title": "Stickwitu",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 8960
      },
@@ -5244,7 +5254,7 @@
     {
      "rank": 38,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "album": "Reflection",
      "metrics": {
       "streams": 8560
@@ -5260,7 +5270,7 @@
     {
      "rank": 39,
      "title": "The Way",
-     "artist": "Ariana Grande feat. Mac Miller",
+     "artist": "Ariana Grande & Mac Miller",
      "album": "Yours Truly",
      "metrics": {
       "streams": 8560
@@ -5292,7 +5302,7 @@
     {
      "rank": 41,
      "title": "Amnesia",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 7800
@@ -5324,7 +5334,7 @@
     {
      "rank": 43,
      "title": "English Love Affair",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "5 Seconds of Summer",
      "metrics": {
       "streams": 7400
@@ -5436,7 +5446,7 @@
     {
      "rank": 50,
      "title": "Right There",
-     "artist": "Ariana Grande feat. Big Sean",
+     "artist": "Ariana Grande & Big Sean",
      "album": "Yours Truly",
      "metrics": {
       "streams": 5840
@@ -5474,7 +5484,7 @@
     {
      "rank": 2,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 59680
@@ -5491,7 +5501,7 @@
     {
      "rank": 3,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 39400
@@ -5538,8 +5548,8 @@
     },
     {
      "rank": 6,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 32360
      },
@@ -5549,7 +5559,8 @@
       "streams": 430200
      },
      "peak": 2,
-     "weeks": 11
+     "weeks": 11,
+     "album": "Bloom"
     },
     {
      "rank": 7,
@@ -5649,7 +5660,7 @@
     {
      "rank": 13,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 20280
@@ -5681,7 +5692,7 @@
     {
      "rank": 15,
      "title": "When I Grow Up",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 18320
      },
@@ -5744,7 +5755,7 @@
     {
      "rank": 19,
      "title": "Stereo Hearts",
-     "artist": "Gym Class Heroes feat. Adam Levine",
+     "artist": "Gym Class Heroes & Adam Levine",
      "metrics": {
       "streams": 17160
      },
@@ -5790,7 +5801,7 @@
     {
      "rank": 22,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 14800
@@ -5822,7 +5833,7 @@
     {
      "rank": 24,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "album": "Reflection",
      "metrics": {
       "streams": 14040
@@ -5838,7 +5849,7 @@
     {
      "rank": 25,
      "title": "Really Don't Care",
-     "artist": "Demi Lovato feat. Cher Lloyd",
+     "artist": "Demi Lovato & Cher Lloyd",
      "album": "Demi",
      "metrics": {
       "streams": 14040
@@ -5917,7 +5928,7 @@
     {
      "rank": 30,
      "title": "The Way",
-     "artist": "Ariana Grande feat. Mac Miller",
+     "artist": "Ariana Grande & Mac Miller",
      "album": "Yours Truly",
      "metrics": {
       "streams": 11680
@@ -5964,9 +5975,9 @@
     },
     {
      "rank": 33,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
-     "album": "C'est La Vie",
+     "album": "C' est La Vie",
      "metrics": {
       "streams": 10920
      },
@@ -5981,7 +5992,7 @@
     {
      "rank": 34,
      "title": "Problem",
-     "artist": "Ariana Grande feat. Iggy Azalea",
+     "artist": "Ariana Grande & Iggy Azalea",
      "album": "My Everything",
      "metrics": {
       "streams": 10920
@@ -6124,7 +6135,7 @@
     {
      "rank": 43,
      "title": "Break Free",
-     "artist": "Ariana Grande feat. Zedd",
+     "artist": "Ariana Grande & Zedd",
      "album": "My Everything",
      "metrics": {
       "streams": 9360
@@ -6202,7 +6213,7 @@
     {
      "rank": 48,
      "title": "Right There",
-     "artist": "Ariana Grande feat. Big Sean",
+     "artist": "Ariana Grande & Big Sean",
      "album": "Yours Truly",
      "metrics": {
       "streams": 8200
@@ -6304,7 +6315,7 @@
     {
      "rank": 4,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 46800
@@ -6321,7 +6332,7 @@
     {
      "rank": 5,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 34720
@@ -6336,8 +6347,8 @@
     },
     {
      "rank": 6,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 33920
      },
@@ -6347,7 +6358,8 @@
       "streams": 464120
      },
      "peak": 2,
-     "weeks": 12
+     "weeks": 12,
+     "album": "Bloom"
     },
     {
      "rank": 7,
@@ -6415,7 +6427,7 @@
     {
      "rank": 11,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 24160
@@ -6526,7 +6538,7 @@
     {
      "rank": 18,
      "title": "When I Grow Up",
-     "artist": "Pussycat Dolls",
+     "artist": "The Pussycat Dolls",
      "metrics": {
       "streams": 19880
      },
@@ -6619,9 +6631,9 @@
     },
     {
      "rank": 24,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
-     "album": "C'est La Vie",
+     "album": "C' est La Vie",
      "metrics": {
       "streams": 16760
      },
@@ -6636,7 +6648,7 @@
     {
      "rank": 25,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "album": "Reflection",
      "metrics": {
       "streams": 16760
@@ -6652,7 +6664,7 @@
     {
      "rank": 26,
      "title": "Problem",
-     "artist": "Ariana Grande feat. Iggy Azalea",
+     "artist": "Ariana Grande & Iggy Azalea",
      "album": "My Everything",
      "metrics": {
       "streams": 15200
@@ -6684,7 +6696,7 @@
     {
      "rank": 28,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 14800
      },
@@ -6714,7 +6726,7 @@
     {
      "rank": 30,
      "title": "Really Don't Care",
-     "artist": "Demi Lovato feat. Cher Lloyd",
+     "artist": "Demi Lovato & Cher Lloyd",
      "album": "Demi",
      "metrics": {
       "streams": 14800
@@ -6762,7 +6774,7 @@
     {
      "rank": 33,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 13240
      },
@@ -6777,7 +6789,7 @@
     {
      "rank": 34,
      "title": "Break Free",
-     "artist": "Ariana Grande feat. Zedd",
+     "artist": "Ariana Grande & Zedd",
      "album": "My Everything",
      "metrics": {
       "streams": 12880
@@ -6793,7 +6805,7 @@
     {
      "rank": 35,
      "title": "The Way",
-     "artist": "Ariana Grande feat. Mac Miller",
+     "artist": "Ariana Grande & Mac Miller",
      "album": "Yours Truly",
      "metrics": {
       "streams": 12880
@@ -7014,7 +7026,7 @@
     {
      "rank": 49,
      "title": "Wrong",
-     "artist": "ZAYN feat. Kehlani",
+     "artist": "ZAYN & Kehlani",
      "album": "Mind of Mine",
      "metrics": {
       "streams": 9360
@@ -7030,7 +7042,7 @@
     {
      "rank": 50,
      "title": "Right There",
-     "artist": "Ariana Grande feat. Big Sean",
+     "artist": "Ariana Grande & Big Sean",
      "album": "Yours Truly",
      "metrics": {
       "streams": 8960
@@ -7101,7 +7113,7 @@
     {
      "rank": 4,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 37040
@@ -7149,7 +7161,7 @@
     {
      "rank": 7,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 30040
      },
@@ -7164,7 +7176,7 @@
     {
      "rank": 8,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 30040
@@ -7195,9 +7207,9 @@
     },
     {
      "rank": 10,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
-     "album": "C'est La Vie",
+     "album": "C' est La Vie",
      "metrics": {
       "streams": 28480
      },
@@ -7228,7 +7240,7 @@
     {
      "rank": 12,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 26120
@@ -7259,8 +7271,8 @@
     },
     {
      "rank": 14,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 22600
      },
@@ -7270,7 +7282,8 @@
       "streams": 486720
      },
      "peak": 2,
-     "weeks": 13
+     "weeks": 13,
+     "album": "Bloom"
     },
     {
      "rank": 15,
@@ -7371,7 +7384,7 @@
     {
      "rank": 21,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 20280
      },
@@ -7401,7 +7414,7 @@
     {
      "rank": 23,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "album": "Reflection",
      "metrics": {
       "streams": 18320
@@ -7510,7 +7523,7 @@
     {
      "rank": 30,
      "title": "Problem",
-     "artist": "Ariana Grande feat. Iggy Azalea",
+     "artist": "Ariana Grande & Iggy Azalea",
      "album": "My Everything",
      "metrics": {
       "streams": 16760
@@ -7541,7 +7554,7 @@
     {
      "rank": 32,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 15600
@@ -7605,7 +7618,7 @@
      "rank": 36,
      "title": "Stigma",
      "artist": "BTS",
-     "album": "Wings",
+     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "streams": 14040
      },
@@ -7620,7 +7633,7 @@
     {
      "rank": 37,
      "title": "Break Free",
-     "artist": "Ariana Grande feat. Zedd",
+     "artist": "Ariana Grande & Zedd",
      "album": "My Everything",
      "metrics": {
       "streams": 14040
@@ -7765,7 +7778,7 @@
      "rank": 46,
      "title": "Blood Sweat & Tears",
      "artist": "BTS",
-     "album": "Wings",
+     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "streams": 11680
      },
@@ -7796,7 +7809,7 @@
     {
      "rank": 48,
      "title": "Wrong",
-     "artist": "ZAYN feat. Kehlani",
+     "artist": "ZAYN & Kehlani",
      "album": "Mind of Mine",
      "metrics": {
       "streams": 11680
@@ -7899,7 +7912,7 @@
     {
      "rank": 4,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 45640
      },
@@ -8008,9 +8021,9 @@
     },
     {
      "rank": 11,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
-     "album": "C'est La Vie",
+     "album": "C' est La Vie",
      "metrics": {
       "streams": 34720
      },
@@ -8041,7 +8054,7 @@
     {
      "rank": 13,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 25360
@@ -8058,7 +8071,7 @@
     {
      "rank": 14,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 24560
      },
@@ -8120,7 +8133,7 @@
     {
      "rank": 18,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 21040
@@ -8152,7 +8165,7 @@
     {
      "rank": 20,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 19880
@@ -8184,7 +8197,7 @@
      "rank": 22,
      "title": "Stigma",
      "artist": "BTS",
-     "album": "Wings",
+     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "streams": 19520
      },
@@ -8277,7 +8290,7 @@
     {
      "rank": 28,
      "title": "Problem",
-     "artist": "Ariana Grande feat. Iggy Azalea",
+     "artist": "Ariana Grande & Iggy Azalea",
      "album": "My Everything",
      "metrics": {
       "streams": 17560
@@ -8342,7 +8355,7 @@
      "rank": 32,
      "title": "Blood Sweat & Tears",
      "artist": "BTS",
-     "album": "Wings",
+     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "streams": 16000
      },
@@ -8420,8 +8433,8 @@
     },
     {
      "rank": 37,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 15200
      },
@@ -8431,7 +8444,8 @@
       "streams": 501920
      },
      "peak": 2,
-     "weeks": 14
+     "weeks": 14,
+     "album": "Bloom"
     },
     {
      "rank": 38,
@@ -8452,7 +8466,7 @@
     {
      "rank": 39,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 14800
@@ -8468,7 +8482,7 @@
     {
      "rank": 40,
      "title": "Wrong",
-     "artist": "ZAYN feat. Kehlani",
+     "artist": "ZAYN & Kehlani",
      "album": "Mind of Mine",
      "metrics": {
       "streams": 14440
@@ -8533,7 +8547,7 @@
      "rank": 44,
      "title": "Brilha La Luna",
      "artist": "Rouge",
-     "album": "C'est La Vie",
+     "album": "C' est La Vie",
      "metrics": {
       "streams": 12880
      },
@@ -8581,7 +8595,7 @@
      "rank": 47,
      "title": "Steal My Girl",
      "artist": "One Direction",
-     "album": "Four",
+     "album": "FOUR",
      "metrics": {
       "streams": 12480
      },
@@ -8629,7 +8643,7 @@
      "rank": 50,
      "title": "Night Changes",
      "artist": "One Direction",
-     "album": "Four",
+     "album": "FOUR",
      "metrics": {
       "streams": 11680
      },
@@ -8715,7 +8729,7 @@
     {
      "rank": 5,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 56560
      },
@@ -8793,7 +8807,7 @@
     {
      "rank": 10,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 30400
@@ -8856,9 +8870,9 @@
     },
     {
      "rank": 14,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
-     "album": "C'est La Vie",
+     "album": "C' est La Vie",
      "metrics": {
       "streams": 26920
      },
@@ -8873,7 +8887,7 @@
     {
      "rank": 15,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 26920
      },
@@ -8967,7 +8981,7 @@
     {
      "rank": 21,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 22600
@@ -8984,7 +8998,7 @@
     {
      "rank": 22,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 21840
@@ -9016,7 +9030,7 @@
      "rank": 24,
      "title": "Stigma",
      "artist": "BTS",
-     "album": "Wings",
+     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "streams": 21440
      },
@@ -9143,7 +9157,7 @@
      "rank": 32,
      "title": "Steal My Girl",
      "artist": "One Direction",
-     "album": "Four",
+     "album": "FOUR",
      "metrics": {
       "streams": 18320
      },
@@ -9191,7 +9205,7 @@
      "rank": 35,
      "title": "Blood Sweat & Tears",
      "artist": "BTS",
-     "album": "Wings",
+     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "streams": 17560
      },
@@ -9255,7 +9269,7 @@
      "rank": 39,
      "title": "Night Changes",
      "artist": "One Direction",
-     "album": "Four",
+     "album": "FOUR",
      "metrics": {
       "streams": 17160
      },
@@ -9351,7 +9365,7 @@
      "rank": 45,
      "title": "Vendaval",
      "artist": "Banda Calypso",
-     "album": "As 20+",
+     "album": "As 20 +",
      "metrics": {
       "streams": 15200
      },
@@ -9399,7 +9413,7 @@
      "rank": 48,
      "title": "Brilha La Luna",
      "artist": "Rouge",
-     "album": "C'est La Vie",
+     "album": "C' est La Vie",
      "metrics": {
       "streams": 14040
      },
@@ -9429,7 +9443,7 @@
     },
     {
      "rank": 50,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "album": "TWICEcoaster: LANE 2",
      "metrics": {
@@ -9533,7 +9547,7 @@
     {
      "rank": 6,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 49920
      },
@@ -9564,7 +9578,7 @@
     {
      "rank": 8,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 36280
@@ -9627,7 +9641,7 @@
     {
      "rank": 12,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 32000
@@ -9770,9 +9784,9 @@
     },
     {
      "rank": 21,
-     "title": "C'est La Vie",
+     "title": "C'est La Vie (C' Est La Vie)",
      "artist": "Rouge",
-     "album": "C'est La Vie",
+     "album": "C' est La Vie",
      "metrics": {
       "streams": 22600
      },
@@ -9804,7 +9818,7 @@
      "rank": 23,
      "title": "Stigma",
      "artist": "BTS",
-     "album": "Wings",
+     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "streams": 22240
      },
@@ -9851,7 +9865,7 @@
     {
      "rank": 26,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 21040
@@ -9885,7 +9899,7 @@
      "rank": 28,
      "title": "Steal My Girl",
      "artist": "One Direction",
-     "album": "Four",
+     "album": "FOUR",
      "metrics": {
       "streams": 20680
      },
@@ -9899,8 +9913,8 @@
     },
     {
      "rank": 29,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 20280
      },
@@ -9910,11 +9924,12 @@
       "streams": 522200
      },
      "peak": 2,
-     "weeks": 15
+     "weeks": 15,
+     "album": "Bloom"
     },
     {
      "rank": 30,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "album": "TWICEcoaster: LANE 2",
      "metrics": {
@@ -10028,7 +10043,7 @@
      "rank": 37,
      "title": "Night Changes",
      "artist": "One Direction",
-     "album": "Four",
+     "album": "FOUR",
      "metrics": {
       "streams": 19120
      },
@@ -10076,7 +10091,7 @@
      "rank": 40,
      "title": "Blood Sweat & Tears",
      "artist": "BTS",
-     "album": "Wings",
+     "album": "YOU NEVER WALK ALONE",
      "metrics": {
       "streams": 18320
      },
@@ -10124,7 +10139,7 @@
      "rank": 43,
      "title": "Vendaval",
      "artist": "Banda Calypso",
-     "album": "As 20+",
+     "album": "As 20 +",
      "metrics": {
       "streams": 16760
      },
@@ -10203,7 +10218,7 @@
     {
      "rank": 48,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "album": "7/27",
      "metrics": {
       "streams": 15600
@@ -10338,7 +10353,7 @@
     {
      "rank": 6,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 42520
      },
@@ -10369,7 +10384,7 @@
     {
      "rank": 8,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 41720
@@ -10432,8 +10447,8 @@
     },
     {
      "rank": 12,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 26920
      },
@@ -10443,12 +10458,13 @@
       "streams": 549120
      },
      "peak": 2,
-     "weeks": 16
+     "weeks": 16,
+     "album": "Bloom"
     },
     {
      "rank": 13,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 26120
@@ -10480,7 +10496,7 @@
     {
      "rank": 15,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "album": "7/27",
      "metrics": {
       "streams": 24160
@@ -10495,7 +10511,7 @@
     },
     {
      "rank": 16,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "album": "TWICEcoaster: LANE 2",
      "metrics": {
@@ -10656,7 +10672,7 @@
      "rank": 26,
      "title": "Steal My Girl",
      "artist": "One Direction",
-     "album": "Four",
+     "album": "FOUR",
      "metrics": {
       "streams": 21440
      },
@@ -10704,7 +10720,7 @@
      "rank": 29,
      "title": "Night Changes",
      "artist": "One Direction",
-     "album": "Four",
+     "album": "FOUR",
      "metrics": {
       "streams": 19880
      },
@@ -10719,7 +10735,7 @@
     {
      "rank": 30,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 19120
@@ -10864,7 +10880,7 @@
      "rank": 39,
      "title": "Vendaval",
      "artist": "Banda Calypso",
-     "album": "As 20+",
+     "album": "As 20 +",
      "metrics": {
       "streams": 17560
      },
@@ -11158,7 +11174,7 @@
     {
      "rank": 7,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 47600
@@ -11174,7 +11190,7 @@
     {
      "rank": 8,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 33160
@@ -11191,7 +11207,7 @@
     {
      "rank": 9,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 33160
      },
@@ -11205,8 +11221,8 @@
     },
     {
      "rank": 10,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 32000
      },
@@ -11216,12 +11232,13 @@
       "streams": 581120
      },
      "peak": 2,
-     "weeks": 17
+     "weeks": 17,
+     "album": "Bloom"
     },
     {
      "rank": 11,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "album": "7/27",
      "metrics": {
       "streams": 30800
@@ -11268,7 +11285,7 @@
     },
     {
      "rank": 14,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "album": "TWICEcoaster: LANE 2",
      "metrics": {
@@ -11285,7 +11302,7 @@
     {
      "rank": 15,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "Sounds Good Feels Good",
      "metrics": {
       "streams": 24960
@@ -11333,7 +11350,7 @@
     {
      "rank": 18,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 23000
@@ -11493,7 +11510,7 @@
     {
      "rank": 28,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 19880
@@ -11652,7 +11669,7 @@
     {
      "rank": 38,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "album": "Reflection",
      "metrics": {
       "streams": 17160
@@ -11845,7 +11862,7 @@
      "rank": 50,
      "title": "Cobertor",
      "artist": "Calcinha Preta",
-     "album": "As 20+",
+     "album": "As 20 +",
      "metrics": {
       "streams": 14040
      },
@@ -11964,7 +11981,7 @@
     {
      "rank": 7,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 37440
@@ -11981,7 +11998,7 @@
     {
      "rank": 8,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 36280
@@ -11996,8 +12013,8 @@
     },
     {
      "rank": 9,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 35120
      },
@@ -12007,7 +12024,8 @@
       "streams": 616240
      },
      "peak": 2,
-     "weeks": 18
+     "weeks": 18,
+     "album": "Bloom"
     },
     {
      "rank": 10,
@@ -12028,7 +12046,7 @@
     {
      "rank": 11,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "Sounds Good Feels Good",
      "metrics": {
       "streams": 31600
@@ -12044,7 +12062,7 @@
     {
      "rank": 12,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "album": "7/27",
      "metrics": {
       "streams": 31200
@@ -12092,7 +12110,7 @@
     {
      "rank": 15,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 26120
      },
@@ -12155,7 +12173,7 @@
     {
      "rank": 19,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 24560
@@ -12267,7 +12285,7 @@
     {
      "rank": 26,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 21440
@@ -12347,7 +12365,7 @@
     {
      "rank": 31,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "album": "Reflection",
      "metrics": {
       "streams": 18720
@@ -12572,7 +12590,7 @@
      "rank": 45,
      "title": "Cobertor",
      "artist": "Calcinha Preta",
-     "album": "As 20+",
+     "album": "As 20 +",
      "metrics": {
       "streams": 15600
      },
@@ -12636,7 +12654,7 @@
      "rank": 49,
      "title": "Hoje à Noite",
      "artist": "Calcinha Preta",
-     "album": "As 20+",
+     "album": "As 20 +",
      "metrics": {
       "streams": 14040
      },
@@ -12650,7 +12668,7 @@
     },
     {
      "rank": 50,
-     "title": "Knock Knock",
+     "title": "KNOCK KNOCK",
      "artist": "TWICE",
      "album": "TWICEcoaster: LANE 2",
      "metrics": {
@@ -12739,7 +12757,7 @@
     {
      "rank": 5,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 41320
@@ -12788,7 +12806,7 @@
     {
      "rank": 8,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "Sounds Good Feels Good",
      "metrics": {
       "streams": 35120
@@ -12820,7 +12838,7 @@
     {
      "rank": 10,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 30040
@@ -12868,7 +12886,7 @@
     {
      "rank": 13,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 28080
@@ -12963,8 +12981,8 @@
     },
     {
      "rank": 19,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 23000
      },
@@ -12974,7 +12992,8 @@
       "streams": 639240
      },
      "peak": 2,
-     "weeks": 19
+     "weeks": 19,
+     "album": "Bloom"
     },
     {
      "rank": 20,
@@ -13027,7 +13046,7 @@
     {
      "rank": 23,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "album": "7/27",
      "metrics": {
       "streams": 21840
@@ -13075,7 +13094,7 @@
     {
      "rank": 26,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "album": "Reflection",
      "metrics": {
       "streams": 20280
@@ -13091,7 +13110,7 @@
     {
      "rank": 27,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 19880
      },
@@ -13217,8 +13236,8 @@
     {
      "rank": 35,
      "title": "Coração com Buraquinhos",
-     "artist": "Chiquititas 2013",
-     "album": "Chiquititas 2013",
+     "artist": "Chiquititas",
+     "album": "Chiquititas",
      "metrics": {
       "streams": 16760
      },
@@ -13266,7 +13285,7 @@
      "rank": 38,
      "title": "Cobertor",
      "artist": "Calcinha Preta",
-     "album": "As 20+",
+     "album": "As 20 +",
      "metrics": {
       "streams": 16360
      },
@@ -13328,7 +13347,7 @@
     {
      "rank": 42,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 14800
      },
@@ -13374,7 +13393,7 @@
     {
      "rank": 45,
      "title": "Jet Black Heart",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "Sounds Good Feels Good",
      "metrics": {
       "streams": 14040
@@ -13390,7 +13409,7 @@
     {
      "rank": 46,
      "title": "Hey Everybody!",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "Sounds Good Feels Good",
      "metrics": {
       "streams": 12080
@@ -13422,7 +13441,7 @@
     {
      "rank": 48,
      "title": "Good for You",
-     "artist": "Selena Gomez feat. A$AP Rocky",
+     "artist": "Selena Gomez & A$AP Rocky",
      "album": "Revival",
      "metrics": {
       "streams": 11320
@@ -13508,7 +13527,7 @@
     {
      "rank": 3,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 55360
@@ -13637,7 +13656,7 @@
     {
      "rank": 11,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 33520
@@ -13701,7 +13720,7 @@
     {
      "rank": 15,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 31200
@@ -13798,7 +13817,7 @@
     {
      "rank": 21,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "Sounds Good Feels Good",
      "metrics": {
       "streams": 24560
@@ -13830,7 +13849,7 @@
     {
      "rank": 23,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 21440
      },
@@ -13860,7 +13879,7 @@
     {
      "rank": 25,
      "title": "Brave Honest Beautiful",
-     "artist": "Fifth Harmony feat. Meghan Trainor",
+     "artist": "Fifth Harmony & Meghan Trainor",
      "album": "Reflection",
      "metrics": {
       "streams": 21040
@@ -13876,8 +13895,8 @@
     {
      "rank": 26,
      "title": "Coração com Buraquinhos",
-     "artist": "Chiquititas 2013",
-     "album": "Chiquititas 2013",
+     "artist": "Chiquititas",
+     "album": "Chiquititas",
      "metrics": {
       "streams": 19880
      },
@@ -14001,7 +14020,7 @@
     {
      "rank": 34,
      "title": "Not That Kinda Girl",
-     "artist": "Fifth Harmony feat. Missy Elliott",
+     "artist": "Fifth Harmony & Missy Elliott",
      "album": "7/27",
      "metrics": {
       "streams": 16000
@@ -14048,8 +14067,8 @@
     },
     {
      "rank": 37,
-     "title": "Bad Things",
-     "artist": "Machine Gun Kelly & Camila Cabello",
+     "title": "Bad Things (with Camila Cabello)",
+     "artist": "mgk",
      "metrics": {
       "streams": 15200
      },
@@ -14059,7 +14078,8 @@
       "streams": 654440
      },
      "peak": 2,
-     "weeks": 20
+     "weeks": 20,
+     "album": "Bloom"
     },
     {
      "rank": 38,
@@ -14112,7 +14132,7 @@
     {
      "rank": 41,
      "title": "Strangers",
-     "artist": "Halsey feat. Lauren Jauregui",
+     "artist": "Halsey & Lauren Jauregui",
      "album": "hopeless fountain kingdom",
      "metrics": {
       "streams": 14040
@@ -14144,7 +14164,7 @@
     {
      "rank": 43,
      "title": "Strip That Down",
-     "artist": "Liam Payne feat. Quavo",
+     "artist": "Liam Payne & Quavo",
      "metrics": {
       "streams": 13240
      },
@@ -14154,7 +14174,8 @@
       "streams": 13240
      },
      "peak": 43,
-     "weeks": 1
+     "weeks": 1,
+     "album": "LP1"
     },
     {
      "rank": 44,
@@ -14175,7 +14196,7 @@
     {
      "rank": 45,
      "title": "Still Got Time",
-     "artist": "ZAYN feat. PARTYNEXTDOOR",
+     "artist": "ZAYN & PARTYNEXTDOOR",
      "metrics": {
       "streams": 13240
      },
@@ -14340,7 +14361,7 @@
     {
      "rank": 5,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 51480
@@ -14405,7 +14426,7 @@
     {
      "rank": 9,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 35880
@@ -14517,7 +14538,7 @@
     {
      "rank": 16,
      "title": "Strangers",
-     "artist": "Halsey feat. Lauren Jauregui",
+     "artist": "Halsey & Lauren Jauregui",
      "album": "hopeless fountain kingdom",
      "metrics": {
       "streams": 27280
@@ -14533,8 +14554,8 @@
     {
      "rank": 17,
      "title": "Down",
-     "artist": "Fifth Harmony feat. Gucci Mane",
-     "album": "7/27",
+     "artist": "Fifth Harmony & Gucci Mane",
+     "album": "Fifth Harmony",
      "metrics": {
       "streams": 26520
      },
@@ -14549,7 +14570,7 @@
     {
      "rank": 18,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 26120
      },
@@ -14643,7 +14664,7 @@
     {
      "rank": 24,
      "title": "Sua Cara",
-     "artist": "Major Lazer feat. Anitta & Pabllo Vittar",
+     "artist": "Major Lazer, Anitta & Pabllo Vittar",
      "metrics": {
       "streams": 21840
      },
@@ -14658,8 +14679,8 @@
     {
      "rank": 25,
      "title": "Coração com Buraquinhos",
-     "artist": "Chiquititas 2013",
-     "album": "Chiquititas 2013",
+     "artist": "Chiquititas",
+     "album": "Chiquititas",
      "metrics": {
       "streams": 21440
      },
@@ -14706,7 +14727,7 @@
     {
      "rank": 28,
      "title": "Strip That Down",
-     "artist": "Liam Payne feat. Quavo",
+     "artist": "Liam Payne & Quavo",
      "metrics": {
       "streams": 20280
      },
@@ -14716,7 +14737,8 @@
       "streams": 33520
      },
      "peak": 28,
-     "weeks": 2
+     "weeks": 2,
+     "album": "LP1"
     },
     {
      "rank": 29,
@@ -14769,7 +14791,7 @@
     {
      "rank": 32,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 20280
@@ -15021,7 +15043,7 @@
     {
      "rank": 48,
      "title": "Nosso Amor É Assim",
-     "artist": "Leandro",
+     "artist": "Leandro Lopes",
      "metrics": {
       "streams": 14040
      },
@@ -15052,7 +15074,7 @@
     {
      "rank": 50,
      "title": "She's Kinda Hot",
-     "artist": "5SOS",
+     "artist": "5 Seconds of Summer",
      "album": "Sounds Good Feels Good",
      "metrics": {
       "streams": 13240
@@ -15156,7 +15178,7 @@
     {
      "rank": 6,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 49120
@@ -15189,8 +15211,8 @@
     {
      "rank": 8,
      "title": "Down",
-     "artist": "Fifth Harmony feat. Gucci Mane",
-     "album": "7/27",
+     "artist": "Fifth Harmony & Gucci Mane",
+     "album": "Fifth Harmony",
      "metrics": {
       "streams": 44840
      },
@@ -15221,7 +15243,7 @@
     {
      "rank": 10,
      "title": "Strangers",
-     "artist": "Halsey feat. Lauren Jauregui",
+     "artist": "Halsey & Lauren Jauregui",
      "album": "hopeless fountain kingdom",
      "metrics": {
       "streams": 39800
@@ -15253,7 +15275,7 @@
     {
      "rank": 12,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 37440
@@ -15269,7 +15291,7 @@
     {
      "rank": 13,
      "title": "Sua Cara",
-     "artist": "Major Lazer feat. Anitta & Pabllo Vittar",
+     "artist": "Major Lazer, Anitta & Pabllo Vittar",
      "metrics": {
       "streams": 35880
      },
@@ -15396,7 +15418,7 @@
     {
      "rank": 21,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 28480
      },
@@ -15443,7 +15465,7 @@
     {
      "rank": 24,
      "title": "Strip That Down",
-     "artist": "Liam Payne feat. Quavo",
+     "artist": "Liam Payne & Quavo",
      "metrics": {
       "streams": 24560
      },
@@ -15453,7 +15475,8 @@
       "streams": 58080
      },
      "peak": 24,
-     "weeks": 3
+     "weeks": 3,
+     "album": "LP1"
     },
     {
      "rank": 25,
@@ -15711,7 +15734,7 @@
     {
      "rank": 41,
      "title": "Nosso Amor É Assim",
-     "artist": "Leandro",
+     "artist": "Leandro Lopes",
      "metrics": {
       "streams": 16360
      },
@@ -15773,7 +15796,7 @@
     {
      "rank": 45,
      "title": "Swish Swish",
-     "artist": "Katy Perry feat. Nicki Minaj",
+     "artist": "Katy Perry & Nicki Minaj",
      "album": "Witness",
      "metrics": {
       "streams": 13240
@@ -15821,7 +15844,7 @@
     {
      "rank": 48,
      "title": "Worth It",
-     "artist": "Fifth Harmony feat. Kid Ink",
+     "artist": "Fifth Harmony & Kid Ink",
      "album": "Reflection",
      "metrics": {
       "streams": 13240
@@ -15892,8 +15915,8 @@
     {
      "rank": 2,
      "title": "Down",
-     "artist": "Fifth Harmony feat. Gucci Mane",
-     "album": "7/27",
+     "artist": "Fifth Harmony & Gucci Mane",
+     "album": "Fifth Harmony",
      "metrics": {
       "streams": 66680
      },
@@ -15957,7 +15980,7 @@
     {
      "rank": 6,
      "title": "Strangers",
-     "artist": "Halsey feat. Lauren Jauregui",
+     "artist": "Halsey & Lauren Jauregui",
      "album": "hopeless fountain kingdom",
      "metrics": {
       "streams": 54600
@@ -16005,7 +16028,7 @@
     {
      "rank": 9,
      "title": "Work from Home",
-     "artist": "Fifth Harmony feat. Ty Dolla $ign",
+     "artist": "Fifth Harmony & Ty Dolla $ign",
      "album": "7/27",
      "metrics": {
       "streams": 46400
@@ -16022,7 +16045,7 @@
     {
      "rank": 10,
      "title": "Sua Cara",
-     "artist": "Major Lazer feat. Anitta & Pabllo Vittar",
+     "artist": "Major Lazer, Anitta & Pabllo Vittar",
      "metrics": {
       "streams": 44840
      },
@@ -16086,7 +16109,7 @@
     {
      "rank": 14,
      "title": "All in My Head (Flex)",
-     "artist": "Fifth Harmony feat. Fetty Wap",
+     "artist": "Fifth Harmony & Fetty Wap",
      "album": "7/27",
      "metrics": {
       "streams": 37440
@@ -16182,7 +16205,7 @@
     {
      "rank": 20,
      "title": "Strip That Down",
-     "artist": "Liam Payne feat. Quavo",
+     "artist": "Liam Payne & Quavo",
      "metrics": {
       "streams": 26920
      },
@@ -16192,7 +16215,8 @@
       "streams": 85000
      },
      "peak": 20,
-     "weeks": 4
+     "weeks": 4,
+     "album": "LP1"
     },
     {
      "rank": 21,
@@ -16482,7 +16506,7 @@
     {
      "rank": 39,
      "title": "Swish Swish",
-     "artist": "Katy Perry feat. Nicki Minaj",
+     "artist": "Katy Perry & Nicki Minaj",
      "album": "Witness",
      "metrics": {
       "streams": 18320
@@ -16498,7 +16522,7 @@
     {
      "rank": 40,
      "title": "Nosso Amor É Assim",
-     "artist": "Leandro",
+     "artist": "Leandro Lopes",
      "metrics": {
       "streams": 17560
      },
@@ -16529,7 +16553,7 @@
     {
      "rank": 42,
      "title": "Hey Ma",
-     "artist": "Pitbull & J Balvin feat. Camila Cabello",
+     "artist": "Pitbull, J Balvin & Camila Cabello",
      "metrics": {
       "streams": 15600
      },
@@ -16544,7 +16568,7 @@
     {
      "rank": 43,
      "title": "Chained to the Rhythm",
-     "artist": "Katy Perry feat. Skip Marley",
+     "artist": "Katy Perry & Skip Marley",
      "album": "Witness",
      "metrics": {
       "streams": 15200
@@ -16624,7 +16648,7 @@
     {
      "rank": 48,
      "title": "Power",
-     "artist": "Little Mix feat. Stormzy",
+     "artist": "Little Mix & Stormzy",
      "album": "Glory Days",
      "metrics": {
       "streams": 14040
@@ -18810,15 +18834,15 @@
      "title": "Bad Things (with Camila Cabello)",
      "artist": "mgk",
      "album": "Bloom",
-     "movement": "NEW",
+     "movement": "RE",
      "last_week": null,
-     "peak": 33,
-     "weeks": 1,
+     "peak": 2,
+     "weeks": 21,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 6000
+      "streams": 660440
      }
     },
     {
@@ -19620,13 +19644,13 @@
      "album": "Bloom",
      "movement": "0",
      "last_week": 33,
-     "peak": 33,
-     "weeks": 2,
+     "peak": 2,
+     "weeks": 22,
      "metrics": {
       "streams": 8000
      },
      "totals": {
-      "streams": 14000
+      "streams": 668440
      }
     },
     {
@@ -20267,13 +20291,13 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 33,
-     "peak": 23,
-     "weeks": 3,
+     "peak": 2,
+     "weeks": 23,
      "metrics": {
       "streams": 6000
      },
      "totals": {
-      "streams": 20000
+      "streams": 674440
      }
     },
     {
@@ -20933,13 +20957,13 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 23,
-     "peak": 14,
-     "weeks": 4,
+     "peak": 2,
+     "weeks": 24,
      "metrics": {
       "streams": 8000
      },
      "totals": {
-      "streams": 28000
+      "streams": 682440
      }
     },
     {
@@ -22016,13 +22040,13 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 14,
-     "peak": 14,
-     "weeks": 5,
+     "peak": 2,
+     "weeks": 25,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 32000
+      "streams": 686440
      }
     },
     {
@@ -29742,13 +29766,13 @@
      "album": "Bloom",
      "movement": "RE",
      "last_week": null,
-     "peak": 8,
-     "weeks": 6,
+     "peak": 2,
+     "weeks": 26,
      "metrics": {
       "streams": 12000
      },
      "totals": {
-      "streams": 44000
+      "streams": 698440
      }
     },
     {
@@ -30585,13 +30609,13 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 8,
-     "peak": 8,
-     "weeks": 7,
+     "peak": 2,
+     "weeks": 27,
      "metrics": {
       "streams": 11000
      },
      "totals": {
-      "streams": 55000
+      "streams": 709440
      }
     },
     {
@@ -31346,13 +31370,13 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 10,
-     "peak": 7,
-     "weeks": 8,
+     "peak": 2,
+     "weeks": 28,
      "metrics": {
       "streams": 13000
      },
      "totals": {
-      "streams": 68000
+      "streams": 722440
      }
     },
     {
@@ -32124,13 +32148,13 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 7,
-     "peak": 5,
-     "weeks": 9,
+     "peak": 2,
+     "weeks": 29,
      "metrics": {
       "streams": 17000
      },
      "totals": {
-      "streams": 85000
+      "streams": 739440
      }
     },
     {
@@ -33014,13 +33038,13 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 5,
-     "peak": 5,
-     "weeks": 10,
+     "peak": 2,
+     "weeks": 30,
      "metrics": {
       "streams": 10000
      },
      "totals": {
-      "streams": 95000
+      "streams": 749440
      }
     },
     {
@@ -33743,13 +33767,13 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 10,
-     "peak": 5,
-     "weeks": 11,
+     "peak": 2,
+     "weeks": 31,
      "metrics": {
       "streams": 18000
      },
      "totals": {
-      "streams": 113000
+      "streams": 767440
      }
     },
     {
@@ -34537,13 +34561,13 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 5,
-     "peak": 4,
-     "weeks": 12,
+     "peak": 2,
+     "weeks": 32,
      "metrics": {
       "streams": 25000
      },
      "totals": {
-      "streams": 138000
+      "streams": 792440
      }
     },
     {
@@ -35396,13 +35420,13 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 4,
-     "peak": 4,
-     "weeks": 13,
+     "peak": 2,
+     "weeks": 33,
      "metrics": {
       "streams": 23000
      },
      "totals": {
-      "streams": 161000
+      "streams": 815440
      }
     },
     {
@@ -36238,13 +36262,13 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 7,
-     "peak": 4,
-     "weeks": 14,
+     "peak": 2,
+     "weeks": 34,
      "metrics": {
       "streams": 20000
      },
      "totals": {
-      "streams": 181000
+      "streams": 835440
      }
     },
     {
@@ -37112,13 +37136,13 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 9,
-     "peak": 4,
-     "weeks": 15,
+     "peak": 2,
+     "weeks": 35,
      "metrics": {
       "streams": 13000
      },
      "totals": {
-      "streams": 194000
+      "streams": 848440
      }
     },
     {
@@ -38499,13 +38523,13 @@
      "album": "Bloom",
      "movement": "↓",
      "last_week": 13,
-     "peak": 4,
-     "weeks": 16,
+     "peak": 2,
+     "weeks": 36,
      "metrics": {
       "streams": 4000
      },
      "totals": {
-      "streams": 198000
+      "streams": 852440
      }
     },
     {
@@ -38973,13 +38997,13 @@
      "album": "Bloom",
      "movement": "↑",
      "last_week": 49,
-     "peak": 4,
-     "weeks": 17,
+     "peak": 2,
+     "weeks": 37,
      "metrics": {
       "streams": 8000
      },
      "totals": {
-      "streams": 206000
+      "streams": 860440
      }
     },
     {
