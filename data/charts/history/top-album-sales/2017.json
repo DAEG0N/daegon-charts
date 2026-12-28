@@ -1846,6 +1846,21 @@
     },
     {
      "rank": 4,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 38640
+     },
+     "last_week": null,
+     "movement": "NEW",
+     "totals": {
+      "sales": 38640
+     },
+     "peak": 4,
+     "weeks": 1
+    },
+    {
+     "rank": 5,
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -1860,7 +1875,7 @@
      "weeks": 8
     },
     {
-     "rank": 5,
+     "rank": 6,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
@@ -1876,7 +1891,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 6,
+     "rank": 7,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
@@ -1891,7 +1906,7 @@
      "weeks": 6
     },
     {
-     "rank": 7,
+     "rank": 8,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
@@ -1906,7 +1921,7 @@
      "weeks": 6
     },
     {
-     "rank": 8,
+     "rank": 9,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -1917,11 +1932,11 @@
      "totals": {
       "sales": 12880
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 1
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
@@ -1937,7 +1952,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -1952,7 +1967,7 @@
      "weeks": 3
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
@@ -1967,7 +1982,7 @@
      "weeks": 3
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Glee: The Music Presents the Warblers",
      "artist": "Glee Cast",
      "metrics": {
@@ -1982,7 +1997,7 @@
      "weeks": 3
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
@@ -1998,7 +2013,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
@@ -2013,7 +2028,7 @@
      "weeks": 4
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
@@ -2028,7 +2043,7 @@
      "weeks": 11
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2087,7 +2102,7 @@
      "metrics": {
       "sales": 44160
      },
-     "last_week": 16,
+     "last_week": 17,
      "movement": "↑",
      "totals": {
       "sales": 205560
@@ -2103,7 +2118,7 @@
      "metrics": {
       "sales": 23920
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↑",
      "totals": {
       "sales": 119560
@@ -2128,6 +2143,21 @@
     },
     {
      "rank": 6,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 17920
+     },
+     "last_week": 4,
+     "movement": "↓",
+     "totals": {
+      "sales": 56560
+     },
+     "peak": 4,
+     "weeks": 2
+    },
+    {
+     "rank": 7,
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
@@ -2138,17 +2168,17 @@
      "totals": {
       "sales": 17480
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 1
     },
     {
-     "rank": 7,
+     "rank": 8,
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
       "sales": 17000
      },
-     "last_week": 4,
+     "last_week": 5,
      "movement": "↓",
      "totals": {
       "sales": 163680
@@ -2157,13 +2187,13 @@
      "weeks": 9
     },
     {
-     "rank": 8,
+     "rank": 9,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 12880
      },
-     "last_week": 5,
+     "last_week": 6,
      "movement": "↓",
      "totals": {
       "sales": 177480
@@ -2173,13 +2203,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 9,
+     "rank": 10,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 8280
      },
-     "last_week": 6,
+     "last_week": 7,
      "movement": "↓",
      "totals": {
       "sales": 97480
@@ -2188,13 +2218,13 @@
      "weeks": 7
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
       "sales": 7360
      },
-     "last_week": 7,
+     "last_week": 8,
      "movement": "↓",
      "totals": {
       "sales": 120520
@@ -2203,28 +2233,28 @@
      "weeks": 7
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 6880
      },
-     "last_week": 8,
+     "last_week": 9,
      "movement": "↓",
      "totals": {
       "sales": 19760
      },
-     "peak": 8,
+     "peak": 9,
      "weeks": 2
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
       "sales": 6440
      },
-     "last_week": 9,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 247400
@@ -2234,13 +2264,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Demi",
      "artist": "Demi Lovato",
      "metrics": {
       "sales": 2760
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 75440
@@ -2249,13 +2279,13 @@
      "weeks": 4
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "sales": 2760
      },
-     "last_week": 13,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "sales": 161760
@@ -2265,13 +2295,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "0",
      "totals": {
       "sales": 124120
@@ -2280,13 +2310,13 @@
      "weeks": 12
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Vai Passar Mal",
      "artist": "Pabllo Vittar",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "sales": 63440
@@ -2383,7 +2413,7 @@
      "metrics": {
       "sales": 48760
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↑",
      "totals": {
       "sales": 68520
@@ -2423,12 +2453,27 @@
     },
     {
      "rank": 9,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 32200
+     },
+     "last_week": 6,
+     "movement": "↓",
+     "totals": {
+      "sales": 88760
+     },
+     "peak": 4,
+     "weeks": 3
+    },
+    {
+     "rank": 10,
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
       "sales": 23000
      },
-     "last_week": 7,
+     "last_week": 8,
      "movement": "↓",
      "totals": {
       "sales": 186680
@@ -2437,7 +2482,7 @@
      "weeks": 10
     },
     {
-     "rank": 10,
+     "rank": 11,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
@@ -2452,7 +2497,7 @@
      "weeks": 5
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2468,13 +2513,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 13800
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "↑",
      "totals": {
       "sales": 137920
@@ -2483,28 +2528,28 @@
      "weeks": 13
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "Dua Lipa",
      "artist": "Dua Lipa",
      "metrics": {
       "sales": 11040
      },
-     "last_week": 6,
+     "last_week": 7,
      "movement": "↓",
      "totals": {
       "sales": 28520
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 2
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 9200
      },
-     "last_week": 8,
+     "last_week": 9,
      "movement": "↓",
      "totals": {
       "sales": 186680
@@ -2514,7 +2559,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "My Everything",
      "artist": "Ariana Grande",
      "metrics": {
@@ -2529,13 +2574,13 @@
      "weeks": 3
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 124200
@@ -2544,13 +2589,13 @@
      "weeks": 8
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 12,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "sales": 251080
@@ -2560,13 +2605,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 3200
      },
-     "last_week": 9,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 100680
@@ -2575,13 +2620,13 @@
      "weeks": 8
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Glory Days",
      "artist": "Little Mix",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "sales": 163600
@@ -2708,12 +2753,12 @@
      "metrics": {
       "sales": 35880
      },
-     "last_week": 13,
+     "last_week": 14,
      "movement": "↑",
      "totals": {
       "sales": 64400
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 3
     },
     {
@@ -2734,6 +2779,21 @@
     },
     {
      "rank": 10,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 28520
+     },
+     "last_week": 9,
+     "movement": "↓",
+     "totals": {
+      "sales": 117280
+     },
+     "peak": 4,
+     "weeks": 4
+    },
+    {
+     "rank": 11,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -2748,7 +2808,7 @@
      "weeks": 2
     },
     {
-     "rank": 11,
+     "rank": 12,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
@@ -2763,7 +2823,7 @@
      "weeks": 2
     },
     {
-     "rank": 12,
+     "rank": 13,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
@@ -2778,7 +2838,7 @@
      "weeks": 2
     },
     {
-     "rank": 13,
+     "rank": 14,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
@@ -2793,7 +2853,7 @@
      "weeks": 4
     },
     {
-     "rank": 14,
+     "rank": 15,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
@@ -2808,13 +2868,13 @@
      "weeks": 2
     },
     {
-     "rank": 15,
+     "rank": 16,
      "title": "Reflection",
      "artist": "Fifth Harmony",
      "metrics": {
       "sales": 12880
      },
-     "last_week": 9,
+     "last_week": 10,
      "movement": "↓",
      "totals": {
       "sales": 199560
@@ -2823,13 +2883,13 @@
      "weeks": 11
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 11040
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 144840
@@ -2838,13 +2898,13 @@
      "weeks": 6
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "Nine Track Mind",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 7800
      },
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "sales": 194480
@@ -2854,13 +2914,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 7360
      },
-     "last_week": 12,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "sales": 145280
@@ -2869,13 +2929,13 @@
      "weeks": 14
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 5960
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 225320
@@ -2885,13 +2945,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "Cry Baby",
      "artist": "Melanie Martinez",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 16,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "sales": 126040
@@ -2900,13 +2960,13 @@
      "weeks": 9
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Purpose",
      "artist": "Justin Bieber",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 17,
+     "last_week": 18,
      "movement": "↓",
      "totals": {
       "sales": 252920
@@ -2916,13 +2976,13 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 18,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "sales": 102520
@@ -2958,7 +3018,7 @@
      "metrics": {
       "sales": 62080
      },
-     "last_week": 20,
+     "last_week": 21,
      "movement": "↑",
      "totals": {
       "sales": 188120
@@ -3049,7 +3109,7 @@
      "metrics": {
       "sales": 37720
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "↑",
      "totals": {
       "sales": 237280
@@ -3084,7 +3144,7 @@
      "totals": {
       "sales": 84640
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 4
     },
     {
@@ -3125,7 +3185,7 @@
      "metrics": {
       "sales": 15640
      },
-     "last_week": 10,
+     "last_week": 11,
      "movement": "↓",
      "totals": {
       "sales": 84160
@@ -3140,7 +3200,7 @@
      "metrics": {
       "sales": 15160
      },
-     "last_week": 17,
+     "last_week": 18,
      "movement": "↑",
      "totals": {
       "sales": 209640
@@ -3151,6 +3211,21 @@
     },
     {
      "rank": 15,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 14240
+     },
+     "last_week": 10,
+     "movement": "↓",
+     "totals": {
+      "sales": 131520
+     },
+     "peak": 4,
+     "weeks": 5
+    },
+    {
+     "rank": 16,
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
@@ -3165,13 +3240,13 @@
      "weeks": 5
     },
     {
-     "rank": 16,
+     "rank": 17,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 7360
      },
-     "last_week": 13,
+     "last_week": 14,
      "movement": "↓",
      "totals": {
       "sales": 92880
@@ -3180,13 +3255,13 @@
      "weeks": 5
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "sales": 7360
      },
-     "last_week": 11,
+     "last_week": 12,
      "movement": "↓",
      "totals": {
       "sales": 90160
@@ -3195,13 +3270,13 @@
      "weeks": 3
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "Salute",
      "artist": "Little Mix",
      "metrics": {
       "sales": 6440
      },
-     "last_week": 12,
+     "last_week": 13,
      "movement": "↓",
      "totals": {
       "sales": 75880
@@ -3210,13 +3285,13 @@
      "weeks": 3
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 5960
      },
-     "last_week": 16,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "sales": 150800
@@ -3225,13 +3300,13 @@
      "weeks": 7
     },
     {
-     "rank": 20,
+     "rank": 21,
      "title": "Kiss & Tell",
      "artist": "Selena Gomez & the Scene",
      "metrics": {
       "sales": 5520
      },
-     "last_week": 14,
+     "last_week": 15,
      "movement": "↓",
      "totals": {
       "sales": 68080
@@ -3240,13 +3315,13 @@
      "weeks": 3
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Revival",
      "artist": "Selena Gomez",
      "metrics": {
       "sales": 3680
      },
-     "last_week": 18,
+     "last_week": 19,
      "movement": "↓",
      "totals": {
       "sales": 148960
@@ -3255,13 +3330,13 @@
      "weeks": 15
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 2760
      },
-     "last_week": 22,
+     "last_week": 23,
      "movement": "0",
      "totals": {
       "sales": 105280
@@ -3270,13 +3345,13 @@
      "weeks": 10
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Dangerous Woman",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 19,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "sales": 227160
@@ -3374,7 +3449,7 @@
      "metrics": {
       "sales": 58880
      },
-     "last_week": 21,
+     "last_week": 22,
      "movement": "↑",
      "totals": {
       "sales": 207840
@@ -3389,7 +3464,7 @@
      "metrics": {
       "sales": 40480
      },
-     "last_week": 20,
+     "last_week": 21,
      "movement": "↑",
      "totals": {
       "sales": 108560
@@ -3544,7 +3619,7 @@
      "totals": {
       "sales": 96120
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 5
     },
     {
@@ -3596,6 +3671,21 @@
     },
     {
      "rank": 21,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 6440
+     },
+     "last_week": 15,
+     "movement": "↓",
+     "totals": {
+      "sales": 137960
+     },
+     "peak": 4,
+     "weeks": 6
+    },
+    {
+     "rank": 22,
      "title": "As 20 +",
      "artist": "Banda Calypso",
      "metrics": {
@@ -3610,7 +3700,7 @@
      "weeks": 3
     },
     {
-     "rank": 22,
+     "rank": 23,
      "title": "Better Together",
      "artist": "Fifth Harmony",
      "metrics": {
@@ -3625,13 +3715,13 @@
      "weeks": 4
     },
     {
-     "rank": 23,
+     "rank": 24,
      "title": "Get Weird",
      "artist": "Little Mix",
      "metrics": {
       "sales": 5520
      },
-     "last_week": 15,
+     "last_week": 16,
      "movement": "↓",
      "totals": {
       "sales": 36280
@@ -3640,13 +3730,13 @@
      "weeks": 6
     },
     {
-     "rank": 24,
+     "rank": 25,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 3200
      },
-     "last_week": 19,
+     "last_week": 20,
      "movement": "↓",
      "totals": {
       "sales": 154000
@@ -3655,13 +3745,13 @@
      "weeks": 8
     },
     {
-     "rank": 25,
+     "rank": 26,
      "title": "C' est La Vie",
      "artist": "Rouge",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 16,
+     "last_week": 17,
      "movement": "↓",
      "totals": {
       "sales": 94720
@@ -3670,13 +3760,13 @@
      "weeks": 6
     },
     {
-     "rank": 26,
+     "rank": 27,
      "title": "YOU NEVER WALK ALONE",
      "artist": "BTS",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 17,
+     "last_week": 18,
      "movement": "↓",
      "totals": {
       "sales": 92000
@@ -3685,13 +3775,13 @@
      "weeks": 4
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "Yours Truly",
      "artist": "Ariana Grande",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 22,
+     "last_week": 23,
      "movement": "↓",
      "totals": {
       "sales": 107120
@@ -4035,7 +4125,7 @@
      "totals": {
       "sales": 103000
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 6
     },
     {
@@ -4060,7 +4150,7 @@
      "metrics": {
       "sales": 3200
      },
-     "last_week": 22,
+     "last_week": 23,
      "movement": "↓",
      "totals": {
       "sales": 93800
@@ -4085,12 +4175,27 @@
     },
     {
      "rank": 26,
+     "title": "All Your Fault: Pt. 1",
+     "artist": "Bebe Rexha",
+     "metrics": {
+      "sales": 1840
+     },
+     "last_week": 21,
+     "movement": "↓",
+     "totals": {
+      "sales": 139800
+     },
+     "peak": 4,
+     "weeks": 7
+    },
+    {
+     "rank": 27,
      "title": "Ego",
      "artist": "Charlie Puth",
      "metrics": {
       "sales": 1840
      },
-     "last_week": 24,
+     "last_week": 25,
      "movement": "↓",
      "totals": {
       "sales": 155840
@@ -4374,7 +4479,7 @@
      "totals": {
       "sales": 107600
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 7
     },
     {
@@ -4774,7 +4879,7 @@
      "totals": {
       "sales": 109440
      },
-     "peak": 6,
+     "peak": 7,
      "weeks": 8
     }
    ]
