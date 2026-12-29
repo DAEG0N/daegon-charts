@@ -292,7 +292,8 @@ function rankPoints(pos,chartId){
 }
 function fmtNum(n){return Number(n||0).toLocaleString('en-US',{maximumFractionDigits:1})}
 // Display nomenclature (values in the portal are internal units):
-// sales/units 1 = 1,000 and 1,000 = 1M; streams 1 = 1M and 1,000 = 1B.
+// sales/units 1 = 1,000, shown complete with separators, never abbreviated
+// (1,000 internal = 1,000,000, not 1M); streams 1 = 1M and 1,000 = 1B.
 function fmtAbbreviated(actual){
   const v=Number(actual||0),a=Math.abs(v);
   const trim=(x,d=3)=>x.toLocaleString('en-US',{maximumFractionDigits:d});
@@ -301,7 +302,7 @@ function fmtAbbreviated(actual){
   if(a>=1e6)return trim(v/1e6)+'M';
   return trim(v,1);
 }
-function fmtSalesUnits(n){return fmtAbbreviated(Number(n||0)*1000)}
+function fmtSalesUnits(n){return (Number(n||0)*1000).toLocaleString('en-US',{maximumFractionDigits:0})}
 function fmtStreams(n){return fmtAbbreviated(Number(n||0)*1000000)}
 function fmtYecStreams(n){return fmtStreams(n)}
 function fmtMetricValue(label,n){

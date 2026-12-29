@@ -368,7 +368,8 @@ function fmtShort(d){try{return new Date(d+'T00:00:00').toLocaleDateString('en-U
 function itemKey(e){return (e.name||'').toLowerCase()+'|'+(e.artist||'').toLowerCase()}
 function computeChartPoints(position,chartId){const n=['songs','streamingSongs','radioSongs','digitalSongsSales'].includes(chartId)?100:50;return Math.round(1000*Math.pow(Math.max(0,(n-position+1))/n,1.5))}
 // Sheet values use the internal scale: sales/units 1 = 1,000, 100 = 100,000
-// and 1,000 = 1M; streams and audience 1 = 1M, 100 = 100M and 1,000 = 1B.
+// and 1,000 = 1,000,000 shown complete, never abbreviated to 1M;
+// streams and audience 1 = 1M, 100 = 100M and 1,000 = 1B.
 // parseDecimal reads the Brazilian sheet spelling ("94.500", "2.126.500")
 // into that internal scale, so display multiplies back to actuals here.
 function fmtAbbreviated(actual){
@@ -386,7 +387,7 @@ function formatValue(v,chartId,isStream=false){
     return num.toLocaleString('en-US',{maximumFractionDigits:1})+'M';
   }
   if(isStream===true||['topStreamingAlbums','streamingSongs','topMusicVideos'].includes(chartId))return fmtAbbreviated(num*1000000);
-  return fmtAbbreviated(num*1000);
+  return formatFullValue(num);
 }
 // Full total with comma thousands, for text that already carries the complete
 // number (copy chart text): internal 2126.5 -> "2,126,500", never abbreviated.
