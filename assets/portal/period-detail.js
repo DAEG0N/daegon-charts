@@ -2,6 +2,36 @@
    Classic script, loaded in order after chart-app.js; top-level names are
    shared across portal modules. See assets/portal/README.md. */
 'use strict';
+// COPY CHART text for a Year-End chart, in the official format:
+// Daegon's Top 100 Albums of 2026 Year-End Chart:
+//
+// #50 Deadbeat (Tame Impala)
+//
+// Peak: #3
+// Weeks: 17
+// Units: 202,500
+// The metric adapts to the chart (Units, Sales, Streams, Audience,
+// Points or Artist Points) and always uses the official number
+// nomenclature: sales and units complete with separators, never
+// abbreviated, streams and audience on the 1M to 1B scale.
+function yecCopyChartText(cfg,kind,year,rows,metricLabel){
+  const metric=String(metricLabel||'TOTAL UNITS').replace(/^TOTAL\s+/i,'').toLowerCase().replace(/\b\w/g,c=>c.toUpperCase());
+  const blocks=(rows||[]).map((entry,i)=>{
+    const position=entry.position||i+1;
+    let heading;
+    if(kind==='artist'){
+      heading='#'+position+' '+entry.name;
+    }else if(kind==='song'&&typeof chartSongCredit==='function'){
+      const title=typeof visibleChartTitle==='function'?visibleChartTitle(entry.name):entry.name;
+      heading='#'+position+' '+title+' ('+chartSongCredit(entry).text+')';
+    }else{
+      const artist=typeof formatWeeklyCredit==='function'?formatWeeklyCredit(entry.artist||''):entry.artist||'';
+      heading='#'+position+' '+entry.name+' ('+artist+')';
+    }
+    return heading+'\n\nPeak: #'+(entry.peak||position)+'\nWeeks: '+fmtNum(entry.weeks)+'\n'+metric+': '+fmtMetricValue(metricLabel,entry.totalUnits||0);
+  });
+  return "Daegon's "+cfg.title+' of '+year+' Year-End Chart:\n\n'+blocks.join('\n\n');
+}
 async function renderPeriod(type,chartSeg){
   const routeStamp=routeEpoch;
   ensurePeriodDesktopStyle();
@@ -83,13 +113,14 @@ async function renderPeriod(type,chartSeg){
       '<div class="exact-goat-page yec-cat-page">'+allChartsPanel+
         '<main class="exact-goat-content yec-cat-content">'+
           originalHero('Year-End Charts',cfg.title,arr.length+' items \u00b7 '+selected+(chartSeg==='yearEndTopMusicVideos'?' \u00b7 Archive starts June 5, 2021':''))+
-          '<div class="yec-cat-controls">'+
+          '<div class="yec-cat-controls" style="flex-wrap:wrap">'+
             '<label class="yec-cat-sort"><span>Sort by</span><select id="yecSort" aria-label="Sort by">'+[['official',metricLabel.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())],['weeks','Weeks on Chart'],['chartPerformance','Chart Performance']].map(([k,v])=>'<option value="'+k+'" '+(sort===k?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></label>'+
             '<div class="yec-cat-year" role="group" aria-label="Year">'+
               '<button type="button" class="yec-cat-step" data-detailperiod-prev aria-label="Previous year" '+(!(years.indexOf(selected)<years.length-1)?'disabled':'')+'><i class="fas fa-chevron-left" aria-hidden="true"></i></button>'+
               '<div class="orig-select-wrap"><button type="button" class="yec-cat-year-btn" aria-haspopup="true" aria-expanded="false" data-detailperiod-toggle>'+esc(selected)+' <i class="fas fa-chevron-down" aria-hidden="true"></i></button><div class="orig-select-menu yec-cat-year-menu" data-detailperiod-menu>'+years.map(v=>'<button data-detailperiod-value="'+escAttr(v)+'" class="'+(v===selected?'active':'')+'">'+esc(v)+'</button>').join('')+'</div></div>'+
               '<button type="button" class="yec-cat-step" data-detailperiod-next aria-label="Next year" '+(!(years.indexOf(selected)>0)?'disabled':'')+'><i class="fas fa-chevron-right" aria-hidden="true"></i></button>'+
             '</div>'+
+            '<button type="button" class="yec-cat-year-btn yec-copy-btn" data-yec-copy style="flex:0 0 auto;white-space:nowrap" aria-label="Copy chart text" '+(official.length?'':'disabled')+'><i class="fas fa-copy" aria-hidden="true"></i><span>COPY CHART</span></button>'+
           '</div>'+
           '<div class="exact-chart-list'+(videoChart?' video-list':'')+'">'+desktopCards+'</div>'+
           (!arr.length?'<div class="exact-empty">'+(selected?'No data for this year.':'Select a year.')+'</div>':'')+
@@ -105,6 +136,20 @@ async function renderPeriod(type,chartSeg){
 
     const selector=portalEl.querySelector('#yecSort');
     if(selector)selector.onchange=async()=>{const v=selector.value,request=++sortRequest;try{if(v!=='official'&&!alternative){selector.disabled=true;alternative=await loadYecAlternativePool(chartSeg);}if(request!==sortRequest||!selector.isConnected)return;sort=v;openDetails.clear();draw()}catch(err){if(selector.isConnected){selector.disabled=false;selector.value=sort;console.warn(err)}}};
+    const copyBtn=portalEl.querySelector('[data-yec-copy]');
+    if(copyBtn)copyBtn.onclick=async()=>{
+      // Always copy the official Year-End list for the selected year,
+      // even when the page is sorted by weeks or chart performance.
+      const text=yecCopyChartText(cfg,kind,selected,official,metricLabel);
+      try{
+        if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(text);
+        else{
+          const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
+        }
+        const label=copyBtn.querySelector('span');
+        if(label){const old=label.textContent;label.textContent='COPIED!';setTimeout(()=>{if(label.isConnected)label.textContent=old},1200)}
+      }catch{}
+    };
     const change=v=>{
       selected=v;
       history.replaceState({},'',appHref(path)+'?year='+encodeURIComponent(v));
