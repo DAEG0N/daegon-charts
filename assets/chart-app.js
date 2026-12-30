@@ -1099,10 +1099,10 @@ async function resolveImage(e,cfg){
     if(typeof window.DaegonDeezerArtist!=='function')await new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})});
     return (await window.DaegonDeezerArtist?.(e.name||e.artist))||'';
   }
-  // v3: refined cover matching; the album is part of a song's identity so a
+  // v4: audited cover matching; the album is part of a song's identity so a
   // single cover never leaks into the album context or the other way round,
   // and covers persisted by the old matcher are not reused.
-  const key='cover-v3|'+cfg.kind+'|'+artworkIdentityTitle(cfg.kind,e.name)+'|'+comparable(e.artist||e.name)+(cfg.kind==='song'?'|'+comparable(e.album||''):'');
+  const key='cover-v4|'+cfg.kind+'|'+artworkIdentityTitle(cfg.kind,e.name)+'|'+comparable(e.artist||e.name)+(cfg.kind==='song'?'|'+comparable(e.album||''):'');
 
   // Exact Apple Music override for releases where generic search can pick the wrong edition.
   // The Life of a Showgirl must use the artwork from "The Encore" edition supplied by the user.
