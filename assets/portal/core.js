@@ -77,35 +77,145 @@ if(typeof resolveImage==='function'){
   };
 }
 // Verify an actual release artwork before resorting to a Deezer artist portrait.
+// Refined matching: exact title and credit are required, then candidates are
+// scored so the specific edition wins: a standalone single cover for a song,
+// the entry's own album collection, deluxe/expanded only when the chart title
+// asks for it, plain editions before reissues, and never a karaoke, tribute or
+// compilation cover. The Brazilian store is tried first, then the US store,
+// because part of the catalog (7/27, Sweetener, Romance, thank u, next) is
+// missing from the BR storefront and used to fall through to generic art.
 const appleReleaseRequests=new Map();
 window.DaegonAppleReleaseArtwork=function(entry,kind){
   const name=String(entry?.name||'').trim(), artist=String(entry?.artist||'').trim();
   if(!name||!artist||kind==='artist')return Promise.resolve('');
-  const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-  const key=kind+'|'+norm(name)+'|'+norm(artist)+'|'+norm(entry?.album||'');
+  const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
+  const key='v3|'+kind+'|'+norm(name)+'|'+norm(artist)+'|'+norm(entry?.album||'');
   if(appleReleaseRequests.has(key))return appleReleaseRequests.get(key);
-  const find=async(title,entity,matchAlbum)=>{
-    const r=await fetch('https://itunes.apple.com/search?term='+encodeURIComponent(title+' '+artist)+'&entity='+entity+'&limit=50&country=br');
-    if(!r.ok)return '';
-    const d=await r.json();
-    const match=(d.results||[]).find(x=>{
-      const an=norm(x.artistName||'');
-      const release=norm(matchAlbum?(x.collectionName||''):(entity==='song'?x.trackName:x.collectionName));
-      return an===norm(artist)&&release===norm(title);
-    });
-    return (match?.artworkUrl100||'').replace(/\d+x\d+bb/,'1200x1200bb');
+  const ALIAS={'mgk':'machine gun kelly','machine gun kelly':'mgk','pink':'p nk','p nk':'pink','kesha':'ke ha','ke ha':'kesha'};
+  const titleKey=s=>norm(String(s||'').trim().replace(/\s*[-–]\s*(single|ep)\s*$/i,''))
+    .replace(/\bdeluxe edition\b/g,'deluxe').replace(/\bexpanded edition\b/g,'expanded')
+    .replace(/\bpt (\d+)\b/g,'part $1').replace(/\b(explicit|clean)\b/g,'')
+    .replace(/\s+/g,' ').trim();
+  const trackKey=s=>titleKey(String(s||'')
+    .replace(/\s*[\(\[]\s*(?:feat\.?|ft\.?|featuring|with)\b[^\)\]]*[\)\]]/gi,'')
+    .replace(/\s+(?:feat\.?|ft\.?|featuring)\s+.+$/i,''));
+  const artistParts=s=>norm(s).split(/\b(?:feat|ft|featuring|with)\b| and |,/).map(x=>x.trim()).filter(Boolean);
+  const artistMatch=(want,apple)=>{
+    const e=norm(want),a=norm(apple);
+    if(!e||!a)return false;
+    if(e===a||ALIAS[e]===a)return true;
+    const ep=artistParts(want),ap=artistParts(apple);
+    if(ep[0]&&(ap.includes(ep[0])||ap.includes(ALIAS[ep[0]])))return true;
+    return !!(ap[0]&&ep.includes(ap[0]));
   };
+  const EDITION=['deluxe','expanded','remaster','remastered','anniversary','platinum','gold','complete','special','collector','international','japanese','bonus','taylor s version'];
+  const BAD=['karaoke','tribute','lullaby','8 bit','greatest hits','best of','compilation','now that s what i call'];
+  const artOf=x=>String(x.artworkUrl100||x.artworkUrl60||'')
+    .replace(/\/\d+x\d+bb(?:-\d+)?\.(jpg|png)$/i,'/1200x1200bb.$1');
+  const usable=x=>{const u=artOf(x);return /^https:\/\//i.test(u)&&!/default|noimage|no-image/i.test(u)?u:''};
+  function scoreAlbum(x,wantName,wantArtist){
+    if(titleKey(x.collectionName)!==titleKey(wantName))return -999;
+    const various=['various artists','soundtrack','original soundtrack'].includes(norm(wantArtist));
+    if(various){if(Number(x.trackCount)<5)return -999}
+    else if(!artistMatch(wantArtist,x.artistName))return -999;
+    const coll=norm(x.collectionName),want=norm(wantName);
+    if(BAD.some(b=>coll.includes(b)&&!want.includes(b)))return -999;
+    let s=100;
+    for(const t of EDITION){const w=want.includes(t),c=coll.includes(t);if(w&&c)s+=30;else if(c&&!w)s-=25;else if(w&&!c)s-=30}
+    const tc=Number(x.trackCount)||0;
+    if(tc>=5)s+=10;else if(tc===1)s-=40;else if(tc>0)s+=2;
+    if(norm(x.artistName)===norm(wantArtist))s+=4;
+    if(x.collectionExplicitness==='explicit')s+=2;
+    if(x.collectionExplicitness==='cleaned')s-=2;
+    return s;
+  }
+  function scoreSong(x){
+    if(trackKey(x.trackName)!==trackKey(name))return -999;
+    if(!artistMatch(artist,x.artistName))return -999;
+    const coll=String(x.collectionName||''),collN=norm(coll),wantN=norm(name);
+    if(BAD.some(b=>collN.includes(b)&&!wantN.includes(b)))return -999;
+    let s=100;
+    const albumKey=entry.album?titleKey(entry.album):'';
+    const isSingle=Number(x.trackCount)===1||/\s*[-–]\s*single\s*$/i.test(coll);
+    const isEP=/\s*[-–]\s*ep\s*$/i.test(coll);
+    // A single credited to someone the chart entry does not credit is a
+    // different version (bad guy with Justin Bieber), not the specific cover.
+    const entryParts=artistParts(artist),appleParts=artistParts(x.artistName);
+    const extraCredit=appleParts.some(p=>!entryParts.includes(p)&&!entryParts.includes(ALIAS[p]));
+    if(isSingle&&trackKey(coll)===trackKey(name))s+=extraCredit?35:70;
+    else if(isEP&&trackKey(coll)===trackKey(name))s+=extraCredit?25:55;
+    else if(albumKey&&titleKey(coll)===albumKey)s+=60;
+    else if(albumKey)s-=15;
+    for(const t of EDITION){const w=norm(entry.album||'').includes(t),c=collN.includes(t);if(c&&!w)s-=20;if(w&&c)s+=20}
+    if(norm(x.artistName)===norm(artist))s+=4;
+    if(x.trackExplicitness==='explicit')s+=2;
+    if(x.trackExplicitness==='cleaned')s-=2;
+    const featOf=v=>{const m=String(v||'').match(/(?:feat\.?|ft\.?|featuring)\s+([^)\]]+)/i);return m?norm(m[1]):''};
+    const ef=featOf(name),af=featOf(x.trackName)||featOf(x.artistName);
+    if(ef&&af)s+=ef===af?10:-10;
+    return s;
+  }
+  async function searchStage(term,entity,country,attribute,scorer){
+    const url='https://itunes.apple.com/search?term='+encodeURIComponent(term)+'&entity='+entity+'&limit=100&country='+country+(attribute?'&attribute='+attribute:'');
+    const ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),8000);
+    try{
+      const r=await fetch(url,{signal:ctrl.signal});clearTimeout(timer);
+      if(!r.ok)return null;
+      const d=await r.json().catch(()=>null);
+      const scored=(d?.results||[]).map(x=>({x,s:scorer(x),art:usable(x)})).filter(o=>o.s>-900&&o.art);
+      if(entity==='album'&&scored.length>1){
+        // Homonym and reissue tie-break: the original edition wins for a
+        // plain title, later reissues lose a point per year of distance.
+        const years=scored.map(o=>Number(String(o.x.releaseDate||'').slice(0,4))||9999);
+        const min=Math.min(...years);
+        for(const o of scored){const y=Number(String(o.x.releaseDate||'').slice(0,4))||9999;o.s-=Math.min(Math.max(y-min,0),12)}
+      }
+      scored.sort((a,b)=>b.s-a.s);
+      return scored[0]||null;
+    }catch{clearTimeout(timer);return null}
+  }
+  async function resolveAlbum(wantName,wantArtist){
+    const scorer=x=>scoreAlbum(x,wantName,wantArtist);
+    const stages=[
+      [wantName+' '+wantArtist,'br',''],[wantName+' '+wantArtist,'us',''],
+      [wantName,'br','albumTerm'],[wantName,'us','albumTerm']
+    ];
+    let best=null;
+    for(const [term,country,attr] of stages){
+      const hit=await searchStage(term,'album',country,attr,scorer);
+      if(hit&&(!best||hit.s>best.s))best=hit;
+      if(best&&best.s>=108)break;
+    }
+    return best;
+  }
   const promise=(async()=>{
     try{
-      if(kind==='song'){
-        const song=await find(name,'song',false);if(song)return song;
-        if(entry.album){const album=await find(String(entry.album),'album',true);if(album)return album;}
-        return '';
+      if(kind==='album'){
+        const hit=await resolveAlbum(name,artist);
+        return hit?hit.art:'';
       }
-      return await find(name,'album',true);
+      const stages=[
+        [name+' '+artist,'br',''],[name+' '+artist,'us',''],
+        [name,'br','songTerm'],[name,'us','songTerm']
+      ];
+      let best=null;
+      for(const [term,country,attr] of stages){
+        const hit=await searchStage(term,'song',country,attr,scoreSong);
+        if(hit&&(!best||hit.s>best.s))best=hit;
+        if(best&&best.s>=160)break;
+      }
+      // A track found only inside another collection loses to the exact
+      // cover of the album the chart credits it to.
+      if(entry.album&&titleKey(entry.album)!==trackKey(name)&&(!best||best.s<160)){
+        const albumHit=await resolveAlbum(String(entry.album),artist);
+        if(albumHit&&(!best||best.s<155))return albumHit.art;
+      }
+      return best?best.art:'';
     }catch{return '';}
   })();
   appleReleaseRequests.set(key,promise);
+  // Do not cache a miss for the whole session; a later row may retry.
+  promise.then(url=>{if(!url)appleReleaseRequests.delete(key)});
   return promise;
 };
 const mainChartIds={song:'songs',album:'albums',artist:'artists'};

@@ -88,7 +88,7 @@ function updateBrowserRoute(id,date,replace=false){
 const weeklyIds=Object.keys(charts);
 const state={active:'songs',cache:new Map(),filters:new Set(['all']),diffColors:false,date:null,details:new Set(),images:new Map(),previews:new Map(),audio:null,playingBtn:null};
 try{
-  const imageCacheVersion='artist-priority-v11-verified-release-first';
+  const imageCacheVersion='cover-matching-v3-specific-edition';
   if(localStorage.getItem('imageCacheVersion')!==imageCacheVersion){
     for(let i=localStorage.length-1;i>=0;i--){
       const k=localStorage.key(i);
@@ -1099,7 +1099,10 @@ async function resolveImage(e,cfg){
     if(typeof window.DaegonDeezerArtist!=='function')await new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})});
     return (await window.DaegonDeezerArtist?.(e.name||e.artist))||'';
   }
-  const key=(cfg.kind==='song'?'apple-song-v2|':'')+cfg.kind+'|'+artworkIdentityTitle(cfg.kind,e.name)+'|'+comparable(e.artist||e.name);
+  // v3: refined cover matching; the album is part of a song's identity so a
+  // single cover never leaks into the album context or the other way round,
+  // and covers persisted by the old matcher are not reused.
+  const key='cover-v3|'+cfg.kind+'|'+artworkIdentityTitle(cfg.kind,e.name)+'|'+comparable(e.artist||e.name)+(cfg.kind==='song'?'|'+comparable(e.album||''):'');
 
   // Exact Apple Music override for releases where generic search can pick the wrong edition.
   // The Life of a Showgirl must use the artwork from "The Encore" edition supplied by the user.
@@ -1247,7 +1250,7 @@ async function resolveImage(e,cfg){
           'apikey':SUPABASE_ANON_JWT,
           'Authorization':'Bearer '+SUPABASE_ANON_JWT
         },
-        body:JSON.stringify({kind:cfg.kind,name:queryName,artist}),
+        body:JSON.stringify({kind:cfg.kind,name:queryName,artist,album:e.album||''}),
         signal:ctrl.signal
       });
       clearTimeout(timer);
