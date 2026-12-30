@@ -1095,6 +1095,14 @@ async function resolveImage(e,cfg){
     return 'https://coverartarchive.org/release/06d37134-5a90-4ed0-9fd8-10e4c8b0ac84/18834398937-1200.jpg';
   }
 
+  // Complete Season Five and Six never reached the Apple catalog; fanmade
+  // season covers, as uploaded on Last.fm, stand in for album and tracks.
+  if(comparable(e.artist||'')==='glee cast'){
+    const gleeAlbum=cfg.kind==='album'?comparable(e.name||''):comparable(e.album||'');
+    if(gleeAlbum==='glee the music the complete season six')return 'https://serializd-tmdb-images.b-cdn.net/t/p/w500/gYhz7e4VUWJIp1pPZgD8TwPbvNL.jpg';
+    if(gleeAlbum==='glee the music the complete season five')return 'https://img.hmv.co.jp/image/jacket/800/69/6/1/406.jpg';
+  }
+
   if(DC_SQUARE_ART&&cfg.kind==='artist'){
     if(typeof window.DaegonDeezerArtist!=='function')await new Promise(resolve=>{if(document.readyState==='complete')resolve();else window.addEventListener('load',resolve,{once:true})});
     return (await window.DaegonDeezerArtist?.(e.name||e.artist))||'';

@@ -253,7 +253,11 @@ window.DaegonAppleReleaseArtwork=function(entry,kind){
         norm(artist)==='charlie puth'&&((kind==='album'&&norm(name)==='ego')||(kind==='song'&&norm(entry.album||'')==='ego'))
           ?'https://coverartarchive.org/release/06d37134-5a90-4ed0-9fd8-10e4c8b0ac84/18834398937-1200.jpg'
         :norm(artist).startsWith('anitta')&&((kind==='album'&&norm(name)==='checkmate')||(kind==='song'&&norm(entry.album||'')==='checkmate'))
-          ?'https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da841ebe14cc216c7be9269638d7':'';
+          ?'https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da841ebe14cc216c7be9269638d7'
+        :norm(artist)==='glee cast'&&((kind==='album'&&norm(name)==='glee the music the complete season six')||(kind==='song'&&norm(entry.album||'')==='glee the music the complete season six'))
+          ?'https://serializd-tmdb-images.b-cdn.net/t/p/w500/gYhz7e4VUWJIp1pPZgD8TwPbvNL.jpg'
+        :norm(artist)==='glee cast'&&((kind==='album'&&norm(name)==='glee the music the complete season five')||(kind==='song'&&norm(entry.album||'')==='glee the music the complete season five'))
+          ?'https://img.hmv.co.jp/image/jacket/800/69/6/1/406.jpg':'';
       if(kind==='album'){
         const hit=await resolveAlbum(name,artist);
         return hit&&hit.s>=70?hit.art:(absentCover||(hit?hit.art:''));
