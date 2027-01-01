@@ -1,1 +1,813 @@
-{"format_version": 1, "chart": "streaming-songs", "title": "Streaming Songs", "year": 2027, "weeks": [{"date": "2027-01-02", "entries": [{"rank": 1, "title": "Snowman", "artist": "Sia", "movement": "↑", "last_week": 2, "peak": 1, "weeks": 23, "metrics": {"streams": 39000}, "totals": {"streams": 412000}, "weeks_at_1": 1}, {"rank": 2, "title": "brand new chanel$", "artist": "Slayyyter", "movement": "↑", "last_week": 14, "peak": 2, "weeks": 5, "metrics": {"streams": 35000}, "totals": {"streams": 83000}, "weeks_at_1": 0}, {"rank": 3, "title": "stupid song", "artist": "Olivia Rodrigo", "movement": "↓", "last_week": 1, "peak": 1, "weeks": 26, "metrics": {"streams": 35000}, "totals": {"streams": 668000}, "weeks_at_1": 1}, {"rank": 4, "title": "Whisky Com Saudade (E aí, amor?) - Ao Vivo", "artist": "Simaria", "movement": "↑", "last_week": 5, "peak": 4, "weeks": 4, "metrics": {"streams": 22000}, "totals": {"streams": 69000}, "weeks_at_1": 0}, {"rank": 5, "title": "Aurora", "artist": "Jão", "movement": "↑", "last_week": 6, "peak": 3, "weeks": 23, "metrics": {"streams": 20000}, "totals": {"streams": 678000}, "weeks_at_1": 0}, {"rank": 6, "title": "hate that i made you love me", "artist": "Ariana Grande", "movement": "↓", "last_week": 4, "peak": 1, "weeks": 31, "metrics": {"streams": 20000}, "totals": {"streams": 2886000}, "weeks_at_1": 14}, {"rank": 7, "title": "Steal the Show", "artist": "Lauv", "movement": "NEW", "last_week": null, "peak": 7, "weeks": 1, "metrics": {"streams": 19000}, "totals": {"streams": 19000}, "weeks_at_1": 0}, {"rank": 8, "title": "Nicole Kidman", "artist": "ADÉLA", "movement": "↓", "last_week": 3, "peak": 3, "weeks": 15, "metrics": {"streams": 17000}, "totals": {"streams": 204000}, "weeks_at_1": 0}, {"rank": 9, "title": "BATE COXA", "artist": "PEDRO SAMPAIO & Mc Iguinho Ct & Gordinho Bolado & Mc Marsha", "movement": "↑", "last_week": 13, "peak": 9, "weeks": 4, "metrics": {"streams": 15000}, "totals": {"streams": 56000}, "weeks_at_1": 0}, {"rank": 10, "title": "DANCE...", "artist": "Slayyyter", "movement": "0", "last_week": 10, "peak": 2, "weeks": 26, "metrics": {"streams": 13000}, "totals": {"streams": 433000}, "weeks_at_1": 0}, {"rank": 11, "title": "past life", "artist": "Ariana Grande", "movement": "↑", "last_week": 17, "peak": 3, "weeks": 12, "metrics": {"streams": 13000}, "totals": {"streams": 195000}, "weeks_at_1": 0}, {"rank": 12, "title": "the cure", "artist": "Olivia Rodrigo", "movement": "↓", "last_week": 9, "peak": 4, "weeks": 27, "metrics": {"streams": 13000}, "totals": {"streams": 333000}, "weeks_at_1": 0}, {"rank": 13, "title": "what’s wrong with me", "artist": "Olivia Rodrigo & Robert Smith", "movement": "↑", "last_week": 16, "peak": 13, "weeks": 7, "metrics": {"streams": 13000}, "totals": {"streams": 84000}, "weeks_at_1": 0}, {"rank": 14, "title": "Santa Tell Me", "artist": "Ariana Grande", "movement": "↑", "last_week": 20, "peak": 1, "weeks": 27, "metrics": {"streams": 11000}, "totals": {"streams": 952000}, "weeks_at_1": 2}, {"rank": 15, "title": "kiss me", "artist": "Ariana Grande", "movement": "↑", "last_week": 21, "peak": 1, "weeks": 22, "metrics": {"streams": 10000}, "totals": {"streams": 998000}, "weeks_at_1": 4}, {"rank": 16, "title": "Last Christmas", "artist": "Ariana Grande", "movement": "↑", "last_week": 37, "peak": 16, "weeks": 4, "metrics": {"streams": 10000}, "totals": {"streams": 49000}, "weeks_at_1": 0}, {"rank": 17, "title": "Automatic", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 17, "weeks": 1, "metrics": {"streams": 8000}, "totals": {"streams": 8000}, "weeks_at_1": 0}, {"rank": 18, "title": "Fading Fast", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 18, "weeks": 1, "metrics": {"streams": 8000}, "totals": {"streams": 8000}, "weeks_at_1": 0}, {"rank": 19, "title": "Catedral", "artist": "Jão", "movement": "↑", "last_week": 24, "peak": 1, "weeks": 23, "metrics": {"streams": 8000}, "totals": {"streams": 832000}, "weeks_at_1": 4}, {"rank": 20, "title": "December", "artist": "Ariana Grande", "movement": "↑", "last_week": 39, "peak": 13, "weeks": 23, "metrics": {"streams": 8000}, "totals": {"streams": 285000}, "weeks_at_1": 0}, {"rank": 21, "title": "Housewife", "artist": "Tate McRae", "movement": "↑", "last_week": 38, "peak": 1, "weeks": 11, "metrics": {"streams": 8000}, "totals": {"streams": 412000}, "weeks_at_1": 4}, {"rank": 22, "title": "Santa's Coming for Us", "artist": "Sia", "movement": "↑", "last_week": 45, "peak": 22, "weeks": 6, "metrics": {"streams": 8000}, "totals": {"streams": 27000}, "weeks_at_1": 0}, {"rank": 23, "title": "So Easy (To Fall In Love)", "artist": "Olivia Dean", "movement": "↓", "last_week": 19, "peak": 3, "weeks": 30, "metrics": {"streams": 8000}, "totals": {"streams": 401000}, "weeks_at_1": 0}, {"rank": 24, "title": "30", "artist": "Adele", "movement": "NEW", "last_week": null, "peak": 24, "weeks": 1, "metrics": {"streams": 8000}, "totals": {"streams": 8000}, "weeks_at_1": 0}, {"rank": 25, "title": "my way", "artist": "Olivia Rodrigo", "movement": "↓", "last_week": 18, "peak": 2, "weeks": 15, "metrics": {"streams": 8000}, "totals": {"streams": 427000}, "weeks_at_1": 0}, {"rank": 26, "title": "Nuestro Amor", "artist": "RBD & Anahí & Dulce María & Maite Perroni & Christian Chávez & Christopher von Uckermann & Alfonso Herrera", "movement": "RE", "last_week": null, "peak": 26, "weeks": 2, "metrics": {"streams": 8000}, "totals": {"streams": 26000}, "weeks_at_1": 0}, {"rank": 27, "title": "Wit It This Christmas", "artist": "Ariana Grande", "movement": "↑", "last_week": 46, "peak": 8, "weeks": 15, "metrics": {"streams": 7000}, "totals": {"streams": 408000}, "weeks_at_1": 0}, {"rank": 28, "title": "Ho Ho Ho", "artist": "Sia", "movement": "NEW", "last_week": null, "peak": 28, "weeks": 1, "metrics": {"streams": 7000}, "totals": {"streams": 7000}, "weeks_at_1": 0}, {"rank": 29, "title": "BEAT UP CHANEL$", "artist": "Slayyyter", "movement": "↓", "last_week": 23, "peak": 9, "weeks": 13, "metrics": {"streams": 7000}, "totals": {"streams": 167000}, "weeks_at_1": 0}, {"rank": 30, "title": "CANNIBALISM!", "artist": "Slayyyter", "movement": "↓", "last_week": 11, "peak": 5, "weeks": 20, "metrics": {"streams": 7000}, "totals": {"streams": 270000}, "weeks_at_1": 0}, {"rank": 31, "title": "honeybee", "artist": "Olivia Rodrigo", "movement": "↑", "last_week": 40, "peak": 7, "weeks": 8, "metrics": {"streams": 7000}, "totals": {"streams": 112000}, "weeks_at_1": 0}, {"rank": 32, "title": "purple", "artist": "Olivia Rodrigo", "movement": "↑", "last_week": 43, "peak": 10, "weeks": 8, "metrics": {"streams": 7000}, "totals": {"streams": 90000}, "weeks_at_1": 0}, {"rank": 33, "title": "UNKNOWN LOVERZ", "artist": "Slayyyter", "movement": "↓", "last_week": 26, "peak": 14, "weeks": 9, "metrics": {"streams": 7000}, "totals": {"streams": 107000}, "weeks_at_1": 0}, {"rank": 34, "title": "The End Of The World - From “Avengers: Doomsday”", "artist": "Sienna Spiro", "movement": "NEW", "last_week": null, "peak": 34, "weeks": 1, "metrics": {"streams": 6000}, "totals": {"streams": 6000}, "weeks_at_1": 0}, {"rank": 35, "title": "Ain't In LA", "artist": "ADÉLA", "movement": "↓", "last_week": 22, "peak": 7, "weeks": 17, "metrics": {"streams": 6000}, "totals": {"streams": 184000}, "weeks_at_1": 0}, {"rank": 36, "title": "freak", "artist": "Ariana Grande", "movement": "↓", "last_week": 32, "peak": 4, "weeks": 22, "metrics": {"streams": 6000}, "totals": {"streams": 536000}, "weeks_at_1": 0}, {"rank": 37, "title": "Intro", "artist": "Ariana Grande", "movement": "RE", "last_week": null, "peak": 8, "weeks": 12, "metrics": {"streams": 6000}, "totals": {"streams": 319000}, "weeks_at_1": 0}, {"rank": 38, "title": "Not Just on Christmas", "artist": "Ariana Grande", "movement": "RE", "last_week": null, "peak": 30, "weeks": 5, "metrics": {"streams": 6000}, "totals": {"streams": 78000}, "weeks_at_1": 0}, {"rank": 39, "title": "oh well", "artist": "Ariana Grande", "movement": "↓", "last_week": 12, "peak": 5, "weeks": 19, "metrics": {"streams": 6000}, "totals": {"streams": 500000}, "weeks_at_1": 0}, {"rank": 40, "title": "petal", "artist": "Ariana Grande", "movement": "↓", "last_week": 27, "peak": 2, "weeks": 22, "metrics": {"streams": 6000}, "totals": {"streams": 772000}, "weeks_at_1": 0}, {"rank": 41, "title": "AM I THE DRAMA?", "artist": "Cardi B", "movement": "NEW", "last_week": null, "peak": 41, "weeks": 1, "metrics": {"streams": 6000}, "totals": {"streams": 6000}, "weeks_at_1": 0}, {"rank": 42, "title": "Amala", "artist": "Doja Cat", "movement": "NEW", "last_week": null, "peak": 42, "weeks": 1, "metrics": {"streams": 6000}, "totals": {"streams": 6000}, "weeks_at_1": 0}, {"rank": 43, "title": "cigarette smoke", "artist": "Olivia Rodrigo", "movement": "RE", "last_week": null, "peak": 31, "weeks": 5, "metrics": {"streams": 6000}, "totals": {"streams": 30000}, "weeks_at_1": 0}, {"rank": 44, "title": "CRANK", "artist": "Slayyyter", "movement": "↓", "last_week": 31, "peak": 18, "weeks": 6, "metrics": {"streams": 6000}, "totals": {"streams": 68000}, "weeks_at_1": 0}, {"rank": 45, "title": "GAS STATION", "artist": "Slayyyter", "movement": "↓", "last_week": 15, "peak": 6, "weeks": 11, "metrics": {"streams": 6000}, "totals": {"streams": 214000}, "weeks_at_1": 0}, {"rank": 46, "title": "I'm The Man", "artist": "ADÉLA", "movement": "↓", "last_week": 7, "peak": 7, "weeks": 6, "metrics": {"streams": 6000}, "totals": {"streams": 79000}, "weeks_at_1": 0}, {"rank": 47, "title": "Língua Particular", "artist": "Jão", "movement": "RE", "last_week": null, "peak": 41, "weeks": 2, "metrics": {"streams": 6000}, "totals": {"streams": 12000}, "weeks_at_1": 0}, {"rank": 48, "title": "Loucona", "artist": "Mc Britney", "movement": "↓", "last_week": 33, "peak": 30, "weeks": 5, "metrics": {"streams": 6000}, "totals": {"streams": 34000}, "weeks_at_1": 0}, {"rank": 49, "title": "MORNING DEW (DONK)", "artist": "Beyoncé", "movement": "0", "last_week": 49, "peak": 29, "weeks": 6, "metrics": {"streams": 6000}, "totals": {"streams": 42000}, "weeks_at_1": 0}, {"rank": 50, "title": "OLD FLING$", "artist": "Slayyyter", "movement": "↓", "last_week": 34, "peak": 22, "weeks": 6, "metrics": {"streams": 6000}, "totals": {"streams": 53000}, "weeks_at_1": 0}]}]}
+{
+ "format_version": 1,
+ "chart": "streaming-songs",
+ "title": "Streaming Songs",
+ "year": 2027,
+ "weeks": [
+  {
+   "date": "2027-01-02",
+   "entries": [
+    {
+     "rank": 1,
+     "title": "Snowman",
+     "artist": "Sia",
+     "movement": "↑",
+     "last_week": 2,
+     "peak": 1,
+     "weeks": 23,
+     "metrics": {
+      "streams": 39000
+     },
+     "totals": {
+      "streams": 412000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 2,
+     "title": "brand new chanel$",
+     "artist": "Slayyyter",
+     "movement": "↑",
+     "last_week": 14,
+     "peak": 2,
+     "weeks": 5,
+     "metrics": {
+      "streams": 35000
+     },
+     "totals": {
+      "streams": 83000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 3,
+     "title": "stupid song",
+     "artist": "Olivia Rodrigo",
+     "movement": "↓",
+     "last_week": 1,
+     "peak": 1,
+     "weeks": 26,
+     "metrics": {
+      "streams": 34000
+     },
+     "totals": {
+      "streams": 667000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 4,
+     "title": "Whisky Com Saudade (E aí, amor?) - Ao Vivo",
+     "artist": "Simaria",
+     "movement": "↑",
+     "last_week": 5,
+     "peak": 4,
+     "weeks": 4,
+     "metrics": {
+      "streams": 22000
+     },
+     "totals": {
+      "streams": 69000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 5,
+     "title": "Aurora",
+     "artist": "Jão",
+     "movement": "↑",
+     "last_week": 6,
+     "peak": 3,
+     "weeks": 23,
+     "metrics": {
+      "streams": 20000
+     },
+     "totals": {
+      "streams": 678000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 6,
+     "title": "hate that i made you love me",
+     "artist": "Ariana Grande",
+     "movement": "↓",
+     "last_week": 4,
+     "peak": 1,
+     "weeks": 31,
+     "metrics": {
+      "streams": 20000
+     },
+     "totals": {
+      "streams": 2886000
+     },
+     "weeks_at_1": 14
+    },
+    {
+     "rank": 7,
+     "title": "Steal the Show",
+     "artist": "Lauv",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 7,
+     "weeks": 1,
+     "metrics": {
+      "streams": 19000
+     },
+     "totals": {
+      "streams": 19000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 8,
+     "title": "Nicole Kidman",
+     "artist": "ADÉLA",
+     "movement": "↓",
+     "last_week": 3,
+     "peak": 3,
+     "weeks": 15,
+     "metrics": {
+      "streams": 17000
+     },
+     "totals": {
+      "streams": 204000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 9,
+     "title": "BATE COXA",
+     "artist": "PEDRO SAMPAIO & Mc Iguinho Ct & Gordinho Bolado & Mc Marsha",
+     "movement": "↑",
+     "last_week": 13,
+     "peak": 9,
+     "weeks": 4,
+     "metrics": {
+      "streams": 15000
+     },
+     "totals": {
+      "streams": 56000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 10,
+     "title": "DANCE...",
+     "artist": "Slayyyter",
+     "movement": "0",
+     "last_week": 10,
+     "peak": 2,
+     "weeks": 26,
+     "metrics": {
+      "streams": 13000
+     },
+     "totals": {
+      "streams": 433000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 11,
+     "title": "past life",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 17,
+     "peak": 3,
+     "weeks": 12,
+     "metrics": {
+      "streams": 13000
+     },
+     "totals": {
+      "streams": 195000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 12,
+     "title": "the cure",
+     "artist": "Olivia Rodrigo",
+     "movement": "↓",
+     "last_week": 9,
+     "peak": 4,
+     "weeks": 27,
+     "metrics": {
+      "streams": 13000
+     },
+     "totals": {
+      "streams": 333000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 13,
+     "title": "what’s wrong with me",
+     "artist": "Olivia Rodrigo & Robert Smith",
+     "movement": "↑",
+     "last_week": 16,
+     "peak": 13,
+     "weeks": 7,
+     "metrics": {
+      "streams": 13000
+     },
+     "totals": {
+      "streams": 84000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 14,
+     "title": "Santa Tell Me",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 20,
+     "peak": 1,
+     "weeks": 27,
+     "metrics": {
+      "streams": 11000
+     },
+     "totals": {
+      "streams": 952000
+     },
+     "weeks_at_1": 2
+    },
+    {
+     "rank": 15,
+     "title": "kiss me",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 21,
+     "peak": 1,
+     "weeks": 22,
+     "metrics": {
+      "streams": 10000
+     },
+     "totals": {
+      "streams": 998000
+     },
+     "weeks_at_1": 4
+    },
+    {
+     "rank": 16,
+     "title": "Last Christmas",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 37,
+     "peak": 16,
+     "weeks": 4,
+     "metrics": {
+      "streams": 10000
+     },
+     "totals": {
+      "streams": 49000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 17,
+     "title": "Automatic",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 17,
+     "weeks": 1,
+     "metrics": {
+      "streams": 8000
+     },
+     "totals": {
+      "streams": 8000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 18,
+     "title": "Fading Fast",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 18,
+     "weeks": 1,
+     "metrics": {
+      "streams": 8000
+     },
+     "totals": {
+      "streams": 8000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 19,
+     "title": "Catedral",
+     "artist": "Jão",
+     "movement": "↑",
+     "last_week": 24,
+     "peak": 1,
+     "weeks": 23,
+     "metrics": {
+      "streams": 8000
+     },
+     "totals": {
+      "streams": 832000
+     },
+     "weeks_at_1": 4
+    },
+    {
+     "rank": 20,
+     "title": "December",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 39,
+     "peak": 13,
+     "weeks": 23,
+     "metrics": {
+      "streams": 8000
+     },
+     "totals": {
+      "streams": 285000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 21,
+     "title": "Housewife",
+     "artist": "Tate McRae",
+     "movement": "↑",
+     "last_week": 38,
+     "peak": 1,
+     "weeks": 11,
+     "metrics": {
+      "streams": 8000
+     },
+     "totals": {
+      "streams": 412000
+     },
+     "weeks_at_1": 4
+    },
+    {
+     "rank": 22,
+     "title": "Santa's Coming for Us",
+     "artist": "Sia",
+     "movement": "↑",
+     "last_week": 45,
+     "peak": 22,
+     "weeks": 6,
+     "metrics": {
+      "streams": 8000
+     },
+     "totals": {
+      "streams": 27000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 23,
+     "title": "So Easy (To Fall In Love)",
+     "artist": "Olivia Dean",
+     "movement": "↓",
+     "last_week": 19,
+     "peak": 3,
+     "weeks": 30,
+     "metrics": {
+      "streams": 8000
+     },
+     "totals": {
+      "streams": 401000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 24,
+     "title": "my way",
+     "artist": "Olivia Rodrigo",
+     "movement": "↓",
+     "last_week": 18,
+     "peak": 2,
+     "weeks": 15,
+     "metrics": {
+      "streams": 8000
+     },
+     "totals": {
+      "streams": 427000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 25,
+     "title": "Wit It This Christmas",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 46,
+     "peak": 8,
+     "weeks": 15,
+     "metrics": {
+      "streams": 7000
+     },
+     "totals": {
+      "streams": 408000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 26,
+     "title": "Ho Ho Ho",
+     "artist": "Sia",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 26,
+     "weeks": 1,
+     "metrics": {
+      "streams": 7000
+     },
+     "totals": {
+      "streams": 7000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 27,
+     "title": "BEAT UP CHANEL$",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 23,
+     "peak": 9,
+     "weeks": 13,
+     "metrics": {
+      "streams": 7000
+     },
+     "totals": {
+      "streams": 167000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 28,
+     "title": "CANNIBALISM!",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 11,
+     "peak": 5,
+     "weeks": 20,
+     "metrics": {
+      "streams": 7000
+     },
+     "totals": {
+      "streams": 270000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 29,
+     "title": "honeybee",
+     "artist": "Olivia Rodrigo",
+     "movement": "↑",
+     "last_week": 40,
+     "peak": 7,
+     "weeks": 8,
+     "metrics": {
+      "streams": 7000
+     },
+     "totals": {
+      "streams": 112000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 30,
+     "title": "purple",
+     "artist": "Olivia Rodrigo",
+     "movement": "↑",
+     "last_week": 43,
+     "peak": 10,
+     "weeks": 8,
+     "metrics": {
+      "streams": 7000
+     },
+     "totals": {
+      "streams": 90000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 31,
+     "title": "UNKNOWN LOVERZ",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 26,
+     "peak": 14,
+     "weeks": 9,
+     "metrics": {
+      "streams": 7000
+     },
+     "totals": {
+      "streams": 107000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 32,
+     "title": "The End Of The World - From “Avengers: Doomsday”",
+     "artist": "Sienna Spiro",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 32,
+     "weeks": 1,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 6000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 33,
+     "title": "Ain't In LA",
+     "artist": "ADÉLA",
+     "movement": "↓",
+     "last_week": 22,
+     "peak": 7,
+     "weeks": 17,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 184000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 34,
+     "title": "freak",
+     "artist": "Ariana Grande",
+     "movement": "↓",
+     "last_week": 32,
+     "peak": 4,
+     "weeks": 22,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 536000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 35,
+     "title": "Intro",
+     "artist": "Ariana Grande",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 8,
+     "weeks": 12,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 319000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 36,
+     "title": "Not Just on Christmas",
+     "artist": "Ariana Grande",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 30,
+     "weeks": 5,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 78000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 37,
+     "title": "oh well",
+     "artist": "Ariana Grande",
+     "movement": "↓",
+     "last_week": 12,
+     "peak": 5,
+     "weeks": 19,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 500000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 38,
+     "title": "petal",
+     "artist": "Ariana Grande",
+     "movement": "↓",
+     "last_week": 27,
+     "peak": 2,
+     "weeks": 22,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 772000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 39,
+     "title": "cigarette smoke",
+     "artist": "Olivia Rodrigo",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 31,
+     "weeks": 5,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 30000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 40,
+     "title": "CRANK",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 31,
+     "peak": 18,
+     "weeks": 6,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 68000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 41,
+     "title": "GAS STATION",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 15,
+     "peak": 6,
+     "weeks": 11,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 214000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 42,
+     "title": "I'm The Man",
+     "artist": "ADÉLA",
+     "movement": "↓",
+     "last_week": 7,
+     "peak": 7,
+     "weeks": 6,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 79000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 43,
+     "title": "Língua Particular",
+     "artist": "Jão",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 41,
+     "weeks": 2,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 12000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 44,
+     "title": "Loucona",
+     "artist": "Mc Britney",
+     "movement": "↓",
+     "last_week": 33,
+     "peak": 30,
+     "weeks": 5,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 34000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 45,
+     "title": "MORNING DEW (DONK)",
+     "artist": "Beyoncé",
+     "movement": "↑",
+     "last_week": 49,
+     "peak": 29,
+     "weeks": 6,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 42000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 46,
+     "title": "OLD FLING$",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 34,
+     "peak": 22,
+     "weeks": 6,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 53000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 47,
+     "title": "OLD TECHNOLOGY",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 35,
+     "peak": 15,
+     "weeks": 6,
+     "metrics": {
+      "streams": 6000
+     },
+     "totals": {
+      "streams": 72000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 48,
+     "title": "Winter Things",
+     "artist": "Ariana Grande",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 22,
+     "weeks": 6,
+     "metrics": {
+      "streams": 5000
+     },
+     "totals": {
+      "streams": 104000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 49,
+     "title": "Candy Cane Lane",
+     "artist": "Sia",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 49,
+     "weeks": 1,
+     "metrics": {
+      "streams": 5000
+     },
+     "totals": {
+      "streams": 5000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 50,
+     "title": "i think he's got a girl",
+     "artist": "Slayyyter",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 36,
+     "weeks": 3,
+     "metrics": {
+      "streams": 5000
+     },
+     "totals": {
+      "streams": 17000
+     },
+     "weeks_at_1": 0
+    }
+   ]
+  }
+ ]
+}

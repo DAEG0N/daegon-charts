@@ -68,6 +68,28 @@ class OfficialWeekTest(unittest.TestCase):
         self.assertIn("solo artist",
                       [row["key"] for row in self.charts["artist_50"]])
 
+    def test_album_only_plays_never_chart_as_a_song(self):
+        # Reconstructed album plays without track attribution: empty
+        # track, named album. The album charts; no song named after
+        # the album may appear in any song chart.
+        aggregates = aggregates_from([
+            ("2026-12-31", "", "Adele", "30", 8),
+            ("2026-12-31", "real song", "Real Artist", "Real Album", 3),
+        ])
+        registry = registry_with([
+            ("Adele", "30", "Album", "2021-11-19"),
+            ("Real Artist", "Real Album", "Album", "2026-01-01"),
+        ])
+        payload, _ = generate_official_week(CHART_DATE, aggregates,
+                                            registry, History())
+        charts = payload["charts"]
+        self.assertIn("30|adele",
+                      [row["key"] for row in charts["top_100_albums"]])
+        for chart in ("daegon_100", "streaming_songs",
+                      "digital_songs_sales", "radio_songs"):
+            self.assertNotIn("30|adele",
+                             [row["key"] for row in charts[chart]])
+
     def test_song_points_units_and_original_radio_rule(self):
         entry = by_key(self.charts["daegon_100"],
                        "hate that i made you love me|ariana grande")

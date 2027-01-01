@@ -1,1 +1,613 @@
-{"format_version": 1, "chart": "radio-songs", "title": "Radio Songs", "year": 2027, "weeks": [{"date": "2027-01-02", "entries": [{"rank": 1, "title": "hate that i made you love me", "artist": "Ariana Grande", "album": "petal", "movement": "0", "last_week": 1, "peak": 1, "weeks": 31, "metrics": {"spins": 6, "audience": 92477}, "weeks_at_1": 25}, {"rank": 2, "title": "kiss me", "artist": "Ariana Grande", "album": "petal", "movement": "0", "last_week": 2, "peak": 1, "weeks": 22, "metrics": {"spins": 4, "audience": 62691}, "weeks_at_1": 2}, {"rank": 3, "title": "Housewife", "artist": "Tate McRae", "album": "Housewife", "movement": "0", "last_week": 3, "peak": 3, "weeks": 11, "metrics": {"spins": 4, "audience": 51502}, "weeks_at_1": 0}, {"rank": 4, "title": "Aurora", "artist": "Jão", "album": "Memórias Póstumas", "movement": "0", "last_week": 4, "peak": 4, "weeks": 20, "metrics": {"spins": 3, "audience": 49690}, "weeks_at_1": 0}, {"rank": 5, "title": "petal", "artist": "Ariana Grande", "album": "petal", "movement": "0", "last_week": 5, "peak": 2, "weeks": 22, "metrics": {"spins": 2, "audience": 47561}, "weeks_at_1": 0}, {"rank": 6, "title": "stupid song", "artist": "Olivia Rodrigo", "album": "you seem pretty sad for a girl so in love", "movement": "↑", "last_week": 7, "peak": 2, "weeks": 29, "metrics": {"spins": 7, "audience": 45332}, "weeks_at_1": 0}, {"rank": 7, "title": "Catedral", "artist": "Jão", "album": "Memórias Póstumas", "movement": "↓", "last_week": 6, "peak": 1, "weeks": 23, "metrics": {"spins": 2, "audience": 44088}, "weeks_at_1": 4}, {"rank": 8, "title": "Dracula (with JENNIE)", "artist": "Tame Impala", "album": "Deadbeat", "movement": "0", "last_week": 8, "peak": 8, "weeks": 9, "metrics": {"spins": 2, "audience": 33677}, "weeks_at_1": 0}, {"rank": 9, "title": "So Easy (To Fall In Love)", "artist": "Olivia Dean", "album": "The Art of Loving", "movement": "0", "last_week": 9, "peak": 9, "weeks": 46, "metrics": {"spins": 3, "audience": 27983}, "weeks_at_1": 0}, {"rank": 10, "title": "Nicole Kidman", "artist": "ADÉLA", "album": "PRIMA", "movement": "↑", "last_week": 11, "peak": 10, "weeks": 12, "metrics": {"spins": 4, "audience": 27172}, "weeks_at_1": 0}, {"rank": 11, "title": "the cure", "artist": "Olivia Rodrigo", "album": "you seem pretty sad for a girl so in love", "movement": "↓", "last_week": 10, "peak": 10, "weeks": 17, "metrics": {"spins": 3, "audience": 26498}, "weeks_at_1": 0}, {"rank": 12, "title": "Coincidências", "artist": "Jão", "album": "Memórias Póstumas", "movement": "0", "last_week": 12, "peak": 10, "weeks": 5, "metrics": {"spins": 2, "audience": 24504}, "weeks_at_1": 0}, {"rank": 13, "title": "DANCE...", "artist": "Slayyyter", "album": "WOR$T GIRL IN AMERICA", "movement": "0", "last_week": 13, "peak": 4, "weeks": 32, "metrics": {"spins": 3, "audience": 23956}, "weeks_at_1": 0}, {"rank": 14, "title": "my way", "artist": "Olivia Rodrigo", "album": "you seem pretty sad for a girl so in love", "movement": "0", "last_week": 14, "peak": 3, "weeks": 29, "metrics": {"spins": 2, "audience": 22330}, "weeks_at_1": 0}, {"rank": 15, "title": "Snowman", "artist": "Sia", "album": "Everyday is Christmas", "movement": "↑", "last_week": 23, "peak": 13, "weeks": 34, "metrics": {"spins": 8, "audience": 22049}, "weeks_at_1": 0}, {"rank": 16, "title": "The Fate of Ophelia", "artist": "Taylor Swift", "album": "The Life of a Showgirl", "movement": "↓", "last_week": 15, "peak": 1, "weeks": 61, "metrics": {"spins": 1, "audience": 19578}, "weeks_at_1": 11}, {"rank": 17, "title": "Great Expectation", "artist": "Sienna Spiro", "album": "Visitor", "movement": "↓", "last_week": 16, "peak": 8, "weeks": 14, "metrics": {"spins": 1, "audience": 18877}, "weeks_at_1": 0}, {"rank": 18, "title": "Ain't In LA", "artist": "ADÉLA", "album": "Ain't In LA", "movement": "↓", "last_week": 17, "peak": 15, "weeks": 19, "metrics": {"spins": 2, "audience": 17874}, "weeks_at_1": 0}, {"rank": 19, "title": "CANNIBALISM!", "artist": "Slayyyter", "album": "WOR$T GIRL IN AMERICA", "movement": "0", "last_week": 19, "peak": 9, "weeks": 26, "metrics": {"spins": 2, "audience": 17776}, "weeks_at_1": 0}, {"rank": 20, "title": "GAS STATION", "artist": "Slayyyter", "album": "WOR$T GIRL IN AMERICA", "movement": "↓", "last_week": 18, "peak": 11, "weeks": 25, "metrics": {"spins": 2, "audience": 17728}, "weeks_at_1": 0}, {"rank": 21, "title": "F★CK F★REVER", "artist": "Michael Medrano", "album": "INTERNATIONAL MALE", "movement": "0", "last_week": 21, "peak": 20, "weeks": 20, "metrics": {"spins": 1, "audience": 15186}, "weeks_at_1": 0}, {"rank": 22, "title": "Pocketful of Sunshine", "artist": "Natasha Bedingfield", "album": "Pocketful of Sunshine", "movement": "0", "last_week": 22, "peak": 16, "weeks": 12, "metrics": {"spins": 1, "audience": 14907}, "weeks_at_1": 0}, {"rank": 23, "title": "Bass Persuades", "artist": "Miley Cyrus", "album": "Bass Persuades", "movement": "↑", "last_week": 24, "peak": 9, "weeks": 16, "metrics": {"spins": 0, "audience": 14210}, "weeks_at_1": 0}, {"rank": 24, "title": "Patient Zero", "artist": "Taylor Swift", "album": "The Life of a Showgirl", "movement": "↑", "last_week": 25, "peak": 13, "weeks": 14, "metrics": {"spins": 0, "audience": 13869}, "weeks_at_1": 0}, {"rank": 25, "title": "I'M THE MAN", "artist": "ADÉLA", "album": "PRIMA", "movement": "↑", "last_week": 27, "peak": 25, "weeks": 4, "metrics": {"spins": 2, "audience": 12548}, "weeks_at_1": 0}, {"rank": 26, "title": "Stop the Wedding!", "artist": "Ashe", "album": "The Girl of Your Dreams", "movement": "0", "last_week": 26, "peak": 24, "weeks": 7, "metrics": {"spins": 1, "audience": 12202}, "weeks_at_1": 0}, {"rank": 27, "title": "PINKY UP", "artist": "KATSEYE", "album": "Wild", "movement": "↑", "last_week": 28, "peak": 10, "weeks": 20, "metrics": {"spins": 1, "audience": 11138}, "weeks_at_1": 0}, {"rank": 28, "title": "Whisky Com Saudade (E aí, amor?) - Ao Vivo", "artist": "Simaria", "album": "Tô Bem, Vol. 1 (Ao Vivo)", "movement": "↑", "last_week": 31, "peak": 28, "weeks": 2, "metrics": {"spins": 3, "audience": 11045}, "weeks_at_1": 0}, {"rank": 29, "title": "Animal", "artist": "KATSEYE", "album": "Wild", "movement": "0", "last_week": 29, "peak": 13, "weeks": 19, "metrics": {"spins": 0, "audience": 9986}, "weeks_at_1": 0}, {"rank": 30, "title": "Telefone", "artist": "Luísa Sonza", "album": "BRUTAL PARAÍSO", "movement": "0", "last_week": 30, "peak": 23, "weeks": 12, "metrics": {"spins": 0, "audience": 8738}, "weeks_at_1": 0}, {"rank": 31, "title": "Tudo Isso", "artist": "Anitta", "album": "EQUILIBRIVM II", "movement": "↑", "last_week": 34, "peak": 31, "weeks": 16, "metrics": {"spins": 1, "audience": 8237}, "weeks_at_1": 0}, {"rank": 32, "title": "Fragile", "artist": "Madonna", "album": "CONFESSIONS II", "movement": "0", "last_week": 32, "peak": 12, "weeks": 25, "metrics": {"spins": 0, "audience": 8063}, "weeks_at_1": 0}, {"rank": 33, "title": "Crazy on You", "artist": "Heart", "album": "Dreamboat Annie", "movement": "0", "last_week": 33, "peak": 19, "weeks": 19, "metrics": {"spins": 0, "audience": 8059}, "weeks_at_1": 0}, {"rank": 34, "title": "BATE COXA", "artist": "PEDRO SAMPAIO & Mc Iguinho Ct & Gordinho Bolado & Mc Marsha", "album": "BATE COXA", "movement": "↑", "last_week": 39, "peak": 34, "weeks": 2, "metrics": {"spins": 2, "audience": 7872}, "weeks_at_1": 0}, {"rank": 35, "title": "Loud", "artist": "Olivia Dean", "album": "The Art of Loving", "movement": "0", "last_week": 35, "peak": 31, "weeks": 5, "metrics": {"spins": 1, "audience": 7812}, "weeks_at_1": 0}, {"rank": 36, "title": "On Wires", "artist": "Carly Rae Jepsen", "album": "Day and Night", "movement": "↑", "last_week": 37, "peak": 7, "weeks": 26, "metrics": {"spins": 0, "audience": 7163}, "weeks_at_1": 0}, {"rank": 37, "title": "Love Sensation", "artist": "Madonna", "album": "CONFESSIONS II", "movement": "↓", "last_week": 36, "peak": 6, "weeks": 26, "metrics": {"spins": 0, "audience": 7111}, "weeks_at_1": 0}, {"rank": 38, "title": "Debut", "artist": "KATSEYE", "album": "SIS (Soft Is Strong)", "movement": "↑", "last_week": 40, "peak": 38, "weeks": 3, "metrics": {"spins": 1, "audience": 7039}, "weeks_at_1": 0}, {"rank": 39, "title": "Blue Moon", "artist": "Zara Larsson", "album": "Midnight Sun", "movement": "↓", "last_week": 38, "peak": 33, "weeks": 8, "metrics": {"spins": 0, "audience": 6976}, "weeks_at_1": 0}, {"rank": 40, "title": "MORNING DEW (DONK)", "artist": "Beyoncé", "album": "B'Day", "movement": "NEW", "last_week": null, "peak": 40, "weeks": 1, "metrics": {"spins": 1, "audience": 6537}, "weeks_at_1": 0}]}]}
+{
+ "format_version": 1,
+ "chart": "radio-songs",
+ "title": "Radio Songs",
+ "year": 2027,
+ "weeks": [
+  {
+   "date": "2027-01-02",
+   "entries": [
+    {
+     "rank": 1,
+     "title": "hate that i made you love me",
+     "artist": "Ariana Grande",
+     "album": "petal",
+     "movement": "0",
+     "last_week": 1,
+     "peak": 1,
+     "weeks": 31,
+     "metrics": {
+      "spins": 6,
+      "audience": 92477
+     },
+     "weeks_at_1": 25
+    },
+    {
+     "rank": 2,
+     "title": "kiss me",
+     "artist": "Ariana Grande",
+     "album": "petal",
+     "movement": "0",
+     "last_week": 2,
+     "peak": 1,
+     "weeks": 22,
+     "metrics": {
+      "spins": 4,
+      "audience": 62691
+     },
+     "weeks_at_1": 2
+    },
+    {
+     "rank": 3,
+     "title": "Housewife",
+     "artist": "Tate McRae",
+     "album": "Housewife",
+     "movement": "0",
+     "last_week": 3,
+     "peak": 3,
+     "weeks": 11,
+     "metrics": {
+      "spins": 4,
+      "audience": 51502
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 4,
+     "title": "Aurora",
+     "artist": "Jão",
+     "album": "Memórias Póstumas",
+     "movement": "0",
+     "last_week": 4,
+     "peak": 4,
+     "weeks": 20,
+     "metrics": {
+      "spins": 3,
+      "audience": 49690
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 5,
+     "title": "petal",
+     "artist": "Ariana Grande",
+     "album": "petal",
+     "movement": "0",
+     "last_week": 5,
+     "peak": 2,
+     "weeks": 22,
+     "metrics": {
+      "spins": 2,
+      "audience": 47561
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 6,
+     "title": "stupid song",
+     "artist": "Olivia Rodrigo",
+     "album": "you seem pretty sad for a girl so in love",
+     "movement": "↑",
+     "last_week": 7,
+     "peak": 2,
+     "weeks": 29,
+     "metrics": {
+      "spins": 7,
+      "audience": 45332
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 7,
+     "title": "Catedral",
+     "artist": "Jão",
+     "album": "Memórias Póstumas",
+     "movement": "↓",
+     "last_week": 6,
+     "peak": 1,
+     "weeks": 23,
+     "metrics": {
+      "spins": 2,
+      "audience": 44088
+     },
+     "weeks_at_1": 4
+    },
+    {
+     "rank": 8,
+     "title": "Dracula (with JENNIE)",
+     "artist": "Tame Impala",
+     "album": "Deadbeat",
+     "movement": "0",
+     "last_week": 8,
+     "peak": 8,
+     "weeks": 9,
+     "metrics": {
+      "spins": 2,
+      "audience": 33677
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 9,
+     "title": "So Easy (To Fall In Love)",
+     "artist": "Olivia Dean",
+     "album": "The Art of Loving",
+     "movement": "0",
+     "last_week": 9,
+     "peak": 9,
+     "weeks": 46,
+     "metrics": {
+      "spins": 3,
+      "audience": 27983
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 10,
+     "title": "Nicole Kidman",
+     "artist": "ADÉLA",
+     "album": "PRIMA",
+     "movement": "↑",
+     "last_week": 11,
+     "peak": 10,
+     "weeks": 12,
+     "metrics": {
+      "spins": 4,
+      "audience": 27172
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 11,
+     "title": "the cure",
+     "artist": "Olivia Rodrigo",
+     "album": "you seem pretty sad for a girl so in love",
+     "movement": "↓",
+     "last_week": 10,
+     "peak": 10,
+     "weeks": 17,
+     "metrics": {
+      "spins": 3,
+      "audience": 26498
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 12,
+     "title": "Coincidências",
+     "artist": "Jão",
+     "album": "Memórias Póstumas",
+     "movement": "0",
+     "last_week": 12,
+     "peak": 10,
+     "weeks": 5,
+     "metrics": {
+      "spins": 2,
+      "audience": 24504
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 13,
+     "title": "DANCE...",
+     "artist": "Slayyyter",
+     "album": "WOR$T GIRL IN AMERICA",
+     "movement": "0",
+     "last_week": 13,
+     "peak": 4,
+     "weeks": 32,
+     "metrics": {
+      "spins": 3,
+      "audience": 23956
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 14,
+     "title": "my way",
+     "artist": "Olivia Rodrigo",
+     "album": "you seem pretty sad for a girl so in love",
+     "movement": "0",
+     "last_week": 14,
+     "peak": 3,
+     "weeks": 29,
+     "metrics": {
+      "spins": 2,
+      "audience": 22330
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 15,
+     "title": "Snowman",
+     "artist": "Sia",
+     "album": "Everyday is Christmas",
+     "movement": "↑",
+     "last_week": 23,
+     "peak": 13,
+     "weeks": 34,
+     "metrics": {
+      "spins": 8,
+      "audience": 22049
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 16,
+     "title": "The Fate of Ophelia",
+     "artist": "Taylor Swift",
+     "album": "The Life of a Showgirl",
+     "movement": "↓",
+     "last_week": 15,
+     "peak": 1,
+     "weeks": 61,
+     "metrics": {
+      "spins": 1,
+      "audience": 19578
+     },
+     "weeks_at_1": 11
+    },
+    {
+     "rank": 17,
+     "title": "Great Expectation",
+     "artist": "Sienna Spiro",
+     "album": "Visitor",
+     "movement": "↓",
+     "last_week": 16,
+     "peak": 8,
+     "weeks": 14,
+     "metrics": {
+      "spins": 1,
+      "audience": 18877
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 18,
+     "title": "Ain't In LA",
+     "artist": "ADÉLA",
+     "album": "Ain't In LA",
+     "movement": "↓",
+     "last_week": 17,
+     "peak": 15,
+     "weeks": 19,
+     "metrics": {
+      "spins": 2,
+      "audience": 17874
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 19,
+     "title": "CANNIBALISM!",
+     "artist": "Slayyyter",
+     "album": "WOR$T GIRL IN AMERICA",
+     "movement": "0",
+     "last_week": 19,
+     "peak": 9,
+     "weeks": 26,
+     "metrics": {
+      "spins": 2,
+      "audience": 17776
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 20,
+     "title": "GAS STATION",
+     "artist": "Slayyyter",
+     "album": "WOR$T GIRL IN AMERICA",
+     "movement": "↓",
+     "last_week": 18,
+     "peak": 11,
+     "weeks": 25,
+     "metrics": {
+      "spins": 2,
+      "audience": 17728
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 21,
+     "title": "F★CK F★REVER",
+     "artist": "Michael Medrano",
+     "album": "INTERNATIONAL MALE",
+     "movement": "0",
+     "last_week": 21,
+     "peak": 20,
+     "weeks": 20,
+     "metrics": {
+      "spins": 1,
+      "audience": 15186
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 22,
+     "title": "Pocketful of Sunshine",
+     "artist": "Natasha Bedingfield",
+     "album": "Pocketful of Sunshine",
+     "movement": "0",
+     "last_week": 22,
+     "peak": 16,
+     "weeks": 12,
+     "metrics": {
+      "spins": 1,
+      "audience": 14907
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 23,
+     "title": "Bass Persuades",
+     "artist": "Miley Cyrus",
+     "album": "Bass Persuades",
+     "movement": "↑",
+     "last_week": 24,
+     "peak": 9,
+     "weeks": 16,
+     "metrics": {
+      "spins": 0,
+      "audience": 14210
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 24,
+     "title": "Patient Zero",
+     "artist": "Taylor Swift",
+     "album": "The Life of a Showgirl",
+     "movement": "↑",
+     "last_week": 25,
+     "peak": 13,
+     "weeks": 14,
+     "metrics": {
+      "spins": 0,
+      "audience": 13869
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 25,
+     "title": "I'M THE MAN",
+     "artist": "ADÉLA",
+     "album": "PRIMA",
+     "movement": "↑",
+     "last_week": 27,
+     "peak": 25,
+     "weeks": 4,
+     "metrics": {
+      "spins": 2,
+      "audience": 12548
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 26,
+     "title": "Stop the Wedding!",
+     "artist": "Ashe",
+     "album": "The Girl of Your Dreams",
+     "movement": "0",
+     "last_week": 26,
+     "peak": 24,
+     "weeks": 7,
+     "metrics": {
+      "spins": 1,
+      "audience": 12202
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 27,
+     "title": "PINKY UP",
+     "artist": "KATSEYE",
+     "album": "Wild",
+     "movement": "↑",
+     "last_week": 28,
+     "peak": 10,
+     "weeks": 20,
+     "metrics": {
+      "spins": 1,
+      "audience": 11138
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 28,
+     "title": "Whisky Com Saudade (E aí, amor?) - Ao Vivo",
+     "artist": "Simaria",
+     "album": "Tô Bem, Vol. 1 (Ao Vivo)",
+     "movement": "↑",
+     "last_week": 31,
+     "peak": 28,
+     "weeks": 2,
+     "metrics": {
+      "spins": 3,
+      "audience": 11045
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 29,
+     "title": "Animal",
+     "artist": "KATSEYE",
+     "album": "Wild",
+     "movement": "0",
+     "last_week": 29,
+     "peak": 13,
+     "weeks": 19,
+     "metrics": {
+      "spins": 0,
+      "audience": 9986
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 30,
+     "title": "Telefone",
+     "artist": "Luísa Sonza",
+     "album": "BRUTAL PARAÍSO",
+     "movement": "0",
+     "last_week": 30,
+     "peak": 23,
+     "weeks": 12,
+     "metrics": {
+      "spins": 0,
+      "audience": 8738
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 31,
+     "title": "Tudo Isso",
+     "artist": "Anitta",
+     "album": "EQUILIBRIVM II",
+     "movement": "↑",
+     "last_week": 34,
+     "peak": 31,
+     "weeks": 16,
+     "metrics": {
+      "spins": 1,
+      "audience": 8237
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 32,
+     "title": "Fragile",
+     "artist": "Madonna",
+     "album": "CONFESSIONS II",
+     "movement": "0",
+     "last_week": 32,
+     "peak": 12,
+     "weeks": 25,
+     "metrics": {
+      "spins": 0,
+      "audience": 8063
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 33,
+     "title": "Crazy on You",
+     "artist": "Heart",
+     "album": "Dreamboat Annie",
+     "movement": "0",
+     "last_week": 33,
+     "peak": 19,
+     "weeks": 19,
+     "metrics": {
+      "spins": 0,
+      "audience": 8059
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 34,
+     "title": "BATE COXA",
+     "artist": "PEDRO SAMPAIO & Mc Iguinho Ct & Gordinho Bolado & Mc Marsha",
+     "album": "BATE COXA",
+     "movement": "↑",
+     "last_week": 39,
+     "peak": 34,
+     "weeks": 2,
+     "metrics": {
+      "spins": 2,
+      "audience": 7872
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 35,
+     "title": "Loud",
+     "artist": "Olivia Dean",
+     "album": "The Art of Loving",
+     "movement": "0",
+     "last_week": 35,
+     "peak": 31,
+     "weeks": 5,
+     "metrics": {
+      "spins": 1,
+      "audience": 7812
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 36,
+     "title": "On Wires",
+     "artist": "Carly Rae Jepsen",
+     "album": "Day and Night",
+     "movement": "↑",
+     "last_week": 37,
+     "peak": 7,
+     "weeks": 26,
+     "metrics": {
+      "spins": 0,
+      "audience": 7163
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 37,
+     "title": "Love Sensation",
+     "artist": "Madonna",
+     "album": "CONFESSIONS II",
+     "movement": "↓",
+     "last_week": 36,
+     "peak": 6,
+     "weeks": 26,
+     "metrics": {
+      "spins": 0,
+      "audience": 7111
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 38,
+     "title": "Debut",
+     "artist": "KATSEYE",
+     "album": "SIS (Soft Is Strong)",
+     "movement": "↑",
+     "last_week": 40,
+     "peak": 38,
+     "weeks": 3,
+     "metrics": {
+      "spins": 1,
+      "audience": 7039
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 39,
+     "title": "Blue Moon",
+     "artist": "Zara Larsson",
+     "album": "Midnight Sun",
+     "movement": "↓",
+     "last_week": 38,
+     "peak": 33,
+     "weeks": 8,
+     "metrics": {
+      "spins": 0,
+      "audience": 6976
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 40,
+     "title": "MORNING DEW (DONK)",
+     "artist": "Beyoncé",
+     "album": "B'Day",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 40,
+     "weeks": 1,
+     "metrics": {
+      "spins": 1,
+      "audience": 6537
+     },
+     "weeks_at_1": 0
+    }
+   ]
+  }
+ ]
+}

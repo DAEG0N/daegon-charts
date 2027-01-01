@@ -955,9 +955,58 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Pussy Palace",
-      "artist": "Lily Allen",
-      "album": "West End Girl",
+      "track": "A Couple Minutes",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Baby Steps",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Close Up",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Estranho Jeito de Amar",
+      "artist": "Sandy e Junior",
+      "album": "Sandy & Junior 2006",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Lady Lady",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Loud",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Man I Need",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Nice To Each Other",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -969,37 +1018,23 @@
     },
     {
       "kind": "unknown_release",
-      "track": "GOD DREAM",
-      "artist": "Forrest Frank",
-      "album": "THE JESUS GENERATION",
+      "track": "Something Inbetween",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "SOMEBODY TOLD SOMEBODY (feat. Jonathan Pokluda)",
-      "artist": "Forrest Frank",
-      "album": "THE JESUS GENERATION",
+      "track": "The Art of Loving (Intro)",
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "PQC",
-      "artist": "daine",
-      "album": "In Endless Awe & Agony",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Chauffeur",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "My Sisters and Me",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
+      "track": "Pussy Palace",
+      "artist": "Lily Allen",
+      "album": "West End Girl",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1011,56 +1046,7 @@
     },
     {
       "kind": "unknown_release",
-      "track": "I Am Your Season",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "You Went Away Too Long",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Didn’t Mean Much To Me",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Laughter and Tears",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "I Just Don't Want You (To Say Goodbye)",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "If I Let You",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Monster",
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "If You Want Me",
+      "track": "Chauffeur",
       "artist": "The Womack Sisters",
       "album": "The Womack Sisters",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1074,23 +1060,30 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Whisky Com Saudade (E aí, amor?) - Ao Vivo",
-      "artist": "Simaria",
-      "album": "Tô Bem, Vol. 1 (Ao Vivo)",
+      "track": "Didn’t Mean Much To Me",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Tô Bem - Ao Vivo",
-      "artist": "Simaria",
-      "album": "Tô Bem, Vol. 1 (Ao Vivo)",
+      "track": "GOD DREAM",
+      "artist": "Forrest Frank",
+      "album": "THE JESUS GENERATION",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Pain",
-      "artist": "PinkPantheress",
-      "album": "to hell with it",
+      "track": "I Am Your Season",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "I Just Don't Want You (To Say Goodbye)",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1102,7 +1095,91 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Tennis",
+      "track": "If I Let You",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "If You Want Me",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Laughter and Tears",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Monster",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "My Sisters and Me",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "PQC",
+      "artist": "daine",
+      "album": "In Endless Awe & Agony",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Pain",
+      "artist": "PinkPantheress",
+      "album": "to hell with it",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "SOMEBODY TOLD SOMEBODY (feat. Jonathan Pokluda)",
+      "artist": "Forrest Frank",
+      "album": "THE JESUS GENERATION",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Tô Bem - Ao Vivo",
+      "artist": "Simaria",
+      "album": "Tô Bem, Vol. 1 (Ao Vivo)",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Whisky Com Saudade (E aí, amor?) - Ao Vivo",
+      "artist": "Simaria",
+      "album": "Tô Bem, Vol. 1 (Ao Vivo)",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "You Went Away Too Long",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Big Shot",
+      "artist": "Patrick Cowley",
+      "album": "Afternooners",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Ruminating",
       "artist": "Lily Allen",
       "album": "West End Girl",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1116,13 +1193,6 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Ruminating",
-      "artist": "Lily Allen",
-      "album": "West End Girl",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
       "track": "Snowman",
       "artist": "Sia",
       "album": "Everyday Is Christmas",
@@ -1130,21 +1200,14 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Big Shot",
-      "artist": "Patrick Cowley",
-      "album": "Afternooners",
+      "track": "Tennis",
+      "artist": "Lily Allen",
+      "album": "West End Girl",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Ode To My Family - 2025 Remastered",
-      "artist": "The Cranberries",
-      "album": "No Need To Argue (2025 Remastered)",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Put Me Down - Remastered 2026",
+      "track": "Dreams - Remastered 2026",
       "artist": "The Cranberries",
       "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1158,21 +1221,14 @@
     },
     {
       "kind": "unknown_release",
+      "track": "I Still Do - Remastered 2026",
+      "artist": "The Cranberries",
+      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
       "track": "I Will Always - Remastered 2026",
-      "artist": "The Cranberries",
-      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Still Can't... - Remastered 2026",
-      "artist": "The Cranberries",
-      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Wanted - Remastered 2026",
       "artist": "The Cranberries",
       "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1193,14 +1249,28 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Waltzing Back - Remastered 2026",
+      "track": "Ode To My Family - 2025 Remastered",
+      "artist": "The Cranberries",
+      "album": "No Need To Argue (2025 Remastered)",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Pretty - Remastered 2026",
       "artist": "The Cranberries",
       "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Pretty - Remastered 2026",
+      "track": "Put Me Down - Remastered 2026",
+      "artist": "The Cranberries",
+      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Still Can't... - Remastered 2026",
       "artist": "The Cranberries",
       "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1214,16 +1284,23 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Dreams - Remastered 2026",
+      "track": "Waltzing Back - Remastered 2026",
       "artist": "The Cranberries",
       "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "I Still Do - Remastered 2026",
+      "track": "Wanted - Remastered 2026",
       "artist": "The Cranberries",
       "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "A Casa Mais Solitária da Rua - Ao Vivo",
+      "artist": "Simaria",
+      "album": "Tô Bem, Vol. 1 (Ao Vivo)",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1242,16 +1319,9 @@
     },
     {
       "kind": "unknown_release",
-      "track": "A Casa Mais Solitária da Rua - Ao Vivo",
-      "artist": "Simaria",
-      "album": "Tô Bem, Vol. 1 (Ao Vivo)",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Vida Loka, Pt. 2",
-      "artist": "Racionais MC's",
-      "album": "Nada Como um Dia Após o Outro Dia, Vol. 1 & 2",
+      "track": "Gênio",
+      "artist": "Vanessa Lopes",
+      "album": "NASCENTE",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1277,9 +1347,9 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Gênio",
-      "artist": "Vanessa Lopes",
-      "album": "NASCENTE",
+      "track": "Vida Loka, Pt. 2",
+      "artist": "Racionais MC's",
+      "album": "Nada Como um Dia Após o Outro Dia, Vol. 1 & 2",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1291,42 +1361,7 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Loud",
-      "artist": "Olivia Dean",
-      "album": "The Art of Loving",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Dia Azul",
-      "artist": "Pedro Mizutani",
-      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Presente",
-      "artist": "Pedro Mizutani",
-      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
       "track": "Autent: Eterno Retorno",
-      "artist": "Pedro Mizutani",
-      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "SIM!",
-      "artist": "Pedro Mizutani",
-      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Queria Ter Nove",
       "artist": "Pedro Mizutani",
       "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1340,7 +1375,7 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Puer Aeternus (19)",
+      "track": "Dia Azul",
       "artist": "Pedro Mizutani",
       "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1357,6 +1392,55 @@
       "track": "Intro",
       "artist": "Pedro Mizutani",
       "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Presente",
+      "artist": "Pedro Mizutani",
+      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Puer Aeternus (19)",
+      "artist": "Pedro Mizutani",
+      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Queria Ter Nove",
+      "artist": "Pedro Mizutani",
+      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "SIM!",
+      "artist": "Pedro Mizutani",
+      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Dreaming",
+      "artist": "Meter",
+      "album": "Testing My Patience",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Headlock",
+      "artist": "Meter",
+      "album": "Testing My Patience",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Interlude",
+      "artist": "Meter",
+      "album": "Testing My Patience",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1382,20 +1466,6 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Watch Me Bleed",
-      "artist": "Meter",
-      "album": "Testing My Patience",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Interlude",
-      "artist": "Meter",
-      "album": "Testing My Patience",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
       "track": "Waiting in Darkness",
       "artist": "Meter",
       "album": "Testing My Patience",
@@ -1403,16 +1473,16 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Dreaming",
+      "track": "Watch Me Bleed",
       "artist": "Meter",
       "album": "Testing My Patience",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Headlock",
-      "artist": "Meter",
-      "album": "Testing My Patience",
+      "track": "Eu Quero Me Entregar pra Você",
+      "artist": "Jovuk",
+      "album": "Contraditório",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1424,7 +1494,7 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Eu Quero Me Entregar pra Você",
+      "track": "Tô Pronto pra Ser Sua Nova Obsessão",
       "artist": "Jovuk",
       "album": "Contraditório",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1438,21 +1508,14 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Tô Pronto pra Ser Sua Nova Obsessão",
-      "artist": "Jovuk",
-      "album": "Contraditório",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Together Forever",
+      "track": "Never Gonna Give You Up",
       "artist": "Rick Astley",
       "album": "Whenever You Need Somebody",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Never Gonna Give You Up",
+      "track": "Together Forever",
       "artist": "Rick Astley",
       "album": "Whenever You Need Somebody",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1480,56 +1543,7 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Santa's Coming for Us",
-      "artist": "Sia",
-      "album": "Everyday Is Christmas",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "what’s wrong with me",
-      "artist": "Olivia Rodrigo & Robert Smith",
-      "album": "you seem pretty sad for a girl so in love",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Ho Ho Ho",
-      "artist": "Sia",
-      "album": "Everyday Is Christmas",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Danger",
-      "artist": "Nia Archives",
-      "album": "Emotional Junglist",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "expectations",
-      "artist": "Olivia Rodrigo & Chappell Roan",
-      "album": "you seem pretty sad for a girl so in love",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
       "track": "Candy Cane Lane",
-      "artist": "Sia",
-      "album": "Everyday Is Christmas",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Puppies Are Forever",
-      "artist": "Sia",
-      "album": "Everyday Is Christmas",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Snowflake",
       "artist": "Sia",
       "album": "Everyday Is Christmas",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1543,14 +1557,42 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Sunshine",
+      "track": "Danger",
+      "artist": "Nia Archives",
+      "album": "Emotional Junglist",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Ho Ho Ho",
       "artist": "Sia",
       "album": "Everyday Is Christmas",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Underneath the Mistletoe",
+      "track": "Puppies Are Forever",
+      "artist": "Sia",
+      "album": "Everyday Is Christmas",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Santa's Coming for Us",
+      "artist": "Sia",
+      "album": "Everyday Is Christmas",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Snowflake",
+      "artist": "Sia",
+      "album": "Everyday Is Christmas",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Sunshine",
       "artist": "Sia",
       "album": "Everyday Is Christmas",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1564,16 +1606,23 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Why Do You Treat Me This Way?",
-      "artist": "Shakin' Stevens",
-      "album": "The Bop Won't Stop",
+      "track": "Sinkin' Soon",
+      "artist": "Norah Jones",
+      "album": "Not Too Late",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Sinkin' Soon",
-      "artist": "Norah Jones",
-      "album": "Not Too Late",
+      "track": "Underneath the Mistletoe",
+      "artist": "Sia",
+      "album": "Everyday Is Christmas",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Why Do You Treat Me This Way?",
+      "artist": "Shakin' Stevens",
+      "album": "The Bop Won't Stop",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1585,16 +1634,9 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Steal the Show",
-      "artist": "Lauv",
-      "album": "Elemental (Original Motion Picture Soundtrack)",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "I'm Only Sleeping - Remastered 2009",
-      "artist": "The Beatles",
-      "album": "Revolver (Remastered 2009)",
+      "track": "9",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1606,6 +1648,34 @@
     },
     {
       "kind": "unknown_release",
+      "track": "Head Over Heels",
+      "artist": "The Go-Go's",
+      "album": "Talk Show",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "I'm Only Sleeping - Remastered 2009",
+      "artist": "The Beatles",
+      "album": "Revolver (Remastered 2009)",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Kink (Anything)",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Steal the Show",
+      "artist": "Lauv",
+      "album": "Elemental (Original Motion Picture Soundtrack)",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
       "track": "Taxman - Remastered 2009",
       "artist": "The Beatles",
       "album": "Revolver (Remastered 2009)",
@@ -1613,14 +1683,7 @@
     },
     {
       "kind": "unknown_release",
-      "track": "turn the lights ooon",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Kink (Anything)",
+      "track": "UNI",
       "artist": "Doja Cat",
       "album": "GIRLJUNK MIXTAPE",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1634,37 +1697,9 @@
     },
     {
       "kind": "unknown_release",
-      "track": "UNI",
+      "track": "turn the lights ooon",
       "artist": "Doja Cat",
       "album": "GIRLJUNK MIXTAPE",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "9",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Head Over Heels",
-      "artist": "The Go-Go's",
-      "album": "Talk Show",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Walk Like an Egyptian",
-      "artist": "The Bangles",
-      "album": "Different Light",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Walking Down Your Street",
-      "artist": "The Bangles",
-      "album": "Different Light",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1683,16 +1718,30 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Round and Round",
-      "artist": "Sia",
-      "album": "Everyday Is Christmas",
+      "track": "Walk Like an Egyptian",
+      "artist": "The Bangles",
+      "album": "Different Light",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "The Pillar of Souls",
-      "artist": "Sufjan Stevens",
-      "album": "A Beginner's Mind",
+      "track": "Walking Down Your Street",
+      "artist": "The Bangles",
+      "album": "Different Light",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "1932 (C.P.)",
+      "artist": "Pullovers",
+      "album": "Tudo que eu sempre sonhei",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "A Mistake",
+      "artist": "Fiona Apple",
+      "album": "When the Pawn...",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1704,16 +1753,9 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Lady Macbeth In Chains",
-      "artist": "Sufjan Stevens",
-      "album": "A Beginner's Mind",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Reach Out",
-      "artist": "Sufjan Stevens",
-      "album": "A Beginner's Mind",
+      "track": "BbY WOW",
+      "artist": "KAROL G",
+      "album": "NO ME ARREPIENTO DE SENTIR TANTO",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1732,16 +1774,16 @@
     },
     {
       "kind": "unknown_release",
-      "track": "chrome hearts (feat. Sully10x)",
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
+      "track": "Lady Macbeth In Chains",
+      "artist": "Sufjan Stevens",
+      "album": "A Beginner's Mind",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "BbY WOW",
-      "artist": "KAROL G",
-      "album": "NO ME ARREPIENTO DE SENTIR TANTO",
+      "track": "Limp",
+      "artist": "Fiona Apple",
+      "album": "When the Pawn...",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1753,14 +1795,14 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Marinês",
-      "artist": "Pullovers",
-      "album": "Tudo que eu sempre sonhei",
+      "track": "Love Ridden",
+      "artist": "Fiona Apple",
+      "album": "When the Pawn...",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "1932 (C.P.)",
+      "track": "Marinês",
       "artist": "Pullovers",
       "album": "Tudo que eu sempre sonhei",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1774,7 +1816,7 @@
     },
     {
       "kind": "unknown_release",
-      "track": "A Mistake",
+      "track": "On the Bound",
       "artist": "Fiona Apple",
       "album": "When the Pawn...",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1788,16 +1830,23 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Love Ridden",
-      "artist": "Fiona Apple",
-      "album": "When the Pawn...",
+      "track": "Reach Out",
+      "artist": "Sufjan Stevens",
+      "album": "A Beginner's Mind",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Limp",
-      "artist": "Fiona Apple",
-      "album": "When the Pawn...",
+      "track": "Round and Round",
+      "artist": "Sia",
+      "album": "Everyday Is Christmas",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "The Pillar of Souls",
+      "artist": "Sufjan Stevens",
+      "album": "A Beginner's Mind",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1809,16 +1858,9 @@
     },
     {
       "kind": "unknown_release",
-      "track": "On the Bound",
-      "artist": "Fiona Apple",
-      "album": "When the Pawn...",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "O Sol Nascera",
-      "artist": "Nara Leão",
-      "album": "Nara",
+      "track": "chrome hearts (feat. Sully10x)",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1830,9 +1872,23 @@
     },
     {
       "kind": "unknown_release",
-      "track": "O Morro (Feio Nao E Bonito)",
+      "track": "Consolação",
       "artist": "Nara Leão",
       "album": "Nara",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Corcovado",
+      "artist": "Nara Leão",
+      "album": "Nara Dez Anos Depois",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Demais",
+      "artist": "Nara Leão",
+      "album": "Nara Dez Anos Depois",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1840,6 +1896,27 @@
       "track": "Diz Que Fui Por Ai",
       "artist": "Nara Leão",
       "album": "Nara",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Este Seu Olhar",
+      "artist": "Nara Leão",
+      "album": "Nara Dez Anos Depois",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Garota De Ipanema",
+      "artist": "Nara Leão",
+      "album": "Nara Dez Anos Depois",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Insensatez",
+      "artist": "Nara Leão",
+      "album": "Nara Dez Anos Depois",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1858,21 +1935,21 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Consolação",
+      "track": "O Morro (Feio Nao E Bonito)",
       "artist": "Nara Leão",
       "album": "Nara",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Garota De Ipanema",
+      "track": "O Sol Nascera",
       "artist": "Nara Leão",
-      "album": "Nara Dez Anos Depois",
+      "album": "Nara",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
       "kind": "unknown_release",
-      "track": "Corcovado",
+      "track": "Outra Vez",
       "artist": "Nara Leão",
       "album": "Nara Dez Anos Depois",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
@@ -1893,34 +1970,6 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Insensatez",
-      "artist": "Nara Leão",
-      "album": "Nara Dez Anos Depois",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Demais",
-      "artist": "Nara Leão",
-      "album": "Nara Dez Anos Depois",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Outra Vez",
-      "artist": "Nara Leão",
-      "album": "Nara Dez Anos Depois",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Este Seu Olhar",
-      "artist": "Nara Leão",
-      "album": "Nara Dez Anos Depois",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
       "track": "Smile Away - Remastered 2012",
       "artist": "Paul McCartney",
       "album": "Ram (Archive Collection)",
@@ -1935,23 +1984,16 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Lucky Star",
-      "artist": "Madonna",
-      "album": "Celebration",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": "Nice To Each Other",
-      "artist": "Olivia Dean",
-      "album": "The Art of Loving",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
       "track": "Adeus Ano Velho, Feliz Ano Novo",
       "artist": "Os 3 Xirus",
       "album": "Feliz Natal, Stille Nacht",
+      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": "Lucky Star",
+      "artist": "Madonna",
+      "album": "Celebration",
       "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
     },
     {
@@ -1964,8 +2006,43 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Olivia Rodrigo & Robert Smith",
-      "album": "you seem pretty sad for a girl so in love",
+      "artist": "The Bangles",
+      "album": "Different Light",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Go-Go's",
+      "album": "Club Zero",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Jovuk",
+      "album": "Contraditório",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Solange",
+      "album": "Losing You",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release_type",
+      "track": null,
+      "artist": "Racionais MC's",
+      "album": "Nada Como um Dia Após o Outro Dia, Vol. 1 & 2",
+      "detail": "release type unknown; counted as album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -1978,13 +2055,6 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "KT Tunstall",
-      "album": "Eye to the Telescope",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
       "artist": "Justin Bieber",
       "album": "YUKON",
       "detail": "charting album not in registry; confirm type and release date"
@@ -1992,36 +2062,57 @@
     {
       "kind": "unknown_release",
       "track": null,
+      "artist": "Calcinha Preta",
+      "album": "Atemporal (ao vivo em salvador)",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Go-Go's",
+      "album": "Talk Show",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Nara Leão",
+      "album": "Nara",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
       "artist": "The Cranberries",
-      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+      "album": "No Need To Argue (2025 Remastered)",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Vanessa Lopes",
-      "album": "NASCENTE",
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Ariana Grande",
-      "album": "hate that i made you love me (Live from the Eternal Sunshine Tour)",
+      "artist": "Patrick Cowley",
+      "album": "Afternooners",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Showing Teeth",
-      "album": "A Fate Worse Than Loneliness",
+      "artist": "Norah Jones",
+      "album": "Not Too Late",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Lily Allen",
-      "album": "West End Girl",
+      "artist": "Forrest Frank",
+      "album": "THE JESUS GENERATION",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -2039,10 +2130,24 @@
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
+      "kind": "unknown_release_type",
+      "track": null,
+      "artist": "Sia",
+      "album": "Everyday is Christmas",
+      "detail": "release type unknown; counted as album"
+    },
+    {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Hugo & Guilherme",
-      "album": "Flash (Minha Mente) 💠",
+      "artist": "The Beatles",
+      "album": "Revolver (Remastered 2009)",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Nara Leão",
+      "album": "Nara Dez Anos Depois",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -2055,6 +2160,90 @@
     {
       "kind": "unknown_release",
       "track": null,
+      "artist": "KAROL G",
+      "album": "NO ME ARREPIENTO DE SENTIR TANTO",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Os 3 Xirus",
+      "album": "Feliz Natal, Stille Nacht",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Amanda Sarmento",
+      "album": "ECLIPSE",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "IZA",
+      "album": "ZAZA",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release_type",
+      "track": null,
+      "artist": "Paul McCartney",
+      "album": "Ram (Archive Collection)",
+      "detail": "release type unknown; counted as album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Cranberries",
+      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "KATSEYE",
+      "album": "Wild",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Rick Astley",
+      "album": "Whenever You Need Somebody",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Meter",
+      "album": "Testing My Patience",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Vanessa Lopes",
+      "album": "NASCENTE",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Heart",
+      "album": "Dreamboat Annie",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
       "artist": "Calcinha Preta",
       "album": "Mágica, Vol. 12",
       "detail": "charting album not in registry; confirm type and release date"
@@ -2062,15 +2251,57 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Lauv",
-      "album": "Elemental (Original Motion Picture Soundtrack)",
+      "artist": "Pedro Mizutani",
+      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Jadsa",
-      "album": "big buraco",
+      "artist": "Ciara",
+      "album": "Goodies",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Shakin' Stevens",
+      "album": "The Bop Won't Stop",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "PinkPantheress",
+      "album": "to hell with it",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Belinda Carlisle",
+      "album": "Heaven on Earth",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Nia Archives",
+      "album": "Emotional Junglist",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "KT Tunstall",
+      "album": "Eye to the Telescope",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Simaria",
+      "album": "Tô Bem, Vol. 1 (Ao Vivo)",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -2090,197 +2321,8 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Nia Archives",
-      "album": "Emotional Junglist",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Olivia Rodrigo & Chappell Roan",
-      "album": "you seem pretty sad for a girl so in love",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Nara Leão",
-      "album": "Nara",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Pedro Mizutani",
-      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Sienna Spiro",
-      "album": "The End Of The World (From “Avengers: Doomsday”)",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Os 3 Xirus",
-      "album": "Feliz Natal, Stille Nacht",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Bangles",
-      "album": "Different Light",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Shakin' Stevens",
-      "album": "All You Need Is Greed",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "KATSEYE",
-      "album": "Wild",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Patrick Cowley",
-      "album": "Afternooners",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "PinkPantheress",
-      "album": "to hell with it",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Go-Go's",
-      "album": "Talk Show",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "IZA",
-      "album": "ZAZA",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Go-Go's",
-      "album": "Club Zero",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Olivia Dean",
-      "album": "The Art of Loving",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Meter",
-      "album": "Testing My Patience",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release_type",
-      "track": null,
-      "artist": "Paul McCartney",
-      "album": "Ram (Archive Collection)",
-      "detail": "release type unknown; counted as album"
-    },
-    {
-      "kind": "unknown_release_type",
-      "track": null,
-      "artist": "Sia",
-      "album": "Everyday is Christmas",
-      "detail": "release type unknown; counted as album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Amanda Sarmento",
-      "album": "ECLIPSE",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Calcinha Preta",
-      "album": "Atemporal (ao vivo em salvador)",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Pabllo Vittar",
-      "album": "VOLTA LOGO",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release_type",
-      "track": null,
-      "artist": "Racionais MC's",
-      "album": "Nada Como um Dia Após o Outro Dia, Vol. 1 & 2",
-      "detail": "release type unknown; counted as album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "KAROL G",
-      "album": "NO ME ARREPIENTO DE SENTIR TANTO",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Belinda Carlisle",
-      "album": "Heaven on Earth",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Simaria",
-      "album": "Tô Bem, Vol. 1 (Ao Vivo)",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Beatles",
-      "album": "Revolver (Remastered 2009)",
+      "artist": "Jadsa",
+      "album": "big buraco",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -2293,78 +2335,22 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Jovuk",
-      "album": "Contraditório",
+      "artist": "Lauv",
+      "album": "Elemental (Original Motion Picture Soundtrack)",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Rick Astley",
-      "album": "Whenever You Need Somebody",
+      "artist": "Showing Teeth",
+      "album": "A Fate Worse Than Loneliness",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "The Bangles",
-      "album": "Everything I wanted",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Shakin' Stevens",
-      "album": "The Bop Won't Stop",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Nara Leão",
-      "album": "Nara Dez Anos Depois",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Forrest Frank",
-      "album": "THE JESUS GENERATION",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Solange",
-      "album": "Losing You",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Cranberries",
-      "album": "No Need To Argue (2025 Remastered)",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Ciara",
-      "album": "Goodies",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Norah Jones",
-      "album": "Not Too Late",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Heart",
-      "album": "Dreamboat Annie",
+      "artist": "Lily Allen",
+      "album": "West End Girl",
       "detail": "charting album not in registry; confirm type and release date"
     }
   ]

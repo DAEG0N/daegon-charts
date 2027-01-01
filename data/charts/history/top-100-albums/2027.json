@@ -1,1 +1,1851 @@
-{"format_version": 1, "chart": "top-100-albums", "title": "Top 100 Albums", "year": 2027, "weeks": [{"date": "2027-01-02", "entries": [{"rank": 1, "title": "WOR$T GIRL IN AMERICA", "artist": "Slayyyter", "movement": "↑", "last_week": 2, "peak": 1, "weeks": 40, "metrics": {"sales": 33000, "streams": 151000}, "units": 108500.0, "totals": {"units": 1856000}, "certification": "💿", "weeks_at_1": 4}, {"rank": 2, "title": "you seem pretty sad for a girl so in love", "artist": "Olivia Rodrigo", "movement": "↓", "last_week": 1, "peak": 1, "weeks": 29, "metrics": {"sales": 3000, "streams": 117000}, "units": 61500.0, "totals": {"units": 2188000}, "certification": "💿💿", "weeks_at_1": 5}, {"rank": 3, "title": "petal", "artist": "Ariana Grande", "movement": "↑", "last_week": 4, "peak": 1, "weeks": 22, "metrics": {"sales": 19000, "streams": 68000}, "units": 53000.0, "totals": {"units": 4730000}, "certification": "💿💿💿💿", "weeks_at_1": 14}, {"rank": 4, "title": "Beauty and the Beat", "artist": "The Go-Go's", "movement": "RE", "last_week": null, "peak": 4, "weeks": 3, "metrics": {"sales": 34000, "streams": 34000}, "units": 51000.0, "totals": {"units": 64500}, "weeks_at_1": 0}, {"rank": 5, "title": "Everyday Is Christmas", "artist": "Sia", "movement": "↓", "last_week": 3, "peak": 2, "weeks": 51, "metrics": {"sales": 15000, "streams": 72000}, "units": 51000.0, "totals": {"units": 647000}, "certification": "💿", "weeks_at_1": 0}, {"rank": 6, "title": "Memórias Póstumas", "artist": "Jão", "movement": "0", "last_week": 6, "peak": 1, "weeks": 23, "metrics": {"sales": 6000, "streams": 63000}, "units": 37500.0, "totals": {"units": 3073000}, "certification": "💿💿💿", "weeks_at_1": 1}, {"rank": 7, "title": "Christmas & Chill", "artist": "Ariana Grande", "movement": "0", "last_week": 7, "peak": 2, "weeks": 135, "metrics": {"sales": 12000, "streams": 36000}, "units": 30000.0, "totals": {"units": 3200500}, "certification": "💿💿💿", "weeks_at_1": 0}, {"rank": 8, "title": "Elemental (Original Motion Picture Soundtrack)", "artist": "Lauv", "movement": "NEW", "last_week": null, "peak": 8, "weeks": 1, "metrics": {"sales": 19000, "streams": 19000}, "units": 28500.0, "totals": {"units": 28500}, "weeks_at_1": 0}, {"rank": 9, "title": "Coisas Naturais", "artist": "Marina Sena", "movement": "↑", "last_week": 85, "peak": 1, "weeks": 68, "metrics": {"sales": 16000, "streams": 20000}, "units": 26000.0, "totals": {"units": 1416000}, "certification": "💿", "weeks_at_1": 3}, {"rank": 10, "title": "PRIMA", "artist": "ADÉLA", "movement": "↓", "last_week": 5, "peak": 4, "weeks": 17, "metrics": {"sales": 3000, "streams": 45000}, "units": 25500.0, "totals": {"units": 538500}, "certification": "💿", "weeks_at_1": 0}, {"rank": 11, "title": "GIRLJUNK MIXTAPE", "artist": "Doja Cat", "movement": "NEW", "last_week": null, "peak": 11, "weeks": 1, "metrics": {"sales": 11000, "streams": 11000}, "units": 16500.0, "totals": {"units": 16500}, "weeks_at_1": 0}, {"rank": 12, "title": "Tô Bem, Vol. 1 (Ao Vivo)", "artist": "Simaria", "movement": "↓", "last_week": 10, "peak": 8, "weeks": 4, "metrics": {"sales": 1000, "streams": 31000}, "units": 16500.0, "totals": {"units": 82500}, "weeks_at_1": 0}, {"rank": 13, "title": "Christmas Kisses", "artist": "Ariana Grande", "movement": "↓", "last_week": 8, "peak": 3, "weeks": 97, "metrics": {"sales": 3000, "streams": 26000}, "units": 16000.0, "totals": {"units": 1741000}, "certification": "💿", "weeks_at_1": 0}, {"rank": 14, "title": "eternal sunshine", "artist": "Ariana Grande", "movement": "↓", "last_week": 9, "peak": 1, "weeks": 147, "metrics": {"sales": 0, "streams": 27000}, "units": 13500.0, "totals": {"units": 11132500}, "certification": "💎", "weeks_at_1": 21}, {"rank": 15, "title": "Slayyyter", "artist": "Slayyyter", "movement": "↓", "last_week": 12, "peak": 6, "weeks": 21, "metrics": {"sales": 0, "streams": 26000}, "units": 13000.0, "totals": {"units": 244000}, "weeks_at_1": 0}, {"rank": 16, "title": "I’m the Problem", "artist": "Morgan Wallen", "movement": "RE", "last_week": null, "peak": 1, "weeks": 11, "metrics": {"sales": 8000, "streams": 8000}, "units": 12000.0, "totals": {"units": 235500}, "weeks_at_1": 1}, {"rank": 17, "title": "Nara", "artist": "Nara Leão", "movement": "NEW", "last_week": null, "peak": 17, "weeks": 1, "metrics": {"sales": 8000, "streams": 8000}, "units": 12000.0, "totals": {"units": 12000}, "weeks_at_1": 0}, {"rank": 18, "title": "Nara Dez Anos Depois", "artist": "Nara Leão", "movement": "NEW", "last_week": null, "peak": 18, "weeks": 1, "metrics": {"sales": 8000, "streams": 8000}, "units": 12000.0, "totals": {"units": 12000}, "weeks_at_1": 0}, {"rank": 19, "title": "Troubled Paradise", "artist": "Slayyyter", "movement": "↓", "last_week": 15, "peak": 7, "weeks": 4, "metrics": {"sales": 0, "streams": 24000}, "units": 12000.0, "totals": {"units": 72000}, "weeks_at_1": 0}, {"rank": 20, "title": "fruitcake", "artist": "Sabrina Carpenter", "movement": "↑", "last_week": 26, "peak": 9, "weeks": 21, "metrics": {"sales": 5000, "streams": 10000}, "units": 10000.0, "totals": {"units": 146000}, "weeks_at_1": 0}, {"rank": 21, "title": "CAJU", "artist": "Liniker", "movement": "↑", "last_week": 47, "peak": 7, "weeks": 38, "metrics": {"sales": 3000, "streams": 12000}, "units": 9000.0, "totals": {"units": 419000}, "weeks_at_1": 0}, {"rank": 22, "title": "The End Of The World (From “Avengers: Doomsday”)", "artist": "Sienna Spiro", "movement": "NEW", "last_week": null, "peak": 22, "weeks": 1, "metrics": {"sales": 6000, "streams": 6000}, "units": 9000.0, "totals": {"units": 9000}, "weeks_at_1": 0}, {"rank": 23, "title": "When the Pawn...", "artist": "Fiona Apple", "movement": "NEW", "last_week": null, "peak": 23, "weeks": 1, "metrics": {"sales": 6000, "streams": 6000}, "units": 9000.0, "totals": {"units": 9000}, "weeks_at_1": 0}, {"rank": 24, "title": "Tudo que eu sempre sonhei", "artist": "Pullovers", "movement": "NEW", "last_week": null, "peak": 24, "weeks": 1, "metrics": {"sales": 5000, "streams": 5000}, "units": 7500.0, "totals": {"units": 7500}, "weeks_at_1": 0}, {"rank": 25, "title": "STARFUCKER", "artist": "Slayyyter", "movement": "↑", "last_week": 29, "peak": 10, "weeks": 4, "metrics": {"sales": 0, "streams": 14000}, "units": 7000.0, "totals": {"units": 42000}, "weeks_at_1": 0}, {"rank": 26, "title": "The Art of Loving", "artist": "Olivia Dean", "movement": "↓", "last_week": 11, "peak": 1, "weeks": 60, "metrics": {"sales": 2000, "streams": 10000}, "units": 7000.0, "totals": {"units": 1190000}, "certification": "💿", "weeks_at_1": 1}, {"rank": 27, "title": "the greatest album of all time", "artist": "Sophia Stel", "movement": "↑", "last_week": 30, "peak": 11, "weeks": 4, "metrics": {"sales": 0, "streams": 14000}, "units": 7000.0, "totals": {"units": 42000}, "weeks_at_1": 0}, {"rank": 28, "title": "EQUILIBRIVM", "artist": "Anitta", "movement": "↑", "last_week": 64, "peak": 1, "weeks": 21, "metrics": {"sales": 3000, "streams": 7000}, "units": 6500.0, "totals": {"units": 406500}, "weeks_at_1": 1}, {"rank": 29, "title": "The Womack Sisters", "artist": "The Womack Sisters", "movement": "↑", "last_week": 33, "peak": 14, "weeks": 4, "metrics": {"sales": 0, "streams": 13000}, "units": 6500.0, "totals": {"units": 38500}, "weeks_at_1": 0}, {"rank": 30, "title": "A Beginner's Mind", "artist": "Sufjan Stevens", "movement": "NEW", "last_week": null, "peak": 30, "weeks": 1, "metrics": {"sales": 4000, "streams": 4000}, "units": 6000.0, "totals": {"units": 6000}, "weeks_at_1": 0}, {"rank": 31, "title": "Different Light", "artist": "The Bangles", "movement": "NEW", "last_week": null, "peak": 31, "weeks": 1, "metrics": {"sales": 4000, "streams": 4000}, "units": 6000.0, "totals": {"units": 6000}, "weeks_at_1": 0}, {"rank": 32, "title": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)", "artist": "The Cranberries", "movement": "↑", "last_week": 35, "peak": 13, "weeks": 4, "metrics": {"sales": 0, "streams": 12000}, "units": 6000.0, "totals": {"units": 36000}, "weeks_at_1": 0}, {"rank": 33, "title": "Found Heaven", "artist": "Conan Gray", "movement": "↑", "last_week": 36, "peak": 2, "weeks": 21, "metrics": {"sales": 0, "streams": 12000}, "units": 6000.0, "totals": {"units": 608000}, "certification": "💿", "weeks_at_1": 0}, {"rank": 34, "title": "BEAUTIFUL CHAOS", "artist": "KATSEYE", "movement": "↑", "last_week": 82, "peak": 8, "weeks": 38, "metrics": {"sales": 2000, "streams": 7000}, "units": 5500.0, "totals": {"units": 372000}, "weeks_at_1": 0}, {"rank": 35, "title": "B'Day", "artist": "Beyoncé", "movement": "↓", "last_week": 22, "peak": 2, "weeks": 61, "metrics": {"sales": 0, "streams": 10000}, "units": 5000.0, "totals": {"units": 819000}, "certification": "💿", "weeks_at_1": 0}, {"rank": 36, "title": "CONFESSIONS II", "artist": "Madonna", "movement": "↓", "last_week": 16, "peak": 1, "weeks": 23, "metrics": {"sales": 0, "streams": 10000}, "units": 5000.0, "totals": {"units": 860000}, "certification": "💿", "weeks_at_1": 1}, {"rank": 37, "title": "Testing My Patience", "artist": "Meter", "movement": "↑", "last_week": 43, "peak": 11, "weeks": 3, "metrics": {"sales": 0, "streams": 10000}, "units": 5000.0, "totals": {"units": 25000}, "weeks_at_1": 0}, {"rank": 38, "title": "This Wasn't Meant For You Anyway", "artist": "Lola Young", "movement": "↑", "last_week": 39, "peak": 1, "weeks": 60, "metrics": {"sales": 0, "streams": 10000}, "units": 5000.0, "totals": {"units": 972000}, "certification": "💿", "weeks_at_1": 1}, {"rank": 39, "title": "Everyday, Everything Is At Stake", "artist": "Thoom", "movement": "↑", "last_week": 48, "peak": 16, "weeks": 4, "metrics": {"sales": 0, "streams": 9000}, "units": 4500.0, "totals": {"units": 27000}, "weeks_at_1": 0}, {"rank": 40, "title": "HALO", "artist": "Tiffany Day", "movement": "↑", "last_week": 49, "peak": 17, "weeks": 4, "metrics": {"sales": 0, "streams": 9000}, "units": 4500.0, "totals": {"units": 27000}, "weeks_at_1": 0}, {"rank": 41, "title": "Nervous System", "artist": "Julia Michaels", "movement": "RE", "last_week": null, "peak": 2, "weeks": 39, "metrics": {"sales": 3000, "streams": 3000}, "units": 4500.0, "totals": {"units": 569500}, "certification": "💿", "weeks_at_1": 0}, {"rank": 42, "title": "NOVA BOSSA: aquele abraço aos ratos vivos", "artist": "Pedro Mizutani", "movement": "↑", "last_week": 52, "peak": 12, "weeks": 3, "metrics": {"sales": 0, "streams": 9000}, "units": 4500.0, "totals": {"units": 22500}, "weeks_at_1": 0}, {"rank": 43, "title": "Popstar", "artist": "Tinashe", "movement": "↑", "last_week": 53, "peak": 8, "weeks": 8, "metrics": {"sales": 0, "streams": 9000}, "units": 4500.0, "totals": {"units": 123000}, "weeks_at_1": 0}, {"rank": 44, "title": "Revolver (Remastered 2009)", "artist": "The Beatles", "movement": "NEW", "last_week": null, "peak": 44, "weeks": 1, "metrics": {"sales": 3000, "streams": 3000}, "units": 4500.0, "totals": {"units": 4500}, "weeks_at_1": 0}, {"rank": 45, "title": "SIS (Soft Is Strong)", "artist": "KATSEYE", "movement": "RE", "last_week": null, "peak": 16, "weeks": 16, "metrics": {"sales": 2000, "streams": 5000}, "units": 4500.0, "totals": {"units": 74000}, "weeks_at_1": 0}, {"rank": 46, "title": "The Bop Won't Stop", "artist": "Shakin' Stevens", "movement": "NEW", "last_week": null, "peak": 46, "weeks": 1, "metrics": {"sales": 3000, "streams": 3000}, "units": 4500.0, "totals": {"units": 4500}, "weeks_at_1": 0}, {"rank": 47, "title": "30", "artist": "Adele", "movement": "↓", "last_week": 13, "peak": 1, "weeks": 82, "metrics": {"sales": 0, "streams": 8000}, "units": 4000.0, "totals": {"units": 3262500}, "certification": "💿💿💿", "weeks_at_1": 4}, {"rank": 48, "title": "Dangerous Woman", "artist": "Ariana Grande", "movement": "↑", "last_week": 59, "peak": 1, "weeks": 281, "metrics": {"sales": 0, "streams": 8000}, "units": 4000.0, "totals": {"units": 8157000}, "certification": "💿💿💿💿💿💿💿💿", "weeks_at_1": 3}, {"rank": 49, "title": "Disco Tropical", "artist": "Lucas Pretti", "movement": "↑", "last_week": 60, "peak": 12, "weeks": 4, "metrics": {"sales": 0, "streams": 8000}, "units": 4000.0, "totals": {"units": 30000}, "weeks_at_1": 0}, {"rank": 50, "title": "Invincible", "artist": "Michael Jackson", "movement": "↑", "last_week": 76, "peak": 14, "weeks": 11, "metrics": {"sales": 2000, "streams": 4000}, "units": 4000.0, "totals": {"units": 71500}, "weeks_at_1": 0}, {"rank": 51, "title": "Nuestro Amor", "artist": "RBD", "movement": "↓", "last_week": 14, "peak": 8, "weeks": 73, "metrics": {"sales": 0, "streams": 8000}, "units": 4000.0, "totals": {"units": 1101500}, "certification": "💿", "weeks_at_1": 0}, {"rank": 52, "title": "Spanish Leather", "artist": "Guitarricadelafuente", "movement": "↑", "last_week": 62, "peak": 2, "weeks": 32, "metrics": {"sales": 0, "streams": 8000}, "units": 4000.0, "totals": {"units": 421000}, "weeks_at_1": 0}, {"rank": 53, "title": "Sweetener", "artist": "Ariana Grande", "movement": "↑", "last_week": 79, "peak": 1, "weeks": 336, "metrics": {"sales": 1000, "streams": 6000}, "units": 4000.0, "totals": {"units": 22836000}, "certification": "💎💎", "weeks_at_1": 15}, {"rank": 54, "title": "Welcome to the Dollhouse", "artist": "Danity Kane", "movement": "↑", "last_week": 63, "peak": 3, "weeks": 13, "metrics": {"sales": 0, "streams": 8000}, "units": 4000.0, "totals": {"units": 326000}, "weeks_at_1": 0}, {"rank": 55, "title": "Camila", "artist": "Camila Cabello", "movement": "↓", "last_week": 41, "peak": 1, "weeks": 156, "metrics": {"sales": 0, "streams": 7000}, "units": 3500.0, "totals": {"units": 7490500}, "certification": "💿💿💿💿💿💿💿", "weeks_at_1": 12}, {"rank": 56, "title": "Fearless (Taylor's Version)", "artist": "Taylor Swift", "movement": "↑", "last_week": 66, "peak": 1, "weeks": 39, "metrics": {"sales": 0, "streams": 7000}, "units": 3500.0, "totals": {"units": 863500}, "certification": "💿", "weeks_at_1": 1}, {"rank": 57, "title": "Man’s Best Friend", "artist": "Sabrina Carpenter", "movement": "↓", "last_week": 51, "peak": 1, "weeks": 68, "metrics": {"sales": 0, "streams": 7000}, "units": 3500.0, "totals": {"units": 2779000}, "certification": "💿💿", "weeks_at_1": 5}, {"rank": 58, "title": "Rebelde", "artist": "RBD", "movement": "↑", "last_week": 61, "peak": 3, "weeks": 96, "metrics": {"sales": 0, "streams": 7000}, "units": 3500.0, "totals": {"units": 1737500}, "certification": "💿", "weeks_at_1": 0}, {"rank": 59, "title": "THIS MUSIC MAY CONTAIN HOPE.", "artist": "RAYE", "movement": "↑", "last_week": 68, "peak": 2, "weeks": 19, "metrics": {"sales": 0, "streams": 7000}, "units": 3500.0, "totals": {"units": 151500}, "weeks_at_1": 0}, {"rank": 60, "title": "All 4 Nothing", "artist": "Lauv", "movement": "RE", "last_week": null, "peak": 46, "weeks": 4, "metrics": {"sales": 2000, "streams": 2000}, "units": 3000.0, "totals": {"units": 19000}, "weeks_at_1": 0}, {"rank": 61, "title": "AM I THE DRAMA?", "artist": "Cardi B", "movement": "↓", "last_week": 19, "peak": 1, "weeks": 16, "metrics": {"sales": 0, "streams": 6000}, "units": 3000.0, "totals": {"units": 750000}, "certification": "💿", "weeks_at_1": 1}, {"rank": 62, "title": "Amala", "artist": "Doja Cat", "movement": "↓", "last_week": 20, "peak": 3, "weeks": 93, "metrics": {"sales": 0, "streams": 6000}, "units": 3000.0, "totals": {"units": 1269000}, "certification": "💿", "weeks_at_1": 0}, {"rank": 63, "title": "Being Funny in a Foreign Language", "artist": "The 1975", "movement": "NEW", "last_week": null, "peak": 63, "weeks": 1, "metrics": {"sales": 2000, "streams": 2000}, "units": 3000.0, "totals": {"units": 3000}, "weeks_at_1": 0}, {"rank": 64, "title": "Club Zero", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 64, "weeks": 1, "metrics": {"sales": 2000, "streams": 2000}, "units": 3000.0, "totals": {"units": 3000}, "weeks_at_1": 0}, {"rank": 65, "title": "Cuarto Azul", "artist": "Aitana", "movement": "↑", "last_week": 73, "peak": 25, "weeks": 3, "metrics": {"sales": 0, "streams": 6000}, "units": 3000.0, "totals": {"units": 15000}, "weeks_at_1": 0}, {"rank": 66, "title": "hate that i made you love me (Live from the Eternal Sunshine Tour)", "artist": "Ariana Grande", "movement": "NEW", "last_week": null, "peak": 66, "weeks": 1, "metrics": {"sales": 2000, "streams": 2000}, "units": 3000.0, "totals": {"units": 3000}, "weeks_at_1": 0}, {"rank": 67, "title": "Heaven on Earth", "artist": "Belinda Carlisle", "movement": "RE", "last_week": null, "peak": 55, "weeks": 2, "metrics": {"sales": 2000, "streams": 2000}, "units": 3000.0, "totals": {"units": 9000}, "weeks_at_1": 0}, {"rank": 68, "title": "HIT ME HARD AND SOFT", "artist": "Billie Eilish", "movement": "↑", "last_week": 74, "peak": 2, "weeks": 98, "metrics": {"sales": 0, "streams": 6000}, "units": 3000.0, "totals": {"units": 1842500}, "certification": "💿", "weeks_at_1": 0}, {"rank": 69, "title": "MAYHEM", "artist": "Lady Gaga", "movement": "↑", "last_week": 78, "peak": 1, "weeks": 74, "metrics": {"sales": 0, "streams": 6000}, "units": 3000.0, "totals": {"units": 1562000}, "certification": "💿", "weeks_at_1": 3}, {"rank": 70, "title": "Not Too Late", "artist": "Norah Jones", "movement": "NEW", "last_week": null, "peak": 70, "weeks": 1, "metrics": {"sales": 2000, "streams": 2000}, "units": 3000.0, "totals": {"units": 3000}, "weeks_at_1": 0}, {"rank": 71, "title": "PEPO", "artist": "pedro lanches", "movement": "↓", "last_week": 21, "peak": 21, "weeks": 2, "metrics": {"sales": 0, "streams": 6000}, "units": 3000.0, "totals": {"units": 12000}, "weeks_at_1": 0}, {"rank": 72, "title": "Ram (Archive Collection)", "artist": "Paul McCartney", "movement": "NEW", "last_week": null, "peak": 72, "weeks": 1, "metrics": {"sales": 2000, "streams": 2000}, "units": 3000.0, "totals": {"units": 3000}, "weeks_at_1": 0}, {"rank": 73, "title": "SOS", "artist": "SZA", "movement": "RE", "last_week": null, "peak": 1, "weeks": 160, "metrics": {"sales": 2000, "streams": 2000}, "units": 3000.0, "totals": {"units": 10310500}, "certification": "💎", "weeks_at_1": 23}, {"rank": 74, "title": "to hell with it", "artist": "PinkPantheress", "movement": "↓", "last_week": 56, "peak": 30, "weeks": 5, "metrics": {"sales": 0, "streams": 6000}, "units": 3000.0, "totals": {"units": 27000}, "weeks_at_1": 0}, {"rank": 75, "title": "Emotional Junglist", "artist": "Nia Archives", "movement": "↓", "last_week": 17, "peak": 17, "weeks": 5, "metrics": {"sales": 0, "streams": 5000}, "units": 2500.0, "totals": {"units": 34000}, "weeks_at_1": 0}, {"rank": 76, "title": "Fancy That", "artist": "PinkPantheress", "movement": "↓", "last_week": 65, "peak": 1, "weeks": 56, "metrics": {"sales": 1000, "streams": 3000}, "units": 2500.0, "totals": {"units": 1330500}, "certification": "💿", "weeks_at_1": 2}, {"rank": 77, "title": "So Close to What", "artist": "Tate McRae", "movement": "↓", "last_week": 27, "peak": 1, "weeks": 90, "metrics": {"sales": 0, "streams": 5000}, "units": 2500.0, "totals": {"units": 2312500}, "certification": "💿💿", "weeks_at_1": 4}, {"rank": 78, "title": "West End Girl", "artist": "Lily Allen", "movement": "↓", "last_week": 44, "peak": 1, "weeks": 30, "metrics": {"sales": 0, "streams": 5000}, "units": 2500.0, "totals": {"units": 543500}, "certification": "💿", "weeks_at_1": 1}, {"rank": 79, "title": "Christmas", "artist": "Michael Bublé", "movement": "↓", "last_week": 34, "peak": 34, "weeks": 2, "metrics": {"sales": 0, "streams": 4000}, "units": 2000.0, "totals": {"units": 8000}, "weeks_at_1": 0}, {"rank": 80, "title": "EQUILIBRIVM II", "artist": "Anitta", "movement": "↓", "last_week": 25, "peak": 5, "weeks": 20, "metrics": {"sales": 0, "streams": 4000}, "units": 2000.0, "totals": {"units": 342500}, "weeks_at_1": 0}, {"rank": 81, "title": "esse delírio vol.1", "artist": "DUDA BEAT", "movement": "↑", "last_week": 97, "peak": 6, "weeks": 10, "metrics": {"sales": 0, "streams": 4000}, "units": 2000.0, "totals": {"units": 80000}, "weeks_at_1": 0}, {"rank": 82, "title": "Heaven knows", "artist": "PinkPantheress", "movement": "↑", "last_week": 98, "peak": 9, "weeks": 21, "metrics": {"sales": 0, "streams": 4000}, "units": 2000.0, "totals": {"units": 153000}, "weeks_at_1": 0}, {"rank": 83, "title": "Pitty", "artist": "Pitty", "movement": "RE", "last_week": null, "peak": 42, "weeks": 5, "metrics": {"sales": 0, "streams": 4000}, "units": 2000.0, "totals": {"units": 15500}, "weeks_at_1": 0}, {"rank": 84, "title": "rosie", "artist": "ROSÉ", "movement": "RE", "last_week": null, "peak": 3, "weeks": 21, "metrics": {"sales": 0, "streams": 4000}, "units": 2000.0, "totals": {"units": 252500}, "weeks_at_1": 0}, {"rank": 85, "title": "Short n' Sweet", "artist": "Sabrina Carpenter", "movement": "RE", "last_week": null, "peak": 1, "weeks": 99, "metrics": {"sales": 0, "streams": 4000}, "units": 2000.0, "totals": {"units": 2922000}, "certification": "💿💿", "weeks_at_1": 6}, {"rank": 86, "title": "The Rise and Fall of a Midwest Princess", "artist": "Chappell Roan", "movement": "RE", "last_week": null, "peak": 1, "weeks": 94, "metrics": {"sales": 0, "streams": 4000}, "units": 2000.0, "totals": {"units": 2514500}, "certification": "💿💿", "weeks_at_1": 2}, {"rank": 87, "title": "Wild", "artist": "KATSEYE", "movement": "↑", "last_week": 91, "peak": 3, "weeks": 15, "metrics": {"sales": 1000, "streams": 2000}, "units": 2000.0, "totals": {"units": 388000}, "weeks_at_1": 0}, {"rank": 88, "title": "A Star Is Born Soundtrack", "artist": "Lady Gaga & Bradley Cooper", "movement": "NEW", "last_week": null, "peak": 88, "weeks": 1, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 1500}, "weeks_at_1": 0}, {"rank": 89, "title": "Addison", "artist": "Addison Rae", "movement": "↓", "last_week": 32, "peak": 1, "weeks": 59, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 1323000}, "certification": "💿", "weeks_at_1": 2}, {"rank": 90, "title": "All You Need Is Greed", "artist": "Shakin' Stevens", "movement": "↓", "last_week": 45, "peak": 45, "weeks": 2, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 6000}, "weeks_at_1": 0}, {"rank": 91, "title": "BRUTAL PARAÍSO", "artist": "Luísa Sonza", "movement": "↓", "last_week": 71, "peak": 1, "weeks": 23, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 701500}, "certification": "💿", "weeks_at_1": 2}, {"rank": 92, "title": "Celebration", "artist": "Madonna", "movement": "RE", "last_week": null, "peak": 7, "weeks": 38, "metrics": {"sales": 1000, "streams": 1000}, "units": 1500.0, "totals": {"units": 223000}, "weeks_at_1": 0}, {"rank": 93, "title": "Contraditório", "artist": "Jovuk", "movement": "RE", "last_week": null, "peak": 7, "weeks": 8, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 103000}, "weeks_at_1": 0}, {"rank": 94, "title": "Deadbeat", "artist": "Tame Impala", "movement": "↑", "last_week": 96, "peak": 3, "weeks": 18, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 204000}, "weeks_at_1": 0}, {"rank": 95, "title": "ECLIPSE", "artist": "Amanda Sarmento", "movement": "RE", "last_week": null, "peak": 7, "weeks": 6, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 72500}, "weeks_at_1": 0}, {"rank": 96, "title": "Ensaios da Anitta", "artist": "Anitta", "movement": "RE", "last_week": null, "peak": 6, "weeks": 33, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 271500}, "weeks_at_1": 0}, {"rank": 97, "title": "Everything I wanted", "artist": "The Bangles", "movement": "NEW", "last_week": null, "peak": 97, "weeks": 1, "metrics": {"sales": 1000, "streams": 1000}, "units": 1500.0, "totals": {"units": 1500}, "weeks_at_1": 0}, {"rank": 98, "title": "Feliz Natal, Stille Nacht", "artist": "Os 3 Xirus", "movement": "NEW", "last_week": null, "peak": 98, "weeks": 1, "metrics": {"sales": 1000, "streams": 1000}, "units": 1500.0, "totals": {"units": 1500}, "weeks_at_1": 0}, {"rank": 99, "title": "Flash (Minha Mente) 💠", "artist": "Hugo & Guilherme", "movement": "NEW", "last_week": null, "peak": 99, "weeks": 1, "metrics": {"sales": 1000, "streams": 1000}, "units": 1500.0, "totals": {"units": 1500}, "weeks_at_1": 0}, {"rank": 100, "title": "Glee: The Music, The Complete Season Two", "artist": "Glee Cast", "movement": "RE", "last_week": null, "peak": 1, "weeks": 144, "metrics": {"sales": 0, "streams": 3000}, "units": 1500.0, "totals": {"units": 2374000}, "certification": "💿💿", "weeks_at_1": 1}]}]}
+{
+ "format_version": 1,
+ "chart": "top-100-albums",
+ "title": "Top 100 Albums",
+ "year": 2027,
+ "weeks": [
+  {
+   "date": "2027-01-02",
+   "entries": [
+    {
+     "rank": 1,
+     "title": "WOR$T GIRL IN AMERICA",
+     "artist": "Slayyyter",
+     "movement": "↑",
+     "last_week": 2,
+     "peak": 1,
+     "weeks": 40,
+     "metrics": {
+      "sales": 33000,
+      "streams": 151000
+     },
+     "units": 108500.0,
+     "totals": {
+      "units": 1856000
+     },
+     "certification": "💿",
+     "weeks_at_1": 4
+    },
+    {
+     "rank": 2,
+     "title": "you seem pretty sad for a girl so in love",
+     "artist": "Olivia Rodrigo",
+     "movement": "↓",
+     "last_week": 1,
+     "peak": 1,
+     "weeks": 29,
+     "metrics": {
+      "sales": 3000,
+      "streams": 117000
+     },
+     "units": 61500.0,
+     "totals": {
+      "units": 2188000
+     },
+     "certification": "💿💿",
+     "weeks_at_1": 5
+    },
+    {
+     "rank": 3,
+     "title": "petal",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 4,
+     "peak": 1,
+     "weeks": 22,
+     "metrics": {
+      "sales": 19000,
+      "streams": 68000
+     },
+     "units": 53000.0,
+     "totals": {
+      "units": 4730000
+     },
+     "certification": "💿💿💿💿",
+     "weeks_at_1": 14
+    },
+    {
+     "rank": 4,
+     "title": "Beauty and the Beat",
+     "artist": "The Go-Go's",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 4,
+     "weeks": 3,
+     "metrics": {
+      "sales": 34000,
+      "streams": 34000
+     },
+     "units": 51000.0,
+     "totals": {
+      "units": 64500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 5,
+     "title": "Everyday Is Christmas",
+     "artist": "Sia",
+     "movement": "↓",
+     "last_week": 3,
+     "peak": 2,
+     "weeks": 51,
+     "metrics": {
+      "sales": 15000,
+      "streams": 72000
+     },
+     "units": 51000.0,
+     "totals": {
+      "units": 647000
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 6,
+     "title": "Memórias Póstumas",
+     "artist": "Jão",
+     "movement": "0",
+     "last_week": 6,
+     "peak": 1,
+     "weeks": 23,
+     "metrics": {
+      "sales": 6000,
+      "streams": 63000
+     },
+     "units": 37500.0,
+     "totals": {
+      "units": 3073000
+     },
+     "certification": "💿💿💿",
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 7,
+     "title": "Christmas & Chill",
+     "artist": "Ariana Grande",
+     "movement": "0",
+     "last_week": 7,
+     "peak": 2,
+     "weeks": 135,
+     "metrics": {
+      "sales": 12000,
+      "streams": 36000
+     },
+     "units": 30000.0,
+     "totals": {
+      "units": 3200500
+     },
+     "certification": "💿💿💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 8,
+     "title": "Elemental (Original Motion Picture Soundtrack)",
+     "artist": "Lauv",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 8,
+     "weeks": 1,
+     "metrics": {
+      "sales": 19000,
+      "streams": 19000
+     },
+     "units": 28500.0,
+     "totals": {
+      "units": 28500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 9,
+     "title": "Coisas Naturais",
+     "artist": "Marina Sena",
+     "movement": "↑",
+     "last_week": 85,
+     "peak": 1,
+     "weeks": 68,
+     "metrics": {
+      "sales": 16000,
+      "streams": 20000
+     },
+     "units": 26000.0,
+     "totals": {
+      "units": 1416000
+     },
+     "certification": "💿",
+     "weeks_at_1": 3
+    },
+    {
+     "rank": 10,
+     "title": "PRIMA",
+     "artist": "ADÉLA",
+     "movement": "↓",
+     "last_week": 5,
+     "peak": 4,
+     "weeks": 17,
+     "metrics": {
+      "sales": 3000,
+      "streams": 45000
+     },
+     "units": 25500.0,
+     "totals": {
+      "units": 538500
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 11,
+     "title": "GIRLJUNK MIXTAPE",
+     "artist": "Doja Cat",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 11,
+     "weeks": 1,
+     "metrics": {
+      "sales": 11000,
+      "streams": 11000
+     },
+     "units": 16500.0,
+     "totals": {
+      "units": 16500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 12,
+     "title": "Tô Bem, Vol. 1 (Ao Vivo)",
+     "artist": "Simaria",
+     "movement": "↓",
+     "last_week": 10,
+     "peak": 8,
+     "weeks": 4,
+     "metrics": {
+      "sales": 1000,
+      "streams": 31000
+     },
+     "units": 16500.0,
+     "totals": {
+      "units": 82500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 13,
+     "title": "Christmas Kisses",
+     "artist": "Ariana Grande",
+     "movement": "↓",
+     "last_week": 8,
+     "peak": 3,
+     "weeks": 97,
+     "metrics": {
+      "sales": 3000,
+      "streams": 26000
+     },
+     "units": 16000.0,
+     "totals": {
+      "units": 1741000
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 14,
+     "title": "eternal sunshine",
+     "artist": "Ariana Grande",
+     "movement": "↓",
+     "last_week": 9,
+     "peak": 1,
+     "weeks": 147,
+     "metrics": {
+      "sales": 0,
+      "streams": 27000
+     },
+     "units": 13500.0,
+     "totals": {
+      "units": 11132500
+     },
+     "certification": "💎",
+     "weeks_at_1": 21
+    },
+    {
+     "rank": 15,
+     "title": "Slayyyter",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 12,
+     "peak": 6,
+     "weeks": 21,
+     "metrics": {
+      "sales": 0,
+      "streams": 26000
+     },
+     "units": 13000.0,
+     "totals": {
+      "units": 244000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 16,
+     "title": "I’m the Problem",
+     "artist": "Morgan Wallen",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 11,
+     "metrics": {
+      "sales": 8000,
+      "streams": 8000
+     },
+     "units": 12000.0,
+     "totals": {
+      "units": 235500
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 17,
+     "title": "Nara",
+     "artist": "Nara Leão",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 17,
+     "weeks": 1,
+     "metrics": {
+      "sales": 8000,
+      "streams": 8000
+     },
+     "units": 12000.0,
+     "totals": {
+      "units": 12000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 18,
+     "title": "Nara Dez Anos Depois",
+     "artist": "Nara Leão",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 18,
+     "weeks": 1,
+     "metrics": {
+      "sales": 8000,
+      "streams": 8000
+     },
+     "units": 12000.0,
+     "totals": {
+      "units": 12000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 19,
+     "title": "Troubled Paradise",
+     "artist": "Slayyyter",
+     "movement": "↓",
+     "last_week": 15,
+     "peak": 7,
+     "weeks": 4,
+     "metrics": {
+      "sales": 0,
+      "streams": 24000
+     },
+     "units": 12000.0,
+     "totals": {
+      "units": 72000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 20,
+     "title": "fruitcake",
+     "artist": "Sabrina Carpenter",
+     "movement": "↑",
+     "last_week": 26,
+     "peak": 9,
+     "weeks": 21,
+     "metrics": {
+      "sales": 5000,
+      "streams": 10000
+     },
+     "units": 10000.0,
+     "totals": {
+      "units": 146000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 21,
+     "title": "CAJU",
+     "artist": "Liniker",
+     "movement": "↑",
+     "last_week": 47,
+     "peak": 7,
+     "weeks": 38,
+     "metrics": {
+      "sales": 3000,
+      "streams": 12000
+     },
+     "units": 9000.0,
+     "totals": {
+      "units": 419000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 22,
+     "title": "When the Pawn...",
+     "artist": "Fiona Apple",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 22,
+     "weeks": 1,
+     "metrics": {
+      "sales": 6000,
+      "streams": 6000
+     },
+     "units": 9000.0,
+     "totals": {
+      "units": 9000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 23,
+     "title": "Tudo que eu sempre sonhei",
+     "artist": "Pullovers",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 23,
+     "weeks": 1,
+     "metrics": {
+      "sales": 5000,
+      "streams": 5000
+     },
+     "units": 7500.0,
+     "totals": {
+      "units": 7500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 24,
+     "title": "STARFUCKER",
+     "artist": "Slayyyter",
+     "movement": "↑",
+     "last_week": 29,
+     "peak": 10,
+     "weeks": 4,
+     "metrics": {
+      "sales": 0,
+      "streams": 14000
+     },
+     "units": 7000.0,
+     "totals": {
+      "units": 42000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 25,
+     "title": "The Art of Loving",
+     "artist": "Olivia Dean",
+     "movement": "↓",
+     "last_week": 11,
+     "peak": 1,
+     "weeks": 60,
+     "metrics": {
+      "sales": 2000,
+      "streams": 10000
+     },
+     "units": 7000.0,
+     "totals": {
+      "units": 1190000
+     },
+     "certification": "💿",
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 26,
+     "title": "the greatest album of all time",
+     "artist": "Sophia Stel",
+     "movement": "↑",
+     "last_week": 30,
+     "peak": 11,
+     "weeks": 4,
+     "metrics": {
+      "sales": 0,
+      "streams": 14000
+     },
+     "units": 7000.0,
+     "totals": {
+      "units": 42000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 27,
+     "title": "EQUILIBRIVM",
+     "artist": "Anitta",
+     "movement": "↑",
+     "last_week": 64,
+     "peak": 1,
+     "weeks": 21,
+     "metrics": {
+      "sales": 3000,
+      "streams": 7000
+     },
+     "units": 6500.0,
+     "totals": {
+      "units": 406500
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 28,
+     "title": "The Womack Sisters",
+     "artist": "The Womack Sisters",
+     "movement": "↑",
+     "last_week": 33,
+     "peak": 14,
+     "weeks": 4,
+     "metrics": {
+      "sales": 0,
+      "streams": 13000
+     },
+     "units": 6500.0,
+     "totals": {
+      "units": 38500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 29,
+     "title": "A Beginner's Mind",
+     "artist": "Sufjan Stevens",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 29,
+     "weeks": 1,
+     "metrics": {
+      "sales": 4000,
+      "streams": 4000
+     },
+     "units": 6000.0,
+     "totals": {
+      "units": 6000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 30,
+     "title": "Different Light",
+     "artist": "The Bangles",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 30,
+     "weeks": 1,
+     "metrics": {
+      "sales": 4000,
+      "streams": 4000
+     },
+     "units": 6000.0,
+     "totals": {
+      "units": 6000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 31,
+     "title": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+     "artist": "The Cranberries",
+     "movement": "↑",
+     "last_week": 35,
+     "peak": 13,
+     "weeks": 4,
+     "metrics": {
+      "sales": 0,
+      "streams": 12000
+     },
+     "units": 6000.0,
+     "totals": {
+      "units": 36000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 32,
+     "title": "Found Heaven",
+     "artist": "Conan Gray",
+     "movement": "↑",
+     "last_week": 36,
+     "peak": 2,
+     "weeks": 21,
+     "metrics": {
+      "sales": 0,
+      "streams": 12000
+     },
+     "units": 6000.0,
+     "totals": {
+      "units": 608000
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 33,
+     "title": "BEAUTIFUL CHAOS",
+     "artist": "KATSEYE",
+     "movement": "↑",
+     "last_week": 82,
+     "peak": 8,
+     "weeks": 38,
+     "metrics": {
+      "sales": 2000,
+      "streams": 7000
+     },
+     "units": 5500.0,
+     "totals": {
+      "units": 372000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 34,
+     "title": "B'Day",
+     "artist": "Beyoncé",
+     "movement": "↓",
+     "last_week": 22,
+     "peak": 2,
+     "weeks": 61,
+     "metrics": {
+      "sales": 0,
+      "streams": 10000
+     },
+     "units": 5000.0,
+     "totals": {
+      "units": 819000
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 35,
+     "title": "CONFESSIONS II",
+     "artist": "Madonna",
+     "movement": "↓",
+     "last_week": 16,
+     "peak": 1,
+     "weeks": 23,
+     "metrics": {
+      "sales": 0,
+      "streams": 10000
+     },
+     "units": 5000.0,
+     "totals": {
+      "units": 860000
+     },
+     "certification": "💿",
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 36,
+     "title": "Testing My Patience",
+     "artist": "Meter",
+     "movement": "↑",
+     "last_week": 43,
+     "peak": 11,
+     "weeks": 3,
+     "metrics": {
+      "sales": 0,
+      "streams": 10000
+     },
+     "units": 5000.0,
+     "totals": {
+      "units": 25000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 37,
+     "title": "This Wasn't Meant For You Anyway",
+     "artist": "Lola Young",
+     "movement": "↑",
+     "last_week": 39,
+     "peak": 1,
+     "weeks": 60,
+     "metrics": {
+      "sales": 0,
+      "streams": 10000
+     },
+     "units": 5000.0,
+     "totals": {
+      "units": 972000
+     },
+     "certification": "💿",
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 38,
+     "title": "Everyday, Everything Is At Stake",
+     "artist": "Thoom",
+     "movement": "↑",
+     "last_week": 48,
+     "peak": 16,
+     "weeks": 4,
+     "metrics": {
+      "sales": 0,
+      "streams": 9000
+     },
+     "units": 4500.0,
+     "totals": {
+      "units": 27000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 39,
+     "title": "HALO",
+     "artist": "Tiffany Day",
+     "movement": "↑",
+     "last_week": 49,
+     "peak": 17,
+     "weeks": 4,
+     "metrics": {
+      "sales": 0,
+      "streams": 9000
+     },
+     "units": 4500.0,
+     "totals": {
+      "units": 27000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 40,
+     "title": "Nervous System",
+     "artist": "Julia Michaels",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 2,
+     "weeks": 39,
+     "metrics": {
+      "sales": 3000,
+      "streams": 3000
+     },
+     "units": 4500.0,
+     "totals": {
+      "units": 569500
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 41,
+     "title": "NOVA BOSSA: aquele abraço aos ratos vivos",
+     "artist": "Pedro Mizutani",
+     "movement": "↑",
+     "last_week": 52,
+     "peak": 12,
+     "weeks": 3,
+     "metrics": {
+      "sales": 0,
+      "streams": 9000
+     },
+     "units": 4500.0,
+     "totals": {
+      "units": 22500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 42,
+     "title": "Popstar",
+     "artist": "Tinashe",
+     "movement": "↑",
+     "last_week": 53,
+     "peak": 8,
+     "weeks": 8,
+     "metrics": {
+      "sales": 0,
+      "streams": 9000
+     },
+     "units": 4500.0,
+     "totals": {
+      "units": 123000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 43,
+     "title": "Revolver (Remastered 2009)",
+     "artist": "The Beatles",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 43,
+     "weeks": 1,
+     "metrics": {
+      "sales": 3000,
+      "streams": 3000
+     },
+     "units": 4500.0,
+     "totals": {
+      "units": 4500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 44,
+     "title": "SIS (Soft Is Strong)",
+     "artist": "KATSEYE",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 16,
+     "weeks": 16,
+     "metrics": {
+      "sales": 2000,
+      "streams": 5000
+     },
+     "units": 4500.0,
+     "totals": {
+      "units": 74000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 45,
+     "title": "The Bop Won't Stop",
+     "artist": "Shakin' Stevens",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 45,
+     "weeks": 1,
+     "metrics": {
+      "sales": 3000,
+      "streams": 3000
+     },
+     "units": 4500.0,
+     "totals": {
+      "units": 4500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 46,
+     "title": "30",
+     "artist": "Adele",
+     "movement": "↓",
+     "last_week": 13,
+     "peak": 1,
+     "weeks": 82,
+     "metrics": {
+      "sales": 0,
+      "streams": 8000
+     },
+     "units": 4000.0,
+     "totals": {
+      "units": 3262500
+     },
+     "certification": "💿💿💿",
+     "weeks_at_1": 4
+    },
+    {
+     "rank": 47,
+     "title": "Dangerous Woman",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 59,
+     "peak": 1,
+     "weeks": 281,
+     "metrics": {
+      "sales": 0,
+      "streams": 8000
+     },
+     "units": 4000.0,
+     "totals": {
+      "units": 8157000
+     },
+     "certification": "💿💿💿💿💿💿💿💿",
+     "weeks_at_1": 3
+    },
+    {
+     "rank": 48,
+     "title": "Disco Tropical",
+     "artist": "Lucas Pretti",
+     "movement": "↑",
+     "last_week": 60,
+     "peak": 12,
+     "weeks": 4,
+     "metrics": {
+      "sales": 0,
+      "streams": 8000
+     },
+     "units": 4000.0,
+     "totals": {
+      "units": 30000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 49,
+     "title": "Invincible",
+     "artist": "Michael Jackson",
+     "movement": "↑",
+     "last_week": 76,
+     "peak": 14,
+     "weeks": 11,
+     "metrics": {
+      "sales": 2000,
+      "streams": 4000
+     },
+     "units": 4000.0,
+     "totals": {
+      "units": 71500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 50,
+     "title": "Nuestro Amor",
+     "artist": "RBD",
+     "movement": "↓",
+     "last_week": 14,
+     "peak": 8,
+     "weeks": 73,
+     "metrics": {
+      "sales": 0,
+      "streams": 8000
+     },
+     "units": 4000.0,
+     "totals": {
+      "units": 1101500
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 51,
+     "title": "Spanish Leather",
+     "artist": "Guitarricadelafuente",
+     "movement": "↑",
+     "last_week": 62,
+     "peak": 2,
+     "weeks": 32,
+     "metrics": {
+      "sales": 0,
+      "streams": 8000
+     },
+     "units": 4000.0,
+     "totals": {
+      "units": 421000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 52,
+     "title": "Sweetener",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 79,
+     "peak": 1,
+     "weeks": 336,
+     "metrics": {
+      "sales": 1000,
+      "streams": 6000
+     },
+     "units": 4000.0,
+     "totals": {
+      "units": 22836000
+     },
+     "certification": "💎💎",
+     "weeks_at_1": 15
+    },
+    {
+     "rank": 53,
+     "title": "Welcome to the Dollhouse",
+     "artist": "Danity Kane",
+     "movement": "↑",
+     "last_week": 63,
+     "peak": 3,
+     "weeks": 13,
+     "metrics": {
+      "sales": 0,
+      "streams": 8000
+     },
+     "units": 4000.0,
+     "totals": {
+      "units": 326000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 54,
+     "title": "Camila",
+     "artist": "Camila Cabello",
+     "movement": "↓",
+     "last_week": 41,
+     "peak": 1,
+     "weeks": 156,
+     "metrics": {
+      "sales": 0,
+      "streams": 7000
+     },
+     "units": 3500.0,
+     "totals": {
+      "units": 7490500
+     },
+     "certification": "💿💿💿💿💿💿💿",
+     "weeks_at_1": 12
+    },
+    {
+     "rank": 55,
+     "title": "Fearless (Taylor's Version)",
+     "artist": "Taylor Swift",
+     "movement": "↑",
+     "last_week": 66,
+     "peak": 1,
+     "weeks": 39,
+     "metrics": {
+      "sales": 0,
+      "streams": 7000
+     },
+     "units": 3500.0,
+     "totals": {
+      "units": 863500
+     },
+     "certification": "💿",
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 56,
+     "title": "Man’s Best Friend",
+     "artist": "Sabrina Carpenter",
+     "movement": "↓",
+     "last_week": 51,
+     "peak": 1,
+     "weeks": 68,
+     "metrics": {
+      "sales": 0,
+      "streams": 7000
+     },
+     "units": 3500.0,
+     "totals": {
+      "units": 2779000
+     },
+     "certification": "💿💿",
+     "weeks_at_1": 5
+    },
+    {
+     "rank": 57,
+     "title": "Rebelde",
+     "artist": "RBD",
+     "movement": "↑",
+     "last_week": 61,
+     "peak": 3,
+     "weeks": 96,
+     "metrics": {
+      "sales": 0,
+      "streams": 7000
+     },
+     "units": 3500.0,
+     "totals": {
+      "units": 1737500
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 58,
+     "title": "THIS MUSIC MAY CONTAIN HOPE.",
+     "artist": "RAYE",
+     "movement": "↑",
+     "last_week": 68,
+     "peak": 2,
+     "weeks": 19,
+     "metrics": {
+      "sales": 0,
+      "streams": 7000
+     },
+     "units": 3500.0,
+     "totals": {
+      "units": 151500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 59,
+     "title": "All 4 Nothing",
+     "artist": "Lauv",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 46,
+     "weeks": 4,
+     "metrics": {
+      "sales": 2000,
+      "streams": 2000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 19000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 60,
+     "title": "AM I THE DRAMA?",
+     "artist": "Cardi B",
+     "movement": "↓",
+     "last_week": 19,
+     "peak": 1,
+     "weeks": 16,
+     "metrics": {
+      "sales": 0,
+      "streams": 6000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 750000
+     },
+     "certification": "💿",
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 61,
+     "title": "Amala",
+     "artist": "Doja Cat",
+     "movement": "↓",
+     "last_week": 20,
+     "peak": 3,
+     "weeks": 93,
+     "metrics": {
+      "sales": 0,
+      "streams": 6000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 1269000
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 62,
+     "title": "Being Funny in a Foreign Language",
+     "artist": "The 1975",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 62,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000,
+      "streams": 2000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 3000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 63,
+     "title": "Club Zero",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 63,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000,
+      "streams": 2000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 3000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 64,
+     "title": "Cuarto Azul",
+     "artist": "Aitana",
+     "movement": "↑",
+     "last_week": 73,
+     "peak": 25,
+     "weeks": 3,
+     "metrics": {
+      "sales": 0,
+      "streams": 6000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 15000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 65,
+     "title": "Heaven on Earth",
+     "artist": "Belinda Carlisle",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 55,
+     "weeks": 2,
+     "metrics": {
+      "sales": 2000,
+      "streams": 2000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 9000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 66,
+     "title": "HIT ME HARD AND SOFT",
+     "artist": "Billie Eilish",
+     "movement": "↑",
+     "last_week": 74,
+     "peak": 2,
+     "weeks": 98,
+     "metrics": {
+      "sales": 0,
+      "streams": 6000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 1842500
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 67,
+     "title": "MAYHEM",
+     "artist": "Lady Gaga",
+     "movement": "↑",
+     "last_week": 78,
+     "peak": 1,
+     "weeks": 74,
+     "metrics": {
+      "sales": 0,
+      "streams": 6000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 1562000
+     },
+     "certification": "💿",
+     "weeks_at_1": 3
+    },
+    {
+     "rank": 68,
+     "title": "Not Too Late",
+     "artist": "Norah Jones",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 68,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000,
+      "streams": 2000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 3000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 69,
+     "title": "PEPO",
+     "artist": "pedro lanches",
+     "movement": "↓",
+     "last_week": 21,
+     "peak": 21,
+     "weeks": 2,
+     "metrics": {
+      "sales": 0,
+      "streams": 6000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 12000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 70,
+     "title": "Ram (Archive Collection)",
+     "artist": "Paul McCartney",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 70,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000,
+      "streams": 2000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 3000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 71,
+     "title": "SOS",
+     "artist": "SZA",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 160,
+     "metrics": {
+      "sales": 2000,
+      "streams": 2000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 10310500
+     },
+     "certification": "💎",
+     "weeks_at_1": 23
+    },
+    {
+     "rank": 72,
+     "title": "to hell with it",
+     "artist": "PinkPantheress",
+     "movement": "↓",
+     "last_week": 56,
+     "peak": 30,
+     "weeks": 5,
+     "metrics": {
+      "sales": 0,
+      "streams": 6000
+     },
+     "units": 3000.0,
+     "totals": {
+      "units": 27000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 73,
+     "title": "Emotional Junglist",
+     "artist": "Nia Archives",
+     "movement": "↓",
+     "last_week": 17,
+     "peak": 17,
+     "weeks": 5,
+     "metrics": {
+      "sales": 0,
+      "streams": 5000
+     },
+     "units": 2500.0,
+     "totals": {
+      "units": 34000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 74,
+     "title": "Fancy That",
+     "artist": "PinkPantheress",
+     "movement": "↓",
+     "last_week": 65,
+     "peak": 1,
+     "weeks": 56,
+     "metrics": {
+      "sales": 1000,
+      "streams": 3000
+     },
+     "units": 2500.0,
+     "totals": {
+      "units": 1330500
+     },
+     "certification": "💿",
+     "weeks_at_1": 2
+    },
+    {
+     "rank": 75,
+     "title": "So Close to What",
+     "artist": "Tate McRae",
+     "movement": "↓",
+     "last_week": 27,
+     "peak": 1,
+     "weeks": 90,
+     "metrics": {
+      "sales": 0,
+      "streams": 5000
+     },
+     "units": 2500.0,
+     "totals": {
+      "units": 2312500
+     },
+     "certification": "💿💿",
+     "weeks_at_1": 4
+    },
+    {
+     "rank": 76,
+     "title": "West End Girl",
+     "artist": "Lily Allen",
+     "movement": "↓",
+     "last_week": 44,
+     "peak": 1,
+     "weeks": 30,
+     "metrics": {
+      "sales": 0,
+      "streams": 5000
+     },
+     "units": 2500.0,
+     "totals": {
+      "units": 543500
+     },
+     "certification": "💿",
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 77,
+     "title": "Christmas",
+     "artist": "Michael Bublé",
+     "movement": "↓",
+     "last_week": 34,
+     "peak": 34,
+     "weeks": 2,
+     "metrics": {
+      "sales": 0,
+      "streams": 4000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 8000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 78,
+     "title": "EQUILIBRIVM II",
+     "artist": "Anitta",
+     "movement": "↓",
+     "last_week": 25,
+     "peak": 5,
+     "weeks": 20,
+     "metrics": {
+      "sales": 0,
+      "streams": 4000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 342500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 79,
+     "title": "esse delírio vol.1",
+     "artist": "DUDA BEAT",
+     "movement": "↑",
+     "last_week": 97,
+     "peak": 6,
+     "weeks": 10,
+     "metrics": {
+      "sales": 0,
+      "streams": 4000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 80000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 80,
+     "title": "Heaven knows",
+     "artist": "PinkPantheress",
+     "movement": "↑",
+     "last_week": 98,
+     "peak": 9,
+     "weeks": 21,
+     "metrics": {
+      "sales": 0,
+      "streams": 4000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 153000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 81,
+     "title": "Pitty",
+     "artist": "Pitty",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 42,
+     "weeks": 5,
+     "metrics": {
+      "sales": 0,
+      "streams": 4000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 15500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 82,
+     "title": "rosie",
+     "artist": "ROSÉ",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 3,
+     "weeks": 21,
+     "metrics": {
+      "sales": 0,
+      "streams": 4000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 252500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 83,
+     "title": "Short n' Sweet",
+     "artist": "Sabrina Carpenter",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 99,
+     "metrics": {
+      "sales": 0,
+      "streams": 4000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 2922000
+     },
+     "certification": "💿💿",
+     "weeks_at_1": 6
+    },
+    {
+     "rank": 84,
+     "title": "The Rise and Fall of a Midwest Princess",
+     "artist": "Chappell Roan",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 94,
+     "metrics": {
+      "sales": 0,
+      "streams": 4000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 2514500
+     },
+     "certification": "💿💿",
+     "weeks_at_1": 2
+    },
+    {
+     "rank": 85,
+     "title": "Wild",
+     "artist": "KATSEYE",
+     "movement": "↑",
+     "last_week": 91,
+     "peak": 3,
+     "weeks": 15,
+     "metrics": {
+      "sales": 1000,
+      "streams": 2000
+     },
+     "units": 2000.0,
+     "totals": {
+      "units": 388000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 86,
+     "title": "A Star Is Born Soundtrack",
+     "artist": "Lady Gaga & Bradley Cooper",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 86,
+     "weeks": 1,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 1500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 87,
+     "title": "Addison",
+     "artist": "Addison Rae",
+     "movement": "↓",
+     "last_week": 32,
+     "peak": 1,
+     "weeks": 59,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 1323000
+     },
+     "certification": "💿",
+     "weeks_at_1": 2
+    },
+    {
+     "rank": 88,
+     "title": "BRUTAL PARAÍSO",
+     "artist": "Luísa Sonza",
+     "movement": "↓",
+     "last_week": 71,
+     "peak": 1,
+     "weeks": 23,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 701500
+     },
+     "certification": "💿",
+     "weeks_at_1": 2
+    },
+    {
+     "rank": 89,
+     "title": "Celebration",
+     "artist": "Madonna",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 7,
+     "weeks": 38,
+     "metrics": {
+      "sales": 1000,
+      "streams": 1000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 223000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 90,
+     "title": "Contraditório",
+     "artist": "Jovuk",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 7,
+     "weeks": 8,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 103000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 91,
+     "title": "Deadbeat",
+     "artist": "Tame Impala",
+     "movement": "↑",
+     "last_week": 96,
+     "peak": 3,
+     "weeks": 18,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 204000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 92,
+     "title": "ECLIPSE",
+     "artist": "Amanda Sarmento",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 7,
+     "weeks": 6,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 72500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 93,
+     "title": "Ensaios da Anitta",
+     "artist": "Anitta",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 6,
+     "weeks": 33,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 271500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 94,
+     "title": "Feliz Natal, Stille Nacht",
+     "artist": "Os 3 Xirus",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 94,
+     "weeks": 1,
+     "metrics": {
+      "sales": 1000,
+      "streams": 1000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 1500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 95,
+     "title": "Glee: The Music, The Complete Season Two",
+     "artist": "Glee Cast",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 144,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 2374000
+     },
+     "certification": "💿💿",
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 96,
+     "title": "Good Girl Gone Bad",
+     "artist": "Rihanna",
+     "movement": "↓",
+     "last_week": 69,
+     "peak": 5,
+     "weeks": 101,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 987500
+     },
+     "certification": "💿",
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 97,
+     "title": "I've Tried Everything But Therapy",
+     "artist": "Teddy Swims",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 57,
+     "weeks": 2,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 6000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 98,
+     "title": "La Música de Chiquititas, Vol. 3",
+     "artist": "Chiquititas",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 59,
+     "weeks": 6,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 23500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 99,
+     "title": "Losing You",
+     "artist": "Solange",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 99,
+     "weeks": 1,
+     "metrics": {
+      "sales": 1000,
+      "streams": 1000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 1500
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 100,
+     "title": "Mágica: O Espetáculo 3 (Ao Vivo em Belém)",
+     "artist": "Calcinha Preta",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 64,
+     "weeks": 2,
+     "metrics": {
+      "sales": 0,
+      "streams": 3000
+     },
+     "units": 1500.0,
+     "totals": {
+      "units": 6000
+     },
+     "weeks_at_1": 0
+    }
+   ]
+  }
+ ]
+}

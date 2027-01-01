@@ -17,7 +17,11 @@ Aggregates file format ("daegon-scrobble-aggregates/v1"):
   ]
 }
 A flat {"scrobbles": [{track, artist, album, date|uts, count?}]} or a bare
-list of such items is also accepted for local/manual files.
+list of such items is also accepted for local/manual files. An entry with
+an empty track and a named album is an album-only play: it counts for the
+album (and artist) but never as a song, for reconstructed album plays
+whose track attribution is unknown. An album title must never be
+invented as a track title to carry such plays.
 
 Album counting: plays under the album's own name plus plays of linked
 (former single) tracks scrobbled under another album name. Pre-sale: every
@@ -92,7 +96,7 @@ class ScrobbleAggregates:
         seen_combos = set()
         for day_date, track, artist, album, count, first_at in sorted(
                 entries, key=lambda e: e[0]):
-            if not track or not artist:
+            if not artist or (not track and not album):
                 agg.warnings.append(
                     "skipped aggregate entry without track/artist on %s"
                     % day_date)
@@ -107,16 +111,21 @@ class ScrobbleAggregates:
                     "negative count for %r on %s" % (track, day_date))
             if count == 0:
                 continue
-            tkey = (norm(track), norm(artist))
             akey = album_key(album, artist)
-            agg.track[day_date][tkey] += count
             agg.artist[day_date][norm(artist)] += count
             if album:
                 agg.album[day_date][akey] += count
-                agg.track_album[day_date][(tkey[0], tkey[1], akey[0])] += count
                 agg.display_album.setdefault(akey, (clean_album_name(album), artist))
-            agg.display_track[tkey] = (track, artist, album)
             agg.display_artist[norm(artist)] = artist
+            if not track:
+                # Album-only play: no song entry, no track/album link,
+                # no combo for release detection to misread as a track.
+                continue
+            tkey = (norm(track), norm(artist))
+            agg.track[day_date][tkey] += count
+            if album:
+                agg.track_album[day_date][(tkey[0], tkey[1], akey[0])] += count
+            agg.display_track[tkey] = (track, artist, album)
             if first_at:
                 marker = (day_date, tkey)
                 if marker not in agg.first_at or first_at < agg.first_at[marker]:
@@ -179,7 +188,7 @@ class ScrobbleAggregates:
     # -- coverage --------------------------------------------------------
     @property
     def dates(self):
-        return sorted(self.track)
+        return sorted(set(self.track) | set(self.album))
 
     @property
     def first_date(self):

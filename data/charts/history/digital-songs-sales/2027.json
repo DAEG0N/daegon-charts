@@ -1,1 +1,813 @@
-{"format_version": 1, "chart": "digital-songs-sales", "title": "Digital Songs Sales", "year": 2027, "weeks": [{"date": "2027-01-02", "entries": [{"rank": 1, "title": "brand new chanel$", "artist": "Slayyyter", "movement": "RE", "last_week": null, "peak": 1, "weeks": 4, "metrics": {"sales": 30000}, "totals": {"sales": 50000}, "weeks_at_1": 1}, {"rank": 2, "title": "Steal the Show", "artist": "Lauv", "movement": "NEW", "last_week": null, "peak": 2, "weeks": 1, "metrics": {"sales": 19000}, "totals": {"sales": 19000}, "weeks_at_1": 0}, {"rank": 3, "title": "Snowman", "artist": "Sia", "movement": "↓", "last_week": 1, "peak": 1, "weeks": 16, "metrics": {"sales": 8000}, "totals": {"sales": 134000}, "weeks_at_1": 1}, {"rank": 4, "title": "Automatic", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 4, "weeks": 1, "metrics": {"sales": 8000}, "totals": {"sales": 8000}, "weeks_at_1": 0}, {"rank": 5, "title": "Fading Fast", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 5, "weeks": 1, "metrics": {"sales": 8000}, "totals": {"sales": 8000}, "weeks_at_1": 0}, {"rank": 6, "title": "The End Of The World - From “Avengers: Doomsday”", "artist": "Sienna Spiro", "movement": "NEW", "last_week": null, "peak": 6, "weeks": 1, "metrics": {"sales": 6000}, "totals": {"sales": 6000}, "weeks_at_1": 0}, {"rank": 7, "title": "Last Christmas", "artist": "Ariana Grande", "movement": "↓", "last_week": 6, "peak": 6, "weeks": 6, "metrics": {"sales": 3000}, "totals": {"sales": 31000}, "weeks_at_1": 0}, {"rank": 8, "title": "We Got the Beat", "artist": "The Go-Go's", "movement": "RE", "last_week": null, "peak": 8, "weeks": 2, "metrics": {"sales": 3000}, "totals": {"sales": 5000}, "weeks_at_1": 0}, {"rank": 9, "title": "You Can't Walk In Your Sleep (If You Can't Sleep)", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 9, "weeks": 1, "metrics": {"sales": 3000}, "totals": {"sales": 3000}, "weeks_at_1": 0}, {"rank": 10, "title": "stupid song", "artist": "Olivia Rodrigo", "movement": "↓", "last_week": 3, "peak": 1, "weeks": 18, "metrics": {"sales": 3000}, "totals": {"sales": 173000}, "weeks_at_1": 1}, {"rank": 11, "title": "kiss me", "artist": "Ariana Grande", "movement": "RE", "last_week": null, "peak": 1, "weeks": 20, "metrics": {"sales": 3000}, "totals": {"sales": 251000}, "weeks_at_1": 1}, {"rank": 12, "title": "December", "artist": "Ariana Grande", "movement": "↑", "last_week": 16, "peak": 1, "weeks": 22, "metrics": {"sales": 2000}, "totals": {"sales": 173000}, "weeks_at_1": 1}, {"rank": 13, "title": "Wit It This Christmas", "artist": "Ariana Grande", "movement": "↑", "last_week": 17, "peak": 2, "weeks": 27, "metrics": {"sales": 2000}, "totals": {"sales": 215000}, "weeks_at_1": 0}, {"rank": 14, "title": "Intro", "artist": "Ariana Grande", "movement": "↑", "last_week": 19, "peak": 1, "weeks": 18, "metrics": {"sales": 2000}, "totals": {"sales": 143000}, "weeks_at_1": 1}, {"rank": 15, "title": "Not Just on Christmas", "artist": "Ariana Grande", "movement": "↑", "last_week": 20, "peak": 10, "weeks": 17, "metrics": {"sales": 2000}, "totals": {"sales": 101000}, "weeks_at_1": 0}, {"rank": 16, "title": "Winter Things", "artist": "Ariana Grande", "movement": "↑", "last_week": 23, "peak": 12, "weeks": 9, "metrics": {"sales": 2000}, "totals": {"sales": 56000}, "weeks_at_1": 0}, {"rank": 17, "title": "True Love", "artist": "Ariana Grande", "movement": "↑", "last_week": 22, "peak": 3, "weeks": 12, "metrics": {"sales": 2000}, "totals": {"sales": 88000}, "weeks_at_1": 0}, {"rank": 18, "title": "Club Zero", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 18, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 19, "title": "hate that i made you love me - Live From The Eternal Sunshine Tour", "artist": "Ariana Grande", "movement": "NEW", "last_week": null, "peak": 19, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 20, "title": "How Much More", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 20, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 21, "title": "Lust to Love", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 21, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 22, "title": "Our Lips Are Sealed - Single Version", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 22, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 23, "title": "This Town", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 23, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 24, "title": "Tonite", "artist": "The Go-Go's", "movement": "NEW", "last_week": null, "peak": 24, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 25, "title": "9", "artist": "Doja Cat", "movement": "NEW", "last_week": null, "peak": 25, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 26, "title": "Kink (Anything)", "artist": "Doja Cat", "movement": "NEW", "last_week": null, "peak": 26, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 27, "title": "slide", "artist": "Doja Cat", "movement": "NEW", "last_week": null, "peak": 27, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 28, "title": "turn the lights ooon", "artist": "Doja Cat", "movement": "NEW", "last_week": null, "peak": 28, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 29, "title": "UNI", "artist": "Doja Cat", "movement": "NEW", "last_week": null, "peak": 29, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 30, "title": "Aurora", "artist": "Jão", "movement": "RE", "last_week": null, "peak": 1, "weeks": 19, "metrics": {"sales": 2000}, "totals": {"sales": 168000}, "weeks_at_1": 2}, {"rank": 31, "title": "Catedral", "artist": "Jão", "movement": "RE", "last_week": null, "peak": 1, "weeks": 15, "metrics": {"sales": 2000}, "totals": {"sales": 202000}, "weeks_at_1": 1}, {"rank": 32, "title": "Consolação", "artist": "Nara Leão", "movement": "NEW", "last_week": null, "peak": 32, "weeks": 1, "metrics": {"sales": 2000}, "totals": {"sales": 2000}, "weeks_at_1": 0}, {"rank": 33, "title": "hate that i made you love me", "artist": "Ariana Grande", "movement": "↓", "last_week": 26, "peak": 1, "weeks": 31, "metrics": {"sales": 2000}, "totals": {"sales": 727000}, "weeks_at_1": 12}, {"rank": 34, "title": "DANCE...", "artist": "Slayyyter", "movement": "RE", "last_week": null, "peak": 1, "weeks": 19, "metrics": {"sales": 2000}, "totals": {"sales": 106000}, "weeks_at_1": 1}, {"rank": 35, "title": "oh well", "artist": "Ariana Grande", "movement": "RE", "last_week": null, "peak": 3, "weeks": 12, "metrics": {"sales": 2000}, "totals": {"sales": 121000}, "weeks_at_1": 0}, {"rank": 36, "title": "petal", "artist": "Ariana Grande", "movement": "RE", "last_week": null, "peak": 1, "weeks": 15, "metrics": {"sales": 2000}, "totals": {"sales": 187000}, "weeks_at_1": 1}, {"rank": 37, "title": "CARNAVAL", "artist": "Marina Sena & Psirico", "movement": "RE", "last_week": null, "peak": 1, "weeks": 5, "metrics": {"sales": 2000}, "totals": {"sales": 16000}, "weeks_at_1": 1}, {"rank": 38, "title": "Combo da Sorte", "artist": "Marina Sena", "movement": "RE", "last_week": null, "peak": 6, "weeks": 10, "metrics": {"sales": 2000}, "totals": {"sales": 37000}, "weeks_at_1": 0}, {"rank": 39, "title": "Doçura", "artist": "Marina Sena & Çantamarta", "movement": "RE", "last_week": null, "peak": 30, "weeks": 5, "metrics": {"sales": 2000}, "totals": {"sales": 11000}, "weeks_at_1": 0}, {"rank": 40, "title": "Mágico", "artist": "Marina Sena", "movement": "RE", "last_week": null, "peak": 11, "weeks": 5, "metrics": {"sales": 2000}, "totals": {"sales": 12000}, "weeks_at_1": 0}, {"rank": 41, "title": "Housewife", "artist": "Tate McRae", "movement": "↓", "last_week": 11, "peak": 1, "weeks": 8, "metrics": {"sales": 2000}, "totals": {"sales": 105000}, "weeks_at_1": 2}, {"rank": 42, "title": "Ain't In LA", "artist": "ADÉLA", "movement": "RE", "last_week": null, "peak": 4, "weeks": 11, "metrics": {"sales": 2000}, "totals": {"sales": 48000}, "weeks_at_1": 0}, {"rank": 43, "title": "freak", "artist": "Ariana Grande", "movement": "RE", "last_week": null, "peak": 3, "weeks": 12, "metrics": {"sales": 2000}, "totals": {"sales": 127000}, "weeks_at_1": 0}, {"rank": 44, "title": "like i do", "artist": "Ariana Grande", "movement": "RE", "last_week": null, "peak": 4, "weeks": 12, "metrics": {"sales": 2000}, "totals": {"sales": 105000}, "weeks_at_1": 0}, {"rank": 45, "title": "Good Days", "artist": "SZA", "movement": "RE", "last_week": null, "peak": 7, "weeks": 8, "metrics": {"sales": 2000}, "totals": {"sales": 79000}, "weeks_at_1": 0}, {"rank": 46, "title": "Santa's Coming for Us", "artist": "Sia", "movement": "↓", "last_week": 8, "peak": 8, "weeks": 4, "metrics": {"sales": 1000}, "totals": {"sales": 11000}, "weeks_at_1": 0}, {"rank": 47, "title": "Ho Ho Ho", "artist": "Sia", "movement": "↓", "last_week": 10, "peak": 10, "weeks": 3, "metrics": {"sales": 1000}, "totals": {"sales": 7000}, "weeks_at_1": 0}, {"rank": 48, "title": "Candy Cane Lane", "artist": "Sia", "movement": "↓", "last_week": 13, "peak": 13, "weeks": 3, "metrics": {"sales": 1000}, "totals": {"sales": 7000}, "weeks_at_1": 0}, {"rank": 49, "title": "Snowflake", "artist": "Sia", "movement": "↓", "last_week": 15, "peak": 15, "weeks": 3, "metrics": {"sales": 1000}, "totals": {"sales": 6000}, "weeks_at_1": 0}, {"rank": 50, "title": "santa doesn’t know you like i do", "artist": "Sabrina Carpenter", "movement": "↓", "last_week": 35, "peak": 24, "weeks": 3, "metrics": {"sales": 1000}, "totals": {"sales": 6000}, "weeks_at_1": 0}]}]}
+{
+ "format_version": 1,
+ "chart": "digital-songs-sales",
+ "title": "Digital Songs Sales",
+ "year": 2027,
+ "weeks": [
+  {
+   "date": "2027-01-02",
+   "entries": [
+    {
+     "rank": 1,
+     "title": "brand new chanel$",
+     "artist": "Slayyyter",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 4,
+     "metrics": {
+      "sales": 30000
+     },
+     "totals": {
+      "sales": 50000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 2,
+     "title": "Steal the Show",
+     "artist": "Lauv",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 2,
+     "weeks": 1,
+     "metrics": {
+      "sales": 19000
+     },
+     "totals": {
+      "sales": 19000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 3,
+     "title": "Snowman",
+     "artist": "Sia",
+     "movement": "↓",
+     "last_week": 1,
+     "peak": 1,
+     "weeks": 16,
+     "metrics": {
+      "sales": 8000
+     },
+     "totals": {
+      "sales": 134000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 4,
+     "title": "Automatic",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 4,
+     "weeks": 1,
+     "metrics": {
+      "sales": 8000
+     },
+     "totals": {
+      "sales": 8000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 5,
+     "title": "Fading Fast",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 5,
+     "weeks": 1,
+     "metrics": {
+      "sales": 8000
+     },
+     "totals": {
+      "sales": 8000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 6,
+     "title": "The End Of The World - From “Avengers: Doomsday”",
+     "artist": "Sienna Spiro",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 6,
+     "weeks": 1,
+     "metrics": {
+      "sales": 6000
+     },
+     "totals": {
+      "sales": 6000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 7,
+     "title": "Last Christmas",
+     "artist": "Ariana Grande",
+     "movement": "↓",
+     "last_week": 6,
+     "peak": 6,
+     "weeks": 6,
+     "metrics": {
+      "sales": 3000
+     },
+     "totals": {
+      "sales": 31000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 8,
+     "title": "We Got the Beat",
+     "artist": "The Go-Go's",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 8,
+     "weeks": 2,
+     "metrics": {
+      "sales": 3000
+     },
+     "totals": {
+      "sales": 5000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 9,
+     "title": "You Can't Walk In Your Sleep (If You Can't Sleep)",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 9,
+     "weeks": 1,
+     "metrics": {
+      "sales": 3000
+     },
+     "totals": {
+      "sales": 3000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 10,
+     "title": "stupid song",
+     "artist": "Olivia Rodrigo",
+     "movement": "↓",
+     "last_week": 3,
+     "peak": 1,
+     "weeks": 18,
+     "metrics": {
+      "sales": 3000
+     },
+     "totals": {
+      "sales": 173000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 11,
+     "title": "kiss me",
+     "artist": "Ariana Grande",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 20,
+     "metrics": {
+      "sales": 3000
+     },
+     "totals": {
+      "sales": 251000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 12,
+     "title": "December",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 16,
+     "peak": 1,
+     "weeks": 22,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 173000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 13,
+     "title": "Wit It This Christmas",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 17,
+     "peak": 2,
+     "weeks": 27,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 215000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 14,
+     "title": "Intro",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 19,
+     "peak": 1,
+     "weeks": 18,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 143000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 15,
+     "title": "Not Just on Christmas",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 20,
+     "peak": 10,
+     "weeks": 17,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 101000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 16,
+     "title": "Winter Things",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 23,
+     "peak": 12,
+     "weeks": 9,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 56000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 17,
+     "title": "True Love",
+     "artist": "Ariana Grande",
+     "movement": "↑",
+     "last_week": 22,
+     "peak": 3,
+     "weeks": 12,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 88000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 18,
+     "title": "Club Zero",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 18,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 19,
+     "title": "hate that i made you love me - Live From The Eternal Sunshine Tour",
+     "artist": "Ariana Grande",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 19,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 20,
+     "title": "How Much More",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 20,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 21,
+     "title": "Lust to Love",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 21,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 22,
+     "title": "Our Lips Are Sealed - Single Version",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 22,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 23,
+     "title": "This Town",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 23,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 24,
+     "title": "Tonite",
+     "artist": "The Go-Go's",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 24,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 25,
+     "title": "9",
+     "artist": "Doja Cat",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 25,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 26,
+     "title": "Kink (Anything)",
+     "artist": "Doja Cat",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 26,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 27,
+     "title": "slide",
+     "artist": "Doja Cat",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 27,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 28,
+     "title": "turn the lights ooon",
+     "artist": "Doja Cat",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 28,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 29,
+     "title": "UNI",
+     "artist": "Doja Cat",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 29,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 30,
+     "title": "Aurora",
+     "artist": "Jão",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 19,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 168000
+     },
+     "weeks_at_1": 2
+    },
+    {
+     "rank": 31,
+     "title": "Catedral",
+     "artist": "Jão",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 15,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 202000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 32,
+     "title": "Consolação",
+     "artist": "Nara Leão",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 32,
+     "weeks": 1,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 2000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 33,
+     "title": "hate that i made you love me",
+     "artist": "Ariana Grande",
+     "movement": "↓",
+     "last_week": 26,
+     "peak": 1,
+     "weeks": 31,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 727000
+     },
+     "weeks_at_1": 12
+    },
+    {
+     "rank": 34,
+     "title": "DANCE...",
+     "artist": "Slayyyter",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 19,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 106000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 35,
+     "title": "oh well",
+     "artist": "Ariana Grande",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 3,
+     "weeks": 12,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 121000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 36,
+     "title": "petal",
+     "artist": "Ariana Grande",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 15,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 187000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 37,
+     "title": "CARNAVAL",
+     "artist": "Marina Sena & Psirico",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 1,
+     "weeks": 5,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 16000
+     },
+     "weeks_at_1": 1
+    },
+    {
+     "rank": 38,
+     "title": "Combo da Sorte",
+     "artist": "Marina Sena",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 6,
+     "weeks": 10,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 37000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 39,
+     "title": "Doçura",
+     "artist": "Marina Sena & Çantamarta",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 30,
+     "weeks": 5,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 11000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 40,
+     "title": "Mágico",
+     "artist": "Marina Sena",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 11,
+     "weeks": 5,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 12000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 41,
+     "title": "Housewife",
+     "artist": "Tate McRae",
+     "movement": "↓",
+     "last_week": 11,
+     "peak": 1,
+     "weeks": 8,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 105000
+     },
+     "weeks_at_1": 2
+    },
+    {
+     "rank": 42,
+     "title": "Ain't In LA",
+     "artist": "ADÉLA",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 4,
+     "weeks": 11,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 48000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 43,
+     "title": "freak",
+     "artist": "Ariana Grande",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 3,
+     "weeks": 12,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 127000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 44,
+     "title": "like i do",
+     "artist": "Ariana Grande",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 4,
+     "weeks": 12,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 105000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 45,
+     "title": "Good Days",
+     "artist": "SZA",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 7,
+     "weeks": 8,
+     "metrics": {
+      "sales": 2000
+     },
+     "totals": {
+      "sales": 79000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 46,
+     "title": "Santa's Coming for Us",
+     "artist": "Sia",
+     "movement": "↓",
+     "last_week": 8,
+     "peak": 8,
+     "weeks": 4,
+     "metrics": {
+      "sales": 1000
+     },
+     "totals": {
+      "sales": 11000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 47,
+     "title": "Ho Ho Ho",
+     "artist": "Sia",
+     "movement": "↓",
+     "last_week": 10,
+     "peak": 10,
+     "weeks": 3,
+     "metrics": {
+      "sales": 1000
+     },
+     "totals": {
+      "sales": 7000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 48,
+     "title": "Candy Cane Lane",
+     "artist": "Sia",
+     "movement": "↓",
+     "last_week": 13,
+     "peak": 13,
+     "weeks": 3,
+     "metrics": {
+      "sales": 1000
+     },
+     "totals": {
+      "sales": 7000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 49,
+     "title": "Snowflake",
+     "artist": "Sia",
+     "movement": "↓",
+     "last_week": 15,
+     "peak": 15,
+     "weeks": 3,
+     "metrics": {
+      "sales": 1000
+     },
+     "totals": {
+      "sales": 6000
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 50,
+     "title": "santa doesn’t know you like i do",
+     "artist": "Sabrina Carpenter",
+     "movement": "↓",
+     "last_week": 35,
+     "peak": 24,
+     "weeks": 3,
+     "metrics": {
+      "sales": 1000
+     },
+     "totals": {
+      "sales": 6000
+     },
+     "weeks_at_1": 0
+    }
+   ]
+  }
+ ]
+}
