@@ -3609,13 +3609,6 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Steal the Show",
-      "artist": "Lauv",
-      "album": "Elemental (Original Motion Picture Soundtrack)",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
       "track": "Taxman - Remastered 2009",
       "artist": "The Beatles",
       "album": "Revolver (Remastered 2009)",
@@ -3946,148 +3939,22 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "The Bangles",
-      "album": "Different Light",
+      "artist": "pedro lanches",
+      "album": "PEPO",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "The Go-Go's",
-      "album": "Club Zero",
+      "artist": "The Womack Sisters",
+      "album": "The Womack Sisters",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Pitty",
-      "album": "Pitty",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Jovuk",
-      "album": "Contraditório",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Solange",
-      "album": "Losing You",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Thoom",
-      "album": "Everyday, Everything Is At Stake",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release_type",
-      "track": null,
-      "artist": "Racionais MC's",
-      "album": "Nada Como um Dia Após o Outro Dia, Vol. 1 & 2",
-      "detail": "release type unknown; counted as album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Garth Brooks",
-      "album": "Ropin' the Wind",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Slayyyter",
-      "album": "STARFUCKER",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Olivia Dean",
-      "album": "The Art of Loving",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "daine",
-      "album": "In Endless Awe & Agony",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Justin Bieber",
-      "album": "YUKON",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Enanitos Verdes",
-      "album": "Big Bang",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "PEDRO SAMPAIO",
-      "album": "SEQUÊNCIAS #1",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Calcinha Preta",
-      "album": "Atemporal (ao vivo em salvador)",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Renan Cavolik",
-      "album": "RUPTURA",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Go-Go's",
-      "album": "Talk Show",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Nara Leão",
-      "album": "Nara",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Cranberries",
-      "album": "No Need To Argue (2025 Remastered)",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Patrick Cowley",
-      "album": "Afternooners",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Doja Cat",
-      "album": "GIRLJUNK MIXTAPE",
+      "artist": "Sophia Stel",
+      "album": "the greatest album of all time",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -4100,15 +3967,15 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "pedro lanches",
-      "album": "PEPO",
+      "artist": "KATSEYE",
+      "album": "Animal",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Forrest Frank",
-      "album": "THE JESUS GENERATION",
+      "artist": "The Go-Go's",
+      "album": "Talk Show",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -4121,64 +3988,43 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Fiona Apple",
-      "album": "When the Pawn...",
+      "artist": "Pedro Mizutani",
+      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "KATSEYE",
-      "album": "SIS (Soft Is Strong)",
+      "artist": "Tame Impala",
+      "album": "Deadbeat",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "KATSEYE",
-      "album": "Animal",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release_type",
-      "track": null,
-      "artist": "Sia",
-      "album": "Everyday is Christmas",
-      "detail": "release type unknown; counted as album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Beatles",
-      "album": "Revolver (Remastered 2009)",
+      "artist": "Slayyyter",
+      "album": "STARFUCKER",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Nara Leão",
-      "album": "Nara Dez Anos Depois",
+      "artist": "Tsatsamis",
+      "album": "Tsycophant",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Tília",
-      "album": "Sedenta",
+      "artist": "Calcinha Preta",
+      "album": "Mágica: O Espetáculo 3 (Ao Vivo em Belém)",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "The 1975",
-      "album": "Oh Caroline",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Amber Mark",
-      "album": "Pretty Idea",
+      "artist": "Meter",
+      "album": "Testing My Patience",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -4198,107 +4044,16 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Os 3 Xirus",
-      "album": "Feliz Natal, Stille Nacht",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "IZA",
-      "album": "ZAZA",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Womack Sisters",
-      "album": "The Womack Sisters",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Banda Andiroba",
-      "album": "A Rainha do Brega Reggae By Doidinho",
+      "artist": "Jovuk",
+      "album": "Contraditório",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release_type",
       "track": null,
-      "artist": "Paul McCartney",
-      "album": "Ram (Archive Collection)",
+      "artist": "Sia",
+      "album": "Everyday is Christmas",
       "detail": "release type unknown; counted as album"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "The Cranberries",
-      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "KATSEYE",
-      "album": "Wild",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Rick Astley",
-      "album": "Whenever You Need Somebody",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Meter",
-      "album": "Testing My Patience",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Vanessa Lopes",
-      "album": "NASCENTE",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Heart",
-      "album": "Dreamboat Annie",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Flora Matos",
-      "album": "Do Lado de Flora",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Calcinha Preta",
-      "album": "Mágica, Vol. 12",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Tsatsamis",
-      "album": "Tsycophant",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Pedro Mizutani",
-      "album": "NOVA BOSSA: aquele abraço aos ratos vivos",
-      "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
@@ -4310,64 +4065,22 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Teddy Swims",
-      "album": "I've Tried Everything But Therapy",
+      "artist": "Fiona Apple",
+      "album": "When the Pawn...",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Teto",
-      "album": "Original",
+      "artist": "Garth Brooks",
+      "album": "Ropin' the Wind",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Shakin' Stevens",
-      "album": "The Bop Won't Stop",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "PinkPantheress",
-      "album": "to hell with it",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Belinda Carlisle",
-      "album": "Heaven on Earth",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Tinashe",
-      "album": "Popstar",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Nia Archives",
-      "album": "Emotional Junglist",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "KT Tunstall",
-      "album": "Eye to the Telescope",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "KATSEYE",
-      "album": "PINKY UP",
+      "artist": "Nara Leão",
+      "album": "Nara Dez Anos Depois",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -4387,8 +4100,15 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Jadsa",
-      "album": "big buraco",
+      "artist": "Teto",
+      "album": "Original",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Cranberries",
+      "album": "No Need To Argue (2025 Remastered)",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -4401,64 +4121,78 @@
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "iKeda",
-      "album": "The Principle",
+      "artist": "Jadsa",
+      "album": "big buraco",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Tame Impala",
-      "album": "Deadbeat",
+      "artist": "Rick Astley",
+      "album": "Whenever You Need Somebody",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "David Guetta",
-      "album": "I'm Good (Blue)",
+      "artist": "KATSEYE",
+      "album": "PINKY UP",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Sophia Stel",
-      "album": "the greatest album of all time",
+      "artist": "Banda Andiroba",
+      "album": "A Rainha do Brega Reggae By Doidinho",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Sufjan Stevens",
-      "album": "A Beginner's Mind",
+      "artist": "Flora Matos",
+      "album": "Do Lado de Flora",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release_type",
+      "track": null,
+      "artist": "Racionais MC's",
+      "album": "Nada Como um Dia Após o Outro Dia, Vol. 1 & 2",
+      "detail": "release type unknown; counted as album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The 1975",
+      "album": "Oh Caroline",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Lauv",
-      "album": "Elemental (Original Motion Picture Soundtrack)",
+      "artist": "Amber Mark",
+      "album": "Pretty Idea",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Pepita",
-      "album": "Uma Vez Piranha, Sempre Piranha",
+      "artist": "Nara Leão",
+      "album": "Nara",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
       "artist": "Calcinha Preta",
-      "album": "Mágica: O Espetáculo 3 (Ao Vivo em Belém)",
+      "album": "Atemporal (ao vivo em salvador)",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
       "kind": "unknown_release",
       "track": null,
-      "artist": "Tiffany Day",
-      "album": "HALO",
+      "artist": "Shakin' Stevens",
+      "album": "The Bop Won't Stop",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
@@ -4471,8 +4205,260 @@
     {
       "kind": "unknown_release",
       "track": null,
+      "artist": "KATSEYE",
+      "album": "SIS (Soft Is Strong)",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Tília",
+      "album": "Sedenta",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Solange",
+      "album": "Losing You",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "KT Tunstall",
+      "album": "Eye to the Telescope",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Pitty",
+      "album": "Pitty",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Sufjan Stevens",
+      "album": "A Beginner's Mind",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Bangles",
+      "album": "Different Light",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Pepita",
+      "album": "Uma Vez Piranha, Sempre Piranha",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Olivia Dean",
+      "album": "The Art of Loving",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "IZA",
+      "album": "ZAZA",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Teddy Swims",
+      "album": "I've Tried Everything But Therapy",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "PinkPantheress",
+      "album": "to hell with it",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Heart",
+      "album": "Dreamboat Annie",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "iKeda",
+      "album": "The Principle",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release_type",
+      "track": null,
+      "artist": "Paul McCartney",
+      "album": "Ram (Archive Collection)",
+      "detail": "release type unknown; counted as album"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Tinashe",
+      "album": "Popstar",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "David Guetta",
+      "album": "I'm Good (Blue)",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Enanitos Verdes",
+      "album": "Big Bang",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Belinda Carlisle",
+      "album": "Heaven on Earth",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "PEDRO SAMPAIO",
+      "album": "SEQUÊNCIAS #1",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "KATSEYE",
+      "album": "Wild",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Justin Bieber",
+      "album": "YUKON",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Os 3 Xirus",
+      "album": "Feliz Natal, Stille Nacht",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Beatles",
+      "album": "Revolver (Remastered 2009)",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Calcinha Preta",
+      "album": "Mágica, Vol. 12",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Renan Cavolik",
+      "album": "RUPTURA",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "daine",
+      "album": "In Endless Awe & Agony",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
       "artist": "Lily Allen",
       "album": "West End Girl",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Cranberries",
+      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Forrest Frank",
+      "album": "THE JESUS GENERATION",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Vanessa Lopes",
+      "album": "NASCENTE",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "The Go-Go's",
+      "album": "Club Zero",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Tiffany Day",
+      "album": "HALO",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Doja Cat",
+      "album": "GIRLJUNK MIXTAPE",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Nia Archives",
+      "album": "Emotional Junglist",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Patrick Cowley",
+      "album": "Afternooners",
+      "detail": "charting album not in registry; confirm type and release date"
+    },
+    {
+      "kind": "unknown_release",
+      "track": null,
+      "artist": "Thoom",
+      "album": "Everyday, Everything Is At Stake",
       "detail": "charting album not in registry; confirm type and release date"
     }
   ],
@@ -6507,9 +6493,9 @@
       },
       {
         "rank": 15,
-        "key": "elemental original motion picture soundtrack|lauv",
+        "key": "elemental original motion picture soundtrack|thomas newman",
         "album": "Elemental (Original Motion Picture Soundtrack)",
-        "artist": "Lauv",
+        "artist": "Thomas Newman",
         "lw": 8,
         "peak": 8,
         "weeks": 1,
@@ -7983,7 +7969,7 @@
         "rank": 7,
         "key": "simaria",
         "artist": "Simaria",
-        "lw": 10,
+        "lw": 9,
         "peak": 7,
         "weeks": 4,
         "weeks_at_1": 0,
@@ -7999,7 +7985,7 @@
         "rank": 8,
         "key": "tate mcrae",
         "artist": "Tate McRae",
-        "lw": 9,
+        "lw": 8,
         "peak": 1,
         "weeks": 207,
         "weeks_at_1": 13,
@@ -8045,22 +8031,6 @@
       },
       {
         "rank": 11,
-        "key": "lauv",
-        "artist": "Lauv",
-        "lw": 8,
-        "peak": 8,
-        "weeks": 8,
-        "weeks_at_1": 0,
-        "points": 8.9,
-        "components": {
-          "songs_points": 4.8,
-          "albums_points": 4.1,
-          "radio_points": 0.0
-        },
-        "total_points": 8.9
-      },
-      {
-        "rank": 12,
         "key": "katseye",
         "artist": "KATSEYE",
         "lw": 12,
@@ -8076,10 +8046,10 @@
         "total_points": 8.4
       },
       {
-        "rank": 13,
+        "rank": 12,
         "key": "taylor swift",
         "artist": "Taylor Swift",
-        "lw": 17,
+        "lw": 18,
         "peak": 1,
         "weeks": 450,
         "weeks_at_1": 39,
@@ -8092,10 +8062,10 @@
         "total_points": 7.4
       },
       {
-        "rank": 14,
+        "rank": 13,
         "key": "tame impala",
         "artist": "Tame Impala",
-        "lw": 15,
+        "lw": 16,
         "peak": 5,
         "weeks": 15,
         "weeks_at_1": 0,
@@ -8108,10 +8078,10 @@
         "total_points": 7.0
       },
       {
-        "rank": 15,
+        "rank": 14,
         "key": "beyonce",
         "artist": "Beyoncé",
-        "lw": 25,
+        "lw": 26,
         "peak": 1,
         "weeks": 298,
         "weeks_at_1": 5,
@@ -8124,10 +8094,10 @@
         "total_points": 5.7
       },
       {
-        "rank": 16,
+        "rank": 15,
         "key": "gordinho bolado",
         "artist": "Gordinho Bolado",
-        "lw": 21,
+        "lw": 22,
         "peak": 15,
         "weeks": 4,
         "weeks_at_1": 0,
@@ -8140,10 +8110,10 @@
         "total_points": 5.4
       },
       {
-        "rank": 17,
+        "rank": 16,
         "key": "mc iguinho ct",
         "artist": "Mc Iguinho Ct",
-        "lw": 22,
+        "lw": 23,
         "peak": 16,
         "weeks": 4,
         "weeks_at_1": 0,
@@ -8156,10 +8126,10 @@
         "total_points": 5.4
       },
       {
-        "rank": 18,
+        "rank": 17,
         "key": "mc marsha",
         "artist": "Mc Marsha",
-        "lw": 23,
+        "lw": 24,
         "peak": 17,
         "weeks": 4,
         "weeks_at_1": 0,
@@ -8172,10 +8142,10 @@
         "total_points": 5.4
       },
       {
-        "rank": 19,
+        "rank": 18,
         "key": "pedro sampaio",
         "artist": "PEDRO SAMPAIO",
-        "lw": 24,
+        "lw": 25,
         "peak": 6,
         "weeks": 51,
         "weeks_at_1": 0,
@@ -8188,10 +8158,26 @@
         "total_points": 5.4
       },
       {
+        "rank": 19,
+        "key": "lauv",
+        "artist": "Lauv",
+        "lw": 10,
+        "peak": 10,
+        "weeks": 8,
+        "weeks_at_1": 0,
+        "points": 5.2,
+        "components": {
+          "songs_points": 4.8,
+          "albums_points": 0.4,
+          "radio_points": 0.0
+        },
+        "total_points": 5.2
+      },
+      {
         "rank": 20,
         "key": "sienna spiro",
         "artist": "Sienna Spiro",
-        "lw": 18,
+        "lw": 19,
         "peak": 3,
         "weeks": 16,
         "weeks_at_1": 0,
@@ -8207,7 +8193,7 @@
         "rank": 21,
         "key": "anitta",
         "artist": "Anitta",
-        "lw": 19,
+        "lw": 20,
         "peak": 1,
         "weeks": 352,
         "weeks_at_1": 5,
@@ -8239,7 +8225,7 @@
         "rank": 23,
         "key": "sabrina carpenter",
         "artist": "Sabrina Carpenter",
-        "lw": 20,
+        "lw": 21,
         "peak": 1,
         "weeks": 188,
         "weeks_at_1": 22,
@@ -8253,9 +8239,25 @@
       },
       {
         "rank": 24,
+        "key": "thomas newman",
+        "artist": "Thomas Newman",
+        "lw": 15,
+        "peak": 15,
+        "weeks": 1,
+        "weeks_at_1": 0,
+        "points": 3.7,
+        "components": {
+          "songs_points": 0.0,
+          "albums_points": 3.7,
+          "radio_points": 0.0
+        },
+        "total_points": 3.7
+      },
+      {
+        "rank": 25,
         "key": "pinkpantheress",
         "artist": "PinkPantheress",
-        "lw": 27,
+        "lw": 28,
         "peak": 1,
         "weeks": 81,
         "weeks_at_1": 2,
@@ -8268,7 +8270,7 @@
         "total_points": 3.6
       },
       {
-        "rank": 25,
+        "rank": 26,
         "key": "doja cat",
         "artist": "Doja Cat",
         "lw": 11,
@@ -8284,10 +8286,10 @@
         "total_points": 3.3
       },
       {
-        "rank": 26,
+        "rank": 27,
         "key": "rbd",
         "artist": "RBD",
-        "lw": 38,
+        "lw": 39,
         "peak": 2,
         "weeks": 72,
         "weeks_at_1": 0,
@@ -8300,11 +8302,11 @@
         "total_points": 3.3
       },
       {
-        "rank": 27,
+        "rank": 28,
         "key": "the womack sisters",
         "artist": "The Womack Sisters",
-        "lw": 42,
-        "peak": 27,
+        "lw": 43,
+        "peak": 28,
         "weeks": 4,
         "weeks_at_1": 0,
         "points": 3.3,
@@ -8316,10 +8318,10 @@
         "total_points": 3.3
       },
       {
-        "rank": 28,
+        "rank": 29,
         "key": "robert smith",
         "artist": "Robert Smith",
-        "lw": 29,
+        "lw": 30,
         "peak": 18,
         "weeks": 7,
         "weeks_at_1": 0,
@@ -8332,10 +8334,10 @@
         "total_points": 3.3
       },
       {
-        "rank": 29,
+        "rank": 30,
         "key": "jennie",
         "artist": "JENNIE",
-        "lw": 28,
+        "lw": 29,
         "peak": 1,
         "weeks": 92,
         "weeks_at_1": 1,
@@ -8348,11 +8350,11 @@
         "total_points": 3.2
       },
       {
-        "rank": 30,
+        "rank": 31,
         "key": "nara leao",
         "artist": "Nara Leão",
-        "lw": 16,
-        "peak": 16,
+        "lw": 17,
+        "peak": 17,
         "weeks": 1,
         "weeks_at_1": 0,
         "points": 3.1,
@@ -8364,10 +8366,10 @@
         "total_points": 3.1
       },
       {
-        "rank": 31,
+        "rank": 32,
         "key": "madonna",
         "artist": "Madonna",
-        "lw": 31,
+        "lw": 32,
         "peak": 1,
         "weeks": 204,
         "weeks_at_1": 6,
@@ -8380,12 +8382,12 @@
         "total_points": 3.0
       },
       {
-        "rank": 32,
+        "rank": 33,
         "key": "meter",
         "artist": "Meter",
-        "lw": 50,
+        "lw": null,
         "peak": 15,
-        "weeks": 2,
+        "weeks": 1,
         "weeks_at_1": 0,
         "points": 3.0,
         "components": {
@@ -8393,13 +8395,13 @@
           "albums_points": 2.0,
           "radio_points": 0.0
         },
-        "total_points": 3.0
+        "total_points": 8.0
       },
       {
-        "rank": 33,
+        "rank": 34,
         "key": "natasha bedingfield",
         "artist": "Natasha Bedingfield",
-        "lw": 30,
+        "lw": 31,
         "peak": 8,
         "weeks": 17,
         "weeks_at_1": 0,
@@ -8412,10 +8414,10 @@
         "total_points": 2.8
       },
       {
-        "rank": 34,
+        "rank": 35,
         "key": "sophia stel",
         "artist": "Sophia Stel",
-        "lw": 40,
+        "lw": 41,
         "peak": 29,
         "weeks": 4,
         "weeks_at_1": 0,
@@ -8428,10 +8430,10 @@
         "total_points": 2.8
       },
       {
-        "rank": 35,
+        "rank": 36,
         "key": "michael medrano",
         "artist": "Michael Medrano",
-        "lw": 32,
+        "lw": 33,
         "peak": 2,
         "weeks": 22,
         "weeks_at_1": 0,
@@ -8444,7 +8446,7 @@
         "total_points": 2.5
       },
       {
-        "rank": 36,
+        "rank": 37,
         "key": "raye",
         "artist": "RAYE",
         "lw": null,
@@ -8460,10 +8462,10 @@
         "total_points": 269.3
       },
       {
-        "rank": 37,
+        "rank": 38,
         "key": "conan gray",
         "artist": "Conan Gray",
-        "lw": 44,
+        "lw": 45,
         "peak": 1,
         "weeks": 89,
         "weeks_at_1": 1,
@@ -8476,10 +8478,10 @@
         "total_points": 2.4
       },
       {
-        "rank": 38,
+        "rank": 39,
         "key": "liniker",
         "artist": "Liniker",
-        "lw": 34,
+        "lw": 35,
         "peak": 9,
         "weeks": 51,
         "weeks_at_1": 0,
@@ -8492,10 +8494,10 @@
         "total_points": 2.4
       },
       {
-        "rank": 39,
+        "rank": 40,
         "key": "the cranberries",
         "artist": "The Cranberries",
-        "lw": 47,
+        "lw": 48,
         "peak": 36,
         "weeks": 4,
         "weeks_at_1": 0,
@@ -8508,10 +8510,10 @@
         "total_points": 2.4
       },
       {
-        "rank": 40,
+        "rank": 41,
         "key": "miley cyrus",
         "artist": "Miley Cyrus",
-        "lw": 36,
+        "lw": 37,
         "peak": 2,
         "weeks": 292,
         "weeks_at_1": 0,
@@ -8524,10 +8526,10 @@
         "total_points": 2.3
       },
       {
-        "rank": 41,
+        "rank": 42,
         "key": "nia archives",
         "artist": "Nia Archives",
-        "lw": 41,
+        "lw": 42,
         "peak": 14,
         "weeks": 3,
         "weeks_at_1": 0,
@@ -8540,10 +8542,10 @@
         "total_points": 2.2
       },
       {
-        "rank": 42,
+        "rank": 43,
         "key": "ashe",
         "artist": "Ashe",
-        "lw": 39,
+        "lw": 40,
         "peak": 11,
         "weeks": 11,
         "weeks_at_1": 0,
@@ -8556,10 +8558,10 @@
         "total_points": 2.1
       },
       {
-        "rank": 43,
+        "rank": 44,
         "key": "chappell roan",
         "artist": "Chappell Roan",
-        "lw": 43,
+        "lw": 44,
         "peak": 1,
         "weeks": 107,
         "weeks_at_1": 9,
@@ -8572,7 +8574,7 @@
         "total_points": 2.0
       },
       {
-        "rank": 44,
+        "rank": 45,
         "key": "luisa sonza",
         "artist": "Luísa Sonza",
         "lw": null,
@@ -8588,10 +8590,10 @@
         "total_points": 5688.7
       },
       {
-        "rank": 45,
+        "rank": 46,
         "key": "lola young",
         "artist": "Lola Young",
-        "lw": 49,
+        "lw": 50,
         "peak": 1,
         "weeks": 66,
         "weeks_at_1": 1,
@@ -8604,7 +8606,7 @@
         "total_points": 2.0
       },
       {
-        "rank": 46,
+        "rank": 47,
         "key": "lady gaga",
         "artist": "Lady Gaga",
         "lw": null,
@@ -8620,7 +8622,7 @@
         "total_points": 5292.7
       },
       {
-        "rank": 47,
+        "rank": 48,
         "key": "pedro mizutani",
         "artist": "Pedro Mizutani",
         "lw": null,
@@ -8636,7 +8638,7 @@
         "total_points": 4.8
       },
       {
-        "rank": 48,
+        "rank": 49,
         "key": "thoom",
         "artist": "Thoom",
         "lw": null,
@@ -8652,7 +8654,7 @@
         "total_points": 3.4
       },
       {
-        "rank": 49,
+        "rank": 50,
         "key": "tiffany day",
         "artist": "Tiffany Day",
         "lw": null,
@@ -8666,22 +8668,6 @@
           "radio_points": 0.0
         },
         "total_points": 4.1
-      },
-      {
-        "rank": 50,
-        "key": "adele",
-        "artist": "Adele",
-        "lw": null,
-        "peak": 1,
-        "weeks": 101,
-        "weeks_at_1": 4,
-        "points": 1.6,
-        "components": {
-          "songs_points": 0.0,
-          "albums_points": 1.6,
-          "radio_points": 0.0
-        },
-        "total_points": 1387.2
       }
     ],
     "streaming_songs": [
@@ -9489,9 +9475,9 @@
       },
       {
         "rank": 15,
-        "key": "elemental original motion picture soundtrack|lauv",
+        "key": "elemental original motion picture soundtrack|thomas newman",
         "album": "Elemental (Original Motion Picture Soundtrack)",
-        "artist": "Lauv",
+        "artist": "Thomas Newman",
         "streams": 19
       },
       {
@@ -10065,9 +10051,9 @@
       },
       {
         "rank": 47,
-        "key": "elemental original motion picture soundtrack|lauv",
+        "key": "elemental original motion picture soundtrack|thomas newman",
         "album": "Elemental (Original Motion Picture Soundtrack)",
-        "artist": "Lauv",
+        "artist": "Thomas Newman",
         "sales": 0
       },
       {

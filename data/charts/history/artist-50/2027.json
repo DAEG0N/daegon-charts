@@ -135,26 +135,8 @@
     },
     {
      "rank": 8,
-     "artist": "Lauv",
-     "movement": "RE",
-     "last_week": null,
-     "peak": 8,
-     "weeks": 8,
-     "metrics": {
-      "songs_points": 9.5,
-      "albums_points": 7.8,
-      "radio_points": 0.0
-     },
-     "points": 17.4,
-     "totals": {
-      "points": 37.3
-     },
-     "weeks_at_1": 0
-    },
-    {
-     "rank": 9,
      "artist": "Tate McRae",
-     "movement": "↓",
+     "movement": "0",
      "last_week": 8,
      "peak": 1,
      "weeks": 207,
@@ -170,9 +152,9 @@
      "weeks_at_1": 13
     },
     {
-     "rank": 10,
+     "rank": 9,
      "artist": "Simaria",
-     "movement": "↓",
+     "movement": "0",
      "last_week": 9,
      "peak": 9,
      "weeks": 4,
@@ -184,6 +166,24 @@
      "points": 10.5,
      "totals": {
       "points": 37.5
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 10,
+     "artist": "Lauv",
+     "movement": "RE",
+     "last_week": null,
+     "peak": 10,
+     "weeks": 8,
+     "metrics": {
+      "songs_points": 9.5,
+      "albums_points": 0.7,
+      "radio_points": 0.0
+     },
+     "points": 10.3,
+     "totals": {
+      "points": 30.2
      },
      "weeks_at_1": 0
     },
@@ -261,6 +261,24 @@
     },
     {
      "rank": 15,
+     "artist": "Thomas Newman",
+     "movement": "NEW",
+     "last_week": null,
+     "peak": 15,
+     "weeks": 1,
+     "metrics": {
+      "songs_points": 0.0,
+      "albums_points": 7.1,
+      "radio_points": 0.0
+     },
+     "points": 7.1,
+     "totals": {
+      "points": 7.1
+     },
+     "weeks_at_1": 0
+    },
+    {
+     "rank": 16,
      "artist": "Tame Impala",
      "movement": "↓",
      "last_week": 11,
@@ -278,11 +296,11 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 16,
+     "rank": 17,
      "artist": "Nara Leão",
      "movement": "NEW",
      "last_week": null,
-     "peak": 16,
+     "peak": 17,
      "weeks": 1,
      "metrics": {
       "songs_points": 0.0,
@@ -296,7 +314,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 17,
+     "rank": 18,
      "artist": "Taylor Swift",
      "movement": "↓",
      "last_week": 10,
@@ -314,7 +332,7 @@
      "weeks_at_1": 39
     },
     {
-     "rank": 18,
+     "rank": 19,
      "artist": "Sienna Spiro",
      "movement": "↓",
      "last_week": 15,
@@ -332,7 +350,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 19,
+     "rank": 20,
      "artist": "Anitta",
      "movement": "↓",
      "last_week": 17,
@@ -350,7 +368,7 @@
      "weeks_at_1": 5
     },
     {
-     "rank": 20,
+     "rank": 21,
      "artist": "Sabrina Carpenter",
      "movement": "↑",
      "last_week": 31,
@@ -368,7 +386,7 @@
      "weeks_at_1": 22
     },
     {
-     "rank": 21,
+     "rank": 22,
      "artist": "Gordinho Bolado",
      "movement": "↑",
      "last_week": 25,
@@ -386,7 +404,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 22,
+     "rank": 23,
      "artist": "Mc Iguinho Ct",
      "movement": "↑",
      "last_week": 26,
@@ -404,7 +422,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 23,
+     "rank": 24,
      "artist": "Mc Marsha",
      "movement": "↑",
      "last_week": 27,
@@ -422,7 +440,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 24,
+     "rank": 25,
      "artist": "PEDRO SAMPAIO",
      "movement": "↑",
      "last_week": 28,
@@ -440,7 +458,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 25,
+     "rank": 26,
      "artist": "Beyoncé",
      "movement": "↓",
      "last_week": 20,
@@ -458,7 +476,7 @@
      "weeks_at_1": 5
     },
     {
-     "rank": 26,
+     "rank": 27,
      "artist": "Morgan Wallen",
      "movement": "RE",
      "last_week": null,
@@ -476,7 +494,7 @@
      "weeks_at_1": 2
     },
     {
-     "rank": 27,
+     "rank": 28,
      "artist": "PinkPantheress",
      "movement": "↓",
      "last_week": 24,
@@ -494,7 +512,7 @@
      "weeks_at_1": 2
     },
     {
-     "rank": 28,
+     "rank": 29,
      "artist": "JENNIE",
      "movement": "↓",
      "last_week": 21,
@@ -512,7 +530,7 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 29,
+     "rank": 30,
      "artist": "Robert Smith",
      "movement": "↑",
      "last_week": 32,
@@ -530,7 +548,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 30,
+     "rank": 31,
      "artist": "Natasha Bedingfield",
      "movement": "↑",
      "last_week": 33,
@@ -548,7 +566,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 31,
+     "rank": 32,
      "artist": "Madonna",
      "movement": "↓",
      "last_week": 16,
@@ -566,7 +584,7 @@
      "weeks_at_1": 6
     },
     {
-     "rank": 32,
+     "rank": 33,
      "artist": "Michael Medrano",
      "movement": "↓",
      "last_week": 22,
@@ -584,7 +602,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 33,
+     "rank": 34,
      "artist": "Fiona Apple",
      "movement": "RE",
      "last_week": null,
@@ -602,7 +620,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 34,
+     "rank": 35,
      "artist": "Liniker",
      "movement": "RE",
      "last_week": null,
@@ -620,7 +638,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 35,
+     "rank": 36,
      "artist": "Tinashe",
      "movement": "↑",
      "last_week": 41,
@@ -638,9 +656,9 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 36,
+     "rank": 37,
      "artist": "Miley Cyrus",
-     "movement": "0",
+     "movement": "↓",
      "last_week": 36,
      "peak": 2,
      "weeks": 292,
@@ -656,11 +674,11 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 37,
+     "rank": 38,
      "artist": "Pullovers",
      "movement": "NEW",
      "last_week": null,
-     "peak": 37,
+     "peak": 38,
      "weeks": 1,
      "metrics": {
       "songs_points": 0.0,
@@ -674,7 +692,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 38,
+     "rank": 39,
      "artist": "RBD",
      "movement": "↓",
      "last_week": 19,
@@ -692,7 +710,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 39,
+     "rank": 40,
      "artist": "Ashe",
      "movement": "↑",
      "last_week": 42,
@@ -710,7 +728,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 40,
+     "rank": 41,
      "artist": "Sophia Stel",
      "movement": "↑",
      "last_week": 45,
@@ -728,7 +746,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 41,
+     "rank": 42,
      "artist": "Nia Archives",
      "movement": "↓",
      "last_week": 14,
@@ -746,7 +764,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 42,
+     "rank": 43,
      "artist": "The Womack Sisters",
      "movement": "↑",
      "last_week": 48,
@@ -764,7 +782,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 43,
+     "rank": 44,
      "artist": "Chappell Roan",
      "movement": "↓",
      "last_week": 18,
@@ -782,7 +800,7 @@
      "weeks_at_1": 9
     },
     {
-     "rank": 44,
+     "rank": 45,
      "artist": "Conan Gray",
      "movement": "RE",
      "last_week": null,
@@ -800,11 +818,11 @@
      "weeks_at_1": 1
     },
     {
-     "rank": 45,
+     "rank": 46,
      "artist": "Sufjan Stevens",
      "movement": "NEW",
      "last_week": null,
-     "peak": 45,
+     "peak": 46,
      "weeks": 1,
      "metrics": {
       "songs_points": 0.0,
@@ -818,7 +836,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 46,
+     "rank": 47,
      "artist": "The Bangles",
      "movement": "RE",
      "last_week": null,
@@ -836,7 +854,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 47,
+     "rank": 48,
      "artist": "The Cranberries",
      "movement": "RE",
      "last_week": null,
@@ -854,7 +872,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 48,
+     "rank": 49,
      "artist": "Heart",
      "movement": "↓",
      "last_week": 44,
@@ -872,7 +890,7 @@
      "weeks_at_1": 0
     },
     {
-     "rank": 49,
+     "rank": 50,
      "artist": "Lola Young",
      "movement": "RE",
      "last_week": null,
@@ -888,24 +906,6 @@
       "points": 1225.2
      },
      "weeks_at_1": 1
-    },
-    {
-     "rank": 50,
-     "artist": "Meter",
-     "movement": "RE",
-     "last_week": null,
-     "peak": 15,
-     "weeks": 2,
-     "metrics": {
-      "songs_points": 0.0,
-      "albums_points": 1.2,
-      "radio_points": 0.0
-     },
-     "points": 1.2,
-     "totals": {
-      "points": 6.2
-     },
-     "weeks_at_1": 0
     }
    ]
   }

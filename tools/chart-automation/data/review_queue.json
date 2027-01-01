@@ -1669,13 +1669,6 @@
     },
     {
       "kind": "unknown_release",
-      "track": "Steal the Show",
-      "artist": "Lauv",
-      "album": "Elemental (Original Motion Picture Soundtrack)",
-      "detail": "album field not in registry; confirm type/release date and link the track via overrides if it is an album"
-    },
-    {
-      "kind": "unknown_release",
       "track": "Taxman - Remastered 2009",
       "artist": "The Beatles",
       "album": "Revolver (Remastered 2009)",
@@ -2330,13 +2323,6 @@
       "track": null,
       "artist": "Sufjan Stevens",
       "album": "A Beginner's Mind",
-      "detail": "charting album not in registry; confirm type and release date"
-    },
-    {
-      "kind": "unknown_release",
-      "track": null,
-      "artist": "Lauv",
-      "album": "Elemental (Original Motion Picture Soundtrack)",
       "detail": "charting album not in registry; confirm type and release date"
     },
     {
